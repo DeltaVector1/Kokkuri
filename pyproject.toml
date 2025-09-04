@@ -1,0 +1,30 @@
+[project]
+name = "multiturn-dataset"
+version = "0.1.0"
+description = "CLI to generate multi-turn conversations from seed prompts via OpenAI Chat Completions"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.40.0",
+  "typer>=0.12.3",
+  "tqdm>=4.66.4",
+  "tenacity>=8.4.2",
+  "python-dotenv>=1.0.1"
+]
+
+[project.scripts]
+generate-multiturn = "multiturn.cli:app"
+
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = [
+  "ruff>=0.5.6",
+  "mypy>=1.10.0"
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/multiturn"]
+
