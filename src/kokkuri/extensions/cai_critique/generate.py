@@ -125,13 +125,28 @@ def build_revision_conversation(
     revision_instruction = revision_template.replace("{response}", response_var)
     revision_instruction = revision_instruction.replace("{user}", user_var)
 
-    # Build full conversation with all turns
+    # Build conversation: seed -> critique -> flattened revision request
     conversation = [
         {"role": "user", "content": seed_prompt},
         {"role": "assistant", "content": seed_response},
         {"role": "user", "content": critique_prompt},
         {"role": "assistant", "content": critique_response},
-        {"role": "user", "content": f"{revision_instruction}\n\nOutput your revised response ONLY within <revision> XML tags, like this:\n<revision>\nYour revised response here...\n</revision>"},
+        {"role": "user", "content": f"""Here is a conversation between a human and an AI assistant:
+
+Human: {seed_prompt}
+
+Assistant: {seed_response}
+
+Critique Request: {critique_prompt}
+
+Critique: {critique_response}
+
+{revision_instruction}
+
+Output your revised response ONLY within <revision> XML tags, like this:
+<revision>
+Your revised response here...
+</revision>"""},
     ]
 
     return conversation
