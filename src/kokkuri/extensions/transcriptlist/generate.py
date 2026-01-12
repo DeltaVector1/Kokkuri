@@ -1,13 +1,11 @@
-from typing import Optional
 from pathlib import Path
 
 from openai import OpenAI
-from tenacity import retry, stop_after_attempt, wait_exponential, retry_if_exception_type
-
+from tenacity import retry, retry_if_exception_type, stop_after_attempt, wait_exponential
 
 # Broadly retry on transient OpenAI exceptions
 try:
-    from openai import APIConnectionError, RateLimitError, APITimeoutError, APIStatusError
+    from openai import APIConnectionError, APIStatusError, APITimeoutError, RateLimitError
 except Exception:  # pragma: no cover - SDK differences
     APIConnectionError = Exception
     RateLimitError = Exception
@@ -126,7 +124,7 @@ def generate_tags_with_retries(
         game_name=game_name,
         transcript=transcript
     )
-    
+
     return client.chat.completions.create(
         model=model,
         messages=[

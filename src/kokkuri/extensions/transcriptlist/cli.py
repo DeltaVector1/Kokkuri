@@ -1,6 +1,5 @@
 """CLI for extracting tags from video transcripts."""
 
-from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict
 
@@ -18,7 +17,6 @@ from kokkuri.core import (
     write_jsonl,
 )
 from kokkuri.extensions.transcriptlist.parsing import extract_tags
-
 
 TRANSCRIPT_TAG_PROMPT_TEMPLATE = """<Overview>
 You've been given a transcript of a YouTube video discussing an {game_name}. Your task is to extract and list all significant topics mentioned in the transcript. Topics include:

@@ -1,6 +1,5 @@
 import re
-from typing import List, Dict, Optional, Tuple
-
+from typing import Dict, List, Optional, Tuple
 
 _HUMAN_RE = re.compile(r"<Human>\s*(.*?)\s*</Human>", flags=re.DOTALL | re.IGNORECASE)
 _RESPONSE_RE = re.compile(r"<Response>\s*(.*?)\s*</Response>", flags=re.DOTALL | re.IGNORECASE)

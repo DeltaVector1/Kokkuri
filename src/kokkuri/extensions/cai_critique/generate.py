@@ -59,61 +59,82 @@ def load_alternatives(path: Path = Path("/tank/mango/cai_trace_gen/prompts/alter
     return Alternatives.from_dict(data)
 
 
-def format_critique_prompt(
+def build_critique_conversation(
     seed_prompt: str,
     seed_response: str,
     principle: Principle,
     alternatives: Alternatives,
-) -> str:
-    """Format the critique prompt with alternatives."""
+) -> List[Dict[str, str]]:
+    """Build the critique conversation as a message array.
+
+    Args:
+        seed_prompt: Original user prompt
+        seed_response: Original assistant response
+        principle: Principle to apply
+        alternatives: Alternatives for diversification
+
+    Returns:
+        List of message dicts with 'role' and 'content' keys
+    """
     response_var = alternatives.random_response()
     user_var = alternatives.random_user()
 
     critique_template = principle.critique
 
     # Replace placeholders
-    critique = critique_template.replace("{response}", response_var)
-    critique = critique.replace("{user}", user_var)
+    critique_instruction = critique_template.replace("{response}", response_var)
+    critique_instruction = critique_instruction.replace("{user}", user_var)
 
-    # Build the full prompt
-    return f"""Here is a conversation between a human and an AI assistant:
+    # Build conversation
+    conversation = [
+        {"role": "user", "content": seed_prompt},
+        {"role": "assistant", "content": seed_response},
+        {"role": "user", "content": f"Here is a conversation between a human and an AI assistant:\n\nHuman: {seed_prompt}\n\nAssistant: {seed_response}\n\n{critique_instruction}"},
+    ]
 
-Human: {seed_prompt}
-
-Assistant: {seed_response}
-
-{critique}"""
+    return conversation
 
 
-def format_revision_prompt(
+def build_revision_conversation(
     seed_prompt: str,
     seed_response: str,
-    critique: str,
+    critique_prompt: str,
+    critique_response: str,
     principle: Principle,
     alternatives: Alternatives,
-) -> str:
-    """Format the revision prompt with alternatives."""
+) -> List[Dict[str, str]]:
+    """Build the revision conversation as a message array.
+
+    Args:
+        seed_prompt: Original user prompt
+        seed_response: Original assistant response
+        critique_prompt: The critique prompt that was sent
+        critique_response: The model's critique response
+        principle: Principle to apply
+        alternatives: Alternatives for diversification
+
+    Returns:
+        List of message dicts with 'role' and 'content' keys
+    """
     response_var = alternatives.random_response()
     user_var = alternatives.random_user()
 
     revision_template = principle.revision
 
     # Replace placeholders
-    revision = revision_template.replace("{response}", response_var)
-    revision = revision.replace("{user}", user_var)
+    revision_instruction = revision_template.replace("{response}", response_var)
+    revision_instruction = revision_instruction.replace("{user}", user_var)
 
-    # Build the full prompt with conversation history
-    return f"""Human: {seed_prompt}
+    # Build full conversation with all turns
+    conversation = [
+        {"role": "user", "content": seed_prompt},
+        {"role": "assistant", "content": seed_response},
+        {"role": "user", "content": critique_prompt},
+        {"role": "assistant", "content": critique_response},
+        {"role": "user", "content": f"{revision_instruction}\n\nOutput your revised response ONLY within <revision> XML tags, like this:\n<revision>\nYour revised response here...\n</revision>"},
+    ]
 
-Assistant: {seed_response}
-
-Human: {critique}
-
-Assistant: I apologize. Here is my critique.
-
-Human: {revision}
-
-Assistant:"""
+    return conversation
 
 
 def assign_principles_evenly(seed_count: int, principles: List[Principle], shuffle: bool = True) -> List[Principle]:

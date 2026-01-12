@@ -1,6 +1,5 @@
 """CLI for generating encyclopedia entries from transcripts."""
 
-from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
@@ -18,7 +17,6 @@ from kokkuri.core import (
     write_jsonl,
 )
 from kokkuri.extensions.encyclopedia.parsing import extract_entry
-
 
 ENCYCLOPEDIA_ENTRY_PROMPT_TEMPLATE = """<Overview>
 You've been given a transcript of a YouTube video discussing {game_name}. Your task is to generate a Wikipedia-style encyclopedia entry for a specific topic based on:

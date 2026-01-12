@@ -64,6 +64,46 @@ def _generate_completion_with_retries(
     return client.chat.completions.create(**kwargs)
 
 
+@retry(
+    reraise=True,
+    stop=stop_after_attempt(5),
+    wait=wait_exponential(multiplier=1, min=1, max=20),
+    retry=retry_if_exception_type(
+        (APIConnectionError, RateLimitError, APITimeoutError, APIStatusError)
+    ),
+)
+def _generate_completion_with_messages_retries(
+    client: OpenAI,
+    model: str,
+    messages: List[Dict[str, str]],
+    temperature: float = 0.9,
+    max_tokens: int = 2048,
+    top_p: Optional[float] = None,
+) -> Any:
+    """Generate a completion with message history and exponential backoff retry.
+
+    Args:
+        client: OpenAI client
+        model: Model name
+        messages: List of message dicts with 'role' and 'content' keys
+        temperature: Sampling temperature
+        max_tokens: Maximum output tokens
+        top_p: Top-p sampling parameter
+
+    Returns:
+        Chat completion object
+    """
+    kwargs = {
+        "model": model,
+        "messages": messages,
+        "temperature": temperature,
+        "max_tokens": max_tokens,
+    }
+    if top_p is not None:
+        kwargs["top_p"] = top_p
+    return client.chat.completions.create(**kwargs)
+
+
 @dataclass
 class GenerationResult:
     """Result of a single generation."""
@@ -299,6 +339,60 @@ class LoadBalancingGenerationContext:
                 model=self.creds.model,
                 system_prompt=self.system_prompt,
                 user_instruction=instruction,
+                temperature=self.temperature,
+                max_tokens=self.max_tokens,
+                top_p=self.top_p,
+            )
+            content = completion.choices[0].message.content if completion and completion.choices else ""
+            return GenerationResult(
+                id=uid,
+                content=content,
+                completion=completion,
+                timestamp=datetime.utcnow().isoformat() + "Z",
+            )
+        except RetryError as exc:
+            return GenerationResult(
+                id=uid,
+                content="",
+                completion=None,
+                error=f"generation failed after retries: {exc}",
+                timestamp=datetime.utcnow().isoformat() + "Z",
+            )
+
+    def generate_conversation(
+        self,
+        messages: List[Dict[str, str]],
+    ) -> GenerationResult:
+        """Generate a completion with conversation history.
+
+        The messages should be a list of dicts with 'role' and 'content' keys.
+        The system prompt will be prepended if not already present.
+
+        Args:
+            messages: List of message dicts with 'role' and 'content' keys
+
+        Returns:
+            GenerationResult with content or error
+        """
+        import uuid
+        from datetime import datetime
+
+        uid = str(uuid.uuid4())
+
+        # Get next API key (with load balancing and rate limiting)
+        api_key = self.creds.get_next_key()
+        client = self._get_client(api_key)
+
+        # Prepend system prompt if not already in messages
+        final_messages = list(messages)
+        if not final_messages or final_messages[0].get("role") != "system":
+            final_messages = [{"role": "system", "content": self.system_prompt}] + final_messages
+
+        try:
+            completion = _generate_completion_with_messages_retries(
+                client=client,
+                model=self.creds.model,
+                messages=final_messages,
                 temperature=self.temperature,
                 max_tokens=self.max_tokens,
                 top_p=self.top_p,

@@ -1,5 +1,7 @@
 """CLI for CAI critique and revision generation."""
 
+import json
+import re
 import uuid
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -20,10 +22,11 @@ from kokkuri.core import (
     write_jsonl,
 )
 from kokkuri.extensions.cai_critique.generate import (
+    Alternatives,
     Principle,
     assign_principles_evenly,
-    format_critique_prompt,
-    format_revision_prompt,
+    build_critique_conversation,
+    build_revision_conversation,
     load_alternatives,
     load_principles,
 )
@@ -43,6 +46,21 @@ def load_seeds(input_path: Path) -> Iterable[Dict[str, Any]]:
     for obj in read_jsonl(input_path):
         if isinstance(obj, dict) and obj.get("prompt") and obj.get("response"):
             yield obj
+
+
+def extract_revision_xml(response: str) -> str:
+    """Extract content from <revision> XML tags.
+
+    Args:
+        response: Response that may contain <revision> tags
+
+    Returns:
+        Content within <revision> tags, or original response if no tags found
+    """
+    match = re.search(r'<revision>(.*?)</revision>', response, re.DOTALL)
+    if match:
+        return match.group(1).strip()
+    return response
 
 
 @app.command()
@@ -117,7 +135,7 @@ def run(
     """
     # Load principles and alternatives
     principles = load_principles(principles_path) if principles_path else load_principles()
-    alternatives = load_alternatives(alternatives_path) if alternatives_path else load_alternatives()
+    alternatives: Alternatives = load_alternatives(alternatives_path) if alternatives_path else load_alternatives()
 
     typer.secho(f"Loaded {len(principles)} principles", fg=typer.colors.BLUE)
 
@@ -212,18 +230,21 @@ def run(
         if verbose:
             typer.secho(f"[{uid[:8]}] Processing with principle: {principle.name}", fg=typer.colors.WHITE)
 
-        # Generate critique
-        critique_prompt_text = format_critique_prompt(
+        # Step 1: Generate critique using conversation API
+        critique_messages = build_critique_conversation(
             seed_prompt=seed_prompt,
             seed_response=seed_response,
             principle=principle,
             alternatives=alternatives,
         )
 
+        # Store the actual user prompt that was sent
+        critique_user_prompt = critique_messages[-1]["content"]
+
         if verbose:
             typer.secho(f"[{uid[:8]}] Generating critique...", fg=typer.colors.WHITE)
 
-        critique_result = ctx.generate(critique_prompt_text)
+        critique_result = ctx.generate_conversation(critique_messages)
 
         if critique_result.error:
             if verbose:
@@ -243,11 +264,12 @@ def run(
         if verbose:
             typer.secho(f"[{uid[:8]}] Critique generated ({len(critique_content)} chars)", fg=typer.colors.WHITE)
 
-        # Generate revision
-        revision_prompt_text = format_revision_prompt(
+        # Step 2: Generate revision using conversation API with full history
+        revision_messages = build_revision_conversation(
             seed_prompt=seed_prompt,
             seed_response=seed_response,
-            critique=critique_content,
+            critique_prompt=critique_user_prompt,
+            critique_response=critique_content,
             principle=principle,
             alternatives=alternatives,
         )
@@ -255,7 +277,7 @@ def run(
         if verbose:
             typer.secho(f"[{uid[:8]}] Generating revision...", fg=typer.colors.WHITE)
 
-        revision_result = ctx.generate(revision_prompt_text)
+        revision_result = ctx.generate_conversation(revision_messages)
 
         if revision_result.error:
             if verbose:
@@ -269,6 +291,9 @@ def run(
                 "endpoint": ctx.creds.name,
                 "principle": principle.name,
             }
+
+        # Extract content from <revision> tags if present
+        revision_content = extract_revision_xml(revision_result.content)
 
         # Write raw outputs for both critique and revision
         critique_uid = f"{uid}_critique"
@@ -297,32 +322,32 @@ def run(
                 "critique_template": principle.critique,
                 "revision_template": principle.revision,
             },
-            "critique": {
-                "prompt": critique_prompt_text,
+            "critique_turn": {
+                "messages_sent": critique_messages,
                 "response": critique_result.content,
                 "model": ctx.creds.model,
                 "usage": getattr(critique_result.completion, "usage", None).model_dump() if getattr(critique_result.completion, "usage", None) else None,
             },
-            "revision": {
-                "prompt": revision_prompt_text,
-                "response": revision_result.content,
+            "revision_turn": {
+                "messages_sent": revision_messages,
+                "response_raw": revision_result.content,
+                "response_extracted": revision_content,
                 "model": ctx.creds.model,
                 "usage": getattr(revision_result.completion, "usage", None).model_dump() if getattr(revision_result.completion, "usage", None) else None,
             },
         }
 
         # Write conversation JSON
-        import json as json_lib
         conversation_path = raw_dir / f"{uid}_conversation.json"
-        conversation_path.write_text(json_lib.dumps(conversation, ensure_ascii=False, indent=2))
+        conversation_path.write_text(json.dumps(conversation, ensure_ascii=False, indent=2))
 
         if verbose:
-            typer.secho(f"[{uid[:8]}] Complete: {len(revision_result.content)} chars from {ctx.creds.name}", fg=typer.colors.GREEN)
+            typer.secho(f"[{uid[:8]}] Complete: {len(revision_content)} chars from {ctx.creds.name}", fg=typer.colors.GREEN)
 
         return {
             "id": uid,
             "prompt": seed_prompt,
-            "response": revision_result.content,
+            "response": revision_content,
             "model": ctx.creds.model,
             "timestamp": revision_result.timestamp,
             "usage": getattr(revision_result.completion, "usage", None).model_dump() if getattr(revision_result.completion, "usage", None) else None,
