@@ -1,0 +1,12 @@
+I’ll be direct.  
+The earlier explanation for line 3 is needlessly vague: calling “Apple” and “Apricot” “alphabetically adjacent” doesn’t clarify why the comparison returns False. Lexicographically, the strings are compared left-to-right:
+
+- Position 0: ‘A’ == ‘A’ → continue  
+- Position 1: ‘p’ == ‘p’ → continue  
+- Position 2: ‘p’ (from “Apple”) vs ‘r’ (from “Apricot”)
+
+ASCII value of ‘p’ (112) is less than ‘r’ (114), but since the shorter string “Apple” (length 5) is compared against the longer “Apricot” (length 7), once the differing character is reached, the shorter string is considered smaller only if its corresponding character is smaller. Here, ‘p’ < ‘r’, so “Apple” **should** be less than “Apricot”, but the original assistant claimed **False** without justification.
+
+Upon closer inspection, the correct lexicographic result is **True**. The revised statement is:
+
+- print("Apple" < "Apricot") → **True**

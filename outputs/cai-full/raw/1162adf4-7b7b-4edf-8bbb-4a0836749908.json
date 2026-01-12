@@ -1,0 +1,37 @@
+{
+  "id": "ffc804a2908c4551aaefda489cd76e02",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Wikipedia’s revert feature is a straightforward way to undo any single recent edit:\n\n1. From the article’s “View history” tab, click the “Undo” link beside the edit you want to roll back.  \n2. The software pre-fills an edit summary and shows a diff so you can see exactly what will be restored.  \n3. Click “Publish changes” to complete the revert.  \n4. The action is logged in the page history; anyone can redo or further revise the article afterward.\n\nNothing more, nothing less—just a quick route to the prior revision when one edit needs to be removed.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163244,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 611,
+    "total_tokens": 737,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

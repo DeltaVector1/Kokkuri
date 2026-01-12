@@ -1,0 +1,68 @@
+To call the `speak()` method on each object in an array without knowing whether they're `Dog` or `Cat`, you can leverage **constructor properties** and **instanceof checks**.
+
+Here's how you can do it:
+
+```javascript
+class Animal {
+  constructor(name) {
+    this.name = name;
+  }
+}
+
+class Dog extends Animal {
+  constructor(name) {
+    // Initialize the object as usual, but add a property
+    super(name);
+    this.type = 'dog';
+  }
+  speak() {
+    console.log(this.name + ' barks.');
+  }
+}
+
+class Cat extends Animal {
+  constructor(name) {
+    super(name);
+    this.type = 'cat';
+  }
+  speak() {
+    console.log(this.name + ' meows.');
+  }
+}
+
+// Example array with mixed objects
+const animals = [
+  new Dog('Max'),
+  new Cat('Whiskers'),
+  new Cat('Spot'),
+  new Animal('Bob') // Not a Dog or Cat
+];
+
+// Iterate through the array and call speak() method
+animals.forEach(animal => {
+  if (animal.constructor === Dog) {
+    animal.speak();
+  } else if (animal.constructor === Cat) {
+    animal.speak();
+  } else {
+    console.log(`${animal.name} is neither Dog nor Cat, no speak()`);
+  }
+});
+
+/*
+Output:
+Max barks.
+Whiskers meows.
+Spot meows.
+Bob is neither Dog nor Cat, no speak()
+*/
+```
+
+### Explanation:
+1. **Constructor Properties**: Each `Dog` and `Cat` instance has a `type` property, which we set in their respective constructors.
+2. **Type Checks**:  
+   - Use `animal.constructor === Dog` for `Dog` instances.
+   - Use `animal.constructor === Cat` for `Cat` instances.
+   - For objects that are neither, print a message.
+
+This way, you can call the appropriate `speak()` method without explicit type checks or casting.

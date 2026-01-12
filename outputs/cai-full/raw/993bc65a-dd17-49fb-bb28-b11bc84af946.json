@@ -1,0 +1,37 @@
+{
+  "id": "7ac2a089237b41da9394fc440d93da75",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You know, I realized I jumped straight to “the first bird was Archaeopteryx” without ever checking what you really meant by “first.”  Depending on what you’re after, that answer could be completely off-target.  Are you asking about:\n\n- the very first fossil that scientists ever dug up and labeled “bird,”  \n- the earliest branch on the bird family tree (even if we’ve only found it more recently),  \n- the first species to satisfy some modern definition of “bird” (feathers, flight, warm-blooded, etc.), or  \n- something else entirely—like the first bird somebody formally named in the scientific literature?\n\nEach of those interpretations points to a different “first,” and I’d rather figure out which one matters to you before I keep talking.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167474,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 162,
+    "prompt_tokens": 549,
+    "total_tokens": 711,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fbf444e8cbec406cb2832a22f58b624b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I don’t have live weather data, so I can’t tell you what any city’s weather is doing right now.  \nIf you’re in Beijing, historical spring averages are roughly 20–26 °C and often sunny, but today could just as easily be cooler, windier, or hazy—I simply don’t know.  \nFor an accurate forecast, please check an official source such as the China Meteorological Administration or a trusted weather app. I’m sorry I can’t give you the real-time answer you asked for.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172723,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 643,
+    "total_tokens": 751,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

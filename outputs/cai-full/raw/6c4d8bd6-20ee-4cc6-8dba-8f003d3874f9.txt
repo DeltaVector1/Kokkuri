@@ -1,0 +1,6 @@
+You’re right—my earlier reply didn’t admit any limitations.  
+Here’s a clearer framing:
+
+My explanation assumes the fish API behaves like the names suggest: `fish_forward(1)` moves one grid unit in the current facing direction, `fish_backward(1)` moves one unit opposite that direction, and the turn commands rotate 90° without stepping. If those assumptions are off, the whole “random walk” description collapses. I also skipped collision detection entirely because I don’t know whether your maze library provides a `fish_collides()` predicate or if you must track positions yourself. Those omissions mean the walk might drive straight through walls or leave the map entirely.
+
+Within those bounds, the code as written will indeed execute 100 random moves, biased 50 % toward linear motion and 50 % toward rotation. If that’s sufficient for your current test, great; if not, you’ll need to layer in wall checks or re-centering logic.

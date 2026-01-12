@@ -1,0 +1,36 @@
+Sure, let's write a function to check if a number is prime in Python. A common approach is to check divisibility up to the square root of the number, since a larger factor of a number would be a multiple of a smaller factor that's already checked.
+
+Here's the function:
+
+```python
+def is_prime(n):
+    if n <= 1:
+        return False  # 0 and 1 are not prime
+    if n <= 3:
+        return True  # 2 and 3 are prime
+    if n % 2 == 0 or n % 3 == 0:
+        return False
+
+    i = 5
+    while i * i <= n:
+        if n % i == 0 or n % (i + 2) == 0:
+            return False
+        i += 6  # skip even numbers greater than 2
+
+    return True
+```
+
+This function works by:
+1. **Base cases** (n ≤ 1, n ≤ 3): These are explicitly checked for primes.
+2. **Checking for even divisors** (n % 2 == 0): Even numbers are not prime.
+3. **Checking for multiples of 3** (n % 3 == 0).
+4. **Checking for divisibility by prime factors** between 5 and the square root of `n` (inclusive), incrementing by 6 to skip even numbers (since 2 is already checked).
+
+**Example usage:**
+```python
+print(is_prime(2))  # True (2 is prime)
+print(is_prime(4))  # False
+print(is_prime(17))  # True
+```
+
+Let me know if you have any further questions!

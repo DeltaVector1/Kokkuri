@@ -1,0 +1,38 @@
+```python
+def group_dictionaries_by_key(dictionary_list, key):
+    """
+    Groups a list of dictionaries by a specified key.
+    
+    Args:
+        dictionary_list (list): List of dictionaries.
+        key (str): The key to group by.
+    
+    Returns:
+        dict: Dictionary with keys as group values and lists of dictionaries as values.
+    """
+    groups = {}
+    for dic in dictionary_list:
+        value = dic[key]
+        groups.setdefault(value, []).append(dic)
+    
+    return groups
+
+# Example usage:
+input_data = [
+    {"name": "John", "age": 25, "city": "New York"},
+    {"name": "Emma", "age": 28, "city": "London"},
+    {"name": "Alex", "age": 25, "city": "Paris"},
+    {"name": "Sarah", "age": 30, "city": "New York"}
+]
+
+result = group_dictionaries_by_key(input_data, "age")
+print(result)
+```
+
+### Explanation:
+1. **Initializing the Dictionary**: We start with an empty dictionary `groups`.
+2. **Iterating Through the List**: For each dictionary in the input list, we extract the value of the specified key (`key`) using `dic[key]`.
+3. **Creating Groups**: If the group key already exists in `groups`, we append the current dictionary to the existing list. If not, we create a new key-value pair with an empty list.
+4. **Returning the Result**: The final `groups` dictionary contains the grouped dictionaries, with the keys being the values from the specified key.
+
+This function handles cases where multiple dictionaries share the same key value by appending them to the corresponding list. If you need to handle keys that may not exist in all dictionaries, you can modify the function to use a default value for missing keys.

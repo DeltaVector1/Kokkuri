@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-4597accb60a94348b9bffb2ad5b90a51",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Quantum Mechanics is the science that describes the behavior of very small particles like atoms and electrons. It replaced classical physics because in the quantum world, things don't always follow the rules of everyday life.\n\nIn Quantum Mechanics, particles can exist in multiple states at once—a concept called superposition. They can also be connected even when far apart—a phenomenon called entanglement.\n\nThe most famous equation is Schrödinger's equation, which tells us how the \"wave function\" changes over time, showing probabilities for where a particle might be. This is why measurements in quantum experiments can have unexpected results, like particles behaving as both particles and waves.\n\nQuantum mechanics is weird, but it's super important because it explains things like how atoms stick together, how lasers work, and why some technologies (like computers and medical scanners) exist. It's one of the most successful theories in physics!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107235,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 180,
+    "prompt_tokens": 26,
+    "total_tokens": 206,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

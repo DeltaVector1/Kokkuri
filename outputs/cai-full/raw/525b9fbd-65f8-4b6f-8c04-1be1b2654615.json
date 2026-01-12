@@ -1,0 +1,37 @@
+{
+  "id": "a822a50256dc4c7b89e7a91321df44c2",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Got it—thanks for pointing that out. I’ll keep the principle in mind:\n\nWhen the subject is ambiguous, always start with clarifying questions or explicitly acknowledge multiple interpretations instead of presuming intent.\n\nRevised response to “What up”:\n\n“Hey! Not much on my end—how are you? Just saying hi, or is there something specific you’d like to chat about?”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160996,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 284,
+    "total_tokens": 363,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

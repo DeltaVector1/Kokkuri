@@ -1,0 +1,35 @@
+Let's break this down step by step.
+
+You have a variable `x` initially set to 5, and you want to decrement it in a loop while `x` is greater than 0. Each time through the loop, you subtract 1 from `x`.
+
+The loop runs while `x > 0`. In each iteration, `x` gets smaller by 1:
+- 5 → 4 
+- 4 → 3 
+- 3 → 2 
+- 2 → 1 
+- 1 → 0
+
+So, the loop will run **5 times**. 
+
+To verify with code:
+```python
+x = 5
+while x > 0:
+    x -= 1
+    # do something with x
+```
+This code runs the loop exactly 5 times, each time printing the current value of `x`.
+
+In other languages like C++:
+```cpp
+int x = 5;
+while (x > 0) {
+    x--;
+    // do something with x
+}
+```
+The loop terminates when `x` reaches 0.
+
+In a broader context, this is a **for loop** with a decrementing index. If you had a loop from `5` to `0` instead, it would run 5 times (though `for` and `while` in many languages handle this automatically with a decrementing counter).
+
+If you meant something else (like a loop from 0 to 5 and decrementing), let me know! But for the initial question, the answer is **5** runs.

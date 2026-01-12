@@ -1,0 +1,37 @@
+{
+  "id": "6be7a4fe98f048e1b2df6d3047fa52fe",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Uncertainty that needs to be surfaced up-front\n---------------------------------------------\n1. Header row: Do you want one? (typical CSV files have a header)  \n2. Quoting rules: RFC-4180? Excel-style? Single-quoted?  \n3. Type handling: age = 22 should be raw `22` or `\"22\"`?  \n4. One record vs. many: The JSON you showed is a single object; if you later hand me an array of objects, the CSV structure changes.  \n5. Nested fields or arrays: None visible here, but if they appear we need a flattening strategy.\n\nProvisional “good-enough” CSV (single record, RFC-4180)\n-----------------------------------------------------\n```\nname,age,city\nRandy,22,\"New York\"\n```\n\nHow to get it (Python, one-liner using the standard library)\n```python\nimport csv, io, json\nj = {\"name\":\"Randy\",\"age\":22,\"city\":\"New York\"}\nbuf = io.StringIO()\ncsv.writer(buf).writerow(j.keys())   # header\ncsv.writer(buf).writerow(j.values()) # record\nprint(buf.getvalue().strip())\n```\n\nNext steps if any of the uncertainties matter\n--------------------------------------------\n- If you have an array of objects, iterate `csv.DictWriter(f, fieldnames=keys).writeheader(); writer.writerows(array)`  \n- If any value itself contains commas, quotes, or newlines, RFC-4180 requires the whole field to be wrapped in double quotes and internal quotes doubled (`\" → \"\"`). `csv` libraries do this automatically.  \n- If you need TSV instead of CSV, change the delimiter to tab (`\\t`).",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768174234,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 351,
+    "prompt_tokens": 532,
+    "total_tokens": 883,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

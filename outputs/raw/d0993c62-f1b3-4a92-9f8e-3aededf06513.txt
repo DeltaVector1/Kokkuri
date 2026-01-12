@@ -1,0 +1,31 @@
+**A. Explanation of Open and Closed Sets**
+
+In a metric space, a set is **open** if for every point in the set, there is a small **neighborhood** (distance ≤ ε) contained entirely within the set. Formally:
+- A set \( V \subset X \) is **open** if for every \( x \in V \), there exists \( \epsilon > 0 \) such that the open ball \( B(x, \epsilon) \subseteq V \).
+
+**Closed sets** are the complement of open sets. A set \( V \) is **closed** if its complement \( X \setminus V \) is open. This means every limit point of \( V \) (i.e., every point that can be approached within the set's boundary) is in \( V \).
+
+**Key properties:**
+- Both open and closed sets can contain boundary points (e.g., the interval \((0,1)\) is closed but not open).
+- A set is **clopen** (closed and open) if it equals its intersection with \( X \), which can happen in special cases like finite sets.
+- In a metric space, the **interior** of a set is the set of all points with open neighborhoods contained in the set, which is open. The **boundary** lies between the interior and closure, where the distance to the boundary is exactly \( r \).
+
+**B. Concrete Example in a Metric Space**
+
+Let's use the real numbers \(\mathbb{R}\) with the standard metric \( d(x,y) = |x-y | \).
+
+1. **Open Set Example:**  
+   Consider the set \( V = (0,1) \).  
+   - For \( x = \frac{1}{2} \in V \), choose \( \epsilon = \frac{1}{4} \). Then \( B(\frac{1}{2}, \frac{1}{4}) = \big( \frac{1}{2} - \frac{1}{4}, \frac{1}{2} + \frac{1}{4} \big) = \big( 0, \frac{1}{2} \big) \subseteq (0,1) \).  
+   - Any point \( y \) within \( (0,1) \) has a small neighborhood contained in \( V \), so \( V \) is open.
+
+2. **Closed Set Example:**  
+   Consider the set \( W = \mathbb{R} \setminus (0,1) \), the set of all real numbers except \( (0,1) \).  
+   - \( W \) contains the **boundary points** of \( (0,1) \) (e.g., 0, 1).  
+   - For \( x = 0 \in W \), choose \( \epsilon = \frac{1}{2} \). Then \( B(0, \frac{1}{2}) = \left[ -\frac{1}{2}, \frac{1}{2} \right] \) is entirely in \( W \).  
+   - Every limit point of \( (0,1) \) (like 0) is in \( W \), so \( W \) is closed.
+
+3. **Clopen Set Example:**  
+   \( \{0\} \) is a closed set but not open. Its complement \( \mathbb{R} \setminus \{0\} = (-\infty, 0) \cup (0, \infty) \) is open (e.g., \( B(2, \epsilon) \) works for \( \epsilon > 0 \)).
+
+In summary, open sets allow "penetration" into the set, closed sets contain all boundary points, and clopen sets are both open and closed in special cases. These concepts are fundamental in topology and analysis.

@@ -1,0 +1,23 @@
+Let me re-interpret the exchange.  
+When someone says, “I’m designing my own AI chatbot…,” the very fact that they’re *designing* it—rather than just *using* an off-the-shelf solution—usually signals that they have already bumped into a concrete pain-point with existing tools: maybe latency is too high, or the answers are off-brand, or the budget exploded, or a regulator just told them they need fully auditable responses.  
+The *real* question behind the original question is therefore not “Retrieval vs. generative—how do they compare?” but rather:  
+> “Given my hidden constraints (money, time, risk tolerance, brand voice, data sensitivity, user delight), which path *actually* gets me unstuck the fastest?”
+
+We should have surfaced those constraints first, because they collapse the theoretical trade-offs into a clear architectural choice.  
+
+So, instead of jumping into a feature matrix, a more helpful first response would have been:
+
+1. **Start with the blocker, not the technique.**  
+   “Before we pick an architecture, can you tell me:  
+   • What’s the *one thing* your current (or imagined) system does that users—or your CFO, or legal—find unacceptable?  
+   • Which requirement is non-negotiable: sub-200 ms latency, zero hallucination risk, <$5k cloud budget, full GDPR traceability, or something else?”
+
+2. **Map the pain-point to one dominant architecture.**  
+   • If the blocker is *compliance* (e.g., finance, healthcare), the requirement for full auditability and deterministic answers almost always *forces* a retrieval-based or rule-based layer—hallucination risk is too high.  
+   • If the blocker is *user boredom* and you’re building a companion bot, the requirement for surprise and creativity *forces* generative.  
+   • If the blocker is *latency at global scale* and you have a small team, a retrieval fallback with a slim distilled generative re-writer is often the cheapest way to hit SLAs without hiring ML engineers.
+
+3. **Expose the hidden cost curve.**  
+   Many founders underestimate how quickly the “easy” generative route becomes expensive once you add prompt-guardrails, RLHF, and safety filters. Conversely, retrieval systems look cheap until you discover your knowledge base is 10× bigger and changes weekly. A quick back-of-envelope TCO sketch (training + GPU inference + human curation) usually reveals which path is a mirage.
+
+Only after we pin down the actual constraint does the classic “retrieval vs. generative” comparison become useful—because at that point we’re no longer comparing features in the abstract; we’re matching one architectural knob to the very specific screw that’s causing pain.

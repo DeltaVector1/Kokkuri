@@ -1,0 +1,37 @@
+{
+  "id": "a4f18aa3ed0944b8b0083a1bd74df616",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts: Many institutions prescribe mortarboards as part of the official regalia; a few schools explicitly ban additional or alternative hats.  \nUnknown: Your specific institution’s dress code, the exact cultural norms among your classmates, or how strictly your venue enforces its rules.  \nTherefore, any recommendation beyond “check your school’s policy and use common-sense formality” is speculation on my part.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163228,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 728,
+    "total_tokens": 809,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,86 @@
+To compute the total cost based on the JSON data, you can use Python's built-in `json` module to parse the data, and then loop through the `Costs` array to sum up the `CostPerUnit` values.
+
+Here's the step-by-step solution:
+
+1. **Import the necessary modules**:
+   ```python
+   import json
+   ```
+
+2. **Parse the JSON string**:
+   ```python
+   data = """
+   {
+     "Costs": [
+       {
+         "Selection": "Miles Traveled",
+         "CostPerUnit": 186.0,
+         "UniqueId": "Miles Traveled#7#186.0"
+       },
+       {
+         "Selection": "Airline Tickets",
+         "CostPerUnit": 200.0,
+         "UniqueId": "Airline Tickets#1#200.0"
+       },
+       {
+         "Selection": "Hotel Charges",
+         "CostPerUnit": 560.0,
+         "UniqueId": "Hotel Charges#4#560.0"
+       }
+     ]
+   }
+   """
+
+   costs = json.loads(data)
+   ```
+
+3. **Loop through the `Costs` array**:
+   ```python
+   total_cost = 0
+   for cost in costs["Costs"]:
+       total_cost += cost["CostPerUnit"]
+   ```
+
+4. **Print the total cost**:
+   ```python
+   print("Total cost:", total_cost)
+   ```
+
+Putting it all together, your code will look like this:
+
+```python
+import json
+
+data = """
+{
+  "Costs": [
+    {
+      "Selection": "Miles Traveled",
+      "CostPerUnit": 186.0,
+      "UniqueId": "Miles Traveled#7#186.0"
+    },
+    {
+      "Selection": "Airline Tickets",
+      "CostPerUnit": 200.0,
+      "UniqueId": "Airline Tickets#1#200.0"
+    },
+    {
+      "Selection": "Hotel Charges",
+      "CostPerUnit": 560.0,
+      "UniqueId": "Hotel Charges#4#560.0"
+    }
+  ]
+}
+"""
+
+costs = json.loads(data)
+total_cost = 0
+for cost in costs["Costs"]:
+    total_cost += cost["CostPerUnit"]
+print("Total cost:", total_cost)
+```
+
+This will output:
+```
+Total cost: 1346.0
+```

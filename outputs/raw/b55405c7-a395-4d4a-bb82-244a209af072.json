@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-de61c69a49694b8a91f786e67a56c6e8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Ah, you're trying to configure your Gemfile (or Bundler) to point to Ruby China's mirror for faster downloads in China. Let's break this down step by step.\n\nFirst, your command to add Ruby China's source:\n```bash\n$ gem sources --add https://gems.ruby-china.com/ --remove http://rubygems.org/\n```\nThis successfully added the mirror and removed the original source.\n\nThe `bundle config` command is for Bundler configuration, and it looks like you're trying to set your mirror for `https://rubygems.org`:\n```bash\n$ bundle config 'mirror.https://rubygems.org' 'https://gems.ruby-china.com'\n```\nHowever, you're seeing an error: `Could not locate Gemfile`.\n\n### Why the error?\n- **Gemfile not present:**  \n  You're likely running `bundle config` in a directory **without a Gemfile** (like your system/global config).\n\n### How to fix:\n#### 1. Set the mirror globally (for all projects):\n```bash\nbundle config mirror.https://rubygems.org https://gems.ruby-china.com\n```\nThis will set the mirror for the `https://rubygems.org` source to China's mirror.\n\n#### 2. If you want to set it per-project (Gemfile):\n- Open your project's `Gemfile` (or create one if it doesn't exist)\n- Add this line inside your Gemfile:\n```ruby\ngem 'bundler', '~> 2.2', platforms: :ruby\n```\n- Run `bundle config mirror.https://rubygems.org https://gems.ruby-china.com`\n\n#### 3. Check it worked:\n- Run `bundle config` to see the configuration:\n```bash\n$ bundle config\nmirror.https://rubygems.org: https://gems.ruby-china.com\n```\n\n#### 4. Use `bundle install` with the new mirror:\n- Make sure you have a Gemfile or run `bundle init` to create one.\n- Then, `bundle install`\n\n### Common Gotchas:\n- **No Gemfile:** `bundle config` is global unless run in a project with a Gemfile.\n- **Directories:** Make sure you're in the root of your project if you're modifying a per-project configuration.\n\n### Summary:\n**Correct command when in your project's root:**\n```bash\ncd your-project\nbundle config mirror.https://rubygems.org https://gems.ruby-china.com\n```\nThat should set your mirror for `https://rubygems.org` to China's mirror and improve speed for Ruby gems in China. Let me know if you need further help!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108576,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 564,
+    "prompt_tokens": 88,
+    "total_tokens": 652,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

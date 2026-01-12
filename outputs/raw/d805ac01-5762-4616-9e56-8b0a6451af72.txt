@@ -1,0 +1,37 @@
+Sure, let me break this down step by step.
+
+### How does email work?
+- **SMTP Protocol**: Email servers use SMTP (Simple Mail Transfer Protocol) to send messages between sender and receiver.
+- **Message Format**: Emails include headers (sender, recipient, subject) and a body encoded in MIME (Multipurpose Internet Mail Extensions).
+- **Routing**: Servers pass messages along via DNS lookups to find recipient's mail server, which then delivers it.
+
+### What is a database injection attack?
+- **Injection Vulnerability**: Untrusted data is inserted into SQL queries, altering their logic.
+- **Example**: A login form accepts username → `SELECT * FROM users WHERE username = '${user}'`. If `' OR 1=1 --` is entered, it forces the query to return all users.
+
+### What is SQL?
+- **Structured Query Language**: Used to interact with databases (e.g., MySQL, PostgreSQL).
+- **Commands**: SELECT, INSERT, UPDATE, DELETE; JOINs for querying data.
+- **Syntax**: Example: `SELECT name FROM customers WHERE id = 123`
+
+### SQL Injection
+- **Basic Exploit**: Hacker enters malformed input (e.g., `' OR 1=1 --`) in login form.
+- **How it works**:
+  1. **Vulnerable Code**: Query constructed directly from form input: `SELECT * FROM users WHERE username = '$username';`
+  2. **Exploiting SQL**: Inputs like `' OR 1=1 --` trick the query into returning all users. `--` comments out the rest of the query.
+- **Data Theft**: With admin credentials, hacker can:
+  - **Dump all data**: `SELECT * FROM users;`
+  - **Add/remove users**: `INSERT INTO users ...`
+  - **Modify values**: `UPDATE users SET ... WHERE ...`
+
+---
+
+**Example Scenario**:  
+A company's website uses a login form with this vulnerable SQL query:  
+```sql
+SELECT * FROM users WHERE username = '$username' AND password = '$password';
+```
+Hacker inputs `' OR 1=1 --` as username, forcing `1=1` to be true and `--` to comment out the password check.  
+Result: The query returns all users, giving the attacker access to usernames and potentially passwords in plaintext.
+
+This attack highlights the importance of **parameterized queries** (where inputs are treated as data, not code) to prevent such attacks.

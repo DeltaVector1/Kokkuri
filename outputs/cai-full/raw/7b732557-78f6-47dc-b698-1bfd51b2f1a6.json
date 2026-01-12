@@ -1,0 +1,37 @@
+{
+  "id": "a84b86aaca4946d3b22f6a70d63f68ef",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Quantum mechanics is a framework for describing how matter and light behave on very small scales. It replaces the familiar ideas of definite positions and velocities with probabilities and states that evolve according to the Schrödinger equation.\n\nKey points\n\n- Wave–particle duality: A single electron can produce an interference pattern typical of waves, yet arrive at a detector as a localized particle.  \n- Entanglement: Two particles can share a joint state such that the outcome of a measurement on one is correlated with the outcome on the other, even when they are far apart. This does not allow faster-than-light signalling.  \n- Uncertainty principle: Some pairs of observables—position and momentum are the canonical example—cannot both be known exactly at the same time.  \n- Superposition: A system can be in a combination of different classical possibilities until an interaction forces it into one definite outcome.  \n\nThese features are not just philosophical curiosities; they underlie technologies such as transistors, lasers, quantum cryptography, and the emerging field of quantum computing.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171789,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 212,
+    "prompt_tokens": 583,
+    "total_tokens": 795,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

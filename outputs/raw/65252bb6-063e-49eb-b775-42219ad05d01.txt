@@ -1,0 +1,40 @@
+Hey there, thanks for the question! Building a discounted cash flow (DCF) model in Excel is a great way to value a company. The key steps involve several critical components. Let's break them down:
+
+1. **Cash Flow Projections**:  
+   - First, you need to estimate the company's free cash flows (FCF) for the next 5-10 years. This usually includes:
+     - Sales growth
+     - Operating margin (costs as % of sales)
+     - Capital expenditures (for maintenance)
+     - Working capital needs (inventory, receivables, payables)
+     - Tax rates
+
+   - FCF = Net Income + Depreciation/Amortization - CapEx - ΔWorking Capital
+
+2. **Terminal Value**:  
+   - Since you can't project forever, you need a terminal value. This represents the company's value at the end of your projection period:
+     - Typically calculated as: Terminal Value = FCF in year N × (1 + g)^N  
+     - Where g is the "growing perpetuity" rate (growth rate after projection period)
+
+3. **Discount Rate**:  
+   - Use the Weighted Average Cost of Capital (WACC) as the discount rate. It combines:
+     - Cost of equity (usually CAPM: Rf + β × (Rm - Rf))
+     - Cost of debt (after-tax interest rate)
+     - Equity and debt weights
+
+4. **Discount Cash Flows**:  
+   - Discount FCFs to present value (Year 0) using your discount rate:
+     - CF1/(1+r)^1 + CF2/(1+r)^2 + ... + CF10/(1+r)^10 + Terminal Value/(1+r)^10
+
+5. **Calculate Enterprise Value**:  
+   - Add up the present values of FCF and terminal value. Then subtract net debt (total debt - cash) to get enterprise value.
+
+6. **Divide by Shares**:  
+   - Use the latest share count to get the per-share value. Sometimes this is called "intrinsic value."
+
+**Key Tips:**  
+- Be realistic with growth rates (historical trends are helpful).
+- Adjust for one-time events or cyclical factors.
+- Review sensitivity analysis (change growth rates, WACC) to see how value changes.
+- Double-check your assumptions—accurate inputs are crucial!
+
+Let me know if you need more details on any step!

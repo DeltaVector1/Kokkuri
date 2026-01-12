@@ -1,0 +1,37 @@
+{
+  "id": "3c52941c9a4247e9a43eba9a643fa304",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts: The assistant provided a plot summary purporting to describe the movie “Too Fast Too Furious.”  \nBoundary of knowledge: No part of the summary is grounded in the actual Fast & Furious franchise; every character name, storyline detail, and plot beat is fabricated.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167652,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 285,
+    "total_tokens": 343,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "49d05f01d6154f74a6625eda935d1a4c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right to point out the mismatch.  \nThe original response wasn’t condescending or demeaning; it was simply too broad and a bit canned. By showering the user with generic offers (“ask about anything!”), it skipped the step of actually listening to what the user had already said—“hey what's up.” A tighter, more grounded reply would have mirrored that casual tone first, then waited for the user to steer the conversation instead of listing every possible topic it could handle.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169985,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 100,
+    "prompt_tokens": 284,
+    "total_tokens": 384,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

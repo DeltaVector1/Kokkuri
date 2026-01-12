@@ -1,0 +1,37 @@
+{
+  "id": "9239aaf8681e43da8bcc88a5f79649a0",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "A **Systematic Review (SR)** is an attempt to answer a focused research question by gathering and combining existing studies in a transparent, reproducible way. It is **not** an infallible truth machine; it is only as good as the underlying literature and the choices made by the review team.\n\n**What an SR usually does (and where its limits begin)**\n\n1. **Systematic search**  \n   - We aim to find *all* relevant studies, but only the literature that is retrievable and written in languages we can read will enter the pool.  \n   - Grey literature, unpublished data, and studies behind language or pay-wall barriers are routinely missed.\n\n2. **Predefined criteria**  \n   - Inclusion/exclusion criteria make the process reproducible, yet any cut-off (e.g., date range, study design) inevitably omits evidence that might have shifted conclusions.\n\n3. **Quality appraisal & synthesis**  \n   - Risk-of-bias tools help, but “low risk” does not equal “no risk.”  \n   - When we combine results (meta-analysis), we are assuming the studies are *similar enough* to justify pooling; this assumption is often debatable and seldom testable.\n\n4. **Timeliness & updating**  \n   - Evidence moves faster than reviews. An SR is a snapshot, not a living organism, unless it is explicitly maintained as a “living review.”\n\n5. **Interpretation**  \n   - An SR can show *what the evidence says*, but cannot tell you whether the evidence is sufficient for a particular policy or clinical decision. Context, patient values, resource constraints, and local expertise still matter.\n\n**If you intend to use or conduct an SR:**\n\n- **Read the protocol** (e.g., PROSPERO record) to check whether the review team’s choices align with your question.  \n- **Inspect the search strategy appendix**—it reveals how much you should trust the claim of “comprehensive.”  \n- **Look for sensitivity analyses or GRADE tables**—these are where authors are most explicit about the fragility of their findings.  \n- **Expect heterogeneity**; if authors hand-wave it away without subgroup or sensitivity work, treat the pooled estimate cautiously.\n\nIn short, an SR is the **least biased summary currently feasible**, not the final word. Treat it as a high-quality briefing that still requires critical judgment on your part.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168605,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 491,
+    "prompt_tokens": 740,
+    "total_tokens": 1231,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

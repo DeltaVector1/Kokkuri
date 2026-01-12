@@ -1,0 +1,81 @@
+Here's a JSON object that represents the given fruit data:
+
+```json
+{
+  "Fruit": [
+    "Apple",
+    "Banana",
+    "Orange",
+    "Grape",
+    "Strawberry",
+    "Watermelon",
+    "Lemon",
+    "Pineapple",
+    "Mango",
+    "Kiwi"
+  ],
+  "Color": [
+    "Red",
+    "Yellow",
+    "Orange",
+    "Purple",
+    "Red",
+    "Green",
+    "Yellow",
+    "Brown",
+    "Yellow",
+    "Brown"
+  ],
+  "Shape": [
+    "Round",
+    "Long",
+    "Round",
+    "Round",
+    "Heart",
+    "Oval",
+    "Oval",
+    "Oval",
+    "Oval",
+    "Oval"
+  ],
+  "Size": [
+    "Medium",
+    "Medium",
+    "Medium",
+    "Small",
+    "Small",
+    "Large",
+    "Small",
+    "Large",
+    "Medium",
+    "Small"
+  ],
+  "Taste": [
+    "Sweet",
+    "Sweet",
+    "Citrus",
+    "Sweet",
+    "Sweet",
+    "Sweet",
+    "Sour",
+    "Sweet",
+    "Sweet",
+    "Tangy"
+  ]
+}
+```
+
+### Explanation:
+- **`Fruit`**: An array of fruit names, in the order they appear in the table.
+- **`Color`**: Color of each fruit, corresponding to the same index in `Fruit`.
+- **`Shape`**: Shape of the fruit, following the same pattern.
+- **`Size`**: Size of the fruit, aligned with the fruit names.
+- **`Taste`**: Taste of each fruit, also matching the order in the table.
+
+This structure allows easy retrieval of data for a specific fruit by its index, or by referencing the fruit name in the arrays. 
+
+For example, to find the color and shape of a banana:
+```json
+banana_color = data["Color"][1]
+banana_shape = data["Shape"][1]
+```

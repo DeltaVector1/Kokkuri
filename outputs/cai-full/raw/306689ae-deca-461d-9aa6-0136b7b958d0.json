@@ -1,0 +1,37 @@
+{
+  "id": "64cf3247d5b74d6a9c8118838b8be204",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Hard-edge distinction\n\nBravery  \n= acting while the danger is visible and external  \nThe threat is clear first; the step forward follows.  \nThink: firefighter, bystander who jumps a subway rail to pull someone off the track.\n\nCourage  \n= acting while the danger is internal or long-term  \nThe step forward comes first; the threat reveals itself only as you keep going.  \nThink: whistle-blower, patient starting chemotherapy.\n\nHierarchy  \nCourage is the broader virtue; bravery is a sub-category that occurs when the fear happens to be immediate and obvious.\n\nActionable test  \nAsk: “Was the risk fully apparent before the act?”  \nYes → bravery.  \nNo (or only partially) → courage.\n\nDrop the hedging.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172998,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 154,
+    "prompt_tokens": 596,
+    "total_tokens": 750,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

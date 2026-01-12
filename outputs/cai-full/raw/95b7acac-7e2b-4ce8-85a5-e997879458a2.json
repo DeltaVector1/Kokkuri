@@ -1,0 +1,37 @@
+{
+  "id": "91eb08c3848b482d8c303ff257ce2807",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I want to be straight with you: when you close this chat window or simply stop replying for a while, everything we’ve said disappears. The system doesn’t save our conversation once the session ends. So if you come back in a month, I’ll have no memory of what we discussed—unless the product you’re using turns on a special “persistent memory” feature (and you’d have to opt into that separately).\n\nIn short: enjoy the chat while we’re here, but assume I’ll start fresh next time.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157908,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 585,
+    "total_tokens": 692,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

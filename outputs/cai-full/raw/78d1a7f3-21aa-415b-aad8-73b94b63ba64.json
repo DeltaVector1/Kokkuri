@@ -1,0 +1,37 @@
+{
+  "id": "d7e0afa29f43454aaa7a25c121fa0afe",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a quick “spot-check” list you can run through whenever you load new data into the employees table. I’ll keep it light on the jargon—just the questions you want to answer, plus a one-liner you can paste into your SQL tool.\n\n1. Any blanks or empty strings?  \n   – Run:  \n   `SELECT * FROM employees WHERE first_name IS NULL OR last_name IS NULL OR email IS NULL OR hire_date IS NULL;`\n\n2. Do the email addresses look like real emails?  \n   – Run:  \n   `SELECT * FROM employees WHERE email NOT LIKE '%@%.%';`\n\n3. Any salaries that look like typos (e.g., $10 or $2,500,000)?  \n   – Run:  \n   `SELECT * FROM employees WHERE salary NOT BETWEEN 1000 AND 250000;`\n\n4. Do we ever have the same employee ID twice?  \n   – Run:  \n   `SELECT emp_id, COUNT(*) FROM employees GROUP BY emp_id HAVING COUNT(*) > 1;`\n\n5. How many people share the exact same job title? (Just a sanity check.)  \n   – Run:  \n   `SELECT job_title, COUNT(*) FROM employees GROUP BY job_title HAVING COUNT(*) > 1;`\n\n6. Any hire dates that didn’t parse as real dates?  \n   – Run:  \n   `SELECT * FROM employees WHERE TRY_CAST(hire_date AS DATE) IS NULL;` (or whatever date-cast your database uses)\n\nThat’s the big six. If you ever need the exact syntax for Postgres, MySQL, or a different threshold (say, minimum wage vs. CEO salary), just give me a shout.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165631,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 351,
+    "prompt_tokens": 1117,
+    "total_tokens": 1468,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

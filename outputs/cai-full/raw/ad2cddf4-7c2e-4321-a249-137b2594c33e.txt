@@ -1,0 +1,41 @@
+Here’s a clean, user-friendly SQL*Plus script that gives the exact experience the user wants:
+
+```sql
+/*  Prompt for the ProductId  */
+ACCEPT v_prodId CHAR PROMPT 'Enter ProductId: '
+
+/*  Turn on DBMS_OUTPUT so messages will be shown  */
+SET SERVEROUTPUT ON
+
+/*  Do the work  */
+DECLARE
+    v_name   Product.ProdName%TYPE;
+    v_price  Product.UnitPrice%TYPE;
+    v_qty    Product.AvailableQty%TYPE;
+BEGIN
+    /*  Try to fetch the product  */
+    SELECT ProdName, UnitPrice, AvailableQty
+      INTO v_name, v_price, v_qty
+      FROM Product
+     WHERE ProdId = '&v_prodId';
+
+    /*  Found: show either the $ total or “Low supply”  */
+    DBMS_OUTPUT.PUT_LINE('ProductId: &v_prodId');
+    DBMS_OUTPUT.PUT_LINE('ProductName: ' || v_name);
+
+    IF v_qty > 20 THEN
+        DBMS_OUTPUT.PUT_LINE('Total: $'||
+                             TO_CHAR(v_price * v_qty, 'FM9999990.00'));
+    ELSE
+        DBMS_OUTPUT.PUT_LINE('Total: Low supply');
+    END IF;
+
+EXCEPTION
+    WHEN NO_DATA_FOUND THEN
+        DBMS_OUTPUT.PUT_LINE('No such product');
+END;
+/
+```
+
+Run this in SQL*Plus or SQL Developer with “Run as Script” (F5).  
+The user is prompted once, the product is looked up, and the appropriate message—either the calculated dollar total, “Low supply”, or “No such product”—is displayed exactly as requested.

@@ -1,0 +1,24 @@
+Sure, let's rank these time complexities in decreasing order:
+
+**1. O(1) (Constant Time)**  
+This is the fastest, as no matter how big the input gets, the function always takes the same fixed amount of time.  
+Examples: accessing an element in an array, accessing a constant value.
+
+**2. O(log n) (Logarithmic Time)**  
+Each operation reduces the problem size by a factor of 2. Common in binary search and divide-and-conquer algorithms.  
+Example: binary search in a sorted array.
+
+**3. O(n) (Linear Time)**  
+The time increases proportionally with the input size. Simple loops that process each element once.  
+Example: finding the maximum element in an unsorted array.
+
+**4. O(n^2) (Quadratic Time)**  
+The time grows quadratically with n, typically due to nested loops.  
+Example: bubble sort or insertion sort on a list of n items.
+
+So, the decreasing order of time complexity is:  
+**O(1) < O(log n) < O(n) < O(n^2)**. 
+
+In short, **functions with O(1)** are fastest, **O(log n)** next fastest, **O(n)** comes after that, and **O(n^2)** is the slowest among these four. 
+
+Let me know if you want more examples or a different type of complexity!

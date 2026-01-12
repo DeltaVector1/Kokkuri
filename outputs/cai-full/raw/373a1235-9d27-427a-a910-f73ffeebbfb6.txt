@@ -1,0 +1,13 @@
+Here’s a concise “what-it-does” snapshot for each engineer’s module:
+
+Damien – Intent Classifier  
+Takes every incoming customer message and tags it with one of a few predefined intents (e.g., BOOK_CAR, CANCEL_RESERVATION, ASK_FOR_PRICE). The rest of the system will then know what the customer is trying to accomplish.
+
+Ling – Entity Extractor  
+Scans the same message and pulls out the concrete pieces of data the system needs to act on: dates, times, pickup location, car type, driver age, promo code, etc. Outputs these as structured fields.
+
+Nikhil – Dialog Manager  
+Maintains the conversation state (what has already been asked/confirmed) and decides what the system should do next: ask for a missing entity, query inventory, present options, or hand off to a human. Orchestrates the hand-off between the other modules.
+
+Sasha – Response Generator  
+Receives the intent, the extracted entities, and any data fetched by the Dialog Manager, then turns it into a natural-language reply that the customer sees: “We have a midsize sedan available at Boston Logan for 3 pm tomorrow. Total is $47 per day. Would you like to book?”

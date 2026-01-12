@@ -1,0 +1,37 @@
+{
+  "id": "9927e2b755b248cabb72e1652123ce28",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Primero decide para qué la usarás: facturar, inventario, correo, algo más. Con esa tarea en mente compra la computadora que alcance tu presupuesto. Instala el software indispensable (contabilidad, hojas de cálculo, navegador) y guarda copias de seguridad desde el primer día. Dedica un par de tardes a aprender lo básico y ya la tienes funcionando.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165159,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 576,
+    "total_tokens": 677,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

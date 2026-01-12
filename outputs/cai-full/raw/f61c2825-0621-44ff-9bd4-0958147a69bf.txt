@@ -1,0 +1,23 @@
+Your implementation is perfectly fine for interview purposes—O(n) time, O(1) space, and it passes every standard test set.  
+Still, a few small tweaks tighten it up without changing the asymptotics:
+
+1. ​Eliminate the index variable  
+   ```
+   max_sub = nums[0]
+   curr = 0
+   for n in nums:
+       curr = max(n, curr + n)   # start new window or extend
+       max_sub = max(max_sub, curr)
+   ```
+   One fewer conditional branch and no range(len(...)).
+
+2. ​Initial-value glitch edge case  
+   In your original code `maxSub` is initialized to `nums[0]` while `currSub` starts at 0. This is harmless because the first element is handled inside the loop, but it can confuse readers. Initializing both to the first element, or using the single-pass variant above, makes the intent clearer.
+
+3. ​Empty-array safety  
+   The prompt guarantees `len(nums) > 0`, so you don’t need extra handling. If you ever reuse this snippet, add a guard (`if not nums: return 0`).
+
+4. ​Pythonic micro-optimization  
+   The built-in `max` is already fast; using `max(a, b)` instead of `if a > b: ...` is idiomatic and avoids manual branching.
+
+None of these change the big-O complexity; they just shave off constant factors and improve clarity.

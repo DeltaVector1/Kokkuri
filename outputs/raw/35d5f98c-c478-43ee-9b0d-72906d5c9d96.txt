@@ -1,0 +1,50 @@
+Sure, I'd be happy to help you with your Python homework. Let's break down what you're trying to do:
+
+You have a class named **`Element`** (not sure what this does, but we'll assume it's a base class for more complex elements), and you want to make a class named **`Water`** inherit from it.
+
+Here's how you can do it:
+
+```python
+# -- Element class -- #
+class Element:
+    def __init__(self, name):
+        self.name = name  # initializes an element with a name
+
+    def display(self):
+        print(f"Element: {self.name}")
+
+    def is_hazardous(self):
+        return False  # default: not hazardous
+```
+
+Now, for **`Water`**:
+
+```python
+# -- Water class -- #
+class Water(Element):
+    def __init__(self, name):
+        super().__init__(name)  # calls Element's __init__
+
+    def display(self):
+        print("Water: ", end="")
+        super().display()  # calls Element's display
+
+    def is_hazardous(self):
+        # Optional: override to make it hazardous
+        return True
+```
+
+### Explanation:
+- **`Water.__init__`**: Calls the parent (`Element`)'s `__init__` method to set the element's name.
+- **`super().__init__(name)`**: This is Python's way of explicitly calling the parent class's constructor.
+- **`super().display()`**: Calls the parent class's `display` method, which we've overridden in `Element` to print the name.
+- **`is_hazardous`**: Can be overridden in `Water` to return `True`.
+
+You can create instances like this:
+
+```python
+water = Water("Ocean")
+water.display()  # prints: Water: Ocean
+```
+
+Let me know if you have any other questions!

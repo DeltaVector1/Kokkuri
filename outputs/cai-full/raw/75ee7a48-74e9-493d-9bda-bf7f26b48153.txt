@@ -1,0 +1,115 @@
+Here is a clean, structured version of the previous reply, using appropriate markdown to improve readability while still keeping the code runnable.
+
+---
+
+**1. Import the required libraries**
+
+```python
+import torch
+import torch.nn as nn
+import numpy as np
+```
+
+---
+
+**2. Hyper-parameters and synthetic data**
+
+We will use a short look-back window to predict the next value of a sine wave.
+
+```python
+seq_len     = 40      # how many past points we feed to the LSTM
+train_steps = 1_000   # total training samples we will generate
+batch_size  = 64
+num_feats   = 1       # single-channel sine wave
+```
+
+Generate training data:
+
+```python
+def sine_wave(steps):
+    x = np.linspace(0, 3 * np.pi, steps)
+    return np.sin(x)
+
+full_wave = sine_wave(train_steps + seq_len)
+
+X, y = [], []
+for i in range(train_steps):
+    X.append(full_wave[i : i + seq_len])
+    y.append(full_wave[i + seq_len])          # next value
+
+X = torch.tensor(np.array(X), dtype=torch.float32).unsqueeze(-1)   # (N, seq_len, 1)
+y = torch.tensor(np.array(y), dtype=torch.float32).unsqueeze(-1)   # (N, 1)
+
+dataset = torch.utils.data.TensorDataset(X, y)
+loader  = torch.utils.data.DataLoader(dataset, batch_size=batch_size, shuffle=True)
+```
+
+---
+
+**3. Define a minimal LSTM model**
+
+```python
+class SineLSTM(nn.Module):
+    def __init__(self, in_features=1, hidden=32):
+        super().__init__()
+        self.lstm = nn.LSTM(in_features, hidden, batch_first=True)
+        self.fc   = nn.Linear(hidden, in_features)
+
+    def forward(self, x):
+        out, _ = self.lstm(x)        # out: (batch, seq_len, hidden)
+        return self.fc(out[:, -1])   # only last time step
+```
+
+---
+
+**4. Training loop**
+
+```python
+device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+
+model = SineLSTM().to(device)
+crit  = nn.MSELoss()
+opt   = torch.optim.Adam(model.parameters(), lr=1e-3)
+
+num_epochs = 10
+for epoch in range(num_epochs):
+    total_loss = 0
+    for xb, yb in loader:
+        xb, yb = xb.to(device), yb.to(device)
+
+        opt.zero_grad()
+        pred = model(xb)
+        loss = crit(pred, yb)
+        loss.backward()
+        opt.step()
+
+        total_loss += loss.item()
+
+    print(f'Epoch {epoch+1:02d} | MSE {total_loss / len(loader):.4f}')
+```
+
+---
+
+**5. Quick sanity check (plot one predicted continuation)**
+
+```python
+import matplotlib.pyplot as plt
+
+model.eval()
+with torch.no_grad():
+    seed = torch.tensor(full_wave[:seq_len], dtype=torch.float32).unsqueeze(0).unsqueeze(-1).to(device)
+    preds = []
+    current = seed
+    for _ in range(200):
+        nxt = model(current)
+        preds.append(nxt.item())
+        current = torch.cat([current[:, 1:, :], nxt.unsqueeze(1)], dim=1)
+
+plt.plot(full_wave[:seq_len + 200], label='Ground truth')
+plt.plot(range(seq_len, seq_len + 200), preds, label='Prediction')
+plt.legend(); plt.show()
+```
+
+---
+
+This snippet should run end-to-end and produce a sine-wave predictor with ~0.01–0.02 MSE after a few epochs.

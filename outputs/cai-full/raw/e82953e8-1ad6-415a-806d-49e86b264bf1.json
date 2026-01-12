@@ -1,0 +1,37 @@
+{
+  "id": "ef54c263731f4ef1bb7ef373efe83504",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s the list the human really needed—each day spelled with “day” appended, then put into alphabetical order, and punctuated with commas plus “and” before the last item:\n\nFridayday, Mondayday, Saturdayday, Sundayday, Thursdayday, Tuesdayday, and Wednesdayday.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171325,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 257,
+    "total_tokens": 318,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

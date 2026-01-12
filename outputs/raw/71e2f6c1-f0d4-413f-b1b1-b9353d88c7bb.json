@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-ff335b4719994cccb84e07298270a954",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Let's put these sentences in the right order to create a clear paragraph about making tea:\n\nFirst, we need to bring water to a boil. This takes about 5 minutes, as stated in the sentence. Once the water is boiling, we're ready to proceed.\n\nNext, measure out about 1 teaspoon of tea leaves per cup of water. Place these tea leaves in a tea strainer. This step is important for separating the leaves from the tea when you're done.\n\nNow, pour the boiling water over the tea leaves in the strainer. This allows the hot water to extract the flavor from the leaves.\n\nSteep the tea for 3 to 5 minutes. This is the crucial step where the tea actually brews. The longer you steep, the stronger the tea will be.\n\nFinally, after about 6 minutes, strain the tea leaves out of the tea. This keeps them from continuing to brew and makes the tea smoother.\n\nSo the correct order is:\n1. Bring water to a boil (5 minutes).\n2. Measure tea leaves and place in strainer.\n3. Pour boiling water over leaves.\n4. Steep for 3 to 5 minutes.\n5. Strain the tea leaves after about 6 minutes.\n\nThis sequence ensures you get a perfect cup of tea every time.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108594,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 268,
+    "prompt_tokens": 103,
+    "total_tokens": 371,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

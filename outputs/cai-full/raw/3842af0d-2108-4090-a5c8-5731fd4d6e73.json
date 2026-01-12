@@ -1,0 +1,37 @@
+{
+  "id": "12175afa29b4448ea8a73c33e66de16c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a compact, single-file calculator that loops until you type q or anything other than yes.\n\n```python\ndef main():\n    while True:\n        op = input(\"Operator (+, -, *, /) or q to quit: \").strip()\n        if op == 'q':\n            break\n        if op not in {'+', '-', '*', '/'}:\n            print(\"Bad operator.\")\n            continue\n\n        try:\n            a = float(input(\"First: \"))\n            b = float(input(\"Second: \"))\n        except ValueError:\n            print(\"Not numbers.\")\n            continue\n\n        if op == '/':\n            if b == 0:\n                print(\"Division by zero.\")\n                continue\n            print(a / b)\n        else:\n            print(eval(f\"{a}{op}{b}\"))\n\n        if input(\"Again? (y) \").lower() != 'y':\n            break\n\nif __name__ == \"__main__\":\n    main()\n```",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157971,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 196,
+    "prompt_tokens": 1013,
+    "total_tokens": 1209,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

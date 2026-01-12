@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-1df15502083045ccbdd1d9a19ed1433f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Hi there! It sounds like you're looking for help with a **Sonos One** speaker. Here are some tips and troubleshooting steps:\n\n### **Common Issues**\n- **No Sound:** Check your phone, computer, or device is connected. Make sure the audio source is playing.\n- **Bluetooth Pairing:** If the light flashes blue, it's trying to connect. In the Sonos app, tap the speaker's icon, then \"Pair Bluetooth Device.\"\n- **Wireless Connection:** If the light is solid blue, it's connected. If it's blinking blue, try moving the speaker closer to your router.\n\n### **Basic Fixes**\n1. **Power Cycle:** Unplug the speaker, wait 30 seconds, then plug it back in.\n2. **Reset:** Press and hold the [Play/pause] button for 10 seconds. This will reset all settings.\n3. **App Updates:** Make sure your Sonos app and the speaker's firmware are up to date.\n\n### **Common Sonos Features**\n- **Voice Commands:** Say \"Hey Google\" (if you have Google Assistant) or \"Hey Siri\" (for Siri speakers).\n- **Playback:** Tap or swipe in the app to play/pause, skip tracks.\n- **Multi-Room Audio:** Pair multiple speakers for better sound in different rooms.\n\n### **Specific Questions?**\n- **Why does it keep disconnecting?** Low signal strength or interference from other Wi-Fi devices.\n- **Can't connect to Bluetooth?** Make sure Bluetooth is enabled on your source device.\n- **No response to voice commands?** Make sure your phone is close and the mic isn't muted.\n\nIf you tell me the exact issue—like \"it's not connecting to my phone\" or \"no sound at all\"—I can give more targeted advice! Let me know what’s happening.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108911,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 382,
+    "prompt_tokens": 16,
+    "total_tokens": 398,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

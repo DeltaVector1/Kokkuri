@@ -1,0 +1,36 @@
+Corrected BFS walk-through
+==========================
+
+Graph (adjacency list)
+- **1 → 2, 3**  
+- **2 → 4**  
+- **3 → 5**  
+- **4 → ∅**  
+- **5 → ∅**
+
+Breadth-First Search (starting at vertex `1`)
+----------------------------------------------
+1. **Queue** `[1]`  
+   Expanded: `1`
+
+2. **Dequeue 1 → enqueue 2, 3**  
+   **Queue** `[2, 3]`  
+   Expanded: `1, 2, 3`
+
+3. **Dequeue 2 → enqueue 4**  
+   **Queue** `[3, 4]`  
+   Expanded: `1, 2, 3, 4`
+
+4. **Dequeue 3 → enqueue 5**  
+   **Queue** `[4, 5]`  
+   Expanded: `1, 2, 3, 4, 5`
+
+5. **Dequeue 4 → nothing to add**  
+   **Queue** `[5]`  
+
+6. **Dequeue 5 → nothing to add**  
+   **Queue** `[]`  (done)
+
+Final BFS order
+---------------
+`1 → 2 → 3 → 4 → 5`

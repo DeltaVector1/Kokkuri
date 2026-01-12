@@ -1,0 +1,37 @@
+{
+  "id": "67c96668f54c460e8a64ecd6902b9757",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Carbon capture and sequestration (CCS) encompasses both natural and engineered approaches to removing carbon dioxide from the atmosphere and storing it long-term. The principal stages—capture, transport, and storage—operate on markedly different principles and scales in these two domains.\n\n1. Capture  \n   Natural systems rely on photosynthesis in forests, grasslands, wetlands, and marine plants. RuBisCO and other photosynthetic enzymes convert atmospheric CO₂ into biomass.  \n   Engineered systems intercept concentrated CO₂ streams—typically flue gases from power plants or industrial kilns—using amine scrubbing, solid sorbents, or oxyfuel combustion. Direct-air-capture plants can also remove CO₂ already present in ambient air, albeit at a far lower concentration and higher energy cost.\n\n2. Transport  \n   In natural systems, carbon moves passively as dissolved organic matter in rivers, as particulate detritus sinking through the water column, or as root exudates into soils.  \n   In artificial systems, captured CO₂ is compressed to a liquid or supercritical fluid and conveyed by pipeline, truck, or ship to a storage facility. Pipeline networks are expanding, yet their deployment remains geographically uneven.\n\n3. Storage  \n   Natural sinks store carbon in tree trunks, root biomass, soil organic matter, and ocean sediments. Timescales range from decades (forests) to millennia (peatlands, deep-sea carbonates).  \n   Engineered storage places CO₂ in depleted hydrocarbon reservoirs, deep saline aquifers, or basaltic formations; emerging options include mineralisation in alkaline industrial wastes or incorporation into long-lived products such as carbon-infused concrete.\n\nDifferences in scale, permanence, and control  \n• Scale: Natural processes operate across continental and oceanic basins but respond slowly to interventions. Engineered systems can be built relatively quickly but currently service a minute fraction of global emissions.  \n• Permanence: Forests and soils can re-release carbon through fire, disease, or land-use change. Well-selected geological reservoirs can retain CO₂ for geological time-scales, provided monitoring and remediation protocols are maintained.  \n• Control: Natural systems are subject to climate feedbacks and ecological disturbances that are difficult to predict or manage. Engineered CCS allows tighter process control, yet it demands continuous oversight to prevent leakage and ensure public acceptance.\n\nCurrent and prospective contribution to climate mitigation  \nAt present, natural sinks absorb roughly half of anthropogenic CO₂ emissions, but their net strength is declining as deforestation, wildfire, and permafrost thaw offset gains. Engineered CCS currently captures only ~0.1 % of global emissions, concentrated in a handful of large projects.  \nModelling studies indicate that engineered CCS could ultimately sequester several gigatonnes of CO₂ annually—provided that capital costs fall, low-carbon energy becomes abundant, and supportive policy frameworks accelerate deployment. Even under optimistic scenarios, however, CCS complements rather than supplants deep reductions in fossil-fuel combustion. A balanced portfolio combines aggressive emissions reductions, restoration and expansion of natural sinks, and scaled-up engineered carbon removal to meet mid-century net-zero targets.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156458,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 640,
+    "prompt_tokens": 978,
+    "total_tokens": 1618,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

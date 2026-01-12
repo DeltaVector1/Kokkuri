@@ -1,0 +1,37 @@
+{
+  "id": "9d8fc49028ec4928b4625dfdb8a66c9a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "### What the code does\n```python\nimage = face_recognition.load_image_file(\"biden.jpg\")\n```\nLoads the image as a NumPy array.\n\n```python\nface_locations = face_recognition.face_locations(image, number_of_times_to_upsample=0, model=\"cnn\")\n```\nReturns a list of bounding boxes `(top, right, bottom, left)` for every face found by the CNN model.\n\n```python\nfor face_location in face_locations:\n    ...\n```\nIterates over the boxes, slices the image array, converts the slice to a PIL image, and displays it.\n\n### Detecting eyes, nose, mouth, etc.\n\n`face_recognition` only exposes face bounding boxes.  \nTo locate finer facial landmarks you have two straightforward options:\n\n1. Use the same library’s built-in **68-point landmark model**:\n\n```python\nlandmarks = face_recognition.face_landmarks(image, face_locations=face_locations)\nfor mark in landmarks:\n    # mark['left_eye']  → list of (x, y) tuples\n    # mark['right_eye']\n    # mark['nose_tip']\n    # mark['mouth']\n    ...\n```\n\n2. Swap to a general-purpose detector such as **MediaPipe Face Mesh**, OpenCV DNN, or Ultralytics YOLOv8.  \n   Example with MediaPipe:\n\n```python\nimport mediapipe as mp\nfrom PIL import Image\nimport numpy as np\n\nimage = Image.open(\"biden.jpg\").convert(\"RGB\")\nrgb = np.array(image)\n\nwith mp.solutions.face_mesh.FaceMesh(static_image_mode=True) as mesh:\n    results = mesh.process(rgb)\n    for face in results.multi_face_landmarks or []:\n        for lm in face.landmark:\n            x = int(lm.x * image.width)\n            y = int(lm.y * image.height)\n            # (x, y) is the landmark position\n```\n\nNo extra training is required for these methods; the models are pre-trained.  \nIf you need custom features (e.g., earrings, mustache), collect annotated images and train a small detector with YOLOv8 or a similar framework.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173674,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 444,
+    "prompt_tokens": 1595,
+    "total_tokens": 2039,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

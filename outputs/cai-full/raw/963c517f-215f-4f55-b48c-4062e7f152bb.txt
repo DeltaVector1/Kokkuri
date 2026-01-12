@@ -1,0 +1,30 @@
+I’ll keep the technical details but tighten the focus and remove any tone that could read as smug.
+
+---
+
+### How does email work?
+SMTP carries the message from sender to receiver, DNS locates the destination server, and the mail is delivered to the recipient’s mailbox.
+
+### What is a database injection attack?
+It’s when an attacker sends malicious input that gets executed as part of a database query, changing what the query does.
+
+### What is SQL?
+A language for reading and writing data in relational databases (e.g., MySQL, PostgreSQL).
+
+### What is SQL injection?
+A specific kind of database injection attack where the malicious input alters an SQL statement so the database returns, changes, or deletes data it was never supposed to.
+
+### How an attacker could steal data via the login page
+1. The site runs a query like:  
+   ```sql
+   SELECT * FROM users WHERE username = '$username' AND password = '$password';
+   ```
+2. The attacker types `' OR 1=1 --` in the username field.  
+3. The resulting query becomes:  
+   ```sql
+   SELECT * FROM users WHERE username = '' OR 1=1 --' AND password = '...';
+   ```
+4. The comment (`--`) ignores the password check, `1=1` is always true, so every user row is returned.  
+5. The site logs the attacker in as the first user (often an admin) or exposes all usernames and password hashes, which the attacker can then crack or use directly.
+
+Fix: use parameterized queries (prepared statements) so user inputs are never treated as part of the SQL code.

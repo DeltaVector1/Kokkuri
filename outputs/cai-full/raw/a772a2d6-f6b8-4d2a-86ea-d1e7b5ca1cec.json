@@ -1,0 +1,37 @@
+{
+  "id": "c8c68c8e47dd46d2975f4e2f2ecbefb3",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Patient: “Doc, I keep having this dream where I’m stuck in a dark room with no doors.”  \nTherapist: “That sounds terrifying.”  \nPatient: “It is! How do I get out?”  \nTherapist: “Simple—first we bill your insurance, then we find the door.”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172151,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 357,
+    "total_tokens": 421,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

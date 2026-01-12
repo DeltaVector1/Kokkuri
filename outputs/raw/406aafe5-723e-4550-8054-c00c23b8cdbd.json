@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-e50758f0e0c14d8f925d88c4d1386a8e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Okay, I'm ready to play! Give me a category and I'll start guessing. How about we go with an animal? \n\nLet me pick one: **lion**\n\nHmm, guessing alphabetically, **lion** is after **lizard**, right? \n\nIs my guess animal-related? Yeah, that's a clue. \n\nNow for some rhyming: \"lion\" rhymes with \"coin.\" That's not quite it, but it narrows it down. \n\nIs it a big animal? Yes, lions are big cats. So... bigger than a chipmunk. \n\nHow about syllables? \"Lion\" has two: li-on. Not three like \"elephant,\" but more than one.\n\nAny letters the same? \"L\" in both, and \"O\" in \"lion.\" \n\nLet me know if you want me to guess again, or if I'm way off track!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107227,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 193,
+    "prompt_tokens": 152,
+    "total_tokens": 345,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

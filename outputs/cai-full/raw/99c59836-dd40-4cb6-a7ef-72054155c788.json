@@ -1,0 +1,37 @@
+{
+  "id": "06fe06ca553c4473b282c4af6a9db034",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "A more effective query letter would tighten three areas:\n\n1. Opening line  \n“You hope this message finds them well” is filler. Replace it with a personal detail that shows you actually read their list (e.g., “Your July newsletter said you’re seeking regional mysteries with a historical twist—my novel fits that brief precisely.”).\n\n2. Hook and stakes  \nThe description tells us what happens (investigator, disappearances, New England) but not why we should care. Add one sentence that crystallizes the central conflict: “Emma must decide whether exposing the town’s buried secret is worth becoming its next disappearance.”\n\n3. Submission logistics  \n“Attached is the first 10 pages” is premature unless the agent’s guidelines explicitly request pages with the query. Most want only the query first. State availability instead: “The complete 90,000-word manuscript is ready on request.”\n\nRevised example (≈200 words):\n\n---\n\nSubject: Query—THE CURIOUS CASE OF MAPLE WOODS (Mystery, 90k)\n\nDear Ms. Lee,\n\nYour July newsletter’s call for regional mysteries with “fresh historical twists” led me to you.  \n\nIn THE CURIOUS CASE OF MAPLE WOODS, New England private investigator Emma Stone returns to her hometown to solve three recent disappearances. Each missing person last entered the same 200-year-old forest—where, legend claims, the town founders once vanished. Digging up diaries, deeds, and DNA records, Emma uncovers evidence the founders were murdered and the current victims’ families may be next. To stop the cycle, she must expose the secret her own great-grandfather helped bury—even if it brands her the final casualty.\n\nThe novel is complete at 90,000 words and can be sent as a Word or PDF on request. I’m a member of Sisters in Crime and placed second in the 2023 Algonkian Mystery Contest.\n\nThank you for your time and consideration.\n\nBest regards,  \n[Your Name]  \n[Contact info]\n\n---\n\nThis version respects industry norms, eliminates vague pleasantries, and foregrounds the stakes.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173131,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 429,
+    "prompt_tokens": 525,
+    "total_tokens": 954,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

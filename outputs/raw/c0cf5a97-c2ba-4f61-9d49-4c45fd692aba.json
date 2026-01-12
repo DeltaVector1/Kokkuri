@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-fdb3d5ec72ec460e9e1356da422fee11",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Automating the process of job applications can be a huge time-saver, especially for those applying to multiple positions. Here are some steps and tools you can use:\n\n### 1. **Use Online Job Boards**\n   - **LinkedIn**: Many companies post job openings on LinkedIn. You can set up notifications for specific industries or companies you're interested in.\n   - **Indeed**, **Glassdoor**, **Monster**: These job boards allow you to save searches and apply in one click (with your basic resume attached).\n\n### 2. **Resume Templates**\n   - Utilize tools like **Microsoft Word** or **Google Docs** with pre-designed resume templates. \n   - **Google Sheets** can be used for a spreadsheet-style resume, where you copy/paste job requirements to match your experience.\n\n### 3. **Application Forms**\n   - Fill out the **General Application** section once. You can copy/paste this into each new application.\n   - For **Customized** sections (e.g., \"Why do you want to work here?\"), use **keyword spotting**:\n     - **Copy the job description** and **search for key terms** in your resume.\n     - **Highlight** these terms in your answer.\n\n### 4. **Resume Automation Tools**\n   - **Resumonk**: Type your experience into a grid, and it suggests matching keywords.\n   - **HireUpgrade**: Generates a tailored resume based on your experience and the job description.\n\n### 5. **Email Templates**\n   - For cover letters, use **templates** in your email client (e.g., Gmail's \"compose\" feature).\n   - **Customize** with:\n     - The company's name and address (copy from the job posting).\n     - The job title and your qualifications (again, from the posting).\n\n### 6. **Batch Applications**\n   - Use **browser extensions** like **Job Search Helper** (Chrome) to apply from job listings directly.\n   - Avoid applying to the same job multiple times—most systems track applications.\n\n### 7. **Follow-up Automation**\n   - Set reminders for follow-up emails a week after applying.\n   - Use tools like **FollowUpThen** or **Email Follow-up Reminder** (Chrome extension).\n\n### Example Workflow:\n1. **Open job posting** → **Copy company info** → **Open saved resume template** → **Paste company info** → **Customize experience to match key terms** → **Apply**.\n2. **Repeat** for each job, using saved answers for common questions.\n\n### Tips:\n- **Keep your LinkedIn profile** updated with the same information as your resume.\n- **Proofread** each application to avoid sounding robotic.\n\nBy streamlining these steps, you can apply to multiple jobs efficiently, saving time for other important tasks!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108853,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 588,
+    "prompt_tokens": 25,
+    "total_tokens": 613,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ed3a3ab5bb5042009213f424852bcfbf",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Understood.  \nThe real, tacit question is: “What is the smallest set of impression (or digital capture) approaches that, today, give an in-house or commercial laboratory everything they need to mill or press a ceramic crown, veneer, onlay or bridge with no tolerance compromise?”\n\nBelow is that minimal, clinically relevant set—nothing more.\n\n1. Intra-oral digital impression (IOS)  \n   • Trios, iTero, Primescan, CEREC Omnicam, Medit i700, etc.  \n   • Single scan at ≥ 8 µm trueness delivers margin, interproximal, and occlusal data directly to the design software.  \n   • Required armamentarium: scanner, calibrated tip, high-speed suction, dry field.\n\n2. Dual-viscosity PVS (or polyether) conventional impression—only when digital workflow fails or is unavailable  \n   • Triple tray or full-arch custom tray.  \n   • Light-body wash around margins + heavy-body tray material.  \n   • Scan the definitive cast with lab desktop scanner → same digital workflow.\n\n3. Accurate opposing-arch capture  \n   • Digital: second IOS scan or pre-op scan already in file.  \n   • Analog: high-viscosity PVS quick-set (60 s) in perforated tray.\n\n4. Interocclusal record—only if mounting is required (e.g., full-mouth rehab).  \n   • Virtual (intra-oral scan of bite) or PVS bite registration.\n\nThat is the entire list. Alginate, alginate–PVS hybrids, “furnace” techniques, horizontal Winckler, dynamic swirl methods, etc., are not part of contemporary ceramic restoration workflows and should be omitted.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161465,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 359,
+    "prompt_tokens": 1171,
+    "total_tokens": 1530,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

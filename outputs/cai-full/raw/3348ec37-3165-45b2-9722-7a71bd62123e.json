@@ -1,0 +1,37 @@
+{
+  "id": "060a143b43034aa3a0eaff3a83467160",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "1. Pasta – it’s mostly carbohydrate.  \n2. Salmon – protein.  \n3. Butter – fat.  \n4. Apple – carbohydrate.  \n5. Chicken – protein.  \n6. Avocado – mainly fat (a little carbohydrate too).  \n7. Bread – carbohydrate.  \n8. Eggs – protein.  \n9. Cheese – fat and protein.  \n10. Banana – carbohydrate.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173526,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 668,
+    "total_tokens": 750,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

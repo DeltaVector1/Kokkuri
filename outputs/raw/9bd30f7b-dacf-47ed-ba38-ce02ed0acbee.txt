@@ -1,0 +1,37 @@
+Let's break down the effects of a robot standing with arms extended, holding heavy objects, while rotating around the vertical axis (yaw) in **Real Steel**.
+
+### **Shoulders (Shoulder Joints)**
+- **Stabilization**: The weight of the object in each hand creates a **tendency to rotate** the torso. 
+  - If the robot's body rotates **counterclockwise** (looking from the top), the **right shoulder** (assuming the robot's "left" arm is forward) is pushed outward.
+  - The **left shoulder** is pulled inward.
+- **Motor Load**: The motors controlling the shoulders must resist this rotational force. The **torque** required depends on the object's weight, arm length, and rotational speed.
+  - More **torque** is needed for heavier objects and faster spins.
+
+### **Elbows (Elbow Joints)**
+- **Extension/Retraction**: If the robot's arms are fully extended, the elbow joints are at their maximum **retraction** angle.
+- **Rotational Effects**:
+  - **Counterclockwise rotation**: The **forearm on the right side** (forward arm) tends to **extend** (straighten the elbow).
+  - **Clockwise rotation**: The **forearm on the left side** tends to **flex** (bend the elbow).
+- **Motor Load**: The motors controlling the elbows must counteract these extension/flexion forces, which may require additional torque.
+  - If the objects are **unbalanced** (e.g., one heavier than the other), this creates an imbalance in elbow forces.
+
+### **Wrists (Wrist Joints)**
+- **Flex/Extension**: The wrists are likely in an **extended** position (palms facing forward).
+- **Rotational Effects**:
+  - **Counterclockwise rotation**: The **right wrist** tends to **extend** further (palm rotates outward).
+  - **Clockwise rotation**: The **left wrist** tends to **flex** (palm rotates inward).
+- **Motor Load**: The wrist motors must resist this rotation, especially if the arms are locked in position.
+
+### **Additional Considerations**
+- **Torso Stiffness**: If the torso is rigid, the arms' motion is limited. Elastic joints or flexible chains (e.g., in humanoid robots) might allow more movement.
+- **Balance**: If the object on one side is heavier, the robot may tilt to compensate, shifting the center of gravity.
+
+### **Real-World Implications**
+In **Real Steel**, this setup:
+- **Requires strong motors** at the shoulders and wrists.
+- **Can strain joints** with heavy loads or rapid spins.
+- **Might require sensors** to adjust force dynamically (e.g., if the robot leans).
+
+This scenario is common in robotics, especially in **arm manipulators** or **exoskeletons** used for heavy lifting.
+
+Let me know if you want a more detailed mechanical analysis or simulation!

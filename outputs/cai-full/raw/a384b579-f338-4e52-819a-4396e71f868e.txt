@@ -1,0 +1,47 @@
+Here’s a distilled, no-fluff `.gitignore` you can drop into the root of a **small, run-of-the-mill Python project** without second-guessing it.  
+Nothing here is “mandatory”; treat it as a starting point and delete or add lines as your project evolves.
+
+```
+# Byte-compiled / packaging artifacts
+__pycache__/
+*.py[co]
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+.env
+
+# Test & lint artifacts
+.coverage
+*.cover
+htmlcov/
+.tox/
+.pytest_cache/
+
+# IDE/editor droppings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+```
+
+What’s **not** in this file (and why):
+
+• **YAML, JSON, Markdown, CSV, PNG, JPG, etc.**  
+  These extensions do not imply “generated content.” In many repos they’re hand-authored and version-controlled (think `config.yaml`, `README.md`, logo.png). Ignore them only if **your** project produces them automatically.
+
+• **requirements.txt / pyproject.toml**  
+  These define dependencies and should almost always be committed. If you’re using Poetry’s lock file (`poetry.lock`) or Pipenv’s (`Pipfile.lock`), commit those too.
+
+• **sqlite files**  
+  If your repo contains a demo or test database, keep it; if `.sqlite` files are build artifacts, add `*.sqlite` yourself.
+
+In short, the above lines cover the common “oops, committed garbage” cases. Beyond that, let your project’s reality—not a generic template—decide what should stay out of Git.

@@ -1,0 +1,59 @@
+What we can state with high confidence (the “known”)
+
+1. Scope of existing statutes  
+   • HIPAA (1996) covers “covered entities” and their business associates; it does not regulate fitness trackers, direct-to-consumer DNA-tests, or many mobile-health apps.  
+   • COPPA (1998) applies only to children under 13; teenagers and adults are outside its reach.  
+   • GLBA (1999) governs financial institutions; it does not stop data brokers from purchasing transaction-level data and re-selling it.  
+   • FCRA (1970) covers credit-reporting agencies; it does not regulate ad-tech location data.  
+   • CCPA/CPRA (2018-2023) apply to for-profit entities doing business in California that meet specific revenue/data-volume thresholds; most mid-size companies elsewhere are exempt.  
+   • There is no comprehensive federal privacy statute for general personal data.
+
+2. Enforcement realities  
+   • Federal penalties are capped or small relative to revenue (e.g., Facebook’s $5 billion FTC fine in 2019 ≈ 9 % of its 2018 revenue).  
+   • State Attorneys General and private plaintiffs must first prove “injury,” a hurdle that the Supreme Court has tightened (e.g., TransUnion v. Ramirez, 2021).  
+   • Budget data show the FTC’s privacy division has roughly 40 full-time staff to police thousands of companies.
+
+3. Court rulings  
+   • Carpenter v. United States, 2018, requires warrants for historical cell-site location data.  
+   • However, the “third-party doctrine” still permits warrantless access to many cloud or business records, because they are “voluntarily” shared with a service provider.
+
+4. International friction  
+   • The EU-US Data Privacy Framework (2023) replaced Privacy Shield, but Schrems’ litigation (Case C-311/18) shows it remains vulnerable to another CJEU challenge.  
+   • No statutory U.S. equivalent to GDPR’s “adequacy” regime exists.
+
+What remains uncertain or contested (the “unknown”)
+
+1. Federal omnibus bill likelihood  
+   • ADPPA (American Data Privacy and Protection Act) passed out of House committee in 2022, but the Senate has not scheduled floor time; its fate in the 118th Congress is unclear.  
+   • Even if enacted, pre-emption of state laws is still debated, so the final scope is unknown.
+
+2. AI-driven inference rules  
+   • The FTC has signaled that using sensitive inferences (e.g., pregnancy status from shopping data) may be “unfair,” but no formal rule-making exists; the legal standard is evolving.
+
+3. Private right of action thresholds  
+   • Courts are split on whether “risk of future harm” from a data breach satisfies Article III standing. The Supreme Court has not resolved the issue.
+
+4. State-level momentum  
+   • Colorado, Virginia, Connecticut, and Utah have passed laws (2021-2023) with differing definitions of “sensitive data,” consent mechanisms, and exemptions. It is unclear how harmonized they will become or whether additional states will adopt “private right of action” provisions (none so far outside Illinois’ BIPA).
+
+5. Algorithmic auditing requirements  
+   • NYC Local Law 144 (2023) mandates bias audits for automated employment-decision tools; whether similar requirements will spread nationally or be struck down on First Amendment grounds is unsettled.
+
+Maximal helpfulness within the known/unknown boundary
+
+A. Actionable knowledge for individuals today  
+   • Exercise state-law rights: Californians can “limit use & disclosure of sensitive personal information”; Coloradans can opt out of targeted ads starting 1 July 2023.  
+   • Use sector-specific opt-outs: NAI and DAA for behavioral ads; FCC “do-not-call” and “do-not-track” (for voice/video providers) where applicable.  
+   • Freeze credit reports (free under federal law) and use password managers to reduce breach fallout.
+
+B. Actionable knowledge for small-to-mid-size businesses today  
+   • Map which laws already apply: HIPAA if you handle health data; GLBA if you’re a “financial institution” (broadly defined); CCPA if you have ≥ $25 M annual gross revenue OR buy/sell ≥ 100 k CA consumers’ data.  
+   • Implement vendor due-diligence questionnaires that mirror GDPR Articles 28/30; even if not legally required, they position you for eventual federal rules and enterprise sales.  
+   • Adopt a retention schedule: the CPRA’s “proportionality” standard suggests deleting data that no longer serves an obvious business purpose—this reduces breach exposure and litigation risk.
+
+C. Forward-looking steps despite uncertainty  
+   • Track ADPPA and state bills via IAPP’s “US State Privacy Law Tracker.”  
+   • Prepare a dual compliance model: assume you will need to honor universal opt-out signals (GPC) and conduct annual algorithmic impact assessments—both are in multiple draft bills.  
+   • Engage in industry rule-making: the FTC’s 2023 ANPR on “Commercial Surveillance” remains open for comment; filing a concise, data-backed comment can influence final regulations.
+
+In short, we know precisely which gaps exist, what enforcement looks like today, and which legislative drafts could close those gaps. What we do not know is which of those drafts will pass and how courts will later interpret them. Until that clarity emerges, individuals and businesses can still make concrete, risk-reducing moves using the certainties above.

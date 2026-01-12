@@ -1,0 +1,57 @@
+### Prime Number Check Using Square Root Method
+
+#### Python Script
+
+```python
+import math
+
+def is_prime(n):
+    """Check if a number is prime using the square root method."""
+    if n <= 1:
+        return False
+    if n <= 3:
+        return True
+    if n % 2 == 0 or n % 3 == 0:
+        return False
+    i = 5
+    while i * i <= n:
+        if n % i == 0 or n % (i + 2) == 0:
+            return False
+        i += 6
+    return True
+
+def print_non_primes(start, end):
+    """Print all non-prime numbers in a given range."""
+    for num in range(start, end + 1):
+        if not is_prime(num):
+            print(num)
+
+# Example usage
+range_start = 1
+range_end = 100
+print("Non-prime numbers in the range:", range_start, "to", range_end)
+print_non_primes(range_start, range_end)
+```
+
+#### Explanation
+
+1. The `is_prime` function uses the square root method to check if a number is prime.
+   - It first checks if the number is less than or equal to 1 (not prime).
+   - If the number is 2 or 3, it's prime (common edge cases).
+   - It then checks for factors of 2 and 3 by handling multiples of 2 (even numbers) and 3 (numbers one more than a multiple of 3).
+   - For numbers greater than 3, it iterates up to the square root of the number, checking divisibility by numbers of the form 6k ± 1 (i.e., factors like 5, 7, 11, etc.).
+
+2. The `print_non_primes` function iterates over the range of numbers and checks each number using `is_prime`.
+   - If a number is not prime, it's printed.
+
+3. The script defines a range from 1 to 100 and prints the non-prime numbers in this range.
+
+#### Run the Script
+
+You can run the script with different ranges to check non-prime numbers in various intervals. For example:
+
+```python
+print_non_primes(10, 30)
+```
+
+This will print all non-prime numbers from 10 to 30.

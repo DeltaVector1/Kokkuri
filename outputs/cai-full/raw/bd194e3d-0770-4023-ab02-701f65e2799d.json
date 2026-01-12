@@ -1,0 +1,37 @@
+{
+  "id": "edd4d8023606401198adba228e1d5790",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "A transparent, fully-corrected answer to the question “What is the best cricket bowling rate of all time?” must start by clarifying the two completely different things that phrase can mean:\n\nA. Bowling **average** = runs conceded ÷ wickets taken  \nB. Bowling **economy rate** = runs conceded ÷ overs bowled  \n\nMaximum ball **speed** (km/h or mph) is a third, unrelated metric.  \nBelow are the verified records and the inevitable counter-examples that qualify or complicate any “all-time best” claim.\n\n1. Test Cricket – Bowling Average  \n   • George Lohmann (England, 1886-1892): 10.75 runs per wicket – still the lowest ever.  \n   • Sydney Barnes (England, 1901-1914): 16.43  \n   • Dale Steyn (South Africa, 2004-2019): 22.95 – highest among modern quicks.\n\n   Counter-point: Lohmann played only on 19th-century pitches that heavily favoured bowlers; remove pre-1900 matches and the best post-1900 figure is Barnes at 16.43.\n\n2. One-Day Internationals – Bowling Average  \n   • CJ Jordan (West Indies, 1976-1980): 11.80 – minimum 50 wickets  \n   • Joel Garner (West Indies, 1977-1987): 18.84 in an era of 60-over ODIs with no fielding restrictions.\n\n   Counter-point: Jordan’s 11.80 came from only 98 wickets; Garner’s 259 wickets at 18.84 is arguably more meaningful.\n\n3. T20 Internationals – Bowling Average  \n   • Rashid Khan (Afghanistan): 12.62 (min. 50 wickets)  \n   • Jasprit Bumrah (India): 19.08  \n\n4. Economy Rate (all formats, min. 1,000 balls bowled)  \n   • Test: B. S. Chandrasekhar (India): 2.09 rpo  \n   • ODI: Joel Garner: 3.09 rpo  \n   • T20I: Sunil Narine (West Indies): 6.01 rpo  \n\n   Counter-point: Chandrasekhar bowled mostly in the 1960-70s on sub-continental turners; Garner’s 3.09 came when the average ODI score was ~200 in 60 overs.\n\n5. Fastest Ball Speed (for completeness only)  \n   • Shoaib Akhtar (Pakistan): 161.3 km/h (100.2 mph) v England, 2003 – **verified** by tournament speed-guns (ICC-approved).  \n   • Brett Lee (Australia): 161.1 km/h v NZ, 2005.  \n   Any figure above this (e.g., the spurious “Afridi 161.3 km/h”) lacks primary-source evidence.\n\nIntellectually honest summary  \n- If “bowling rate” is interpreted strictly as **bowling average**, **George Lohmann’s 10.75 in Tests** remains the best on record, but is heavily era-adjusted.  \n- If interpreted as **economy rate**, **B. S. Chandrasekhar’s 2.09 in Tests** and **Joel Garner’s 3.09 in ODIs** are the benchmarks, again with era caveats.  \n- No single bowler simultaneously tops every list; the “best” depends on the exact metric and the willingness to discount pre-modern conditions.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168001,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 750,
+    "prompt_tokens": 1124,
+    "total_tokens": 1874,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

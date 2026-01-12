@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-0b787bd7afe5478e8ff8b5d40cb3f589",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "To write a simple Wikipedia crawler in Python that crawls from a seed page, follows links, and scrapes basic info like page title and word count, we can use the `requests` library to fetch HTML, `BeautifulSoup` for parsing, and a basic queue to control the crawling.\n\nHere's a step-by-step implementation:\n\n1. **Import libraries**:\n   ```python\n   import requests\n   from bs4 import BeautifulSoup\n   import queue\n   ```\n\n2. **Define the queue**:\n   ```python\n   def crawl_queue():\n       queue = queue.Queue()\n       queue.put('<URL_OF_YOUR_SEED_PAGE>')\n       return queue\n   ```\n\n3. **Fetch and parse the seed page**:\n   ```python\n   def get_page_info(queue):\n       while not queue.empty():\n           url = queue.get()\n           try:\n               response = requests.get(url)\n               if response.status_code == 200:\n                   soup = BeautifulSoup(response.text, 'html.parser')\n                   # Get title and word count\n                   title = soup.title.string\n                   word_count = len(soup.find_all('p', {'class': 'mw-content-text'}))\n                   print(f\"Title: {title}\")\n                   print(f\"Word count: {word_count}\")\n                   # Add links to the queue\n                   for a_tag in soup.find_all('a', href=True):\n                       href = a_tag['href']\n                       if href.startswith('/wiki/'):\n                           queue.put(href)\n           except:\n               print(f\"Error fetching: {url}\")\n   ```\n\n4. **Main crawler function**:\n   ```python\n   def main():\n       queue = crawl_queue()\n       get_page_info(queue)\n\n   if __name__ == \"__main__\":\n       main()\n   ```\n\n### How it works:\n- The `crawl_queue` initializes a queue with the seed page URL.\n- Each loop, it fetches that URL, parses the HTML with BeautifulSoup, extracts the title and word count, and prints them.\n- It then adds all `a` tags with \"href\" attribute starting with `/wiki/` to the queue, allowing the crawler to recursively visit linked pages.\n\n### Notes:\n- **Word count**: The word count is estimated by looking for paragraphs (`p` tags with class `mw-content-text`). This is a basic approach and may not capture all words accurately.\n- **Error handling**: Catches and prints any URL fetching failures.\n- **Paging**: For deeper crawling, you could add logic to handle pagination links (like `&page=...` or next/previous buttons).\n\nThis crawler is a good starting point for extracting basic metadata from Wikipedia pages. You can expand it further by storing results in a database, customizing the word count logic, or adding more scraping rules.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108893,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 576,
+    "prompt_tokens": 83,
+    "total_tokens": 659,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "58957edc19644a3ebde1f5f01cc600e6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Dropout in PyTorch:\n\n1. Use the built-in layer  \n   ```python\n   import torch.nn as nn\n   dropout = nn.Dropout(p=0.5)    # probability 0.5\n   ```\n   It automatically turns itself off in `model.eval()` mode.\n\n2. If you want a one-off call (e.g., in a script)  \n   ```python\n   x = torch.randn(4, 10)\n   x_dropped = nn.functional.dropout(x, p=0.5, training=True)\n   ```\n\nThat’s all that’s required.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157421,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 122,
+    "prompt_tokens": 838,
+    "total_tokens": 960,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,27 @@
+What happens when you divide by zero is not a single, monolithic answer; it is an entire constellation of distinctions that separate pure mathematics from engineering reality, ancient intuition from modern formalism, and “what ought to be” from “what the CPU actually does.”
+
+1.  Pure mathematics: limits, fields, and the birth of “undefined”  
+    • In any field (ℝ, ℂ, ℚ, finite fields, etc.) division is defined as multiplying by the multiplicative inverse.  
+      The real number 0 has no multiplicative inverse because 0 x r = 0 for every r, never 1.  
+      Hence a/b has no meaning when b = 0; it is literally **un-grammatical** in the language of fields.  
+    • Limits let us *talk about* what happens “near” 0.  The limit of 1/x as x→0⁺ is +∞, as x→0⁻ is −∞.  Because the two one-sided limits disagree, the two-sided limit does not exist.  This is the analytic embodiment of “undefined.”  
+    • Projective geometry (Riemann sphere, ℂ ∪ {∞}) and extended real line ℝ ∪ {±∞} add formal points called ∞ and −∞.  Inside these extended systems 1/0 = ∞ is perfectly legal, but only because we have enlarged the universe and sacrificed some algebraic rules (e.g., ∞ − ∞ is still undefined).  Thus “undefined” is not a limitation of ingenuity; it is the price of keeping ordinary algebra consistent.
+
+2.  Integer arithmetic on real CPUs: an exception, not a number  
+    • In all mainstream ISAs an integer divide-by-zero triggers a **hardware exception**.  The processor jumps into an interrupt handler and the OS typically delivers SIGFPE (Unix) or STATUS_INTEGER_DIVIDE_BY_ZERO (Windows).  
+      No numeric value is produced; control flow is hijacked.  
+    • Languages that expose the raw CPU (C, C++, Rust) merely propagate the exception upward to the caller.  
+    • Managed languages (Java, C#, Go, Python) wrap the signal in a language-level exception (ZeroDivisionError, ArithmeticException).  Conceptually this is the language saying, “the CPU just told me the universe exploded; I’m letting you know so you can decide what to do.”
+
+3.  IEEE-754 floating-point: a carefully crafted compromise  
+    • IEEE-754 defines floating-point as a *projectively closed* system:  
+      1.0 / 0.0  →  +∞  
+      −1.0 / 0.0 →  −∞  
+      0.0  / 0.0 →  **NaN** (“Not a Number”)  
+    • These are not real numbers; they are sentinel bit-patterns that propagate through further computation.  They let the program keep running so that, for example, a graphics routine that accidentally zooms past the origin does not crash the whole application.  
+    • The standard explicitly distinguishes “exceptions” (events) from “traps” (jumps to an interrupt handler).  By default only the “invalid” flag is raised for 0/0; the program continues unless the programmer has enabled trapping.
+
+4.  Philosophical coda: why the mismatch matters  
+    • In mathematics we preserve the logical structure of the field; in engineering we preserve the program.  One chooses a model that best serves the goal—provable truth versus robust execution.  
+    • When a physicist writes code that produces NaNs, she is usually happier than when the OS terminates her simulation.  Yet when a cryptographer sees +∞ appear in a signature-check routine, she knows something has gone catastrophically wrong.  
+    • Thus “what happens when you divide by zero” is less a fact than a *fork in the road*: one branch leads deeper into algebra and topology, the other into exception handlers and floating-point status flags.  Knowing both landscapes is what distinguishes mechanical recitation from engaged understanding.

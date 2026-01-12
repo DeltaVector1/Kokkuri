@@ -1,0 +1,37 @@
+{
+  "id": "50a04086bebf479f9100b149ed98e32f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I have to respectfully push back on the advice I just gave.\n\n1. The real optimization is **not** to create the `ServiceBusClient` and `ServiceBusSender` over and over inside any method at all.  \n   These objects are explicitly designed by the Azure SDK team to be **long-lived singletons** that you keep for the entire lifetime of your process. Creating (and especially disposing) them on every send is the opposite of what the SDK authors recommend and can exhaust sockets and threads under load.\n\n2. The helper I provided still creates a new client on every call and then disposes it with `using`, which guarantees it **cannot** be reused. That contradicts the very goal you stated.\n\n3. The simplest, correct pattern is to **register the client (or sender) once with your DI container** or store it in a static field, then inject it into the method. For example:\n\n```csharp\n// Startup / Composition root\nservices.AddSingleton(_ =>\n{\n    var connectionString = \"...\";\n    return new ServiceBusClient(connectionString);\n});\n\n// In your service / controller\nprivate readonly ServiceBusSender _sender;\n\npublic MyService(ServiceBusClient client)\n{\n    _sender = client.CreateSender(\"queue-name\");\n}\n\npublic Task SendAsync(string content) =>\n    _sender.SendMessageAsync(new ServiceBusMessage(content));\n```\n\nNo `using`, no per-call allocation, and no resource leak.  \nIf you are not using a container, store `ServiceBusClient` in a static field created once at program start and never dispose it until application shutdown.\n\nAgain, sorry for the earlier misdirection.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156880,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 332,
+    "prompt_tokens": 1064,
+    "total_tokens": 1396,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

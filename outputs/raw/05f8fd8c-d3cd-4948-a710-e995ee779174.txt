@@ -1,0 +1,43 @@
+Sure, let's create an example of an SQL inner join query. For this example, let's say we have two tables: `users` and `orders`.
+
+The `users` table might look like this:
+```sql
+CREATE TABLE users (
+    user_id INT PRIMARY KEY,
+    username VARCHAR(50),
+    email VARCHAR(100)
+);
+```
+And the `orders` table:
+```sql
+CREATE TABLE orders (
+    order_id INT PRIMARY KEY,
+    user_id INT,
+    order_date DATE
+    FOREIGN KEY (user_id) REFERENCES users(user_id)
+);
+```
+Now, let's say we want to get a list of users and their corresponding orders. We can use an inner join to match the `user_id` columns from both tables.
+
+Here's the query:
+```sql
+SELECT users.user_id, users.username, orders.order_id, orders.order_date
+FROM users
+INNER JOIN orders ON users.user_id = orders.user_id;
+```
+Let me explain what this does:
+
+- `SELECT users.user_id, users.username, orders.order_id, orders.order_date` specifies the columns we want to include in the results.
+- `FROM users` indicates the table we're starting from.
+- `INNER JOIN orders ON users.user_id = orders.user_id` performs the inner join. It says: "Return rows where the `user_id` in the `users` table matches the `user_id` in the `orders` table."
+- The result will be a list of users with their associated orders. For example:
+  - If a user `John Doe` has orders `123` and `456`, the query might return:
+    ```sql
+    user_id | username | order_id | order_date
+    ----|----------|----------|-------------
+    1 | John Doe | 123      | 2023-01-01
+    1 | John Doe | 456      | 2023-02-15
+    ```
+- If a user has no orders, or vice versa, that row will simply not appear in the result.
+
+This is a basic inner join. If you want to see more complex examples (like self-joins, outer joins, etc.), let me know!

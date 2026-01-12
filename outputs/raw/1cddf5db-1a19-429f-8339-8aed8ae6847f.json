@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-5385b2b8f64b4484a73ba4e92048136c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You're correct to be concerned about revenue recognition in advance! In financial accounting, the principle of **matching principle** (matching revenue with expenses) and the **revenue recognition principle** guide how you record this.\n\n**Case 1: Service to be Provided \"Upfront\"**\n\nIf the customer pays for a service in advance that will be provided in the future (like a consulting engagement paid in full before the first meeting), you have a few options:\n\n1. **Immediate Recognition (ACGA, ASC 606)**:  \n   Under the **Allocation-Based Method**, you can immediately recognize revenue **pro rata** based on the work completed. For example, if the service takes 6 months, you recognize 1/6th of the revenue each month. This is common if the work is clearly defined.\n\n2. **Deferred Revenue (ASU 2014-09)**:  \n   You record the full payment as a **deferred revenue** liability, and then recognize revenue as you perform the service. At month 1, you recognize 1/6th of the revenue. This is useful if the work can't be predicted in advance.\n\n**Case 2: Service with Progress**\n\nIf the customer pays in parts as you go (e.g., monthly subscriptions), you:\n- Record each payment received as **deferred revenue**.\n- Each month, recognize revenue for the work you've completed.\n\n**Key Guidance from ASC 606**\n\n- **Performance Obligation**: The service must be distinct from other services.\n- **Progressive Recognition**: You can recognize revenue as you deliver value.\n\n**Example:**\n\n- Customer prepays $1,000 for 12 weeks of consulting.\n- You:\n  - Record the $1,000 as **deferred revenue**.  \n  - Each month, recognize $83.33 ($1,000 / 12) of revenue as the service is delivered.\n\n**Conclusion**\n\n- **Immediate Recognition (pro rata):** If the work is clearly defined.\n- **Deferred Revenue:** If the work is unpredictable or in installments.\n- **Best Practice:** Follow ASC 606 guidance and clearly document your method in your financial statements.\n\nLet me know if you want a more detailed example or have a specific scenario!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108928,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 484,
+    "prompt_tokens": 65,
+    "total_tokens": 549,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

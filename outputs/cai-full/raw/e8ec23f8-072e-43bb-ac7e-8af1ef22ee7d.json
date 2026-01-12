@@ -1,0 +1,37 @@
+{
+  "id": "249188a5b7024a2aaf60a5565aa1f047",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Below I give the **full, balanced picture** of how elephants and whales sleep, including unsettled questions, conflicting data, and places where earlier statements were imprecise or overstated.\n\n────────────────────────\n1. Elephant sleep\n────────────────────────\na. Duration & depth  \n   • 2017 GPS-collar study on wild African elephants in Botswana (Manger et al., PLOS ONE) found **2 hours of sleep per 24 h on average**, often in ≤30-min fragments.  \n   • Captive elephants routinely log 3–6 h, so there is a strong **captive vs. wild gap**. We do not yet know whether wild elephants are chronically sleep-deprived or whether captivity merely allows more “luxury” sleep.\n\nb. REM sleep  \n   • In captivity, elephants lie down 1–3 times/night. REM (paradoxical) sleep **only occurs when the trunk is motionless and the head rests on the ground**. One adult cow averaged 72 min of REM per night—about 17 % of total sleep.  \n   • Wild elephants are **rarely observed lying down for >30 min**, so it is plausible that REM is drastically reduced in the wild. We have no direct EEG proof yet.\n\nc. Uni-hemispheric sleep?  \n   • The idea that elephants keep “half the brain awake” is **speculative**: no peer-reviewed EEG study in elephants has demonstrated true uni-hemispheric slow-wave sleep (USWS) of the sort documented in dolphins. The claim in earlier answers is therefore **unsupported**.  \n   • What we do see is **brief arousals** every few minutes, giving the appearance of “light” sleep; this is not the same as USWS.\n\nd. Standing vs. lying  \n   • Adults can enter slow-wave sleep while standing; REM requires recumbency. Calves sleep lying down far more often than adults, illustrating an **age effect**.\n\ne. Predation risk  \n   • Lions do occasionally attack sleeping elephants; juveniles are most vulnerable. However, adult mortality during sleep is low, so the “must stay alert” argument may be overstated.\n\n────────────────────────\n2. Whale sleep\n────────────────────────\na. Obligatory uni-hemispheric sleep  \n   • Confirmed in **dolphins and many toothed whales** via EEG: one hemisphere shows slow-wave sleep while the other stays “on-line” for surfacing.  \n   • **Baleen whales (mysticetes) remain almost unstudied neurophysiologically**. Satellite tag data (e.g., on humpbacks and blue whales) show **long, gliding dives at night** that could be sleep, but no EEG has ever been recorded. Therefore, the claim that *all* whales use USWS is premature.\n\nb. Logging & surface rest  \n   • Sperm whales **“hang” vertically in small groups** for ≤15 min at a time; this is considered a sleep posture.  \n   • Bottlenose dolphins alternate logging (surface rest) with slow swimming on autopilot. Both activities likely contain sleep.\n\nc. REM in cetaceans  \n   • Early Russian studies reported possible REM in dolphins, but the traces were ambiguous. Recent controlled work found **no unequivocal REM** in either hemispheres. Thus, cetaceans **may have very little or no REM sleep**, another unresolved point.\n\nd. Breath control during sleep  \n   • Uni-hemispheric sleep ensures the awake hemisphere can trigger surfacing. In captivity, dolphins can hold their breath for 5–8 min while one hemisphere sleeps; wild intervals are unknown.\n\n────────────────────────\n3. Direct contrasts—where the data are thin\n────────────────────────\n• **Total sleep time**: wild elephants ≈ 2 h; wild cetaceans—unknown, but likely 5–8 h in fragments.  \n• **REM**: present in elephants (at least in captivity), **questionable to absent** in cetaceans.  \n• **Uni-hemispheric sleep**: proven in toothed whales, **not in elephants** despite folk claims.  \n• **Posture**: elephants lie down for REM; whales never lie down (they would sink) and must keep locomotor muscles minimally active.\n\n────────────────────────\n4. Bottom line—intellectual honesty version\n────────────────────────\n• For elephants, we have solid collar and video data, but **virtually no EEG from the wild**. The “half-awake brain” claim is thus an unverified extrapolation from light sleep with frequent arousals.  \n• For whales, we have good EEG evidence for USWS—but **only in a handful of small, captive odontocetes**. Baleen whales remain a black box, and the possibility that some species could allow both hemispheres to sleep simultaneously (perhaps by surfacing reflexively) **has not been disproven**.  \n• Consequently, many “clear” differences rest on **fragmentary evidence**; future field neuro-logger or suction-cup EEG studies could overturn them.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160808,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 1052,
+    "prompt_tokens": 784,
+    "total_tokens": 1836,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

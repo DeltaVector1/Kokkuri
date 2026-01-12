@@ -1,0 +1,37 @@
+{
+  "id": "7f772b03720642c9b74f55ad7fcef49a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Let’s be clear about the arithmetic first.  \n- Asking price: ¥60 million.  \n- Advertised “pay-in-full” discount: 10 % → ¥54 million.  \n- Your stated available cash: ¥1 million.\n\nYou are short by ¥53 million, not a negotiable shortfall but an order-of-magnitude impossibility.  \nTherefore, requesting the “10 % discount for full payment” is meaningless, because you cannot satisfy the very condition on which the discount is offered—delivering the full purchase price in cash.\n\nWhat the situation actually calls for is not clever bartering but a reality check:\n\n1. Either you increase your budget by roughly 5 300 % (through loans, joint purchasers, or a different property altogether), or  \n2. You look at properties whose price is close to ¥1 million, not ¥60 million.\n\nAny realtor who pretends ¥1 million can close a ¥54 million transaction is either misinformed or engaging in deception. Politely decline and walk away.\n\nIf you truly wish to buy this particular property, the next conversation must be about pre-approval for a mortgage large enough to cover the remaining ¥53 million, not about squeezing an irrelevant discount.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768162624,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 601,
+    "total_tokens": 861,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

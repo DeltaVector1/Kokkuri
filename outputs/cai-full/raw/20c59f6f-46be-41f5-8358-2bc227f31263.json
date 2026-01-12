@@ -1,0 +1,37 @@
+{
+  "id": "4c2c17b03357494d9aa5d6375500e8f5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Motor torque: 30 N·cm = 0.30 N·m  \nLever arm: 15 cm = 0.15 m, assumed perpendicular to the shaft.\n\nMaximum tangential force at the arm’s tip:\nF = τ / r = 0.30 N·m / 0.15 m = 2.0 N.\n\nHence the motor can deliver about 2 N at the end of the lever—roughly the weight of a 200 g mass under standard gravity.\n\nIf the arm is lengthened, the force decreases in direct proportion; if shortened, it increases by the same ratio.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156768,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 853,
+    "total_tokens": 978,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

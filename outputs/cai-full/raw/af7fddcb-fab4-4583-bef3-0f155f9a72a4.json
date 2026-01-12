@@ -1,0 +1,37 @@
+{
+  "id": "e4fa794d85f442e89d3b962f01786a0b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Aadit, here’s a focused way to move the needle instead of circling the same pros-and-cons list. We’ll turn “I like both” into a *data-driven* decision in under two week-ends.\n\n1. Run the 48-hour “shadow test.”  \n   - **Day 1 (CS):** Complete the first three assignments in CS50x or MIT 6.0001 (both free). Track how you feel after each 90-minute block on a 1–5 scale for *flow* (time flew) and *energy* (would I do another hour?).  \n   - **Day 2 (Bio):** Do the first three labs in MITx 7.00x (virtual wet-lab simulations). Same 1–5 tracking.  \n   After 48 hours you’ll have six data points instead of a hunch.\n\n2. Convert enjoyment to market reality.  \n   - Look up the *entry-level* salary curves for “software engineer I” vs. “biotech research associate I” in your top three target metro areas (LinkedIn salary tool). Write the gap in dollars per year.  \n   - Ask yourself: “Is the higher-flow subject worth that dollar delta, or does the delta change my willingness to tolerate the lower-flow subject?” Make it a binary yes/no.\n\n3. Stress-test the lifestyle question.  \n   - Email two working alumni from each major (LinkedIn alumni search → filter by major → message). Ask them to rate weekly hours, remote-work flexibility, and PhD necessity on a 1–5 scale. Average the replies.  \n   - If one major scores ≥1.5 points worse on any metric that matters to you (e.g., you hate bench work or want 100 % remote), that’s a veto.\n\n4. Decide rule.  \n   Use a simple matrix:  \n   – Subject with the higher average flow/energy score that also passes the lifestyle veto wins.  \n   – If it’s still tied, pick CS because of the larger and faster feedback loop (you can pivot into computational biology later with an online Coursera genomics track; the reverse pivot is slower).\n\nYou’ll have a defensible choice before course-registration day.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169509,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 459,
+    "prompt_tokens": 729,
+    "total_tokens": 1188,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

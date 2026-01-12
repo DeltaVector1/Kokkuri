@@ -1,0 +1,37 @@
+{
+  "id": "7f56e3a1ebef413cab69e9112cfe737b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right to question the rounding. The assistant should have kept the exact numbers:  \n\n- A 20 % tip means the total paid equals 120 % of the pre-tip bill.  \n- Let x = bill before tip. Then 1.20 x = \\$124.  \n- Solving for x gives x = \\$124 ÷ 1.20 = \\$103.33 (rounded to the nearest cent).\n\nRounding the tip to \\$25 and subtracting led to an incorrect pre-tip amount of \\$99 instead of the correct \\$103.33.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161514,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 312,
+    "total_tokens": 427,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

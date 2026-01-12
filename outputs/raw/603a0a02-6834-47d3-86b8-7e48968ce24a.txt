@@ -1,0 +1,102 @@
+To center the text **"Hello World"** in the middle of the webpage, you can use several methods depending on your environment. Here are a few common ways:
+
+### 1. **CSS (CSS Properties)**
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Centered Hello World</title>
+  <style>
+    body {
+      text-align: center; 
+    }
+    h1 {
+      margin: 0 auto; 
+      width: 50%; 
+      color: blue;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello World</h1>
+</body>
+</html>
+```
+- **`text-align: center;`** centers the entire body text.
+- **`margin: 0 auto;`** centers the block-level element (like `h1`) horizontally.
+- **`width: 50%;`** ensures the element doesn't go beyond the screen width.
+
+### 2. **HTML5 Attributes**
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Centered Hello World</title>
+  <style>
+    body {
+      text-align: center; 
+    }
+  </style>
+</head>
+<body>
+  <h1 style="margin: 0 auto; width: 50%; color: blue;">Hello World</h1>
+</body>
+</html>
+```
+- This is more concise but less flexible.
+
+### 3. **Bootstrap (Grid System)**
+If you're using Bootstrap:
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Centered Hello World</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+</head>
+<body>
+  <h1 class="text-center">Hello World</h1>
+</body>
+</html>
+```
+- `.text-center` centers the text in Bootstrap.
+
+### 4. **Plain HTML with `position: absolute`**
+If you want the text to be centered absolutely:
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Centered Hello World</title>
+  <style>
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    h1 {
+      color: blue;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello World</h1>
+</body>
+</html>
+```
+- This uses CSS Flexbox or Grid for centering.
+
+### **Summary Table**
+| Method                 | Code Example                          | Notes                                                                 |
+|------------------------|---------------------------------------|-------------------------------------------------------------------------|
+| CSS Properties         | Text-align: center;                   | Flexible, customizable.                                              |
+| HTML Attributes        | style="margin: 0 auto; width: 50%;"   | Concise.                                                                |
+| Bootstrap              | class="text-center"                   | Easy, but requires Bootstrap stylesheet.                            |
+| Absolute Positioning   | display: flex; justify-content: center| More complex, less common for single elements.                         |
+
+Choose the one that fits your setup best! If you provide more details about your environment (HTML, CSS framework), I can tailor the solution.

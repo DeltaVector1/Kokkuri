@@ -1,0 +1,37 @@
+{
+  "id": "df42e59775dd4c85b7c95590806264b3",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts\n- The regex `[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}` matches many everyday addresses such as `alice@example.com`.\n- RFC 5322 permits far more characters (e.g., quoted strings, comments, IPv6 literals) than this pattern allows; the pattern is therefore not RFC-compliant.\n- The pattern cannot guarantee deliverability (an address may be syntactically valid yet non-existent).\n\nSpeculation / uncertainties\n- I have not benchmarked edge-case performance or collision rates.\n- I cannot predict how future TLD rules (e.g., single-character TLDs or new Unicode domains) will interact with the pattern.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170378,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 692,
+    "total_tokens": 844,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

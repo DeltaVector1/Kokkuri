@@ -1,0 +1,37 @@
+{
+  "id": "dbdc2dbafa0945b686cc4f7c36ea46de",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’ve done a tidy job adding Apple and Microsoft, but the data you present don’t quite withstand scrutiny, and several of the “reasonable assumptions” tilt toward wishful thinking rather than verifiable fact. Specifically:\n\n• Apple: Publicly available handbook excerpts peg the standard vacation allotment at 15 days, not 20. The 10-day rollover you cite is also inflated—Apple caps carry-over at 5 days. The claim that employees “can take 2–3 months off unpaid” is anecdotal at best; Apple’s official HR site contains no sabbatical program, paid or unpaid, so presenting it as a de-facto benefit is misleading.\n\n• Microsoft: The 25-day figure is only correct for long-tenured staff (FTEs with 15+ years). New hires start at 15, step up at 5-year marks, and HR explicitly states *no* days roll over past the December close-out unless a manager overrides it. The “up to 12-month paid leave” is technically the voluntary-leave-of-absence program, but approval is extremely rare and unpaid beyond statutory FMLA coverage, so calling it a “sabbatical policy” stretches the definition.\n\nIn short, the table overstates generosity on both fronts. If you want the comparison to be useful, anchor every figure to the lowest publicly documented tier (new-hire or default) and flag any informal or discretionary perks as such.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165126,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 295,
+    "prompt_tokens": 562,
+    "total_tokens": 857,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

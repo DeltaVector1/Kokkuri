@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-d09aa679b74647d1b37e15f6d5fd0e93",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "To save the submitted form data to a SQLite database, we'll need to set up the database connection and handle saving the data. Let's fill in the missing code.\n\nFirst, we'll connect to the SQLite database. \n\n```python\nimport sqlite3\n\ndef connect_to_db():\n    \"\"\"Connect to the SQLite database.\"\"\"\n    db = sqlite3.connect('form_data.db')\n    db.execute('''\n        CREATE TABLE IF NOT EXISTS forms\n        (id INTEGER PRIMARY KEY AUTOINCREMENT,\n         name TEXT NOT NULL,\n         email TEXT NOT NULL,\n         message TEXT NOT NULL)\n        ''')\n    return db\n\ndef save_form_data(db, name, email, message):\n    \"\"\"Insert form data into the SQLite database.\"\"\"\n    cursor = db.cursor()\n    cursor.execute(\n        'INSERT INTO forms (name, email, message) VALUES (?, ?, ?)',\n        (name, email, message)\n    )\n    db.commit()\n```\n\nNow, in the `submit` function, we'll use this save function:\n\n```python\n@app.route('/submit', methods=['POST'])\ndef submit():\n    name = request.form['name']\n    email = request.form['email']\n    message = request.form['message']\n    \n    db = connect_to_db()\n    save_form_data(db, name, email, message)\n    db.close()\n    \n    return redirect(url_for('thankyou'))\n```\n\nThis connects to the database on each request, saves the form data, and closes the connection. \n\nFor the thank you page, we can show a confirmation message:\n\n```python\n@app.route('/thankyou')\ndef thankyou():\n    return render_template('thankyou.html', message='Your message has been saved.')\n```\n\nIf you want to see all form submissions, you can query the database:\n\n```python\n@app.route('/view')\ndef view():\n    db = connect_to_db()\n    cursor = db.cursor()\n    cursor.execute('SELECT * FROM forms')\n    forms = cursor.fetchall()\n    db.close()\n    \n    return render_template('view.html', forms=forms)\n```\n\nJust replace `'SELECT * FROM forms'` with a more specific query if needed. \n\n**Summary:**\n- Connect to SQLite in `connect_to_db()`.\n- Save form data with `save_form_data(db, ...)`.\n- Use in `submit` to persist data.\n- For viewing, query the database in a separate route. \n\nLet me know if you want to store attachments or use a different database!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108737,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 512,
+    "prompt_tokens": 180,
+    "total_tokens": 692,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

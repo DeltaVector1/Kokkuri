@@ -1,0 +1,37 @@
+{
+  "id": "2b673d659ed649428a9631bb30df4e79",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s how I would frame the limits of what I can justifiably say:\n\n• Known facts (grounded in authoritative sources): All extant penguins are Southern-Hemisphere birds; they are flightless, flipper-winged, black-and-white seabirds that feed on krill, fish, and squid; the emperor penguin breeds through the Antarctic winter; and most species form dense breeding colonies.  \n\n• Accepted but slightly fuzzy counts: The currently recognized “number of species” hovers around 18–21 depending on taxonomic authority; I cite ~18 as the commonly quoted figure but acknowledge the exact total is debated.  \n\n• Uncertain or speculative zones: I cannot give precise maximum dive depths for every species (some claims exceed 500 m, but individual variation and measurement errors leave the true limits ambiguous); the extent to which climate change has already reduced specific colonies differs by region and remains under active study; and population-level impacts of oil spills or human disturbance vary by site.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170458,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 468,
+    "total_tokens": 671,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

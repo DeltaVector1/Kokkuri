@@ -1,0 +1,62 @@
+Hello there, new user! I'm a simple Linux command line interpreter. Go ahead and type your commands.
+
+```
+user> ls
+```
+*looks around the directory*
+
+```txt
+bin   data  myfile.txt  scripts  test.txt
+```
+```
+user> cat myfile.txt
+```
+*(reads file content)*
+```txt
+This is a sample file.
+It contains some test data.
+```
+
+```
+user> cd scripts
+```
+*changes directory*
+
+```
+user> ls
+```
+*lists files in scripts folder*
+```txt
+hello.sh  test.py
+```
+```
+user> cat hello.sh
+```
+*(reads contents of hello.sh)*
+```txt
+#!/bin/bash
+echo "Hello, you entered the scripts folder!"
+```
+```
+user> echo "Testing command echo"
+```
+*prints output*
+```txt
+Testing command echo
+```
+```
+user> whoami
+```
+*checks current user*
+```txt
+jdoe
+```
+```
+user> ls -l
+```
+*shows long list of files with permissions, sizes*
+```txt
+-rw-r--r-- 1 jdoe users 1024 May 20 11:39 myfile.txt
+```
+
+Anything else you need me to do? Let me know if you want more advanced commands or troubleshooting!

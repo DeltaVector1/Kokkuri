@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-3a0b5b3ee4bc4c62b0a793667cd248ce",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "For a beginner starting bench presses, a **good starting strength** is about 50% of what you can do for a **single-rep max (1RM)**. For example, if you can bench press 100 lbs for one rep, a good starting weight would be **50 lbs**.\n\nHere's why that ratio works well:\n\n1. **Safety**: 50% is low enough that you’re unlikely to struggle with the weight or get injured. It allows you to focus on form before adding load.\n\n2. **Progression**: This weight lets you perform **multiple reps** (often 10-12 for beginners). Multiple reps help build stamina and form consistency.\n\n3. **Motor learning**: The repetition range teaches your body how to use the full range of motion effectively. You’ll learn proper technique before piling on weight.\n\n**Example setup:**  \n- **First session**: 50% x 10-12 reps (e.g., 50 lbs if your max is 100 lbs)\n- **Second session**: Increase weight slightly (e.g., 55-60 lbs) while maintaining the rep range\n- **Repeat progression** until you hit 70-80% of your 1RM\n\n**Tips for beginners:**\n- **Begin light, use a spotter** (especially if you’re new to lifting).\n- **Focus on form**: Chest stays down, shoulders back, and full range of motion.\n- **Don’t rush:** Progress slowly—even 5 pounds at a time is fine.\n\nThis baseline allows you to build a solid foundation without overwhelming yourself. Once you’re comfortable at 50%, you can then gradually increase weight while keeping the rep range steady (typically 8-12 reps).",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109413,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 379,
+    "prompt_tokens": 33,
+    "total_tokens": 412,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

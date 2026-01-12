@@ -1,0 +1,37 @@
+{
+  "id": "b648e916fb5143a49f76052a633cce72",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a concise “state-of-play” followed by the most useful guidance I can give without additional inputs from you.\n\nKNOWN\n• You need a formal marketing-research proposal for work.  \n• You want a clear structure and section list.  \n• The deliverable must be practical, non-academic, and persuasive to internal stakeholders.  \n\nUNKNOWN\n• Product/service category, stage of lifecycle, and exact pain point (sales decline, new product launch, churn, price sensitivity, etc.).  \n• Budget ceiling, timeline, internal data already available, and preferred methodologies (quant/qual, primary/secondary).  \n• Decision-makers’ expectations for depth, length, and format (PowerPoint, Word, one-pager, etc.).  \n\nEFFECTIVE RESPONSE WITHIN THESE BOUNDARIES\nBelow is a modular template that you can “slide” the unknowns into later. Each section is framed so you can scale it up or down once you have more detail.\n\n------------------------------------------------\nMarketing-Research Proposal – Plug-and-Play Outline\n------------------------------------------------\n\n1. Executive Snapshot (≈½ page)  \n   • 1-sentence business problem → 2-sentence research objective → 1-sentence payoff.  \n   • Leave a placeholder for a key metric (e.g., “Identify levers to lift repurchase rate from 18 % → 30 % within 12 months.”)\n\n2. Context & Knowledge Gap (1–2 pages)  \n   • Bullet current facts vs. gaps.  \n   • Insert 1–2 internal charts (sales trend, funnel drop-off) and cite external stats only if time permits.  \n   • End with a single “burning question” that the study must answer.\n\n3. SMART Objectives (3–5 bullets)  \n   • Specific, Measurable, Achievable, Relevant, Time-bound.  \n   • Example template: “Quantify unaided brand awareness among 18–34 urban buyers to ±3 pp at 95 % confidence within 6 weeks.”\n\n4. Hypotheses or Key Questions  \n   • List 3–5 testable statements (e.g., “Price elasticity is ≤1.1 for our core SKU in Tier-2 cities”).  \n   • Pair each with the metric you will collect.\n\n5. Research Design Matrix (½ page table)  \n   | Insight Needed | Method | Sample Frame | Instrument | Analysis Technique | Deliverable |  \n   |----------------|--------|--------------|------------|--------------------|-------------|  \n   | Awareness      | Online survey (quant) | n=400, 18–34, top 10 cities | 8 closed Q’s + 2 open | Cross-tabs, T-test | Dashboard |  \n   | Purchase drivers | Online focus groups (qual) | n=24, split by loyal vs. switchers | 90-min guide with projective tasks | Thematic coding | Topline deck |\n\n   • Keep rows flexible; delete or duplicate as needed.\n\n6. Sampling & Fieldwork Plan  \n   • Recruitment source options (panel, CRM, intercepts) with pros/cons.  \n   • Incentive range placeholder ($15–$25 for survey, $75 for focus group).  \n   • Field timing placeholder (2 weeks quant + 1 week qual).\n\n7. Budget & Resourcing  \n   • 3-column spreadsheet placeholder: Internal hours, External vendor costs, Contingency (5–10 %).  \n   • Link every line item to an objective (e.g., “$3,200 online panel = coverage for 400 completes, Objective #1”).\n\n8. Timeline & Milestones  \n   • Gantt-style: approval, instrument finalization, fieldwork, cleaning, analysis, readout.  \n   • Insert “decision gates” (e.g., stakeholder sign-off on questionnaire before launch).\n\n9. Risks & Mitigations  \n   • Low response rate → oversample 20 %.  \n   • Stakeholder scope creep → define “in vs. out” in Appendix A.\n\n10. Deliverables & Next Steps  \n    • Primary output: 15-slide deck + appendix.  \n    • Secondary: Raw data tab + codebook.  \n    • Close with “Go/No-go” decision date and owner.\n\n------------------------------------------------\nFast-Start Tips\n1. Copy-paste the outline into a Word or Google Doc.  \n2. Fill in cells you already know (e.g., company colors, internal data sources).  \n3. Flag every placeholder in [brackets] so you can sweep through later.  \n4. If you can share the product, objective, budget caps, or a prior study, I can instantly turn the placeholders into a first-draft proposal.\n\nLet me know any of those unknowns and we’ll plug them in.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159151,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 976,
+    "prompt_tokens": 724,
+    "total_tokens": 1700,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

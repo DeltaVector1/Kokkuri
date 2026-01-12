@@ -1,0 +1,21 @@
+Let's break this down step by step.
+
+You have four bare wires: x, y, z, and w. You connect x to y, then w to z, and finally z to x. Now you want to measure the resistance between w and y.
+
+When you connect x to y, they form a simple wire loop. The resistance between any two points in a wire loop is **0 ohms**, because you're essentially creating a closed path where current can flow directly between the two points without encountering any additional resistance in the wire itself.
+
+Next, you connect w to z. This creates another loop. Wiring w to z doesn't add any new resistance because you're just connecting two points; there's no additional path length or material.
+
+Then, you connect z to x. This creates a loop that includes x, y, and z all in series. The total resistance of this loop is the sum of their individual resistances. Suppose x has resistance Rx, y Ry, z Rz. The total resistance R_loop = Rx + Ry + Rz.
+
+Now, you measure the resistance between w and y. Since w and y are connected through the x → y → z → x loop, the resistance you measure will be the same as R_loop. So, the result is the total resistance of the x → y → z → x loop, which is Rx + Ry + Rz.
+
+Therefore, the resistance between w and y will **not be 0 ohms** because the loop includes other wires with resistance. The exact value depends on the resistances of x, y, and z, but it will always be greater than 0.
+
+So in summary:
+- Connecting x to y: 0 ohms
+- Connecting w to z: 0 ohms
+- Connecting z to x: Rx + Ry + Rz ohms
+- Measuring w → y: Rx + Ry + Rz ohms
+
+Let me know if you need a numerical example!

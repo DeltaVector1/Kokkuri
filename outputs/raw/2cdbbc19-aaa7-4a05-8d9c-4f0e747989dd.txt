@@ -1,0 +1,23 @@
+To tokenize text using character n-grams of size 3-5, we create fixed-length substrings of the text. Here's how it works:
+
+For the text: "John Doe went to the store to buy some milk."
+
+**Size 3 (trigrams):**
+- "Joh", "ohn", "ho", "o ", " ", "we", "et", "te", "to", "to ", "th", "he"
+- Both spaces (from "went to" and "to buy") are treated as separate tokens: "went to ", "to buy "
+
+**Size 4 (tetragams):**
+- "John ", " Doe ", " went", " to ", " the", " store", " to ", " to ", " buy"
+- Again, "to buy " appears twice, "store" is a 4-gram.
+
+**Size 5 (pentagrams):**
+- "John ", " Doe ", " went ", " to ", " the ", " sto", " store", " to ", " to ", " buy ", " some"
+- "some milk" is not a 5-gram since it's shorter.
+
+**Example tokens:**
+
+- **"John Doe"** (at the start): first 5 characters as a single token.
+- *"went to"*, *"to buy"* (unique combinations of spaces): these are distinct tokens.
+- Other examples: "the sto", "to buy ", "some milk" (assuming the end).
+
+In general, n-grams intersect at the spaces, so each contiguous string of n characters (respecting spaces) becomes a token. This is useful for models that capture local context up to n characters.

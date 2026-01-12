@@ -1,0 +1,89 @@
+Below is a **balanced**, **evidence-based** rewrite that both corrects the earlier advice **and** presents the canonical SwiftUI patterns—including the points the original answer omitted.
+
+---
+
+### How to share data across many SwiftUI views (without breaking the rules)
+
+Apple’s own **SwiftUI State & Data Flow** session (WWDC 2020, 2021, 2023) lists a clear hierarchy:
+
+1. **Local transient state** → `@State` or `@StateObject` **inside a single view**  
+   – The docs literally say “**@State and @StateObject should be private to the view that declares them.**”  
+   – Making a `@StateObject` point to a global singleton directly violates this guidance and can cause undefined behaviour (duplicate instances, lifetime mismatches, or `ObservableObject` deallocation before the view disappears).
+
+2. **Shared, long-lived state** → `ObservableObject` injected via  
+   a) `.environmentObject(...)`  
+   b) `.environment(...)` with a custom `EnvironmentKey`  
+   c) A dependency-injection container (e.g., a class held by the `App` struct and passed down via initializer)  
+
+3. **Cross-window or cross-scene state** → Use `@SceneStorage`, `@AppStorage`, or a dedicated “Store” object created once in `App.init`.
+
+---
+
+### The safe, Apple-blessed pattern
+
+Assume we want a global `UserSettings` model that many screens read and write.
+
+```swift
+import SwiftUI
+
+// 1. Model is an ObservableObject
+final class UserSettings: ObservableObject {
+    @Published var username = "Guest"
+}
+
+// 2. Create *one* instance at the root of the process
+@main
+struct MyApp: App {
+    // Owned by the app, therefore lifetime = process
+    @StateObject private var settings = UserSettings()
+
+    var body: some Scene {
+        WindowGroup {
+            ContentView()               // any view in this scene
+                .environmentObject(settings) // injected
+        }
+    }
+}
+
+// 3. Any descendant view can read or write safely
+struct ContentView: View {
+    @EnvironmentObject var settings: UserSettings   // no ownership issues
+
+    var body: some View {
+        VStack {
+            Text("Hello, \(settings.username)")
+            EditView()
+        }
+    }
+}
+
+struct EditView: View {
+    @EnvironmentObject var settings: UserSettings
+
+    var body: some View {
+        TextField("Username", text: $settings.username)
+    }
+}
+```
+
+Key points documented by Apple:
+
+- Only the **root (App struct)** creates the `StateObject`; every other view uses `EnvironmentObject` or initializer injection.  
+- This pattern is testable: you can inject a different `UserSettings` in SwiftUI previews without touching global state.  
+- It avoids singletons, global `let`s, or `StateObject` in random views—each of which can break scene restoration, unit tests, or SwiftUI’s diffing engine.
+
+---
+
+### When globals *can* be used (rare)
+
+If you truly need a **single** instance independent of SwiftUI’s lifecycle (e.g., a shared audio engine), wrap it in a `final class` with an `internal static let shared` and inject it manually into each `ViewModel`. This is **not** the default pattern for UI state.
+
+---
+
+### Summary
+
+- **Avoid:** `@StateObject` inside views when you intend to share the instance.  
+- **Prefer:** `ObservableObject` + `.environmentObject(...)` or initializer injection.  
+- **Reserve globals:** Only for genuinely global *services*, not screen-level state.  
+
+This keeps you aligned with Apple’s guidelines, simplifies testing, and prevents the subtle lifetime/reference-cycle bugs that arise from global `@StateObject` misuse.

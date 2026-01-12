@@ -1,0 +1,17 @@
+Let the three-digit number be 100a + 10b + c with digits a, b, c.
+
+Given  
+a + b + c = 18  
+b = 2a
+
+Substitute b = 2a into the sum:
+
+a + 2a + c = 18  
+3a + c = 18  
+c = 18 − 3a
+
+Because each digit is between 0 and 9, a can only be 3, 4, 5, or 6 (otherwise c would be negative or two-digit).  
+For any valid choice of a, the reversed number is 100c + 10b + a = 100(18 − 3a) + 10(2a) + a = 1800 − 300a + 20a + a = 1800 − 279a.
+
+If we also insist that a be as large as possible while keeping c a single digit (a = 5), then c = 18 − 15 = 3, b = 10 (invalid).  
+The next possible value is a = 4, giving b = 8, c = 6, so the original number is 486 and its reverse is 684.

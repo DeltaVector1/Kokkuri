@@ -1,0 +1,37 @@
+{
+  "id": "086099e3330649438577bdde313d5f04",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Multiplication is just a fast way to add the same number many times.  \nThink of “3 × 2” as shorthand for “add 2 three times.”  \nSo instead of writing:\n\n2 + 2 + 2\n\nwe simply write:\n\n3 × 2 = 6\n\nNothing else from the Pythagoras theorem is needed—only the idea of repetition.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161510,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 447,
+    "total_tokens": 526,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

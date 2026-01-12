@@ -1,0 +1,101 @@
+Sure, let's **parse the HTML elements and attributes into JSON format** for the given `<div>` structure.
+
+```json
+{
+  "div": {
+    "class": "container",
+    "children": [
+      {
+        "tag": "h2",
+        "children": ["Contact Us"]
+      },
+      {
+        "tag": "p",
+        "children": ["Fill out the form below to send us a message:"]
+      },
+      {
+        "tag": "form",
+        "action": "/submit",
+        "method": "post",
+        "children": [
+          {
+            "tag": "label",
+            "for": "name",
+            "children": ["Name:"]
+          },
+          {
+            "tag": "br"
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "id": "name",
+            "name": "name"
+          },
+          {
+            "tag": "br"
+          },
+          {
+            "tag": "label",
+            "for": "email",
+            "children": ["Email:"]
+          },
+          {
+            "tag": "br"
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "id": "email",
+            "name": "email"
+          },
+          {
+            "tag": "br"
+          },
+          {
+            "tag": "label",
+            "for": "message",
+            "children": ["Message:"]
+          },
+          {
+            "tag": "br"
+          },
+          {
+            "tag": "textarea",
+            "id": "message",
+            "name": "message",
+            "rows": "5",
+            "cols": "40"
+          },
+          {
+            "tag": "br",
+            "children": [
+              {
+                "tag": "br"
+              },
+              {
+                "tag": "input",
+                "type": "submit",
+                "value": "Submit"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+### Breakdown:
+- **Root element**: `"div"` with class `container`.
+- **Header**: `<h2>Contact Us</h2>` inside div.
+- **Paragraph**: `"Fill out the form below to send us a message:"` inside div.
+- **Form**: 
+  - **Action**: `/submit`
+  - **Method**: `post`
+  - **Labels and inputs** with their IDs, types, and names (like `name`, `email`).
+- **Textarea** with rows and cols specified.
+- **Submit button** at the end of the form.
+
+This JSON format clearly shows the document tree, preserving attributes and their values. Let me know if you need it more simplified or with specific formatting!

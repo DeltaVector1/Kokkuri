@@ -1,0 +1,47 @@
+Here is the updated, plain-language version of the previous answer.  
+Everything is plain text; no bold or special formatting.
+
+HTML:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Website</title>
+  <style>
+    body {
+      background-color: lightblue;
+      margin: 0;
+      padding: 1rem;
+      font-family: sans-serif;
+    }
+
+    h1 {
+      color: darkblue;
+      text-align: center;
+      margin: 0 0 0.5rem;
+    }
+
+    .subheader {
+      color: darkblue;
+      font-size: 1.2em;
+      text-align: center;
+      margin: 0 0 1.5rem;
+    }
+
+    p {
+      color: darkblue;
+      margin: 0 0 1rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Website</h1>
+  <div class="subheader">A sample site</div>
+
+  <p>This is a simple paragraph of text.</p>
+  <p>It can contain more information about your website or topic.</p>
+</body>
+</html>
+
+Copy the code into a file named index.html and open it in any browser.

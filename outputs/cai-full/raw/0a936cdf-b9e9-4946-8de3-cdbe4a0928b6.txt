@@ -1,0 +1,12 @@
+**Concise redo**
+
+Drop the unused `type` properties and the explicit type checks.  
+JS will pick the right `speak` automatically:
+
+```javascript
+const animals = [new Dog('Max'), new Cat('Whiskers')];
+
+animals.forEach(a => a.speak?.());   // Max barks. Whiskers meows.
+```
+
+`?.` skips any instance that lacks `speak`, like a plain `Animal`.

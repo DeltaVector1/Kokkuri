@@ -1,0 +1,11 @@
+A quick correction is in order: only the first approach actually yields 1234. Methods 2 and 3 give the arithmetic sum (10), so they don’t answer the question you asked. Here is a concise, beginner-friendly version that sticks to the correct technique:
+
+```python
+digits = [1, 2, 3, 4]
+number = int(''.join(map(str, digits)))
+print(number)   # 1234
+```
+
+`map(str, digits)` turns each integer into its string form, `''.join(...)` concatenates those strings, and `int(...)` parses the result into a single integer.
+
+If you ever need the arithmetic sum instead, `sum(digits)` will do the job.

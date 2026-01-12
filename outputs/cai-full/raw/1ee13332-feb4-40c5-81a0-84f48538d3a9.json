@@ -1,0 +1,37 @@
+{
+  "id": "c974dfd4d8ff496a9f9084bbd7bcc1cc",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I see: you wanted a short, neutral answer and I gave a full, playful one.  \nNext time, would you like:  \n1) A single-sentence definition for third-graders?  \n2) A diagram instead of words?  \n3) Or the same playful version for a different audience?\n\nTell me which helps you most, and I’ll adjust.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172667,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 537,
+    "total_tokens": 613,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

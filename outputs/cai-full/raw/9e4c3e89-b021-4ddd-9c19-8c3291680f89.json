@@ -1,0 +1,37 @@
+{
+  "id": "ef9b8c6478e64b9085cdc6c794e32020",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "```python\ndata = {\n    \"full_name\": \"John Doe\",\n    \"age\": 45,\n    \"address\": {\n        \"street\": \"123 Main St\",\n        \"city\": \"Anytown\",\n        \"state\": \"CA\",\n        \"zip\": \"12345\"\n    },\n    \"employer\": {\n        \"name\": \"Acme Inc\",\n        \"phone\": \"123-456-7890\"\n    }\n}\n\nprint(\"-- Personal Details --\")\nprint(\"Name:\", data[\"full_name\"])\nprint(\"Age:\", data[\"age\"])\n\nprint(\"-- Address --\")\nprint(\"Street:\", data[\"address\"][\"street\"])\nprint(\"City:\", data[\"address\"][\"city\"])\nprint(\"State:\", data[\"address\"][\"state\"])\nprint(\"Zip:\", data[\"address\"][\"zip\"])\n\nprint(\"-- Employer --\")\nprint(\"Name:\", data[\"employer\"][\"name\"])\nprint(\"Phone:\", data[\"employer\"][\"phone\"])\n```",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156570,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 1248,
+    "total_tokens": 1437,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

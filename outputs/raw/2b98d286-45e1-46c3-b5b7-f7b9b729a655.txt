@@ -1,0 +1,33 @@
+Let's find the derivative of \( \arctan(x^2) \) with respect to \( x \).
+
+### Step 1: Rewrite the function
+The function is \( f(x) = \arctan(x^2) \).
+
+### Step 2: Use the derivative of the inverse tangent
+The derivative of \( \arctan(u) \) with respect to \( u \) is given by:
+\[
+\frac{d}{du} \arctan(u) = \frac{1}{1 + u^2}
+\]
+
+### Step 3: Substitute \( u = x^2 \)
+Then, \( u' = 2x \), so:
+\[
+\frac{d}{dx} \arctan(x^2) = \frac{1}{1 + (x^2)^2} \cdot 2x
+\]
+\[
+= \frac{1}{1 + x^4} \cdot 2x
+\]
+\[
+= \frac{2x}{1 + x^4}
+\]
+
+### Step 4: Simplify the expression
+The derivative is:
+\[
+\frac{d}{dx} \arctan(x^2) = \frac{2x}{1 + x^4}
+\]
+
+So, the final answer is:
+\[
+\frac{d}{dx} \arctan(x^2) = \frac{2x}{1 + x^4}
+\]

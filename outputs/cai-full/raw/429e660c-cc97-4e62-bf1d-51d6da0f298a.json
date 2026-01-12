@@ -1,0 +1,37 @@
+{
+  "id": "9b7f5101b72b4f949ebe15148b7f184e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "ASCII hexagons – nothing more.\n\n5-wide  \n  ___\n /   \\\n|     |\n|     |\n \\___/\n\n10-wide\n   _____\n  /     \\\n /       \\\n|         |\n|         |\n|         |\n \\       /\n  \\_____/\n\n15-wide\n    _______\n   /       \\\n  /         \\\n /           \\\n|             |\n|             |\n|             |\n|             |\n \\           /\n  \\         /\n   \\_______/\n\n20-wide\n     __________\n    /          \\\n   /            \\\n  /              \\\n /                \\\n|                  |\n|                  |\n|                  |\n|                  |\n|                  |\n \\                /\n  \\              /\n   \\            /\n    \\__________/",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156451,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 150,
+    "prompt_tokens": 960,
+    "total_tokens": 1110,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

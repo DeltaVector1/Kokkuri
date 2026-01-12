@@ -1,0 +1,65 @@
+Sure, let's integrate by parts the function \( \sin(ax) f(x) \, dx \).
+
+First, we'll use the integration by parts formula, which for this case is:
+
+\[
+\int u \, dv = uv - \int v \, du
+\]
+
+Let \( u = \sin(ax) \) and \( dv = f(x) \, dx \).
+
+Then, \( du = a \cos(ax) \, dx \) and \( v = \int f(x) \, dx \).
+
+So, the integral becomes:
+
+\[
+\int \sin(ax) f(x) \, dx = \sin(ax) \int f(x) \, dx - \int \int f(x) \, dx \cos(ax) \, dx
+\]
+
+To handle the second term \( \int \cos(ax) \, dx \), we apply integration by parts again.
+
+Let's set \( u = \cos(ax) \) and \( dv = -a \sin(ax) \, dx \).
+
+Then, \( du = -a \sin(ax) \, dx \) and \( v = \int a \sin(ax) \, dx = -\frac{a}{\cos(ax)} \).
+
+So,
+
+\[
+\int \cos(ax) \, dx = -\cos(ax) \left(-\frac{a}{\cos(ax)}\right) - \int -\frac{a}{\cos(ax)} \, dx
+\]
+
+\[
+= \frac{a}{\cos(ax)} + \int \frac{a}{\sin(ax)} \, dx
+\]
+
+Using the substitution \( u = \sin(ax) \), \( du = a \cos(ax) dx \):
+
+\[
+\int \frac{a}{\sin(ax)} \, dx = \frac{a}{u} \cdot \sin(u) \cdot (-\frac{du}{a}) = -\frac{a}{\sin(ax)}
+\]
+
+Putting it all together:
+
+\[
+\int \sin(ax) f(x) \, dx = \sin(ax) \left(\int f(x) \, dx\right) - \int \cos(ax) \, dx
+\]
+
+\[
+= \sin(ax) \left(\int f(x) \, dx\right) - \left(-\frac{a}{\sin(ax)} + \int \frac{a}{\sin(ax)} \, dx\right)
+\]
+
+\[
+= \sin(ax) \left(\int f(x) \, dx\right) + \frac{a}{\sin(ax)} + \int \cos(ax) \, dx
+\]
+
+\[
+= \sin(ax) \left(\int f(x) \, dx\right) + \frac{a}{\sin(ax)} + \frac{a}{\sin(ax)} - \int \cos(ax) \, dx
+\]
+
+\[
+= \sin(ax) \left(\int f(x) \, dx\right) + \frac{2a}{\sin(ax)} - \int \cos(ax) \, dx
+\]
+
+This integral can often be left in this form, or you can apply integration by parts again to \( \int \cos(ax) \, dx \). If \( f(x) \) is elementary, the integral might simplify. But in general:
+
+Final Answer: The integral is \( \sin(ax) \left( \int f(x) \, dx \right) + \frac{2a}{\sin(ax)} - \int \cos(ax) \, dx \).

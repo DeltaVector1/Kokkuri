@@ -1,0 +1,18 @@
+Critique of the previous answer
+
+1. Omission of the “forward proxy” label  
+   The response simply says “Proxies,” but in technical literature this is almost always called a **forward proxy**. Not including the canonical term makes it harder for the reader to cross-reference other material.
+
+2. Ambiguous “transparent” claim  
+   The bullet says the client “often doesn’t know they’re using a proxy.” In practice, a forward proxy is almost always explicitly configured (e.g., browser proxy settings, PAC file, or OS environment variables). Transparent forward proxies are possible but uncommon outside corporate or ISP networks. The phrasing is therefore potentially misleading.
+
+3. Reverse-proxy caching focus is too narrow  
+   The reverse-proxy section lists caching as a bullet but does not make clear that caching is optional. A reverse proxy can be deployed purely for TLS termination or load balancing with caching turned off, yet the wording suggests caching is inherent.
+
+4. VPN/Proxy conflation in example  
+   The example equates “VPN (proxies)” without clarifying that many VPNs use tunneling rather than an HTTP(S) proxy protocol. This can confuse readers who then expect identical behavior (e.g., proxy headers like X-Forwarded-For simply do not appear in most VPN traffic).
+
+5. Missing functional symmetry  
+   The summary states “Proxies are for clients to access servers” and “Reverse proxies are for servers to handle client requests.” This glosses over the fact that both forward and reverse proxies can perform caching, access control, and logging—the difference is the vantage point, not the features.
+
+Each of these points is an actual technical or pedagogical shortcoming, not an artificial “disagreement for its own sake.”

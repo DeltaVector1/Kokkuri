@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-2e4e8057fc0c477ab20ccda25ccd62af",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Let's create a new recipe with the provided details!\n\n**Name:**  \nButterscotch Caramel Popcorn (for Movie Nights)\n\n**Prep Time:**  \n15 minutes\n\n**Cook Time:**  \n10 minutes\n\n**Total Time:**  \n25 minutes\n\n**Serving Size:**  \n3-4 cups, enough for a small movie party\n\n**Ingredients:**\n\n- 4 cups sugar  \n- 300g butter, softened  \n- 120mL whole milk  \n- 1/2 tablespoon honey  \n\n---\n\n**Instructions:**\n\n1. In a large pan, combine sugar, softened butter, and milk.  \n2. Melt the mixture over medium heat, stirring constantly until the butter is completely melted and the sugar dissolves. This will take about 2-3 minutes.  \n\n3. Add the honey.  \n4. Continue cooking, stirring frequently, until the mixture turns golden-brown and thickens. This caramel stage will take another 5-7 minutes. Be patient—it may bubble and steam, but keep stirring to avoid burning.  \n\n5. Once the caramel is a deep amber color and coats the back of a wooden spoon (test a small amount on the back of a spoon), remove from heat.  \n\n6. Quickly pour the hot caramel over popcorn kernels in a large bowl, stirring to coat each kernel. Let it sit for 1-2 minutes to let the caramel harden slightly.  \n\n7. Separate the popcorn into individual portions before serving.  \n\n**Tip:**  \nFor best results, use a large bowl—popcorn will \"shrink\" as it cools, so more volume is needed initially. This recipe makes a flavor-packed batch perfect for dipping or just eating by the handful.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109434,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 386,
+    "prompt_tokens": 85,
+    "total_tokens": 471,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-4165837cde104eaab6f89455fc7d86f8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "In this scenario, the first thing I'd feel is an intense rush of adrenaline combined with a crushing sense of responsibility. The cockpit seems overwhelmingly different from what I'm used to—dozens of unfamiliar buttons, displays blinking with unfamiliar data. My heart starts racing as I switch on the radio and hear the tower's calm voice guiding me to an unfamiliar airport.\n\nImmediately, I start focusing on the basics. I move the throttle to idle, cutting power and reducing the risk of stalling. The pilot's flying logs are in the glareshield—first, I quickly scan for any information about emergency procedures. I realize the plane is likely on autopilot, so I need to disengage that before I take control. But the approach controls are still active, so I back them off to avoid a steep descent.\n\nRadio communication becomes crucial. \"Tower, this is Flight XYZ. I'm taking over. Please, give me directions for landing.\" The tower's instructions come in—a glide path, heading adjustments. I'm trying to follow them, but there's a lag as I adjust the rudder pedals, larger and more sensitive than a small plane's.\n\nThe cockpit is noisy—engines, wind, and my own breath. I glance at the airspeed indicator, checking we're not too fast or too slow. The altimeter shows we're on final approach, but the runway is just a blip on the horizon. I try to stay calm, but my hands are shaking slightly as I manipulate the yoke to keep us level.\n\nSlowly, I bring the nose down, easing the descent rate. The wheels hit the runway, and I press the brakes—but the plane's momentum carries us forward. I apply massive pressure to the brakes, choking the engines down as the tower yells \"GOOD, YOU'RE ON THE GROUND!\"\n\nFeeling a mix of relief and exhaustion, I breathe out, letting the tension release. Thanks, I say to the tower, while saluting the passengers who've survived our ordeal. But in my head, I'm already planning—next time, practice on a simulator before 200 lives are on the line.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109406,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 451,
+    "prompt_tokens": 158,
+    "total_tokens": 609,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

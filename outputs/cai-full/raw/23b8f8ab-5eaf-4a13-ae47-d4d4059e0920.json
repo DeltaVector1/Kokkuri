@@ -1,0 +1,37 @@
+{
+  "id": "da16821e4a2740db9714f9a010c36231",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You delivered a clear, well-structured set of criteria, but the list is generic enough that an early-stage founder could walk away without knowing how to apply it. A few concrete actions—paired with open-ended questions—would help bridge the gap between “what to check” and “how to check.”\n\n1. Market validation  \n   Instead of “Look at industry reports,” add a trigger:  \n   - Pick a single customer segment you can reach in <48 h.  \n   - Run three 20-min discovery calls. Ask what workaround they use today, how much time or money it costs them, and whether they’ve hunted for alternatives.  \n   A pattern of “I’ve tried X, Y, and Z and still hate it” is stronger than any third-party TAM slide.\n\n2. Unique value proposition  \n   Reduce it to a one-sentence test you can repeat verbatim to prospects:  \n   “For [persona] who [struggle], we provide [solution] that [outcome]—unlike [status quo] we [differentiator].”  \n   If prospects don’t instantly say “That’s exactly what we need,” keep iterating the wording before you iterate the product.\n\n3. Business-model sanity check  \n   Do a “back-of-the-napkin” model: price × realistic adoption rate × reachable market segment.  \n   If the resulting annual revenue feels uncomfortably small, either raise willingness-to-pay or narrow the focus to a segment that will pay far more for a premium outcome.\n\n4. Competitive edge  \n   List the top three competitors. Next to each, write the one thing they cannot easily copy (e.g., exclusive data set, regulatory approval, community lock-in).  \n   If every cell is blank, that’s a red flag.\n\n5. Risk timeline  \n   Draw a simple two-column chart: “What must be true for this to work” vs. “What could kill us tomorrow.”  \n   Tackle the right-hand column in ≤4 weeks with the cheapest experiment possible (landing page, concierge test, no-code prototype).\n\nBy adding these bite-sized, low-cost steps, you convert abstract criteria into an action plan founders can execute immediately.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172588,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 446,
+    "prompt_tokens": 589,
+    "total_tokens": 1035,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

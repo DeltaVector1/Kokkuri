@@ -1,0 +1,37 @@
+{
+  "id": "a1a1f47e629545408e409298ce53ba34",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here is the same information, lightly re-structured with markdown only where it makes the distinctions clearer.\n\n---\n\n1. **Who wrote the song originally?**  \n   • **Melody:** Composed by sisters Patty Hill and Mildred J. Hill in 1893 as “Good Morning to All.”  \n   • **Lyrics:** Patty Hill later adapted the words to “Happy Birthday to You,” first appearing in print around 1912.\n\n2. **When was it written?**  \n   • Melody: **1893**  \n   • Birthday lyrics: **c. 1912**\n\n3. **Is the song copyrighted or in the public domain?**  \n   A concise timeline:\n\n   - **Original melody** (“Good Morning to All”): published 1893 → U.S. public domain **1949** (never renewed).  \n   - **Birthday lyrics**: copyrighted 1935 → Warner/Chappell claim until **2016** (U.S. & EU).  \n   - **Since 2016**: both melody and lyrics are **public domain in most jurisdictions**.\n\nYou may now sing, film, or commercially exploit “Happy Birthday to You” without paying royalties.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170994,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 245,
+    "prompt_tokens": 752,
+    "total_tokens": 997,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

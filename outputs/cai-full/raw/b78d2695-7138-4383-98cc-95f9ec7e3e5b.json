@@ -1,0 +1,37 @@
+{
+  "id": "a77b9b95fc2548ca9c975422f8a2cabd",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Concise technical schematic of LLM pre-training\n\n1. Corpus construction  \n   • Collect 2–5 T tokens (Common Crawl, GitHub, books, etc.).  \n   • Filter: language-ID → de-duplicate → quality heuristics → remove PII.  \n   • Output: compressed text shards that can be streamed by a dataloader.\n\n2. Tokenization  \n   • Byte-Pair Encoding (BPE) or SentencePiece → 32k–100k sub-word vocab.  \n   • Mapping: text → uint16 sequence of token IDs.\n\n3. Model skeleton (decoder-only Transformer)  \n   Embedding matrix E ∈ ℝ^{|V|×d} converts token IDs → d-dim vectors (d = 4096–8192).  \n   Add rotary or learned positional encodings.  \n   Stack N identical decoder blocks:  \n      Multi-head causal self-attention → residual → RMSNorm → SwiGLU MLP → residual.  \n   Typical counts: N = 32–80, heads = 32–64, context = 2k–8k tokens.\n\n4. Training objective  \n   Given a sequence x = (x₁,…,x_T), predict next-token distribution p_θ(x_t | x_{<t}) with softmax over logits E h_t.  \n   Minimize average cross-entropy loss  \n      L(θ) = −(1/T) Σ_t log p_θ(x_t | x_{<t}).  \n\n5. Optimization routine  \n   • AdamW, β₁=0.9, β₂=0.95, weight decay 0.1.  \n   • Cosine decay schedule to 10 % of peak LR (3e-4 to 6e-4).  \n   • Warm-up 2 k steps, global batch 4 M–32 M tokens (≈ 2 k–16 k seq × 2 k context).  \n   • Mixed-precision FP16/BF16 with gradient-scaling.  \n   • ZeRO-3 or FSDP to shard optimizer states across GPUs; pipeline + tensor parallelism.\n\n6. Hardware & duration  \n   • 1k–4k A100/H100 GPUs ≈ 10²¹ FLOP for 70 B-param model → 2–4 weeks.  \n   • Checkpoint every few hours; resume from latest on pre-emption.\n\n7. Evaluation & stopping  \n   • Track perplexity on held-out slice.  \n   • Down-stream zero-shot benchmarks (MMLU, HellaSwag, GSM-8k).  \n   • Freeze when metrics plateau; no BLEU involved.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166156,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 547,
+    "prompt_tokens": 686,
+    "total_tokens": 1233,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

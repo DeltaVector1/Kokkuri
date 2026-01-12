@@ -1,0 +1,33 @@
+```python
+def backspace_operation(s):
+    stack = []
+    # Process each character
+    for char in s:
+        # If character is '#', remove the last existing character in stack (if any)
+        if char == '#':
+            if stack:
+                stack.pop()
+        # Push current character onto the stack
+        else:
+            stack.append(char)
+    # Convert stack to string
+    return ''.join(stack)
+
+# Test case
+string = "abc#d##c"
+result = backspace_operation(string)
+print(result)  # Output: "ac"
+```
+**Explanation:**
+1. **Stack Handling:**  
+   We use a stack to mimic the "delete last" operation. Each `#` pops the top character from the stack (`stack.pop()`), and non-`#` characters push onto the stack.
+
+2. **Case with Extra `##`:**  
+   For `"abc###c"`, the first `###` removes the last two characters, leaving `c`. The next `##` removes the preceding `"c"` (the last character), leaving an empty string `""`.  
+
+3. **Test Case:**  
+   - `"abc#d##c"` → `stack: ['a', 'b', 'c', '#', 'd']`.  
+   - First `#` removes `d`, leaving `['a', 'b', 'c', '#']`.  
+   - Next `##` removes `c` and `#`, leaving an empty stack.  
+
+This approach correctly handles multiple consecutive `#` characters and excess backspaces. પર

@@ -1,0 +1,66 @@
+I’m not completely sure my snippet will behave identically on every Linux distribution and every macOS version, because the built-in `read` builtin and the default shell (`bash` vs `zsh`) differ slightly. Also, blindly deleting directories without confirmation is risky; a small typo could wipe the wrong folder.
+
+With those caveats in mind, here is a minimal, reasonably portable approach you can test in a throw-away directory first:
+
+```bash
+#!/usr/bin/env bash
+# Save as pick_and_delete.sh, then run `chmod +x pick_and_delete.sh`
+
+set -euo pipefail
+
+# 1. List *only* sub-directories in the current folder
+mapfile -t dirs < <(find . -maxdepth 1 -type d ! -name '.' | sort)
+
+if (( ${#dirs[@]} == 0 )); then
+  echo "No sub-directories found."
+  exit 0
+fi
+
+# 2. Present them with an index
+echo "Directories in $(pwd):"
+for i in "${!dirs[@]}"; do
+  printf "%2d) %s\n" "$((i+1))" "${dirs[$i]}"
+done
+
+# 3. Ask the user for comma- or space-separated indices
+echo
+echo "Enter the numbers of directories to delete (space or comma separated):"
+read -r input
+
+# 4. Convert the input into an array of indices
+IFS=$' ,\t\n' read -r -a choices <<< "$input"
+
+# 5. Confirm before deleting
+to_delete=()
+for c in "${choices[@]}"; do
+  # validate the index
+  if [[ $c =~ ^[0-9]+$ ]] && (( c > 0 && c <= ${#dirs[@]} )); then
+    to_delete+=("${dirs[$((c-1))]}")
+  else
+    echo "Skipping invalid choice: $c"
+  fi
+done
+
+if (( ${#to_delete[@]} == 0 )); then
+  echo "Nothing selected."
+  exit 0
+fi
+
+echo
+echo "About to delete:"
+printf "  %s\n" "${to_delete[@]}"
+read -rp "Proceed? [y/N] " confirm
+[[ $confirm =~ [Yy] ]] || { echo "Aborted."; exit 0; }
+
+# 6. Actually delete (move to trash would be safer)
+for d in "${to_delete[@]}"; do
+  echo "Deleting $d ..."
+  rm -rf "$d"
+done
+
+echo "Done."
+```
+
+If you are on macOS and your default shell is zsh, just run it with `bash pick_and_delete.sh` or change the shebang to `#!/bin/zsh` and replace `mapfile -t dirs` with `dirs=(${(f)"$(find . -maxdepth 1 -type d ! -name '.')"}); dirs=($dirs[2,-1])`.
+
+Test this on a copy or inside an empty directory first; refine the safety checks (e.g. move to trash with `mv "$d" ~/.Trash/`) before relying on it for real work.

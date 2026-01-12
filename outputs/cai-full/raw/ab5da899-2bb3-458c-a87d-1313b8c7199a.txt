@@ -1,0 +1,32 @@
+I’m not sure how you want the program to behave after the removal step (for example, should the items actually disappear from the original list, or do you just want to *see* which ones would be removed?).  Based on the code you posted, I can at least offer three clear directions—each slightly different in spirit—that you can pick from or blend together:
+
+1. Keep the “pop” style, but make it safer and clearer  
+   ```python
+   num_remove = min(int(input("How many to remove? ")), len(items))
+   removed_items = [items.pop(random.randrange(len(items))) for _ in range(num_remove)]
+   ```
+   - The `min` call prevents an `IndexError` if the user asks for too many items.  
+   - A list-comprehension removes the explicit `for` loop and the extra `index` variable.
+
+2. Sacrifice in-place mutation for speed and simplicity with `random.sample`  
+   ```python
+   num_remove = min(int(input("How many to remove? ")), len(items))
+   removed_items = random.sample(items, k=num_remove)
+   remaining_items = [x for x in items if x not in removed_items]
+   ```
+   - `random.sample` chooses `k` distinct elements in one call.  
+   - Notice the original list is left untouched; we build the “remaining” list with a comprehension.  
+   - If element identity (not just value) matters, compare with `is` or use `collections.Counter`.
+
+3. Shuffle once and slice (fast, no repeated `randrange`)  
+   ```python
+   shuffled = items[:]          # shallow copy
+   random.shuffle(shuffled)
+   num_remove = min(int(input("How many to remove? ")), len(shuffled))
+   removed_items = shuffled[:num_remove]
+   remaining_items = shuffled[num_remove:]
+   ```
+   - A single `shuffle` costs O(n) and lets you grab any leading slice.  
+   - This is usually the fastest way when `num_remove` is large relative to `len(items)`.
+
+Next step: decide which of these behaviors you actually want (in-place vs. copy, random order vs. preserve order, etc.) and adopt the matching snippet.

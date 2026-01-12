@@ -1,0 +1,37 @@
+{
+  "id": "3d65058548f446af8c2af658d01f7204",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Critique (concise, specific, respectful):\n1. End the hedging. After the last “yes,” the assistant should immediately state a single best guess rather than ask the user whether to guess.  \n2. State the reasoning in one sentence so the user sees the logic.  \n3. If the guess is wrong, the assistant can simply keep narrowing with more yes/no questions; no permission is required.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768162974,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 436,
+    "total_tokens": 520,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

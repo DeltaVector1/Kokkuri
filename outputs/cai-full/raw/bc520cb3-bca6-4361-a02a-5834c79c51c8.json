@@ -1,0 +1,37 @@
+{
+  "id": "c1dff456e44f46ed817a170c3d266013",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I hear you—your list is solid, yet one principle might be leading you in the wrong direction. Emphasizing “consistency across platforms” (point 4) can actually undermine the experience if it means forcing Material Design conventions into an iOS build or vice-versa. Users notice the misfit immediately: navigation icons land in the wrong place, tab bars feel foreign, and core gestures behave differently than the rest of the system.\n\nInstead, I’d treat platform conventions as a non-negotiable baseline and then layer your brand personality on top. That means:\n\n• Primary navigation: Use the native tab bar on iOS and bottom navigation bar on Android.  \n• Typography: Select system fonts (SF Pro, Roboto) first, then inject brand colors and weights.  \n• Gestures: Honor the back-swipe on iOS and the system back button on Android rather than inventing your own.\n\nThis approach still gives you visual cohesion inside each ecosystem while respecting the muscle memory your users already have.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157453,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 206,
+    "prompt_tokens": 554,
+    "total_tokens": 760,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

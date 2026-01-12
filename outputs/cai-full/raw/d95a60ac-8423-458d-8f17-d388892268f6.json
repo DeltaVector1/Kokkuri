@@ -1,0 +1,37 @@
+{
+  "id": "a851ac1a7ae34e3499e8b194e372aa09",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Top 5 worldwide box-office grosses (unadjusted):\n\n1. Avatar (2009) – $2.9 billion  \n2. Avengers: Endgame (2019) – $2.8 billion  \n3. Avatar: The Way of Water (2022) – $2.3 billion  \n4. Titanic (1997) – $2.2 billion  \n5. Star Wars: The Force Awakens (2015) – $2.1 billion",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161157,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 96,
+    "prompt_tokens": 475,
+    "total_tokens": 571,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

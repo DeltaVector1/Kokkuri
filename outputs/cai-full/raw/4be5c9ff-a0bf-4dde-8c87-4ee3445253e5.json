@@ -1,0 +1,37 @@
+{
+  "id": "3e83db22dd2c41faa6ad8e7598819090",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Workplace Diversity Report  \nQuick-start skeleton  \n(Use or delete sections as you see fit)\n\n1. TL;DR (one paragraph)  \nThis quarter we grew global female leadership from 34 % → 41 %, cut regrettable attrition among Black employees by half, and still have a 7-point gap vs. tech-industry Latinx representation. All numbers are unaudited; raw data sits in Appendix A.\n\n2. The Numbers  \nA. Headcount snapshot (all employees, all locations)  \n• Women 46 % | Men 50 % | Non-binary / prefer not to say 4 %  \n• White 54 % | Asian 24 % | Latinx 11 % | Black 7 % | Multi / Other 4 %  \n\nB. Leadership snapshot (Director +)  \n• Women 41 % (target 50 % by 2026)  \n• Under-represented minorities (URM) 18 % (target 25 %)  \n\nC. Hiring funnel  \nSourced → Interviewed → Hired  \n– Women: 48 % → 44 % → 47 %  \n– URM: 32 % → 29 % → 26 %  \nObservation: final offer acceptance rate for URM dipped; exit-interview theme = “compensation lag.”\n\n3. What We Tried (and what happened)  \n• Sponsored 3 HBCU career fairs → 42 hires (double last year)  \n• Launched 8-week return-to-work program for caregivers → 6 placed, 5 still here after 12 months  \n• Rolled out pay-equity review → closed 3.1 % gap (methodology in Appendix B)  \n\n4. Culture Pulse  \nAnnual inclusion survey (71 % response)  \n• “I feel I belong” = 78 % (+6 pts YoY)  \n• “My ideas are valued” = 72 % URM vs 81 % overall (gap unchanged)  \nTop free-text asks: clearer promotion criteria, more ERG budget, visible allyship from execs.\n\n5. Next 12 Months  \nSMART goals  \n1. Reach 50 % women in leadership by Q4-2026 (add 18 net promotions).  \n2. Reduce URM attrition to ≤ company average (currently +3 pts).  \n3. Mandatory inclusive-leadership training for all people-managers; completion tracked in Workday.  \n\nKPIs & owner  \n• Gender parity dashboard – Jane Doe, VP People Analytics  \n• URM retention – Sam Lee, Head of DEI  \n\n6. Appendix Links (internal Confluence)  \nA. Raw data CSVs  \nB. Pay-equity methodology & legal memo  \nC. ERG budget requests FY-2025  \n\n—  \nNeed something deeper (e.g., intersectional cuts or global compliance footnotes)? Ping @DEI-ops on Slack.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169683,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 595,
+    "prompt_tokens": 760,
+    "total_tokens": 1355,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

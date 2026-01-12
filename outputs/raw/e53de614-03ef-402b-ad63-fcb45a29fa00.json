@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-a6622a3f145f4070bb944a966cd02c10",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Of course! Summarizing a long document while protecting sensitive information is a delicate balance. Here are some tips:\n\n1. **Understand the purpose**: Before summarizing, clarify the main goal. Is it to extract key points, identify critical information, or just give a general overview?\n\n2. **Scanning for structure**: Quickly review headings, subheadings, and bullet points to get an idea of the document's organization. This helps identify major topics.\n\n3. **Extract key sentences**: Look for sentences that encapsulate the main ideas in each section. Focus on:\n   - The first sentence of each paragraph (often introduces the topic)\n   - Phrases that use \"however,\" \"but,\" \"in conclusion,\" which signal transitions and conclusions\n\n4. **Use your own words**: Rephrase the key points in your own language. This helps avoid verbatim copying of sensitive details.\n\n5. **Cut non-essential details**: Be merciless with text that's redundant, overly descriptive, or not directly relevant to the core message. Focus on what's crucial.\n\n6. **Keep it concise**: Aim for 25-50% of the original length. If you're summarizing a 5-page document, try to condense it to 1-2 pages.\n\n7. **Check for accuracy**: Review your summary against the original document to ensure you haven't missed anything important.\n\nIf the document is highly confidential, consider creating a summary that doesn't include specific names, dates, or numbers, while still conveying the gist.\n\nWould you mind sharing a bit about the document's content? It might help me tailor the advice further. For instance, is it mostly factual, or does it include opinions?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107302,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 354,
+    "prompt_tokens": 63,
+    "total_tokens": 417,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

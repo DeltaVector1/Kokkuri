@@ -1,0 +1,37 @@
+{
+  "id": "30c619feaec24c3c8aec6fe950095b8b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Let me start again and ask: what do you want to know about XeTeX?\n\n• Just a one-sentence “what it is”?  \n• How it differs from regular LaTeX?  \n• How to install or use it?  \n• Why it matters for non-Latin scripts?  \n• Something else entirely?\n\nOnce you tell me the angle you care about, I’ll focus on that and skip anything you don’t need.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171711,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 783,
+    "total_tokens": 874,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

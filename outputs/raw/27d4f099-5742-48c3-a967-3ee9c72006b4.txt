@@ -1,0 +1,59 @@
+### Finding the Second Largest Element in an Array
+
+Here's a Python function that efficiently finds the second largest element in an array. We use a simple sorting approach to handle edge cases and ensure correctness.
+
+#### Approach
+1. **Sort the Array**: First, we sort the array in ascending order. This is necessary to correctly identify the second-largest element, as sorting places the smallest element at the end.
+2. **Track Indexes**: While sorting, we keep track of the indices of the two largest elements encountered. We store indices in a tuple, where:
+   - The first element is the index of the second-largest element.
+   - The second element is the index of the largest element (which is the one immediately before the second-largest element in the sorted array).
+3. **Extract Values**: After sorting, we extract the values at these indices to get the second-largest element and its position.
+
+#### Solution Code
+```python
+def find_second_largest(arr):
+    """
+    Returns the second largest element in the given array.
+
+    Args:
+        arr (list): A list of integers.
+
+    Returns:
+        int: The second largest element in the array.
+
+    Raises:
+        ValueError: If the array is empty or has fewer than two elements.
+    """
+    if not arr:
+        raise ValueError("Array cannot be empty")
+
+    # Sort the array
+    arr.sort()
+
+    # Track indices of the two largest elements
+    second_largest_index = arr.index(max(arr))  # index of the largest element
+    first_largest_index = second_largest_index - 1  # index of the second largest
+
+    return arr[first_largest_index]
+
+# Example usage:
+if __name__ == "__main__":
+    test_cases = [
+        ([5, 2, 9, 6, 7, 3, 8, 4], 8),   # The second largest is 8
+        ([10, 7, 8, 1, 2, 3], 8),       # The second largest is 8
+        ([-1, -5, 3, 0], 3),            # The second largest is 0
+        ([], ValueError),               # Raises ValueError
+        ([1], 1),                        # The only element is the second largest
+    ]
+
+    for input_arr, expected in test_cases:
+        result = find_second_largest(input_arr)
+        print(f"For array {input_arr}: Expected {expected}, got {result}")
+```
+
+#### Explanation
+- **Sorting**: Sorting the array is done in-place using the `sort` method, which is efficient (O(n log n) time complexity).
+- **Index Tracking**: The indices of the largest and second-largest elements are tracked by finding the index of the maximum value (`max(arr)`) and the index immediately before that (`second_largest_index - 1`).
+- **Edge Cases**: The function raises a `ValueError` if the input array is empty, ensuring robustness. For single-element arrays, the array itself is the second-largest (unless it's the largest element, in which case it's the second largest).
+
+This approach is simple, readable, and handles various edge cases effectively.

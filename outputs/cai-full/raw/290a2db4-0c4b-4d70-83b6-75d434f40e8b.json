@@ -1,0 +1,37 @@
+{
+  "id": "0ca4e47fe7194312b258cd2627e9f48e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here is a clean, concise proof by mathematical induction—the standard way to establish this identity.\n\nStatement to prove  \nFor every positive integer n,\n\n∑_{k=1}^{n} k² = n(n+1)(2n+1)/6.        (1)\n\nBase case (n = 1)  \nLeft side: 1² = 1.  \nRight side: 1·2·3 / 6 = 1.  \nThe equality holds.\n\nInductive step  \nAssume (1) is true for n = m (induction hypothesis).  \nWe must show it is also true for n = m+1.\n\nCompute the sum up to m+1:\n\n∑_{k=1}^{m+1} k²  \n= (∑_{k=1}^{m} k²) + (m+1)²  \n= [m(m+1)(2m+1)/6] + (m+1)²      (by induction hypothesis)  \n= (m+1)/6 · [m(2m+1) + 6(m+1)]  \n= (m+1)/6 · (2m² + 7m + 6)  \n= (m+1)/6 · (2m+3)(m+2)  \n= (m+1)(m+2)(2(m+1)+1)/6.\n\nThis is exactly the right-hand side of (1) with n replaced by m+1.  \nTherefore, by mathematical induction, identity (1) holds for all n ≥ 1.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165360,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 324,
+    "prompt_tokens": 1221,
+    "total_tokens": 1545,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

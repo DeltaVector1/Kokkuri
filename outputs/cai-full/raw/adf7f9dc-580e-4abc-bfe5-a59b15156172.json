@@ -1,0 +1,37 @@
+{
+  "id": "38eb4249dbe345a5a33f5514565129c5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The short answer—“yes, F1 can be used for multi-class”—is technically correct, but it hides the real trap: **once you leave the binary world the very meaning of “an F1 score” becomes ambiguous**.  \n\nIn binary classification there is one clear positive class, so the terms “precision”, “recall”, and their harmonic mean have an unambiguous interpretation.  \nIn a k-class problem every class is simultaneously:\n\n- the “positive” class when you look at its one-vs-rest slice, and  \n- part of the “negative” pool for every other class.\n\nHence there is no single universal F1; instead you get *k* separate per-class F1 scores.  \nAny single number you later quote—micro-F1, macro-F1, weighted-F1—is just an *aggregation* of these k scores, and different aggregations can rank models differently.  For example:\n\n- Micro-F1 weights each instance equally; large classes dominate.  \n- Macro-F1 weights each class equally; small classes can drag it down even if they have few examples.  \n\nSo the crucial message is not “pick one of the averaging formulas”, but **“realise you are now summarising a vector of scores, and the choice of summary changes the story you tell about the model.”**",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159869,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 266,
+    "prompt_tokens": 1079,
+    "total_tokens": 1345,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

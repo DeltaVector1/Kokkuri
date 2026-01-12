@@ -1,0 +1,82 @@
+Sure, let's make it easy with **jQuery**. Here's how you can show a loading GIF (say, `<div class="loading">Loading...</div>`) after an AJAX request starts, and hide it once the request is done.
+
+Let's assume you have a button that triggers the AJAX call:
+
+```html
+<button id="myBtn">Submit</button>
+<div id="loading" class="loading">Loading...</div>
+```
+
+**Show the loading GIF when the AJAX starts:**
+
+```javascript
+$('#myBtn').on('click', function() {
+  // Show the loading GIF
+  $('#loading').show();
+  
+  // Begin AJAX request
+  $.ajax({
+    url: '/your/api/path',
+    beforeSend: function() {
+      // Optionally check for 'loading' class (you can use this if your GIF is a div)
+      if ($('#loading').css('display') !== 'none') {
+        console.log('AJAX loading shown');
+      }
+    },
+    success: function() {
+      // AJAX completed successfully
+      $('#loading').hide();
+      console.log('AJAX done');
+    },
+    error: function() {
+      // AJAX failed
+      $('#loading').hide();
+      alert('AJAX failed');
+    }
+  });
+});
+```
+
+**Explanation:**
+- `$('#loading').show()`: Shows the loading GIF (assuming it's always hidden by default).
+- `beforeSend`: Optionally checks if the loading GIF is already showing (e.g., if you use a different element for loading).
+- Success/error handlers both hide the loading GIF after the AJAX completes or fails.
+
+**If you have different loading elements:**
+If your `loading.gif` is separate, you can use:
+
+```html
+<img id="loading-img" src="loading.gif">
+```
+
+Then in your AJAX code:
+
+```javascript
+$('#myBtn').on('click', function() {
+  $('#loading-img').show();
+  $.ajax({
+    // ...
+    beforeSend: function() {
+      if ($('#loading-img').css('display') !== 'none') {
+        console.log('AJAX loading shown');
+      }
+    },
+    // ...
+  });
+  
+  $.ajax({
+    // ...
+    complete: function() {
+      $('#loading-img').hide();
+      console.log('AJAX done');
+    },
+    // ...
+  });
+});
+```
+
+**Summary:**
+- **Show loading GIF:** `$('#loading').show()` or `$('#loading-img').show()` (depending on your element).
+- **Hide after AJAX:** `$('#loading').hide()` or using `.css('display', 'none')`.
+
+Let me know if you need it for multiple AJAX requests or have another setup!

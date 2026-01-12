@@ -1,0 +1,37 @@
+To randomly select 5 names from a list in Excel, you can use the **RAND** and **RANK** functions. Here's how:
+
+1. **Enter your team names** in a column, say column A, starting from row 2.
+2. In cell B2, enter the first random name.
+
+### Step-by-Step:
+3. In cell C2, enter this formula:
+   ```
+   =INDEX(A$2:A$10, RANK(C2, C$2:C$10)+COUNT(C$2:C$10)-1, 1)
+   ```
+   - **A$2:A$10** ranges all names.
+   - **C2** is the current name you want to select.
+   - **RANK** returns the rank of the name in the list.
+   - **+COUNT(C$2:C$10)-1** adjusts for the number of names to select (since there are 5 targets).
+   - **INDEX** then retrieves the name at that rank.
+
+4. **Copy** this formula down to rows for the remaining 4 names.
+5. Sort **Column C** by the random names to see the selections.
+
+---
+
+**Example (for 5 names):**
+- **B2**: "John"
+- **C2**: `=INDEX(A$2:A$10, RANK(B2, C$2:C$10)+4, 1)`
+- **C3**: `=INDEX(A$2:A$10, RANK(C3, C$2:C$10)+4, 1)`
+- **C4**: `=INDEX(A$2:A$10, RANK(C4, C$2:C$10)+4, 1)`
+- **C5**: `=INDEX(A$2:A$10, RANK(C5, C$2:C$10)+4, 1)`
+- **C6**: `=INDEX(A$2:A$10, RANK(C6, C$2:C$10)+4, 1)`
+
+---
+
+### Tips:
+- **Use absolute references** (A$2) for the name list to copy the formula down.
+- **Adjust the +4** in the formula based on how many names you want (change to +3 for 4 names, +2 for 3 names, etc.).
+- **Sort Column C** to see the final 5 selections.
+
+This method ensures each selection is random and you can easily copy the formula for more names. Let me know if you need variations for more complex lists!

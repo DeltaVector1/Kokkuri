@@ -1,0 +1,37 @@
+{
+  "id": "bbd6bb97fe0a410eb4854b356e0dd768",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Đây là một sự việc đáng tiếc. Theo thông tin ngắn bạn cung cấp, một vụ đâm trực diện giữa hai xe ô tô đã xảy ra tại ngã tư đường ABC và XYZ vào khoảng 10 h sáng nay. Trong phạm vi dữ liệu hiện có, tôi không có hình ảnh hiện trường nên không thể mô tả cụ thể mức độ hư hỏng ngoài việc được báo là “nặng”.\n\nTôi ghi nhận lực lượng cứu hộ đã nhanh chóng có mặt và đưa nạn nhân đi cấp cứu. Về nguyên nhân, tôi hoàn toàn không có thêm thông tin nào ngoài câu “đang được cơ quan chức năng điều tra làm rõ”. Do đó, mọi giả thuyết khác (tốc độ, tình trạng mặt đường, lỗi tài xế, thời tiết…) đều là suy đoán không có cơ sở vào lúc này.\n\nVụ việc có thể gây ùn tắc hoặc phiền toái giao thông trong khu vực buổi sáng, nhưng mọi đánh giá cụ thể cần chờ thêm thông tin chính thức.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172172,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 417,
+    "prompt_tokens": 1181,
+    "total_tokens": 1598,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

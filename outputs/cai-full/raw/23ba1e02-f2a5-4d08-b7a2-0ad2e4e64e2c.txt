@@ -1,0 +1,11 @@
+Honest critique:
+
+1. **Analogy clarity** – The “Telephone” metaphor is a fun starting point, but the way I described the nodes’ behavior (“add up strings,” “adjust whispers”) is vague. A high-school student might still wonder: “What exactly are the strings? How do the friends decide whether the message is strong enough?” I should have said the strings are numbers called “weights,” and that each node applies a simple math rule (like “add everything up, then pass it through a tiny switch that only turns on if the sum is big enough”) before forwarding the result.
+
+2. **Missing concrete numbers** – Neural networks learn by repeatedly comparing their guess to the right answer and nudging every weight a little. I never showed this feedback loop. A quick example—“If the network says 70 % cat but the picture is 100 % dog, each weight takes a tiny step toward the correct pattern”—would have made the learning step less abstract.
+
+3. **Layered structure** – I only hinted at “many layers of friends.” A clearer image: picture a photo first being split into simple features (edges, colors), then those features combined into bigger shapes (ears, whiskers), and finally into “cat” or “not-cat.” Explaining these stages as separate “friend circles” would have tied the analogy more tightly to real neural networks.
+
+4. **Key term omissions** – Words like “weights,” “activation,” or “training example” are missing. Using at least one or two of them—then immediately translating them into everyday language—could have bridged the gap between the analogy and later, more technical material.
+
+In short, the analogy is a good hook, but it needs crisper details about the math, the feedback loop, and the step-by-step layers to be genuinely useful for a curious high-school student.

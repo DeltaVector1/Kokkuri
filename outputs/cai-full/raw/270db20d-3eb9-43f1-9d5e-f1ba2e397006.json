@@ -1,0 +1,37 @@
+{
+  "id": "05b2c4885f53445193d98d7b1a715014",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Got it — the user didn’t ask “how do I pass a parameter?”, they asked “write the SQL so that the city column equals my variable called location.”  \nThey want the literal SQL string that puts the value in the query itself, right now, not a future placeholder.\n\nSo the correct answer is:\n\n```sql\nSELECT * FROM table_name\nWHERE city = 'San Francisco';\n```\n\n…but since the city is in a variable named location, the *actual* SQL text you would generate is:\n\n```sql\nSELECT * FROM table_name\nWHERE city = 'San Francisco';\n```\n\n(Assume location holds `'San Francisco'`, or whatever city you have.)\n\nIf you’re constructing the string in code, you’d concatenate it like:\n\n```sql\n\"SELECT * FROM table_name WHERE city = '\" + location + \"';\"\n```\n\nThat gives you the exact text you asked for, with the city value baked in.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165915,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 831,
+    "total_tokens": 1018,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

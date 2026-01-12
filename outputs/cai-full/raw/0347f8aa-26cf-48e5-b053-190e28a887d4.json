@@ -1,0 +1,37 @@
+{
+  "id": "ea67c778fe2d48768dda0a027740efdf",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "GM: All right—troubleshooter team, ready to deploy.  \nYour call-signs are whatever you pick right now.  \nIf you want to invent a back-story, great. If not, we’ll improvise.\n\nFirst briefing from The Computer (verbatim):\n\n“Team. West Loop sector, Checkpoint 57. Security feed offline. Re-establish it.  \nThreat level: unknown.  \nDuration: unknown.  \nQuestions: unacceptable.”\n\nThat’s it. No context, no extra intel.\n\nYour squad is currently standing in the transit tube arrival bay, white tiles, one overhead drone, one bored guard. Everything smells faintly of antiseptic.\n\nI’m ready when you are.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172453,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 143,
+    "prompt_tokens": 1556,
+    "total_tokens": 1699,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

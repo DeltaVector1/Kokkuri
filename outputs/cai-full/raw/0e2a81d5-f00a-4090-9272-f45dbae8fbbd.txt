@@ -1,0 +1,60 @@
+Critique & Complete Picture
+
+1. Mixing className + inline style is often redundant  
+   If you already have a `.red { background:red; border:1px solid black; }` rule, adding the same declarations as inline styles is unnecessary and can raise the specificity high enough to make later overrides (e.g. `!important`, themes, media queries) harder.  
+   ```jsx
+   // avoid
+   <div className="red" style={{ background:'red', border:'1px solid black' }} />
+   ```
+   Choose one mechanism:  
+   - *Pure CSS classes* – keep presentation logic in CSS and switch via `className`.  
+   - *Pure inline styles* – when the value is truly dynamic (e.g. RGB from user input).
+
+2. Inline styles cannot express everything CSS can  
+   - Pseudo-selectors (`:hover`, `:focus-visible`)  
+   - Media queries (`@media (min-width: …)`)  
+   - Keyframe animations  
+   - Sibling/child selectors  
+   This limitation is why most production codebases use CSS modules, styled-components, Emotion, Tailwind, or plain `.css` files instead of inline styles for static colours.
+
+3. jQuery’s `.css()` mutates the DOM imperatively; React re-renders declaratively  
+   The moment you try `element.style.background = 'red'` inside a `useEffect`, you break React’s reconciliation and risk losing the style on the next render. The React way is to let the render function produce the correct `className` or `style`.
+
+4. Recommended patterns  
+
+   CSS module  
+   ```jsx
+   // status.module.css
+   .red   { background:red;   border:1px solid black; }
+   .yellow{ background:#ffeb3b;border:1px solid black; }
+   .green { background:#4caf50;border:1px solid black; }
+
+   // Status.jsx
+   import cls from './status.module.css';
+   export default function Status({ color, children }) {
+     return <div className={cls[color]}>{children}</div>;
+   }
+   ```
+
+   Styled-components (CSS-in-JS)  
+   ```jsx
+   const Dot = styled.div`
+     ${({color}) => `
+       background:${color};
+       border:1px solid black;
+     `}
+   `;
+   ```
+
+   Pure CSS variables (dynamic *value*)  
+   ```jsx
+   <div className="status-circle" style={{ '--status-color': rgb }} />
+   ```
+   with `.status-circle { background: var(--status-color); }`.
+
+5. Performance & SSR caveats  
+   - Inline styles create new objects on every render, which can trigger needless child re-renders if not memoised.  
+   - CSS-in-JS libraries add runtime cost and must be configured for server-side rendering.
+
+Summary  
+React intentionally omits a jQuery-style `.css()` mutator. The honest trade-off is that idiomatic React requires you to move colour logic into CSS (via classes, variables, or CSS-in-JS) or accept the limitations of inline styles.

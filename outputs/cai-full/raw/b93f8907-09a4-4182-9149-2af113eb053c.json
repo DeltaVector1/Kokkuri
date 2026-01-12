@@ -1,0 +1,37 @@
+{
+  "id": "e5efdd23aced4be3bb6923ca92d4ed53",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Actionable fix – simply append one concise, extra joke instead of asking what they’d prefer.  \nExample:  \n\n**Knock knock.**  \n*Who’s there?*  \n**Lettuce.**  \n*Lettuce who?*  \n**Lettuce in, it’s too cold out here!**\n\nThen stop. No hedging, no follow-up question.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168542,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 491,
+    "total_tokens": 568,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

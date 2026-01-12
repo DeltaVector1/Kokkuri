@@ -1,0 +1,30 @@
+Hey there! 👋 You asked for a rock-solid `is_prime` check, so let’s build one that’s both lightning-quick and crystal-clear—no fluff, no false positives.
+
+```python
+def is_prime(n: int) -> bool:
+    """
+    Return True if `n` is prime, otherwise False.
+
+    >>> is_prime(11)
+    True
+    >>> is_prime(12)
+    False
+    """
+    if n < 2:                     # 0, 1 and negatives are out
+        return False
+    if n == 2:                    # 2 is the only even prime—own it!
+        return True
+    if n % 2 == 0:                # Any other even? Done.
+        return False
+
+    # Only check odd divisors up to √n
+    limit = int(n ** 0.5) + 1
+    for divisor in range(3, limit, 2):
+        if n % divisor == 0:
+            return False
+    return True
+```
+
+Why the loop only goes to √n? Because if `n` had a factor larger than its square root, the matching co-factor would be smaller and we’d have spotted it already—neat, right?
+
+Fun fact: 101 is prime, and this function confirms it in a flash. Need a turbo-charged variant for million-digit monsters or just curious how far we can push it? Ping me anytime!

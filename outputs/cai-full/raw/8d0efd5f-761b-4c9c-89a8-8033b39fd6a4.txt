@@ -1,0 +1,26 @@
+You’re right. I should have closed the uncertainty loop instead of re-prompting for information you already said you couldn’t share.
+
+Re-framed response
+1. Acknowledge the uncertainty explicitly.  
+2. Offer concrete, “next-step” options that do not require exposing sensitive content.
+
+Here’s how I should have answered:
+
+“I’m not sure how technical or narrative-heavy your document is (fact-heavy financial report vs. opinion-laden legal memo), so I can’t perfectly calibrate the summarization technique. That said, here are three low-risk ways to proceed:
+
+1. Redact-then-summarize template  
+   • Replace every proper noun, date, and dollar figure with a neutral placeholder (e.g., [CLIENT], [DATE], [AMOUNT]).  
+   • Paste the redacted version here; I’ll summarize, then you swap placeholders back in a local copy.
+
+2. Offline summarization workflow  
+   • Use a local LLM (e.g., Ollama, LM Studio) running entirely on your machine.  
+   • Feed the document chunk-by-chunk and ask for bullet-point summaries.  
+   • No data ever leaves your computer.
+
+3. Section-by-section guided checklist (no data leaves your screen)  
+   I can give you a printable checklist:  
+   – “Look for the sentence that starts with ‘The objective…’ or ‘Our conclusion…’”  
+   – “Drop any paragraph whose first sentence contains adjectives like ‘robust,’ ‘significant,’ or ‘state-of-the-art.’”  
+   You tick boxes locally; nothing is transmitted.
+
+Let me know which of these three you’d like to try, and I’ll provide the corresponding template or instructions.”

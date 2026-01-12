@@ -1,0 +1,37 @@
+{
+  "id": "ce714f0642704f20b65ff2605cb34752",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here is a small C program that counts the words and total characters in a text file.  \nIt treats any run of non-whitespace characters as a word.\n\n```c\n/* count_words.c */\n#include <stdio.h>\n#include <ctype.h>\n\nint main(void)\n{\n    char path[256];\n    printf(\"Enter file path: \");\n    if (!fgets(path, sizeof(path), stdin)) return 1;\n    /* remove newline */\n    for (int i = 0; path[i]; ++i)\n        if (path[i] == '\\n') { path[i] = '\\0'; break; }\n\n    FILE *fp = fopen(path, \"r\");\n    if (!fp) { perror(\"fopen\"); return 1; }\n\n    int words = 0, chars = 0, inword = 0, c;\n    while ((c = fgetc(fp)) != EOF) {\n        chars++;\n        if (isspace(c)) {\n            inword = 0;\n        } else if (!inword) {\n            inword = 1;\n            words++;\n        }\n    }\n    fclose(fp);\n\n    printf(\"Words: %d\\n\", words);\n    printf(\"Letters: %d\\n\", chars);\n    return 0;\n}\n```\n\nCompile:  \ngcc count_words.c -o count_words\n\nRun:  \n./count_words",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169031,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 279,
+    "prompt_tokens": 1144,
+    "total_tokens": 1423,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

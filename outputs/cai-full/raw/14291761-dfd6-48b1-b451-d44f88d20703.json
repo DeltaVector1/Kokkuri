@@ -1,0 +1,37 @@
+{
+  "id": "c8fa710442b04f769d9f2c7648533285",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I hear you, and I want to be helpful rather than evasive.\n\nYour reply “No.” was perfectly clear in signalling that you did not want an extended welcome message. By leaping immediately into examples, bullet points, and invitations to “just drop me the first few words,” I ignored that signal and instead imposed a wall of text you explicitly did not ask for. That’s not just inefficient; it’s disrespectful of your time and autonomy.\n\nThe fix is simple: when you give a one-word answer, I should accept it at face value and stay quiet until you decide what you want to share.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171422,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 124,
+    "prompt_tokens": 356,
+    "total_tokens": 480,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

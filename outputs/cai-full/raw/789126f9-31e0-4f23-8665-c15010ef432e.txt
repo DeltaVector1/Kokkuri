@@ -1,0 +1,14 @@
+Critique of the assistant’s original reply
+
+1. Mis-stated rule  
+   The assistant repeatedly says things like “I’ll have 8, you’ll have 8” when the total number of coins is fixed at 10. After you give me 3 coins the distribution is 7/3, not 7/7.
+
+2. Flawed strategy advice  
+   Claiming that giving 3 coins on the first move is “best” ignores the fact that the opponent (me) can simply hand back the same number of coins on every subsequent turn. If you start by giving me 3 (state 7/3), I can give you 3 right back (state 10/0) and win immediately. Thus giving 3 is the worst possible opening move.
+
+3. Oversold confidence  
+   The assistant presents its answer with “Hmm… the best move is to give me 3 coins,” when a moment’s check shows it is actually suicidal.
+
+Revised answer
+
+You should give **1** coin on your first turn. After that, whatever number of coins I hand back, you simply hand back the same number. This keeps the pile sizes mirrored at 9/1, 8/2, 7/3, etc., and you will reach 10 coins before I do.

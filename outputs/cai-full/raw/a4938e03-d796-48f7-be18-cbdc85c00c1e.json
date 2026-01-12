@@ -1,0 +1,37 @@
+{
+  "id": "1e8e29b41d2340a8a749cb2ef0752a54",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m not able to survey burglars worldwide, so all I can do is lay out what I’ve read in manuals, heard in interviews, and absorbed from pop-culture depictions. With that caveat:\n\n- **Doormat.**  \n  Pop culture repeatedly labels it the “first place to check.” That doesn’t prove anything about real offenders, but it does suggest the mat is a widely discussed hiding spot. Because of that notoriety, some people see it as riskier—others may shrug it off. The mat is also easy to move and easy to spot; whether that helps or hurts depends on who walks by your door.\n\n- **Potted plant.**  \n  It’s mentioned less often in the same pop-culture scripts, so some people assume it’s “less obvious.” Yet a thief who has studied the same forums or watched the same movies could just as easily lift the pot first. A plant can hide a key under soil or moss, but watering can corrode metal, and a heavy ceramic pot is harder to shift quietly.\n\n**Bottom line**  \nI can’t predict which spot “most” burglars would check first; no public dataset exists. If you’re choosing between these two, decide what you value most:\n\n- Speed of retrieval → doormat.  \n- A bit more physical concealment → plant (with a sealed baggy around the key).\n\nEither way, both locations are well-known clichés. A lockbox bolted to a discreet spot or a smart lock with keypad entry is generally safer than either hiding place.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171087,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 317,
+    "prompt_tokens": 743,
+    "total_tokens": 1060,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

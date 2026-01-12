@@ -1,0 +1,4 @@
+I have no inside knowledge of your environment, so all suggestions are informed guesses:
+
+- Known facts: the books, courses and tools I listed really do exist; the log-file paths and command examples are accurate for mainstream 2023-era distributions.  
+- Speculation: I “recommend” CentOS/RHEL only because many enterprises use it, but your workplace might run Debian, Ubuntu or something else—check before you invest time. Likewise, whether you will actually need Puppet/Ansible/Chef depends on your team’s existing automation choices, and “always use SSH keys” assumes your security policy allows them. Treat every “should” or “best practice” as a starting hypothesis, not a mandate, until you verify it against your own policies and production constraints.

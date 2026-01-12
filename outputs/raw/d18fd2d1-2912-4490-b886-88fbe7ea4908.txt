@@ -1,0 +1,49 @@
+Sure, I can help you with that. You're correct, when paragraphs are concatenated without newlines, they look like one long string. We'll use Python's built-in `splitlines()` method to separate them.
+
+Here's a simple code snippet:
+
+```python
+# open the file in read mode
+with open('your_file.txt', 'r') as file:
+    text = file.read()
+
+# split the text into paragraphs at newline characters
+paragraphs = text.split('\n')
+
+# print each paragraph
+for paragraph in paragraphs:
+    print(paragraph)
+```
+
+### Explanation:
+- We use `open('your_file.txt', 'r')` to read the file.
+- `file.read()` reads the entire file as a single string.
+- `text.split('\n')` splits the string at every occurrence of `\n`, which represents a newline character.
+- The result is a list of paragraphs.
+
+### Alternative: Replacing Newlines with Paragraph Separators
+If you want to use a different character (e.g., `\r` or `\r\n` for Windows), you can adjust the split:
+
+```python
+paragraphs = text.split('\n')
+```
+
+But if your file has mixed line endings, you might need to handle `\r\n` explicitly:
+
+```python
+paragraphs = text.split('\r\n')
+```
+
+### Handling Windows Line Endings
+If your file was saved on Windows, you might need to swap `\n` with `\r\n`:
+
+```python
+text = text.replace('\n', '\r\n')
+paragraphs = text.split('\r\n')
+```
+
+### Example Usage:
+- Save this code in a file like `separate_paragraphs.py`.
+- Run it with `python separate_paragraphs.py`.
+
+Let me know if you need further modifications!

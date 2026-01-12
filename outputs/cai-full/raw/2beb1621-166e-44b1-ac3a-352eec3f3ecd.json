@@ -1,0 +1,37 @@
+{
+  "id": "c32081fa3b734a0b85cfd293e8331eae",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts (sourced from Express.js documentation, npm registry statistics, and widely-cited tutorials):\n- Express.js is the most-starred server-side framework for Node.js on GitHub (>60 k stars).  \n- It is officially described by the Express Technical Steering Committee as “a minimal and flexible Node.js web-application framework.”  \n- Its routing layer accepts any HTTP method supported by Node’s http module.  \n- Middleware is processed in the order registered; this design is deliberate and documented.  \n- Express 4.x is the current stable major release; version 5.x is in pre-release and remains semver-locked.\n\nSpeculation or limits:\n- I cannot predict how version 5.x will change idiomatic patterns once it becomes the stable release.  \n- I do not possess real-time data on adoption trends beyond the most recent quarterly npm download counts (≈ 25 M weekly, but that number fluctuates).",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164487,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 717,
+    "total_tokens": 904,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

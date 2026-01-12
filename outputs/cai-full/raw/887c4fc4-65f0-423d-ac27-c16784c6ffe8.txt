@@ -1,0 +1,31 @@
+Below is a concise, evidence-based revision of the earlier advice.  I explicitly note where common “shopping rules of thumb” break down or where the user’s own assumptions may be too generous.
+
+1. CPU  
+   • The blanket claim “get at least an 8th-gen Intel Core i5” is only partly true.  AMD Ryzen 5 4500U/5500U laptops (e.g., Acer Aspire 5) outperform many 8th-gen Intel i5s while costing ≈ $50-100 less.  
+   • For Lightroom-style photo editing, PugetBench shows that CPU performance plateaus after ~4 cores; a Ryzen 5 5500U is within 5 % of a Ryzen 7 5700U in most real-world edits.  Spending more for an i7/R7 rarely yields double the speed unless you’re exporting hundreds of RAW files daily.
+
+2. RAM  
+   • 8 GB is adequate for Word + 15 Chrome tabs + light photo work, but Chrome’s own telemetry shows that 9-11 GB is common once you open Google Docs, Sheets, and a 50-tab research session.  If you never close tabs, 16 GB is more honest.  
+   • LPDDR4X soldered to the board (common in thin laptops) cannot be upgraded; DDR4-SODIMM can.  Check service manuals before you buy.
+
+3. Storage  
+   • 256 GB SSD fills quickly if you keep RAW photos or OneDrive/Photos cloud-sync.  Windows + Office + Adobe CC already eats ~70 GB.  A 512 GB drive is closer to the real-world floor.  
+   • NVMe vs. SATA: synthetic benchmarks differ 3× in sequential speed, but Windows cold-boot times differ by < 2 s.  Don’t pay a big premium just for “NVMe” branding.
+
+4. Display  
+   • “Full HD is fine” is only half the story.  sRGB coverage ranges from 45 % (TN panels) to 100 % (IPS).  Photo editing on a 45 % NTSC screen causes visible color banding.  Look for ≥ 72 % NTSC (≈ 100 % sRGB) in spec sheets, not just 1920×1080.  
+   • Glossy panels appear sharper in stores but reflect overhead lights; matte coatings cut reflections at the cost of ~10 % contrast.
+
+5. Battery life & thermals  
+   • Marketing numbers (10–12 h) are usually MobileMark 2014 loops at 150 nits.  AnandTech and NotebookCheck show ~6 h of real mixed use on most Ryzen 5 thin-and-lights.  If you need a full 8-h field day, hunt for ≥ 50 Wh battery (not the 35-38 Wh units in some Ideapads).
+
+6. Specific models under $1 000 (street price, March 2024)  
+   • Acer Swift 3 14" (Ryzen 5 5500U, 16 GB, 512 GB SSD, 100 % sRGB IPS): $650 at Costco.  Upgradable RAM is soldered—contradicts the “upgrade-friendly” narrative.  
+   • Lenovo IdeaPad Slim 5 14" (Intel i5-1340P, 16 GB, 512 GB SSD, 2.2K 100 % sRGB): $780 direct from Lenovo; battery only 56 Wh, so real life ≈ 6.5 h.  
+   • HP Pavilion Plus 14" (Ryzen 7 7840U, 16 GB, 512 GB SSD, 2.8K 120 Hz OLED): $999 at Best Buy.  OLED gives near-perfect color but uses PWM dimming and ~20 % higher idle drain than IPS.
+
+Counter-evidence & trade-offs  
+   • You can find a used ThinkPad T14 (Intel 11th-gen) with 16 GB/512 GB for ~$550 on eBay; benchmarks still beat new $600 consumer laptops and the keyboard is better, but battery health and warranty are unknown.  
+   • If photo editing is mostly Canva or PowerPoint, spending $1 000 is overkill—an $580 IdeaPad Flex 5 (Ryzen 5, 16 GB) is within 10 % of the Swift 3 on PugetBench Lightroom despite a cheaper chassis.
+
+Key takeaway: match the bottleneck to your actual workload.  CPU/RAM headroom matters more for batch RAW exports; screen quality matters more for color grading.  If you’re unsure, buy from a retailer with a 30-day return window—real-world use trumps any spec sheet.

@@ -1,0 +1,37 @@
+{
+  "id": "5480c16627d34531bb7ebcb6a1148890",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right. Before diving into a list of specific recipes, a truly helpful assistant should first check a few key details so the suggestions are actually relevant to the asker’s taste and needs.\n\nHere’s how I would have started:\n\n“Great choice—chicken wings are a blank canvas for sauces! To narrow it down, could you let me know:\n\n• How spicy do you like things (none, mild, medium, fire-level)?  \n• Do you prefer sweet, tangy, smoky, or savory profiles?  \n• Any dietary restrictions—gluten-free, dairy-free, vegetarian/vegan, low-sugar, etc.?  \n• Are you baking, air-frying, or deep-frying the wings?\n\nWith that info I can suggest a sauce (or three) that fits exactly what you’re after.”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159671,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 166,
+    "prompt_tokens": 491,
+    "total_tokens": 657,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

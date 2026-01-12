@@ -1,0 +1,10 @@
+Got it—you just want a *tiny* copy-and-paste block for a small tutorial. Here you go:
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+print(df.head())
+```
+
+That’s all you need to show a reader how to load the file and peek at the first few rows.

@@ -1,0 +1,37 @@
+{
+  "id": "8577a9d40caa49e6bcf1c9db0dc3ee96",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Before I pivot to statistics or meal plans, can I ask what’s prompting your question?  \nSome people ask because they’re worried about their own diet, others because they’re planning meals for a child, and still others because they’re trying to understand global hunger trends. Knowing which of these (or something else entirely) you’re focused on will let me give you information that is actually useful instead of just more data points.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157563,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 639,
+    "total_tokens": 725,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,24 @@
+You can use the `COUNTIF` function in Excel to check if the correct answer is present in the student's answer string. Here's how you can set up the formula:
+
+In cell F1:
+```excel
+=COUNTIF(G1, "*" & B1 & "*") > 0
+```
+This formula works by:
+
+1. Converting the correct answer in cell B1 to a string (e.g., "Paris" becomes "Paris").
+2. Appending an asterisk `*` to the beginning and end of the string to allow for partial matches (e.g., "Par*" matches "Paris").
+3. Using `COUNTIF` to count how many times this modified string appears in cell G1.
+4. If the count is greater than 0, it means the correct answer is present in the student's answer, so the formula returns TRUE.
+
+**Example breakdown:**
+- If G1 = "Paris", the formula becomes `=COUNTIF(G1, "*Paris*") = 1`, which is TRUE.
+- If G1 = "London", the formula becomes `=COUNTIF(G1, "*Paris*") = 0`, which is FALSE.
+
+**Note:** This formula is case-insensitive. If you want case-sensitive matching, use `EXACT` instead of `COUNTIF`:
+
+```excel
+=EXACT(B1, G1)
+```
+
+This formula checks if the strings are exactly the same, not just similar. However, for multiple-choice questions, `COUNTIF` is often more practical.

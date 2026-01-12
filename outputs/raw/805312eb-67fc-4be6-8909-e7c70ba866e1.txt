@@ -1,0 +1,88 @@
+To multiply matrices in Python, you'll use the `numpy` library since it provides optimized matrix operations. Here’s how you can do it:
+
+### **Basic Example**
+Suppose you have two matrices `A` and `B`:
+
+```python
+import numpy as np
+
+# Define the matrices
+A = np.array([[1, 2], [3, 4]])
+B = np.array([[5, 6], [7, 8]])
+
+# Multiply them
+AB = A @ B  # or A.dot(B) for older NumPy versions
+
+print("Matrix A:")
+print(A)
+
+print("\nMatrix B:")
+print(B)
+
+print("\nMatrix AB:")
+print(AB)
+```
+
+### **Output**
+```
+Matrix A:
+[[1 2]
+[3 4]]
+
+Matrix B:
+[[5 6]
+[7 8]]
+
+Matrix AB:
+[[19 22]
+ [55 64]]
+```
+
+---
+
+### **Key Notes:**
+- **Syntax:** `A @ B` is more concise than `np.dot(A, B)` for matrix multiplication.
+- **Shape Check:** Make sure both matrices have compatible dimensions (number of columns in `A` must equal number of rows in `B`).
+- **Indexing:** Matrices are 2D arrays in NumPy.
+
+### **Handling Non-Square Matrices**
+If one matrix is square (`n x n`), the other must be compatible (e.g., `n x m` with `m = n` for `AB` to work):
+
+```python
+# 2x2 matrix A
+A = np.array([[1, 2], [3, 4]])
+
+# 2x3 matrix B
+B = np.array([[5, 6, 7],
+              [8, 9, 10]])
+
+# They both have 2 rows, but A is 2x2, B is 2x3 → requires reshaping B
+B = B.reshape(2, 3)
+print("Matrix AB:")
+print(A @ B)
+```
+
+### **Error Handling**
+If dimensions don't match, you'll get a `ValueError`:
+
+```python
+# Incorrect: trying to multiply a 2x2 with a 2x3
+try:
+    A @ B
+except ValueError as e:
+    print(e)
+```
+
+This will output:
+```
+ValueError: operands could not be broadcast together with shapes (2,2) (2,3)
+```
+
+---
+
+### **Summary**
+- **Use `numpy`:** `import numpy as np`
+- **Multiplication:** `A @ B` or `np.dot(A, B)`
+- **Check shape:** Ensure matrices have compatible dimensions.
+
+Let me know if you need to multiply matrices with more complex operations (like with vectors or specific dimensions)!

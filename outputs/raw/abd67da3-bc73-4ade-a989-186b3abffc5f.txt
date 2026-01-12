@@ -1,0 +1,117 @@
+Let's break down the problem step by step.
+
+### Step 1: Read input
+We start with:
+- `n` (size of array `ara`)
+- `n` space-separated integers `a1, a2, ..., an`
+- string `str` (either "even", "odd", or "all")
+- `q` (number of queries)
+
+```python
+n = int(input())
+ara = list(map(int, input().split()))
+str_type = input().strip()
+q = int(input())
+```
+
+### Step 2: Process queries
+We need to handle two types of queries:
+- "1 x y": replace first element with value `y` by `x`
+- "2 x": delete first element with value `x`
+
+#### 2.1 Replace (type 1)
+```python
+def replace_index(i, val, new_val):
+    if i == 0:
+        ara.insert(0, new_val)
+    else:
+        ara.insert(i, new_val)
+        ara.pop(0)
+
+for _ in range(q):
+    line = input().strip()
+    if line.startswith("1"):
+        tokens = line.split()
+        i = int(tokens[1])
+        y = int(tokens[2]) if len(tokens) > 2 else 0
+        replace_index(i, y, int(tokens[3])) if len(tokens) > 3 else replace_index(i, y, 0)
+```
+
+#### 2.2 Delete (type 2)
+```python
+def delete_index(i, val):
+    if i == 0:
+        j = 0
+        while j < len(ara) and ara[j] != val:
+            j += 1
+        if j < len(ara):
+            ara.pop(0)
+    else:
+        j = i + 1
+        while j < len(ara) and ara[j] != val:
+            j += 1
+        if j < len(ara):
+            ara.pop(j)
+
+for _ in range(q):
+    line = input().strip()
+    if line.startswith("2"):
+        tokens = line.split()
+        val = int(tokens[1])
+        delete_index(0, val)
+```
+
+### Step 3: Print elements based on `str_type`
+- `"even"`: print even numbers
+- `"odd"`: print odd numbers
+- `"all"`: print all
+
+```python
+def print_elements():
+    # "even"
+    evens = [x for x in ara if x % 2 == 0]
+    if str_type == "even":
+        print(' '.join(map(str, evens)))
+    # "odd"
+    odds = [x for x in ara if x % 2 != 0]
+    if str_type == "odd":
+        print(' '.join(map(str, odds)))
+    # "all"
+    print(' '.join(map(str, ara)))
+
+print_elements()
+```
+
+### Full Solution
+```python
+n = int(input())
+ara = list(map(int, input().split()))
+str_type = input().strip()
+q = int(input())
+
+for _ in range(q):
+    line = input().strip()
+    if line.startswith("1"):
+        tokens = line.split()
+        i = int(tokens[1])
+        y = int(tokens[2]) if len(tokens) > 2 else 0
+        replace_index(i, y, int(tokens[3])) if len(tokens) > 3 else replace_index(i, y, 0)
+    elif line.startswith("2"):
+        tokens = line.split()
+        val = int(tokens[1])
+        delete_index(0, val)
+for _ in range(q):
+    line = input().strip()
+    if line.startswith("1"):
+        tokens = line.split()
+        i = int(tokens[1])
+        y = int(tokens[2]) if len(tokens) > 2 else 0
+        replace_index(i, y, int(tokens[3])) if len(tokens) > 3 else replace_index(i, y, 0)
+    elif line.startswith("2"):
+        tokens = line.split()
+        val = int(tokens[1])
+        delete_index(0, val)
+print_elements()
+```
+
+This solution efficiently handles both array modifications and element printing based on the input string and query types.

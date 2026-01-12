@@ -1,0 +1,21 @@
+Analyzing your spending data to compare 2020 to 2022 can be done in several effective ways. Let's break it down step by step.
+
+First, **summarize** your data by spending category: groceries, dining out, utilities, entertainment, etc. You can do this by filtering your spreadsheet by 'date' (e.g., year 2020 in one tab, 2022 in another), and then **aggregating** totals for each category using formulas like `=SUMIF(A:A, "Category", B:B)`. This will give you a breakdown of how much you spent in each category per year.
+
+Next, **visualize** the data to see patterns. A **bar chart** is ideal for comparing totals across years. In Excel:
+- Select your data (category, 2020 amount, 2022 amount).
+- Go to **Insert > Bar Chart**.
+- Choose the **stacked bar** chart to see both 2020 and 2022 amounts for each category.
+
+**Tip:** Label the bars with category names for clarity. You can also add a **line chart** of cumulative totals over time to see how spending grew or declined from year to year.
+
+For deeper insights, consider a **heatmap** or **waterfall chart**. A heatmap (color-coded by category) can show which categories grew or shrank the most. Waterfall charts (stacked bar charts with vertical gaps) are great for visualizing how total spending changed year by year, breaking down subcategories step-by-step.
+
+**Trends to look for:**
+- Did any categories show significant increases or decreases?
+- Were there seasonal patterns (e.g., more spending in holidays or summer months)?
+- Compare spending per month to see if any months had big spikes.
+
+**Tools:** Excel, Google Sheets, or even a tool like Tableau (paid) can handle more advanced visualizations.
+
+If you share a sample of your data, I can provide more specific recommendations tailored to your spreadsheet!

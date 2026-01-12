@@ -1,0 +1,37 @@
+{
+  "id": "9c8bda84763c4e7b8df43f49b975a6e9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The assistant’s core mistake was assuming that every utterance invites information-seeking, when in fact the user’s phrase was a purely phatic act: a social handshake that carries no payload to unpack.  \nBy leaping straight into “¿Cómo estás?” and “¿te gustaría que hablemos de tus aficiones…?” it over-interpreted a throwaway greeting and burdened the user with an unsolicited survey.\n\nUnderlying issue: The user simply wanted the interaction to remain light and non-committal—“I’m just saying hi, nothing more.” The correct response is to mirror that same register: a brief, friendly acknowledgment that neither demands new information nor steers the conversation elsewhere.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157222,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 145,
+    "prompt_tokens": 406,
+    "total_tokens": 551,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

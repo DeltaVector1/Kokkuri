@@ -1,0 +1,55 @@
+Ah, you're trying to configure your Gemfile (or Bundler) to point to Ruby China's mirror for faster downloads in China. Let's break this down step by step.
+
+First, your command to add Ruby China's source:
+```bash
+$ gem sources --add https://gems.ruby-china.com/ --remove http://rubygems.org/
+```
+This successfully added the mirror and removed the original source.
+
+The `bundle config` command is for Bundler configuration, and it looks like you're trying to set your mirror for `https://rubygems.org`:
+```bash
+$ bundle config 'mirror.https://rubygems.org' 'https://gems.ruby-china.com'
+```
+However, you're seeing an error: `Could not locate Gemfile`.
+
+### Why the error?
+- **Gemfile not present:**  
+  You're likely running `bundle config` in a directory **without a Gemfile** (like your system/global config).
+
+### How to fix:
+#### 1. Set the mirror globally (for all projects):
+```bash
+bundle config mirror.https://rubygems.org https://gems.ruby-china.com
+```
+This will set the mirror for the `https://rubygems.org` source to China's mirror.
+
+#### 2. If you want to set it per-project (Gemfile):
+- Open your project's `Gemfile` (or create one if it doesn't exist)
+- Add this line inside your Gemfile:
+```ruby
+gem 'bundler', '~> 2.2', platforms: :ruby
+```
+- Run `bundle config mirror.https://rubygems.org https://gems.ruby-china.com`
+
+#### 3. Check it worked:
+- Run `bundle config` to see the configuration:
+```bash
+$ bundle config
+mirror.https://rubygems.org: https://gems.ruby-china.com
+```
+
+#### 4. Use `bundle install` with the new mirror:
+- Make sure you have a Gemfile or run `bundle init` to create one.
+- Then, `bundle install`
+
+### Common Gotchas:
+- **No Gemfile:** `bundle config` is global unless run in a project with a Gemfile.
+- **Directories:** Make sure you're in the root of your project if you're modifying a per-project configuration.
+
+### Summary:
+**Correct command when in your project's root:**
+```bash
+cd your-project
+bundle config mirror.https://rubygems.org https://gems.ruby-china.com
+```
+That should set your mirror for `https://rubygems.org` to China's mirror and improve speed for Ruby gems in China. Let me know if you need further help!

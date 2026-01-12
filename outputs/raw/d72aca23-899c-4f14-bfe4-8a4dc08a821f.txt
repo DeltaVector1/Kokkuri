@@ -1,0 +1,58 @@
+To execute a Python script from a PHP script without using `shell_exec` (which can pose security risks by running arbitrary commands), you can use the `exec` or `system` functions in PHP, but with careful parameter handling. Here are a few secure approaches:
+
+### 1. **Using `exec` with a Safe Path**
+```php
+exec("/usr/bin/python3 /path/to/your/script.py", $output);
+```
+- **Safe**: Executes Python with a fixed path.
+- **Risk**: If the `script.py` is not in the expected location, it won't run.
+
+### 2. **Using `system` with a Safe Path**
+```php
+system("/usr/bin/python3 /path/to/your/script.py", $output);
+```
+- **Safe**: Similar to `exec`, but returns status code.
+
+### 3. **Using `proc_open` for More Control**
+```php
+$proc = proc_open(
+    "/usr/bin/python3 /path/to/your/script.py",
+    [ /* stream_descriptors: */ ],
+    /* optional: custom pipes */,
+    /* optional: working directory */,
+    /* optional: environment variables */
+);
+
+if ($proc !== false) {
+    /* Process output */
+}
+```
+- **Secure**: Uses PHP's built-in process handling, no shell commands directly.
+- **Downside**: More complex for simple scripts.
+
+### 4. **Use `php -f script.php`**
+If the Python script is a simple executable (e.g., returns output only):
+```php
+$output = shell_exec("php -f /path/to/script.php");
+```
+- **Safe**: Uses PHP's built-in interpreter, no external command execution.
+
+### **Best Practices**
+- **Specify absolute paths**: Avoid relative paths to prevent directory traversal attacks.
+- **Validate input**: Ensure `script.py` exists and is readable by the user running PHP.
+- **Use environment variables**: If needed, pass sensitive data via environment variables for `exec`.
+- **Log outputs**: For debugging, store output in `$output` and check for errors.
+
+### **Example: Minimal Secure Execution**
+```php
+$script = __DIR__ . "/script.py";
+if (!file_exists($script)) {
+    echo "Script not found.";
+    die();
+}
+exec("/usr/bin/python3 $script");
+```
+This method is straightforward and secure for most cases. If you want more control over parameters or output, `proc_open` is more flexible, but also more complex. 
+
+**Summary**:  
+Use `exec` or `system` with a fixed path to Python, avoid shell execution unless strictly needed. `proc_open` offers more control but is more verbose. Always validate inputs and paths for security.

@@ -1,0 +1,37 @@
+{
+  "id": "2f51bc89c3b04935b60b4a1e2dbc1e4a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known: the 50-Mt Tsar Bomba test of 30 Oct 1961 is the largest **publicly documented** nuclear detonation; no open-source record (neither declassified U.S., Russian, nor independent archives) reports a larger yield.  \nUnknown/Speculative: if any nation conducted a still-classified test exceeding 50 Mt, its yield and even existence remain unverifiable; likewise, any post-1961 experimental device—conceived but never tested—lies beyond what can be confirmed.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164620,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 504,
+    "total_tokens": 612,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

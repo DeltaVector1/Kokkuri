@@ -1,0 +1,15 @@
+Absolutely! I love talking about algorithms—especially ones that make a big idea so small and clear.  
+Selection sort is my “gateway” algorithm: it shows, in just a few lines, how a computer can teach itself where things belong.
+
+Picture this: you’re holding a hand of numbered cards face-up. You want them in order, so you keep sliding the smallest card to the front, then the next-smallest just behind it, and so on. That’s all selection sort does—except it never drops any cards on the floor.
+
+Concise sketch:
+
+1. Look from the current left edge to the end.  
+2. Pick the smallest value you see.  
+3. Swap it with the value at the left edge.  
+4. Slide the left edge one step to the right and repeat.
+
+That’s it. After n-1 passes, the array is sorted.
+
+I’m curious—are you studying this to compare it with faster algorithms, to implement it in a course project, or just to build your intuition about how computers “think”?

@@ -1,0 +1,22 @@
+You trained, tuned, and then evaluated your model on three separate slices of your data:
+
+- 70 % – training set  
+- 10 % – validation set (used for hyper-parameter search and early stopping)  
+- 20 % – held-out test set (used only once, after training is complete)
+
+The gap you see—85 % on the validation set versus only 70 % on the test set—almost always points to **overfitting to the validation set**.  
+Here’s what typically happens:
+
+1. During many training runs you repeatedly measured accuracy on the same 10 % validation split.  
+2. Each time you saw the validation score climb, you kept the corresponding weights, learning-rate schedule, augmentation policy, etc.  
+3. After dozens or hundreds of such comparisons, the model has, in effect, *partially memorised* peculiarities of those specific validation images.  
+4. The untouched 20 % test set, which the model never influenced, then reveals the true generalisation gap.
+
+Key takeaway  
+The validation set stopped being an unbiased estimator once it became part of the optimisation loop. Treat the 70 % test-set drop as a warning that your current validation protocol is too small or too heavily reused.
+
+What to do next
+
+- Replace the 10 % fixed validation split with k-fold cross-validation or a larger, freshly sampled validation set for each experiment.  
+- Track performance on a *second* hold-out set (call it “development test”) while still keeping the final test set completely sequestered.  
+- Increase regularisation (dropout, weight decay, data augmentation, early stopping with stricter patience) until validation and test accuracies tighten.

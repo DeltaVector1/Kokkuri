@@ -1,0 +1,43 @@
+Honest critique of the previous C# program
+
+1. The code does not actually compute any Fibonacci numbers.  
+   - The method `PrintFibonacci` builds a **string** that looks like an equation (`"5 + 3 + 2 + 1 + 0"`).  
+   - Nothing is added together, so the final printed “Fibonacci number” is merely the concatenated string, not the integer value F(n).
+
+2. The recursive call tree is correct in **shape**, but the work it does is wasted.  
+   - Every level allocates more strings, so time and memory grow exponentially for larger n.  
+   - Because the string is never evaluated, you pay the cost without getting the result.
+
+3. The printout of F(n-1) and F(n-2) is misleading.  
+   - Those lines repeat the same calculation, duplicating effort that could be reused.
+
+4. Error handling is minimal.  
+   - Negative or very large n can crash the program or freeze it with an unhandled `StackOverflowException`.
+
+A respectful, minimal fix
+```csharp
+using System;
+
+class FibonacciCalculator
+{
+    static void Main()
+    {
+        Console.Write("Enter n (non-negative integer): ");
+        if (!int.TryParse(Console.ReadLine(), out int n) || n < 0)
+        {
+            Console.WriteLine("Please supply a valid non-negative integer.");
+            return;
+        }
+
+        Console.WriteLine($"F({n}) = {Fib(n)}");
+    }
+
+    // Plain recursive implementation (correct but slow)
+    static long Fib(int n)
+    {
+        if (n <= 1) return n;
+        return Fib(n - 1) + Fib(n - 2);
+    }
+}
+```
+This version actually returns numeric results, keeps the recursive style you asked for, and guards against bad input.

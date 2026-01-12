@@ -1,0 +1,70 @@
+Let's break this down step by step! You want to extract the numbers from phrases like "Olivia scored 77 points" and add them up.
+
+### Step 1: Extracting the numbers
+We can use a regular expression or a simple string method. Here's how:
+
+```python
+phrases = ["Olivia scored 77 points", "Emma scored 85 points", "Sara scored 91 points"]
+```
+
+#### Regex (Regular Expression)
+We'll look for numbers within phrases. A simple regex for digits is `\d+`.
+
+```python
+numbers = []
+for phrase in phrases:
+    # Split on whitespace to get individual words
+    words = phrase.split()
+    # Check each word for digits
+    for word in words:
+        if word.isdigit():
+            # Extract only the first digit sequence (e.g., "77" not "77 points")
+            num = word
+            if "points" in phrase:
+                num = word.split("points")[0]  # remove "points" if present
+            numbers.append(int(num))
+```
+
+### Step 2: Summing the numbers
+Now we have a list of integers `numbers`.
+
+```python
+total_score = sum(numbers)
+print("Total score:", total_score)
+```
+
+---
+
+### **Full Code:**
+```python
+phrases = ["Olivia scored 77 points", "Emma scored 85 points", "Sara scored 91 points"]
+
+numbers = []
+for phrase in phrases:
+    words = phrase.split()
+    for word in words:
+        if word.isdigit():
+            num = word
+            if "points" in phrase:
+                num = word.split("points")[0]
+            numbers.append(int(num))
+
+total_score = sum(numbers)
+print("Total score:", total_score)
+```
+
+---
+
+### **Output:**
+```
+Total score: 253
+```
+
+This code:
+- Splits phrases into words
+- Checks if a word is a number
+- Extracts numbers (without "points" if present)
+- Sums all numbers
+- Prints the total score.
+
+Let me know if you want to handle more complex phrases or different formats!

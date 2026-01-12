@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-072896e414d9469da2ed80960f593fdd",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Fiber optic strands are indeed measured in microns (thousandths of a meter). The typical diameter for single-mode fibers used in telecommunications is around **9-12 microns**, while **multi-mode fibers** often range from **50-100 microns**.\n\nFor communication applications, **9-10 micron** single-mode fibers are widely used. This smaller diameter allows for higher bandwidth and lower attenuation (signal loss) over longer distances. For example, **G.652 single-mode fiber** (the most common type) has a core diameter of **8.3 to 9.5 microns**.\n\n**Multi-mode fibers** are thicker to accommodate larger light sources (like LEDs) and are suitable for shorter distances (e.g., LAN networks). The thicker core (50-100 microns) can carry multiple light modes, but at the cost of higher dispersion and attenuation over long distances.\n\nThe wide range of diameters exists because different applications have different requirements:\n\n1. **Single-mode fibers (9-12 microns)** are ideal for long-haul transmissions (e.g., submarine cables, backbone networks) due to their lower attenuation and higher bandwidth.\n\n2. **Multi-mode fibers (50-100 microns)** are used for short distances (e.g., within data centers, campus networks) where cost-effectiveness and simplicity of connectors outweigh limitations like higher dispersion.\n\n3. **Specialized applications** might use even larger cores for non-communications purposes, such as **pigtails** or **patchcords**, where ease of handling and ease of connection are prioritized over signal quality.\n\nIn summary, **9-12 microns** is the norm for telecommunications, while **50-100 microns** is used for multi-mode fibers. The choice depends on the specific needs of the application: high bandwidth, long distance, or ease of connection.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108169,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 385,
+    "prompt_tokens": 94,
+    "total_tokens": 479,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

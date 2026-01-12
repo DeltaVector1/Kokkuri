@@ -1,0 +1,8 @@
+You were right: the earlier reply was accurate and free of artificial enthusiasm. Still, let me tighten it up a bit and add a brief justification for why `range(11)` is the idiomatic approach.
+
+```python
+for i in range(11):
+    print(i)
+```
+
+`range(11)` gives you the integers 0 through 10 inclusive, which is exactly what you asked for.

@@ -1,0 +1,25 @@
+Sure, let's create a method that takes a `boolean` and returns either `"True"` or the string `"100"`. Here's a simple implementation:
+
+```java
+public class BooleanToString {
+    public static String booleanToString(boolean value) {
+        if (value) {
+            return "True";
+        } else {
+            return "100";
+        }
+    }
+
+    public static void main(String[] args) {
+        boolean test = true;
+        System.out.println(booleanToString(test)); // Output: True
+
+        test = false;
+        System.out.println(booleanToString(test)); // Output: 100
+    }
+}
+```
+
+This method checks the `boolean` parameter. If it's `true`, it returns the string `"True"`. If it's `false`, it returns the string `"100"`. The `main` method demonstrates how to call this method with different boolean values.
+
+You can further improve the method by handling null values or other edge cases, but for a basic conversion from a boolean to a string, this should work well. Let me know if you want to add more features!

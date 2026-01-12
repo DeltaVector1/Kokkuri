@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-ea3858890e0c4269a0eb255019a7cf62",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The election of 1800 was a pivotal moment in American history. It was the first presidential election to be held under the terms of the 12th Amendment to the Constitution, which had been ratified in 1804 to address issues from the previous election.\n\nThe two main candidates were:\n\n- **Thomas Jefferson** (Democratic-Republican), who ran with **Aaron Burr**\n- **John Adams** (Federalist), who ran with **Charles C. Pinckney**\n\nThe problem arose because the original Constitution had each presidential elector cast two votes, with the candidate with the most votes becoming president and the runner-up becoming vice president. Each party nominated a presidential and vice presidential candidate, but since electors could vote for the same person twice, this led to a tie.\n\nBoth Jefferson and Burr received 73 electoral votes, while Adams came in third with 65. Since no candidate had a majority, the decision went to the House of Representatives, as outlined in the Constitution's *Article II, Section 1*.\n\nThe **House of Representatives** held a series of deadlocked votes between February 11 and 17, 1801, with Jefferson ultimately emerging as president on the 36th ballot. This was due to a coalition formed by representatives from states that had voted for Jefferson in the Electoral College.\n\nThe resolution marked a significant shift in American politics. It was the first time the House had to choose the president, and it underscored the flaws in the original electoral system. The 12th Amendment, which was later ratified, was a direct result of this election, creating separate ballots for president and vice president to prevent future ties.\n\nIn summary, the election of 1800 ended with a tie, forcing the House to decide between Jefferson and Burr. Jefferson ultimately won, marking the end of the Federalist era and the beginning of the Jeffersonian Republican (Democratic-Republican) dominance in American politics.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108260,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 399,
+    "prompt_tokens": 27,
+    "total_tokens": 426,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

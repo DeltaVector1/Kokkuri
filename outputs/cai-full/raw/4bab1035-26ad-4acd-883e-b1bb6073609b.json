@@ -1,0 +1,37 @@
+{
+  "id": "60938dffbbe44227a23fadda2c9a2822",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "**Sugar is not a single compound**, so it has no single chemical formula.  \nBelow are the formulas for the five compounds most often referred to as “sugar” in everyday language.\n\n| Everyday name | Chemical name | Type | Molecular formula |\n|---------------|---------------|------|-------------------|\n| Table sugar | Sucrose | Disaccharide | **C₁₂H₂₂O₁₁** |\n| Blood sugar | α-D-Glucose | Monosaccharide | **C₆H₁₂O₆** |\n| Fruit sugar | β-D-Fructose | Monosaccharide | **C₆H₁₂O₆** |\n| Milk sugar | Lactose | Disaccharide | **C₁₂H₂₂O₁₁** |\n| Malt sugar | Maltose | Disaccharide | **C₁₂H₂₂O₁₁** |\n\nKey notes  \n- Monosaccharides (glucose, fructose, galactose) all share **C₆H₁₂O₆** but differ in structure.  \n- Disaccharides (sucrose, lactose, maltose) all share **C₁₂H₂₂O₁₁** by condensing two monosaccharides and losing one water molecule.  \n- If you need a formula for a less-common sugar (e.g., galactose, trehalose) or the cyclic (ring) forms of glucose, let me know.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166464,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 308,
+    "prompt_tokens": 764,
+    "total_tokens": 1072,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

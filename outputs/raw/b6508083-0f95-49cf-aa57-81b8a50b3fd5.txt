@@ -1,0 +1,34 @@
+Sure, let's write a Python function to sort a list of comma-separated numbers. We can use the `split()` method to split the input string into a list of numbers, then sort it using `sorted()`.
+
+Here's the complete code:
+
+```python
+def sort_numbers(input_str):
+    # Split the input string into a list of numbers
+    numbers = input_str.split(',')
+    
+    # Convert each number to an integer and remove leading/trailing spaces
+    sorted_numbers = sorted([int(num.strip()) for num in numbers])
+    
+    # Join the sorted numbers back into a string with commas
+    sorted_str = ','.join(str(num) for num in sorted_numbers)
+    
+    return sorted_str
+
+# Example usage:
+input_str = "3,1,4,1,5,9,2,6"
+sorted_output = sort_numbers(input_str)
+print(sorted_output)  # Output: "1,1,2,3,4,5,6,9"
+```
+
+### How it works:
+1. `split(',')`: Converts the input string into a list of substrings, where each substring is a number.
+2. `strip()`: Removes any leading or trailing spaces from each number.
+3. `sorted([int(num.strip()) for num in numbers])`: Converts each number to an integer and sorts the list in ascending order.
+4. `join(str(num) for num in sorted_numbers)`: Rejoins the sorted numbers back into a single string, separated by commas.
+
+You can use this function with any comma-separated list of numbers. For example:
+
+```python
+print(sort_numbers("1,5,3,2,9,7"))  # Output: "1,2,3,5,7,9"
+```

@@ -1,0 +1,23 @@
+Let’s actually *walk through* the sentence together and see what sliding a 3-, 4-, and 5-character “window” really yields.
+
+Full sentence (I’ll keep the final period so every character counts):
+
+"John Doe went to the store to buy some milk."
+
+3-grams (step 1 char at a time, 3-char slices):
+
+Joh, ohn, hn·, n·D, ·Do, Doe, oe·, e·w, ·we, wen, ent, nt·, t·t, ·to, to·, o·b, ·bu, buy, uy·, y·s, ·so, som, ome, me·, e·m, ·mi, mil, ilk, lk.
+
+4-grams:
+
+John, ohn·, hn·D, n·Do, ·Doe, Doe·, oe·w, e·we, ·wen, went, ent·, nt·t, t·to, ·to·, to·b, o·bu, ·buy, buy·, uy·s, y·so, ·som, some, ome·, me·m, e·mi, ·mil, milk, ilk.
+
+5-grams:
+
+John·, ohn·D, hn·Do, n·Doe, ·Doe·, Doe·w, oe·we, e·wen, ·went, went·, ent·t, nt·to, t·to·, ·to·b, to·bu, o·buy, ·buy·, buy·s, uy·so, y·som, ·some, some·, ome·m, me·mi, e·mil, ·milk.
+
+Notice:
+- Every space (·) is just another character, so tokens like “hn·D” or “·buy” are valid and often carry useful positional cues.  
+- The last token ends when the window can’t slide any farther (i.e., when fewer than 3, 4, or 5 chars remain).
+
+Does this match what you expected, or are you after a different boundary strategy (e.g., skipping spaces, padding at start/end, or overlapping vs. non-overlapping)?

@@ -1,0 +1,37 @@
+{
+  "id": "733fb571f0b2465f94920cf59d855c23",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right—the previous reply over-marked everything. Here’s a concise, on-point way to turn a single long time-series into overlapping, ordered sequences for an RNN.\n\n1. Sort by date (ascending) and drop the date column—you only need the numeric features.  \n   ```python\n   df = df.sort_values('date')\n   X = df[['stock1', 'stock2']].values.astype('float32')\n   ```\n\n2. Slide a window of length `seq_len` across the series. One line with NumPy:  \n   ```python\n   seq_len = 30\n   X_seq = np.stack([X[i:i+seq_len] for i in range(len(X) - seq_len)])\n   y_seq = X[seq_len:]        # next step(s) you want to predict\n   ```\n\n3. No padding is needed; every slice already has the same length. Keep the order by **not shuffling** before you split:  \n   ```python\n   split = int(0.8 * len(X_seq))\n   train_x, test_x = X_seq[:split], X_seq[split:]\n   train_y, test_y = y_seq[:split], y_seq[split:]\n   ```\n\nThat’s it.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163045,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 1165,
+    "total_tokens": 1425,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

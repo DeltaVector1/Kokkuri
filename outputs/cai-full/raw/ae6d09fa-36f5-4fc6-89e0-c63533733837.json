@@ -1,0 +1,37 @@
+{
+  "id": "5fe90cc41a7243118e4631c573a4efa9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "A probability distribution tells us which outcomes are possible for a random event and how likely each outcome is.\n\nThe simplest example is the uniform distribution. If you flip a fair coin, heads and tails are equally likely (50 % each).\n\nMost real-world measurements, however, follow a **normal distribution**—the familiar bell curve. Its key feature is that most observations cluster near the centre, with fewer in the tails. For a normal distribution, roughly 68 % of the probability lies within one standard deviation of the mean, about 95 % within two, and nearly 99.7 % within three.\n\nAnother common model is the **Poisson distribution**, used to count rare events that occur randomly in a fixed interval—e.g., the number of e-mails you receive in an hour.\n\nOnce we know which distribution fits our data, we can estimate quantities like the mean (average outcome) and standard deviation (spread), and then make probabilistic statements—e.g., “Based on the normal model, there is about a 95 % chance that next month’s sales will fall within two standard deviations of the historical average.”\n\nDoes this clarify things? What would you like to explore next?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166798,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 567,
+    "total_tokens": 807,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

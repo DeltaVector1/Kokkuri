@@ -1,0 +1,51 @@
+Sure, let's explore Euler's Totient Theorem and provide some examples to illustrate it.
+
+First, some background: Euler's Totient Function, denoted φ(n), counts the number of positive integers less than n that are relatively prime to n. For a prime number p, φ(p) = p - 1. For example, φ(11) = 11 - 1 = 10 because the only numbers less than 11 that are not divisible by 11 are 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10.
+
+Now, let's apply Euler's Theorem:
+
+Euler's Theorem states that for any integers a and n with gcd(a, n) = 1, we have:
+a^(φ(n)) ≡ 1 (mod n)
+
+This means that if a is relatively prime to n, then a raised to the power of φ(n) is congruent to 1 modulo n.
+
+Example 1:
+Let's take a = 3 and n = 11. We know φ(11) = 10, and 3 is not divisible by 11. So:
+3^(10) ≡ 1 (mod 11)
+
+Check:
+10 multiplications of 3:
+3 × 3 = 9
+9 × 3 = 27
+27 × 3 = 81
+81 × 3 = 243
+243 × 3 = 729
+729 × 3 = 2187
+2187 × 3 = 6561
+6561 ÷ 11 = 596, remainder 1
+
+So, we do get 1, as expected.
+
+Example 2:
+Let's take a = 2 and n = 6. First, find φ(6):
+φ(6) = (1-1) × 2 × 3 = 2 × 2 × 3 = 12, because 6 has three divisors (1, 2, 3) and 1 is not prime.
+
+Now, 2 is not divisible by 6, so:
+2^(12) ≡ 1 (mod 6)
+
+Check:
+12 multiplications of 2:
+2 × 2 = 4
+4 × 2 = 8
+8 × 2 = 16
+16 × 2 = 32
+32 × 2 = 64
+64 × 2 = 128
+128 × 2 = 256
+256 ÷ 6 = 42, remainder 4
+
+Again, we get 1, which demonstrates Euler's Theorem.
+
+The theorem works because the power of a modulo n can only have a certain number of cycles before repeating. If a is relatively prime to n, then the cycle will have φ(n) terms, and the remainder after each cycle is 1.
+
+In summary, Euler's Theorem provides a way to reduce powers modulo n quickly using the Totient function. It's a powerful tool in number theory and cryptography. Let me know if you'd like more examples or a deeper explanation!

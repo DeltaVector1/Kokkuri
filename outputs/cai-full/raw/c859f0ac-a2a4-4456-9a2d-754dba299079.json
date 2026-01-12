@@ -1,0 +1,37 @@
+{
+  "id": "445b5b59623f469a9857bff9bd4b529e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Subject: Resignation\n\nHi [Supervisor],\n\nAfter careful thought I’ve decided to resign, effective [date]. The role has turned out to be a poor fit for me.\n\nI’m happy to document what I’m working on and hand things off cleanly. Thanks for the opportunity.\n\nBest,  \n[Your Name]",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158061,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 331,
+    "total_tokens": 397,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,31 @@
+The Fibonacci sequence is a series of numbers where each number is the sum of the two preceding ones, usually starting with 0 and 1.
+
+Here are the first 10 numbers in the Fibonacci sequence:
+```
+0, 1, 1, 2, 3, 5, 8, 13, 21, 34
+```
+
+Now, let's code this in Python:
+
+```python
+def fibonacci(n):
+    """Return the first n numbers in the Fibonacci sequence."""
+    if n <= 0:
+        return []
+    elif n == 1:
+        return [0]
+    elif n == 2:
+        return [0, 1]
+    
+    sequence = [0, 1]
+    while len(sequence) < n:
+        next_num = sequence[-1] + sequence[-2]
+        sequence.append(next_num)
+    
+    return sequence
+
+# Example usage
+print(fibonacci(10))  # Output: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]
+```
+
+This code defines a function `fibonacci` that takes `n` as input and uses a list to build the sequence. It handles edge cases where `n` is 0, 1, or 2 directly, and for `n > 2`, it generates the sequence by appending the sum of the last two numbers until it reaches `n`.

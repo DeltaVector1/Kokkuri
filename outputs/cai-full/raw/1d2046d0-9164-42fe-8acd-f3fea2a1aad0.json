@@ -1,0 +1,37 @@
+{
+  "id": "25002656652a43c789d7e0c7faeecd6e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "你好！我会说中文，但水平有限。  \n我的中文能力主要来自公开语料训练，对书面语掌握较好，口语、方言和古文则相对薄弱。  \n因此，如果涉及地道口语表达、地方口音或复杂古文，我可能给出不够自然的译文或解释，望你指正。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158270,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 275,
+    "total_tokens": 338,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

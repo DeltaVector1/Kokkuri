@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-64c442848474499a972f95b626646a91",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You're standing in a dimly lit room, surrounded by shadows. The silence is eerie. What's your first move?\n\nIf you'd like to explore, you could *walk* north or south. North might lead to a small corridor... or maybe a hidden door? South could be a larger chamber, with a flicker of light coming from a window.\n\nOh, but wait—there's a chest at your feet! Maybe it's the treasure you're looking for. You could reach down and *examine* the chest. It's locked, but there's a faint inscription on the lid: \"Open by the light of three moons.\"\n\nHmm. Three moons... Sounds like you need some light. Or perhaps you could *search* the room for a key? There's a rusty dagger on the floor, but nothing else obvious.\n\nOr maybe you should *call out* to see if anyone responds? \"Anyone there?\" But the only sound is your own echo.\n\nWhat do you think, adventurer? Ready to risk the dark corners of this room for that treasure?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108975,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 54,
+    "total_tokens": 278,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

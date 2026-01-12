@@ -1,0 +1,37 @@
+{
+  "id": "24e71beb93a84b9283122357c6c87128",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You said “parrot,” so here’s what I can say with confidence:\n\nRhyme that works: carrot.  \nComedy that works: “My parrot just got kicked out of the fruit aisle—he kept yelling, ‘Polly wants a salad!’ at the carrots.”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166184,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 484,
+    "total_tokens": 542,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

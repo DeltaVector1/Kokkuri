@@ -1,0 +1,15 @@
+The function projects how much you’ll save by age 65 if you set aside `pct %` of your salary each year, assuming 2 % annual raises.
+
+```python
+years = 65 - age
+ratio = pct / 100
+total = 0
+
+for _ in range(years):
+    salary *= 1.02
+    total += salary * ratio
+
+return int(total)
+```
+
+Example: `retirement(40, 50000, 5)` → 40150

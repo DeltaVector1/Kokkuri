@@ -1,0 +1,39 @@
+Got it! You want to keep drawing **new** activities until every one has been used once, and only then (if at all) start the list over.  
+Here’s a simple way to do that:
+
+```python
+import random
+
+activities = [
+    "go on a hike",
+    "play sports with friends",
+    "read a book",
+    "do a craft",
+    "go to a museum",
+    "cook a new meal",
+    "watch a documentary"
+]
+
+class ActivityPicker:
+    def __init__(self, items):
+        self.items = items
+        self.reset()
+
+    def reset(self):
+        # Create a shuffled working copy
+        self.remaining = self.items.copy()
+        random.shuffle(self.remaining)
+
+    def next(self):
+        if not self.remaining:
+            self.reset()          # optionally start over
+        return self.remaining.pop()
+
+picker = ActivityPicker(activities)
+
+# Example: get 10 fresh activities (wraps once the list is exhausted)
+for _ in range(10):
+    print("Next activity:", picker.next())
+```
+
+This gives you a new activity every time—never repeating until every option has been used once.

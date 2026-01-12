@@ -1,0 +1,37 @@
+{
+  "id": "bfc53d31d2f64c9bb70403cb405088a4",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a concise, reliable way to do what you asked:\n\n```python\ndef sort_numbers(input_str: str) -> str:\n    \"\"\"\n    Given a string of comma-separated integers, return the same numbers\n    sorted in ascending order as a comma-separated string.\n    \"\"\"\n    # Split on commas, strip surrounding whitespace, convert to int\n    nums = [int(part.strip()) for part in input_str.split(',') if part.strip()]\n    # Sort numerically\n    nums.sort()\n    # Convert back to comma-separated string\n    return ','.join(map(str, nums))\n\n\n# Example\nprint(sort_numbers(\"3,1,4,1,5,9,2,6\"))  # -> \"1,1,2,3,4,5,6,9\"\n```\n\nNothing in the original code was factually wrong; the only small tweak above is explicitly filtering out empty parts in case the caller accidentally supplies something like `\"1,,2\"` or `\"1, 2, \"`.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171974,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 589,
+    "total_tokens": 796,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

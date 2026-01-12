@@ -1,0 +1,26 @@
+To highlight numbers greater than or equal to 10 in red in an Excel spreadsheet, you can use a simple conditional formatting rule. Here's the easiest way to do it:
+
+1. **Select the Cell Range:**
+   - Highlight the column or range of cells containing the numbers you want to format.
+
+2. **Apply Conditional Formatting:**
+   - Go to the **Home** tab in Excel.
+   - Click on **Conditional Formatting** (the down arrow next to the "Fill Color" button).
+   - Choose **New Rule** > **Use a formula to determine which cells to format**.
+
+3. **Enter the Formula:**
+   - In the formula field, type: `=A1>=10` (assuming your data starts in column A).
+   - **Change the letter "A" to the column letter where your numbers are.**
+   - This formula checks if the value in the current cell is greater than or equal to 10.
+
+4. **Format Cells:**
+   - Click the **Format** button.
+   - Choose **Fill** and select a red color.
+   - Click **OK** to apply the formatting.
+
+5. **Optional: Apply to All Rows**
+   - If your data spans multiple rows, select the entire range again while creating the rule. Excel will automatically extend it.
+
+**Tip:** If you want to highlight in yellow instead of red, just change the color in step 4.
+
+This method is quick and lets you format any range automatically. The formula checks each cell individually!

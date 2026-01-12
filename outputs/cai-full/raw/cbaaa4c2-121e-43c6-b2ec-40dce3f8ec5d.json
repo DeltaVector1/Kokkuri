@@ -1,0 +1,37 @@
+{
+  "id": "06b3baa69e564ac788100663e9e653b0",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "SpaceX Starship is a fully-reusable two-stage rocket: Super-Heavy booster (33 engines) + Starship upper stage (6 engines), standing ~120 m tall. Plans call for carrying 100+ people or cargo to Moon, Mars, and beyond. Stainless-steel design and vertical landings aim to slash launch costs. First test flights are under way. 🚀",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171506,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 457,
+    "total_tokens": 535,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-6646cae8f89e406d8e3fb4611b8b644c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "**Pig Latin:**\nPig Latin: \"This is a test\" becomes \"This ay sih atay.\"  \n(Translates English by adding \"ay\" to words ending in consonants + vowels, moving the initial consonant cluster to the end.)\n\n**Morse Code:**  \nMorse Code: \".... . .- . -.. . --- . -.. .\"  \n(Translates letters as dots and dashes, commonly used for telegrams or radio communication.)\n\n**ROT13:**  \nROT13 (Rotate 13 letters): \"Gur qvq gur pbyql gur jevgvat.\"  \n(Reverses each letter 13 positions in the alphabet, a simple cipher used for obfuscation.)",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107534,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 160,
+    "prompt_tokens": 77,
+    "total_tokens": 237,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

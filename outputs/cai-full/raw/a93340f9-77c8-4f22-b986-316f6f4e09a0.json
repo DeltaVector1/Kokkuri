@@ -1,0 +1,37 @@
+{
+  "id": "0d943534431848549139405bbf71c10c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Revised response:\n\nYou asked where birds are found throughout the world, and I want to add some nuance to my earlier description.\n\nWhile it’s fair to say birds exist “almost everywhere,” that phrasing can obscure important limitations. Strictly speaking, birds do not occupy every square kilometre of the planet. They are absent or only transient in:\n\n- The deepest ocean basins: no seabird can forage or rest in the open Pacific’s abyssal plain.  \n- The interior of Antarctica’s ice sheet: the continent is more than 98 % ice, yet breeding birds are restricted to the narrow coastal fringe and offshore islands.  \n- Central‐Arctic pack-ice in winter: even the hardiest gulls and skuas retreat south or hug the ice edge; they don’t reside on the drifting floes themselves.  \n- The highest elevations above c. 7 500 m (and even that figure is generous—sight records above 8 000 m are almost certainly wind-blown stragglers, not resident fauna).\n\nAnother overlooked point is human-mediated range expansion. The “native to every continent” list is now blurred by introductions: European starlings and house sparrows in Australia, ring-necked parakeets in temperate Europe, and village weavers in the Caribbean are all occupying niches they never reached on their own. Calling them part of the “natural” global distribution risks overstating the avifauna’s original reach.\n\nFinally, the summary claim that “flight has allowed them to colonize a wide range of environments” ignores flightless birds: ostriches never colonised Australia, emus never reached Africa, and kiwis never left New Zealand. Flight is powerful, but it is neither universal nor sufficient to explain every distribution pattern.\n\nIn short, birds are globally widespread, yet their presence is patchy on the finest scales, and many ranges today are as much the product of human transport as of natural dispersal.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170869,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 400,
+    "prompt_tokens": 569,
+    "total_tokens": 969,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

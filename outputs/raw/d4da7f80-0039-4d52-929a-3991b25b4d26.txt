@@ -1,0 +1,85 @@
+### Python Script to Parse Text File with Missing Data Items
+
+Here's a Python script that reads a text file with the described format and for each record, prints out the values for each of the four data items.
+
+```python
+import sys
+
+def parse_record_lines(lines):
+    """Parse a list of lines into a record structure."""
+    record = {}
+    for line in lines:
+        if line.strip() == '----':
+            # Found a new record
+            if 'ID' in record:
+                record['ID'] = int(record['ID'])
+            if 'Date' in record:
+                record['Date'] = record['Date'].split('-', 1)[0]
+            if 'Amount' in record:
+                try:
+                    record['Amount'] = float(record['Amount'][2:])  # remove '$'
+                except Exception:
+                    record['Amount'] = 'MISSING'
+            if 'Participants' in record:
+                names = [name.strip() for name in record['Participants'].split('\n') if name.strip()]
+                record['Participants'] = names
+            yield record
+            record = {}
+        elif line.startswith('ID:'):
+            record['ID'] = line.split(':', 1)[1].strip()
+        elif line.startswith('Date:'):
+            try:
+                # Split on first '-' to get the date portion
+                record['Date'] = line.split(':', 1)[1].split('-', 1)[0]
+            except Exception:
+                record['Date'] = 'MISSING'
+        elif line.startswith('Amount:'):
+            try:
+                record['Amount'] = line.split(':', 1)[1].replace('$', '').strip()
+            except Exception:
+                record['Amount'] = 'MISSING'
+        elif line.startswith('Participants:'):
+            record['Participants'] = line.split(':', 1)[1].strip()
+        else:
+            record[line.strip()] = line.strip()
+
+def main():
+    # Read the input file
+    file_path = sys.argv[1] if len(sys.argv) > 1 else 'input.txt'
+    with open(file_path, 'r') as file:
+        lines = file.readlines()
+    lines = [line.strip() for line in lines if line.strip()]
+
+    # Parse the lines into records
+    records = parse_record_lines(lines)
+
+    for record in records:
+        id_str = 'ID: ' + record.get('ID', 'MISSING')
+        date_str = 'Date: ' + record.get('Date', 'MISSING')
+        amount_str = 'Amount: ' + format(record.get('Amount', 'MISSING'), '.2f') if record.get('Amount') else 'Amount: MISSING'
+        participants_str = 'Participants:' + record.get('Participants', 'MISSING')
+        print(f'[ID: {id_str}, Date: {date_str}, Amount: {amount_str}, Participants: {participants_str}]')
+
+if __name__ == '__main__':
+    main()
+```
+
+### How it works
+
+1. The `parse_record_lines` function processes each line in the file. If it encounters the record separator "----", it creates a new record dict.
+2. It handles each data item based on the expected line format:
+   - `ID:` followed by an integer.
+   - `Date:` followed by a date string (e.g., "2023-04-01").
+   - `Amount:` followed by a dollar amount (e.g., "$150.25").
+   - `Participants:` followed by a newline-separated list of names.
+3. The `main` function reads the input file, strips leading/trailing whitespace, and passes the lines to `parse_record_lines`.
+4. It prints out each record's data, with "MISSING" if the item is missing.
+
+### Example Usage
+
+Save the script as `parse_records.py`, and run it with the path to your input file as an argument:
+```bash
+python parse_records.py input.txt
+```
+
+This script will output records in the specified format, with missing data items indicated with "MISSING".

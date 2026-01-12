@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-3998c75a42564e4d9bbfae68c8f13f89",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, you can use **SQL Server's MERGE INTO** statement for this. The `MERGE` command allows you to **join** two tables with a condition (the common primary key), then **update** or **delete** rows according to the condition.\n\nFor your example, the SQL would look like this (assuming `sales_table` is your table with the duplicate rows):\n\n```sql\nMERGE sales_table AS target\nUSING sales_table AS source\nON target.ID = source.ID\n    AND target.Name = source.Name\n    AND target.Location = source.Location\nWHEN MATCHED THEN\n    UPDATE SET target.Sales = target.Sales + source.Sales;\n```\n\n- `source` acts as the \"duplicate-removal\" reference table.\n- `ON` condition checks for exact matches in the primary key columns (ID, Name, Location).\n- `WHEN MATCHED` tells SQL to **sum** the source row's `Sales` value into the target row's `Sales` (using `+=` arithmetic).\n\nAfter running this:\n\n- \"Bob, NY\" will sum the sales to `300`.\n- Rows with identical primary keys (even different names) are **updated once**, preserving all values.\n\n**Alternative (grouping if needed):**\n\nIf you want to group by some columns before summing (e.g., sum sales per location):\n\n```sql\nSELECT \n    target.ID, \n    target.Name, \n    target.Location, \n    SUM(target.Sales) AS TotalSales\nFROM \n    (SELECT \n        target.ID, \n        target.Name, \n        target.Location, \n        SUM(source.Sales) AS Sales \n    FROM sales_table AS target \n    INNER JOIN \n        sales_table AS source \n    ON \n        target.ID = source.ID AND \n        target.Name = source.Name AND \n        target.Location = source.Location\n    GROUP BY \n        target.ID, target.Name, target.Location) AS grouped\nGROUP BY \n    ID, Name, Location;\n```\n\nThis gives a **grouped summary**, summing sales for each (ID, Name, Location) combination.\n\n**Key points:**\n- Use `SUM(source.Sales)` in the `UPDATE SET` clause for totals.\n- The `GROUP BY` at the end is for aggregation if needed.\n- You can adjust the `GROUP BY` columns for different grouping (e.g., just `ID`, `Name`, or `Location`).\n\nLet me know if you need further customization!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109370,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 531,
+    "prompt_tokens": 139,
+    "total_tokens": 670,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

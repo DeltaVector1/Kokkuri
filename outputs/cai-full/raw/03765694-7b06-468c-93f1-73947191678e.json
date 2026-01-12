@@ -1,0 +1,37 @@
+{
+  "id": "9a0b1393c02e48bfb2786269d08a2047",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You asked for the digits themselves.  \nFrom the equation x + y = 10, and remembering that x must be at least 1 (because it’s the tens digit of a two-digit number), the only possible digit pairs are:\n\nx = 1 and y = 9  or x = 9 and y = 1.\n\nThese give the numbers 19 and 91 respectively.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163839,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 954,
+    "total_tokens": 1037,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-a5d8999b2e9e4a359ecfc9c91f6f9959",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "To tokenize text using character n-grams of size 3-5, we create fixed-length substrings of the text. Here's how it works:\n\nFor the text: \"John Doe went to the store to buy some milk.\"\n\n**Size 3 (trigrams):**\n- \"Joh\", \"ohn\", \"ho\", \"o \", \" \", \"we\", \"et\", \"te\", \"to\", \"to \", \"th\", \"he\"\n- Both spaces (from \"went to\" and \"to buy\") are treated as separate tokens: \"went to \", \"to buy \"\n\n**Size 4 (tetragams):**\n- \"John \", \" Doe \", \" went\", \" to \", \" the\", \" store\", \" to \", \" to \", \" buy\"\n- Again, \"to buy \" appears twice, \"store\" is a 4-gram.\n\n**Size 5 (pentagrams):**\n- \"John \", \" Doe \", \" went \", \" to \", \" the \", \" sto\", \" store\", \" to \", \" to \", \" buy \", \" some\"\n- \"some milk\" is not a 5-gram since it's shorter.\n\n**Example tokens:**\n\n- **\"John Doe\"** (at the start): first 5 characters as a single token.\n- *\"went to\"*, *\"to buy\"* (unique combinations of spaces): these are distinct tokens.\n- Other examples: \"the sto\", \"to buy \", \"some milk\" (assuming the end).\n\nIn general, n-grams intersect at the spaces, so each contiguous string of n characters (respecting spaces) becomes a token. This is useful for models that capture local context up to n characters.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109240,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 347,
+    "prompt_tokens": 80,
+    "total_tokens": 427,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

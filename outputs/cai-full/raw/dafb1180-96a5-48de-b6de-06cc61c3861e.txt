@@ -1,0 +1,31 @@
+Install the library:
+pip install discord.py
+
+Create a bot:
+1. Go to https://discord.com/developers/applications → New Application → Bot → Add Bot.
+2. Copy the token.
+
+Save as bot.py:
+
+```python
+import discord
+
+intents = discord.Intents.default()
+client = discord.Client(intents=intents)
+
+@client.event
+async def on_ready():
+    print(f'{client.user} logged in')
+
+@client.event
+async def on_message(message):
+    if message.author == client.user:
+        return
+    if message.content.lower() == 'hello':
+        await message.channel.send('Hi there!')
+
+client.run('YOUR_TOKEN_HERE')
+```
+
+Run:
+python bot.py

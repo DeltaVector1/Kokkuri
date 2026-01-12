@@ -1,0 +1,37 @@
+{
+  "id": "e1eab8160265436bbd0f789df5a1860a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right—I leapt straight to a single, fully-formed stir-fry recipe without first checking any of the details that could make or break the meal for you. Below is a short, open set of clarifying questions so we can land on a chicken-and-vegetable dinner that truly matches what you want.\n\n1. Chicken cut  \n   • Do you have breasts, thighs, tenders, drumsticks, or something else on hand?\n\n2. Vegetables  \n   • Any fresh produce you’d like to use up?  \n   • Are frozen vegetables fine, or do you prefer fresh?  \n   • Are there any vegetables you dislike or must avoid?\n\n3. Cooking style & equipment  \n   • Stovetop skillet, sheet-pan oven bake, grill, slow-cooker, or air-fryer?  \n   • How much time do you realistically have tonight—15 min, 30 min, or longer?\n\n4. Dietary preferences or restrictions  \n   • Low-sodium, gluten-free, dairy-free, low-carb, keto, etc.?  \n   • Any flavors or cuisines you’re especially craving (or want to avoid)?\n\n5. Pantry staples  \n   • Do you keep basics like olive oil, garlic, onions, herbs, or any particular sauces?\n\nOnce I know these, I’ll tailor a simple, healthy recipe that actually fits what you have and what you like.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166856,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 286,
+    "prompt_tokens": 515,
+    "total_tokens": 801,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

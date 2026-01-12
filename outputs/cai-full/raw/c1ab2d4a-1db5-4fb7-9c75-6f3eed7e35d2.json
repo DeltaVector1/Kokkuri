@@ -1,0 +1,37 @@
+{
+  "id": "6a4a1079334749c7aefa53a4a9683475",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Use a 555-timer IC set up as an astable multivibrator. With one 555 you can drive two LEDs that alternate on/off.  \nA single 555, two 330 Ω resistors for the LEDs, one 10 kΩ resistor, and a 1 µF capacitor are all you need. VCC 5–9 V.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171910,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 1028,
+    "total_tokens": 1103,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

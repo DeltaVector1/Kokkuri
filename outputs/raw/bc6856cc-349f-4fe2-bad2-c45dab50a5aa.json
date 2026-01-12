@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-1162eaea1a194db78ff2ea64d7975926",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You're correct, creating the `ServiceBusClient` and `ServiceBusSender` instances for each method call can be inefficient, especially if sending multiple messages to the same queue. Here's how you can **reuse these objects** and improve the code:\n\n### 1. **Use Async Context for In-Object Reuse**\nYou can store the `ServiceBusClient` and `ServiceBusSender` in a `Task` (or `TaskCompletionSource`) that's part of your `SendToServiceBusQueue` method, and reuse them for subsequent calls.\n\n```csharp\npublic Task<bool> SendToServiceBusQueue(string content)\n{\n    var connectionString = \"...\";\n    var queueName = \"...\";\n    \n    using var client = new ServiceBusClient(connectionString);\n    \n    // Store client and sender in the async context for re-use\n    var taskCompletionSource = new TaskCompletionSource<bool>();\n    var sender = client.CreateSender(queueName);\n    \n    // Use async/await to keep method signature the same\n    async Task SendAsync()\n    {\n        var message = new ServiceBusMessage(content);\n        await sender.SendMessageAsync(message);\n        // Return true (or whatever logic you want)\n        taskCompletionSource.SetResult(true);\n    }\n    // Start the background task and return its task\n    return SendAsync().ContinueWith(t => t.Result, TaskContinuationOptions.OnlyOnRanToCompletion);\n}\n```\n\n### 2. **Simplify with `using` Block**\nEnsure you **dispose `client`** when you're done, to avoid leaks. You can use a `using` block:\n\n```csharp\npublic async Task<bool> SendToServiceBusQueue(string content)\n{\n    using var client = new ServiceBusClient(connectionString);\n    \n    var taskCompletionSource = new TaskCompletionSource<bool>();\n    \n    // Create sender only once\n    var sender = client.CreateSender(queueName);\n    async Task SendAsync()\n    {\n        var message = new ServiceBusMessage(content);\n        await sender.SendMessageAsync(message);\n        taskCompletionSource.SetResult(true);\n    }\n    \n    // Start background task and return its result\n    return await SendAsync().ContinueWith(t => t.Result, TaskContinuationOptions.OnlyOnRanToCompletion);\n}\n```\n\n### 3. **Efficiency Note**\n- **Single-threaded scenario:** Creating a `ServiceBusSender` is *not* expensive. It's the network I/O (sending messages) that matters.\n- **Multi-threaded:** If you're sending from multiple threads, consider a per-thread `ServiceBusClient`/`sender` pair to avoid contention.\n\n### 4. **Error Handling**\n- You might want to add `catch` blocks to handle exceptions in the background task.\n- Consider wrapping the `SendAsync()` call in a `try/catch` block in your outer method.\n\n### 5. **Example Minimal Code**\nHere's a more concise version:\n\n```csharp\npublic async Task<bool> SendToServiceBusQueue(string content)\n{\n    using var client = new ServiceBusClient(connectionString);\n    var sender = client.CreateSender(queueName);\n    \n    var taskCompletionSource = new TaskCompletionSource<bool>();\n    \n    async Task SendAsync()\n    {\n        var message = new ServiceBusMessage(content);\n        await sender.SendMessageAsync(message);\n        taskCompletionSource.SetResult(true);\n    }\n    \n    return await SendAsync().ContinueWith(t => t.Result);\n}\n```\n\nThis approach ensures **only one ServiceBusClient/sender pair per queue** is created per method call, improving efficiency and memory usage.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107248,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 754,
+    "prompt_tokens": 166,
+    "total_tokens": 920,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

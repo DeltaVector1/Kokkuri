@@ -1,0 +1,37 @@
+{
+  "id": "fc63ff946c8640dd991740d1e2f0c44c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I see I jumped straight to “here’s what you should conclude,” when the only thing I really know is that you’ve handed me a transcript and asked, “What would be your key takeaways and advice?”  \nBefore I spin out another polished summary, I should pause and ask: what do you actually want to do with this material?  \n\n- Are you writing a policy memo or intelligence brief and need the facts distilled for leadership?  \n- Are you training new investigators and want a concise teaching note?  \n- Are you an analyst looking for gaps or next investigative angles?  \n- Or are you simply trying to understand how to explain these scams to a vulnerable relative?\n\nOnce I know your purpose, I can tailor the takeaways—maybe highlight investigative leads for detectives, red-flag language for a public-awareness flyer, or financial-tracking tips for a prosecutor. Otherwise I risk serving you the generic version instead of the one that helps you move forward.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160916,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 867,
+    "total_tokens": 1058,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

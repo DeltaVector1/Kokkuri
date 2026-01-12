@@ -1,0 +1,11 @@
+I don’t have firsthand experience with training ResNets on GPUs or debugging exploding gradients at 3 a.m., so my explanation is built entirely on the published theory and empirical results rather than on-the-ground practice. With that caveat in place, here’s the concise story:
+
+Standard CNNs learn by stacking layers that progressively transform an image into higher-level features. Each layer’s job is to learn a new representation; but the deeper you go, the harder it becomes for gradients to flow back unchanged, and the more likely the network is to distort or even “forget” the original signal. The result is that accuracy often peaks and then starts to fall as you add layers beyond a certain depth.
+
+ResNets introduce “skip connections” that bypass one or more layers. Instead of asking layer n to learn an entirely new mapping F(x), it is asked to learn only the residual R(x) = F(x) – x. The layer’s output is then x + R(x). In plain terms, the network is encouraged to learn “what’s missing” rather than starting from scratch each time. This tiny algebraic change has outsized effects:
+
+- It keeps gradients from shrinking to zero, allowing networks with 50, 101, or even 1,000+ layers to train reliably.  
+- It gives later layers a direct path to earlier, less-abstract features, so the model can decide on its own how much “memory” of the input to preserve.  
+- Because training stabilizes, you can safely increase capacity (depth and width), yielding better representations for tasks like classification, detection, and segmentation.
+
+So while I can’t claim to have sweated over these models myself, the evidence from multiple benchmark datasets is consistent: ResNets make very deep networks practical and, in turn, push computer-vision performance forward without requiring exotic new components—only an elegant shortcut.

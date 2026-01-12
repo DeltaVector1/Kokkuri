@@ -1,0 +1,29 @@
+# Critique & Revision
+
+## Issue
+The original response was already well-formatted, so the “add markdown” instruction is **unnecessary**.  
+However, to demonstrate how *even a well-structured** reply can be tightened, here is a concise, **zero-fluff** rewrite that still keeps every functional element:
+
+---
+
+### Fix `bundle config` Without a Gemfile
+
+1. **Global mirror** (works anywhere):
+   ```bash
+   bundle config mirror.https://rubygems.org https://gems.ruby-china.com
+   ```
+
+2. **Verify**:
+   ```bash
+   bundle config
+   # mirror.https://rubygems.org: https://gems.ruby-china.com
+   ```
+
+3. **Create/use a project**:
+   ```bash
+   cd my_project
+   bundle init        # if no Gemfile
+   bundle install
+   ```
+
+Done—no extra markdown required.

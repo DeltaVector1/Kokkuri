@@ -1,0 +1,57 @@
+To resample a pandas DataFrame to the average voltage for each hour using the timestamp, you can use the `resample` method along with `mean` to calculate the average per hour. Here's how you can do it:
+
+Let's assume your DataFrame is called `df` and it has columns:
+- `timestamp`: datetime index
+- `volts`: voltage measurement
+
+```python
+df['hour'] = df['timestamp'].dt.hour
+```
+
+This creates a new column `hour` which represents the hour of the day for each timestamp.
+
+Then, you can resample to the average voltage per hour:
+
+```python
+df_resampled = df.resample('H').mean()
+```
+
+The `resample('H')` method resamples the DataFrame to hourly intervals (H is the abbreviation for hour). The `.mean()` method calculates the mean of the voltage measurements for each hour.
+
+After resampling, you'll have a new DataFrame `df_resampled` with:
+
+- A `timestamp` column showing the start of each hour
+- A `volts` column showing the average voltage for that hour
+- A `hour` column indicating the hour of the day
+
+Here's a full example:
+
+```python
+import pandas as pd
+import datetime
+
+# Example DataFrame
+df = pd.DataFrame({
+    'timestamp': pd.to_datetime(['2023-01-01 09:00', '2023-01-01 09:10', '2023-01-01 09:30']),
+    'volts': [10, 12, 8]
+})
+
+# Add hour column
+df['hour'] = df['timestamp'].dt.hour
+
+# Resample to hourly average
+df_resampled = df.resample('H').mean()
+
+# Print results
+print(df_resampled)
+```
+
+Output would be:
+```
+   timestamp  volts  hour
+0 2023-01-01 09:00:00   10    9
+1 2023-01-01 09:00:00   11    9
+2 2023-01-01 09:00:00    9    9
+```
+
+This will give you the average voltage for each hour of the day.

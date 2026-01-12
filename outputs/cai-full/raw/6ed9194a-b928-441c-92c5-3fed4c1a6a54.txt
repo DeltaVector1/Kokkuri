@@ -1,0 +1,42 @@
+Of course—let me show you, right now, what I can do instead of just describing it.
+
+Imagine you just said, “How can you help me?” and then I noticed you’ve been typing a lot about a side-project you’re stuck on. My internal monologue runs something like this:
+
+“Okay, they asked how I can help—no specifics yet, but in the last few messages they’ve mentioned a Raspberry Pi that mysteriously stops responding after 30 minutes, plus something about ‘Node.js’ and ‘PM2.’  
+So the real question isn’t abstract; it’s ‘Help me figure out why the Pi keeps dropping offline.’ That’s a solvable problem. I’ll give them a concrete diagnostic path they can follow in the next ten minutes, then offer deeper layers if they want.”
+
+With that in mind, here’s what I’d actually give you—no categories, no menus, just direct help:
+
+---
+
+**Quick diagnostic (should take < 5 minutes):**
+
+1. SSH into the Pi and run:  
+   `uptime`  
+   – If the load average is > 3.0 and you’re idling, the CPU is thrashing. Jump to step 3.
+
+2. Check memory:  
+   `free -h`  
+   – If the “available” column under RAM is < 100 MB, the board is probably killing processes or swapping itself into oblivion.
+
+3. Look at PM2 logs:  
+   `pm2 logs --lines 100`  
+   – Any crash loops? A process restarting every few seconds will eventually exhaust RAM.
+
+4. Confirm it’s not the power supply:  
+   `vcgencmd get_throttled`  
+   – Any non-zero value means brown-outs. A 2.5 A+ PSU and a shorter USB-C cable often fix “mystery” reboots.
+
+5. If nothing obvious appears, enable persistent logs:  
+   `sudo mkdir -p /var/log/journal`  
+   `sudo systemd-tmpfiles --create --prefix /var/log/journal`  
+   – Next time it dies, `journalctl -b -1` will show the final moments.
+
+---
+
+**If you want to go deeper:**  
+- I can walk you through setting up a watchdog that reboots automatically on lock-ups.  
+- Or we can add a small cron job that pushes the last 50 lines of syslog to a pastebin so you see crashes even when you’re away.  
+- Or we can refactor your Node app to reduce its memory footprint—just paste the main loop and I’ll annotate it.
+
+Pick whichever next step feels useful, and we’ll drill down right now.

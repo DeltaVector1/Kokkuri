@@ -1,0 +1,102 @@
+Absolutely, that's a fun project! Let's break it down step by step.
+
+### 1. Read the Word List
+First, you need to read the dictionary file line by line. Assuming `dictionary.txt` is a simple text file with one word per line:
+```perl
+open my $fh, '<', 'dictionary.txt' or die "Can't open dictionary.txt: $!";
+while (<$fh>) {
+    my $word = $_;
+    # Do something with the word
+}
+close $fh;
+```
+**Note:** This is case-sensitive! If you want to handle casing, you can convert words to lowercase later.
+
+### 2. Generate the Scrambled Word
+You want to "scrambble" the words like Bananagrams, which means shuffling the letters (while preserving the original length).
+
+#### A simple shuffling function:
+```perl
+sub shuffle_word {
+    my $word = shift;
+    my @chars = split //, $word;
+    my @shuffled = ();
+    for(my $i=0; $i<@chars; $i++) {
+        my $rand = int(rand(@chars));
+        push @shuffled, $chars[$rand];
+        # Remove $chars[$rand] from available positions
+        splice @chars, $rand, 1;
+    }
+    return join '', @shuffled;
+}
+```
+This shuffles the characters in-place using a Fisher-Yates shuffle.
+
+### 3. Print the Scrambled Word
+Now, you can print the shuffled word:
+```perl
+while (<$fh>) {
+    my $orig_word = $_;
+    my $scrambled = shuffle_word($orig_word);
+    # Optional: print whitespace between words (or not)
+    print "$scrambled\n";
+}
+```
+This will print each word with 144 characters per line (2 lines of 72 chars).
+
+#### Example Output:
+```
+aafoije
+dtejiws
+...
+```
+You can tweak the `shuffle_word` to make it more or less random.
+
+---
+
+### 4. Bonus: Handle Long Words
+If your words are longer than 72 characters, you might want to break them into lines. Here's how:
+```perl
+sub print_scrambled_word {
+    my $orig_word = shift;
+    my $scrambled = shuffle_word($orig_word);
+    my @words = (split //, $scrambled);
+    my $line_len = 72;
+    my @lines = ();
+    while (@words) {
+        my $line = [];
+        while((@lines <= $#lines ? @lines : @words) && @words > 0) {
+            my $char = shift @words;
+            push @$line, $char;
+            if (scalar @$line >= $line_len) {
+                push @lines, [@$line];
+                $line = [];
+            }
+        }
+        push @lines, [@$line] if @$line;
+    }
+    for my $line (@lines) {
+        print join '', @$line . "\n";
+    }
+}
+```
+This will ensure each line stays under 72 characters.
+
+---
+
+### Putting it Together:
+```perl
+use strict;
+use warnings;
+
+open my $fh, '<', 'dictionary.txt' or die "Can't open dictionary.txt: $!";
+while (<$fh>) {
+    my $orig_word = $_;
+    my $scrambled = shuffle_word($orig_word);
+    print_scrambled_word($orig_word, $scrambled);
+}
+close $fh;
+```
+This works for short words or longer ones, with whitespace as needed.
+
+Let me know if you'd like more formatting or error handling!

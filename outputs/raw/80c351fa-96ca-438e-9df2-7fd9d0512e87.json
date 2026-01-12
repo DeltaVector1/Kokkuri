@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-ff0a3ef27aa148ff9f6ce140d87bbda5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "OK, let's get started. You're here for the Software Engineer position, right?\n\nFirst question: Can you describe a software project you've worked on, from start to finish?\n\nI worked on a mobile app for a fitness tracking company. It involved building a backend API using Python and Flask, then connecting it to a React Native frontend. We had to handle user authentication, exercise data storage, and push notifications. The hardest part was optimizing performance for large datasets on low-end devices.\n\nHow do you approach solving a complex technical problem?\n\nI break it down into smaller tasks. For example, with the fitness app, I identified the performance bottleneck—frequent API calls for real-time stats. I refactored to cache data locally and batch requests, speeding up the UI. Testing was key too. I used both unit tests for individual components and integration tests for the full flow.\n\nWhat's your favorite programming language and why?\n\nI'm partial to Python. It's expressive and easy to read. The syntax feels natural, which speeds up development. Plus, the ecosystem has great libraries for almost any task. But I've also used Java for Android apps and JavaScript for frontends. The important thing is adapting to the tool that best fits the project.\n\nAny experience with cloud platforms like AWS or Azure?\n\nYes, I've worked with AWS—specifically EC2 for scaling server resources and S3 for file storage. I'm familiar with Docker for containerization, which helps with deployment consistency. But I'd need to brush up on some Azure specifics if that's in the job description.\n\nWhat about software testing? Can you walk me through your process?\n\nUsually, I start with unit tests for individual functions. Then integration tests to ensure components work together. For the fitness app, we wrote tests that simulated API failures and checked error handling. I also value manual testing—you catch bugs users might encounter. But automated tests save time long-term.\n\nAny questions so far? I'm happy to discuss more details about my background.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108624,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 410,
+    "prompt_tokens": 96,
+    "total_tokens": 506,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

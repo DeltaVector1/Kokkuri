@@ -1,0 +1,37 @@
+{
+  "id": "11194d4ae5aa4aad85801948380e8e2d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known:\n- The poem is for Nora’s new boyfriend  \n- First date took place at a beach  \n- Request is for a short 4–6-line love poem  \n- She is a beginner in romance; nothing too elaborate is wanted  \n\nUnknown:\n- Exact details of that first date (time of day, weather, activities)  \n- Inside jokes, nicknames, or shared phrases between them  \n- His name or specific features Nora finds most endearing  \n- The exact emotional tone she feels—shy, bold, playful, etc.  \n\nMaximal helpfulness within these boundaries (a short, beach-anchored love poem):\n\nAt the shoreline where waves spelled our names,  \nyour laugh surfed the breeze straight into my heart;  \nshells in my pocket echo the tide’s quiet vow—  \nwith every moon-pull, I’m more yours.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163038,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 174,
+    "prompt_tokens": 439,
+    "total_tokens": 613,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

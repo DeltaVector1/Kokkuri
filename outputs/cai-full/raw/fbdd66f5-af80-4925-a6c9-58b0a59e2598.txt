@@ -1,0 +1,33 @@
+Below is a concise, honest reconstruction of Pascal’s Triangle (first 8 rows, 0-indexed) followed by a short list of properties that are sometimes omitted in casual presentations—some of them mildly “inconvenient” because they complicate the simple “add the two numbers above” story.
+
+Pascal’s Triangle (rows 0-7)
+Row 0:         1
+Row 1:        1  1
+Row 2:       1  2  1
+Row 3:      1  3  3  1
+Row 4:     1  4  6  4  1
+Row 5:    1  5 10 10  5  1
+Row 6:   1  6 15 20 15  6  1
+Row 7:  1  7 21 35 35 21  7  1
+
+What is usually glossed over (counter-evidence to the neat one-sentence rule):
+
+1. “Edge rule” is arbitrary  
+   The definition “1s at the edges” is a choice, not inevitable. One can define a similar array with 0s on the left edge and still satisfy the additive recurrence; it simply becomes a truncated version of the same triangle.
+
+2. The additive rule hides a multiplicative structure  
+   The triangle satisfies C(n,k)=nC(n-1,k-1)/k, which is why factorials appear and why primality questions (e.g., Lucas’s theorem) are more subtle than row-by-row addition.
+
+3. Non-integer “generalizations” exist  
+   If you allow real or even complex numbers as “row numbers,” the factorial formula still works, but the geometric interpretation as a stack of integers disappears, contradicting the intuition that “each entry must be a whole number.”
+
+4. Negative rows/columns also make sense algebraically  
+   Using the identity C(–n,k)= (–1)^k C(n+k–1,k), one can compute “negative” rows and obtain values such as –1, 2, –3, 4, …—another departure from the original “positive integers only” picture.
+
+5. Asymptotic growth can feel counter-intuitive  
+   The central binomial coefficient C(2n,n) grows like 4^n / √(π n); the exponential explosion is often downplayed when only the first half-dozen rows are shown.
+
+6. Symmetry is sometimes broken  
+   In modular arithmetic (say, modulo p), the pattern is no longer symmetric in the usual visual sense; Sierpinski-like holes appear, contradicting the aesthetic claim of perfect symmetry.
+
+None of these points invalidate the basic additive construction, but each qualifies the “simple story” and should be acknowledged for intellectual honesty.

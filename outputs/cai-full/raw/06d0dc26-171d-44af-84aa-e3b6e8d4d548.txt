@@ -1,0 +1,57 @@
+Subject: Procedural maze generation in pure Python (no external libraries).
+
+What is known and reliable
+- The canonical, simplest, and most widely-used algorithm for a perfect maze (exactly one path between any two cells) is **Recursive Backtracking / Depth-First Search (DFS)**.  
+- It works on an odd-sized grid (each cell is 2×2+1 = 2n+1 cells wide/high) so that walls can be 1-pixel thick and corridors 1-pixel wide.  
+- The algorithm can be written in ≤30 lines of Python and needs only the `random` standard library.  
+- A complete runnable example is verifiable by running it and seeing a correct ASCII or image maze.
+
+What is still unknown / user-dependent
+- Desired maze dimensions (odd integer rows/columns).  
+- Preferred output format: ASCII characters, Pygame window, Pillow image, or JSON.  
+- Whether you want entrance/exit automatically marked, or extra constraints (e.g., braid mazes, symmetry, seed).
+
+Maximal helpfulness within these boundaries
+I’ll deliver a concise, self-contained, pure-Python DFS implementation that:
+1. Accepts any odd `width` and `height`.
+2. Prints an ASCII maze to the console.
+3. Lets you set a random seed for repeatability.
+4. Uses only the standard library.
+
+Code
+```python
+import random
+
+def make_maze(w, h, seed=None):
+    """Return an ASCII maze (list of strings) w chars wide, h chars high."""
+    if w % 2 == 0 or h % 2 == 0:
+        raise ValueError("Width and height must be odd integers.")
+    if seed is not None:
+        random.seed(seed)
+
+    # Initialize a grid full of walls.
+    maze = [['#'] * w for _ in range(h)]
+
+    def carve(x, y):
+        maze[y][x] = ' '
+        dirs = [(2,0), (-2,0), (0,2), (0,-2)]
+        random.shuffle(dirs)
+        for dx, dy in dirs:
+            nx, ny = x + dx, y + dy
+            if 1 <= nx < w-1 and 1 <= ny < h-1 and maze[ny][nx] == '#':
+                maze[y + dy//2][x + dx//2] = ' '  # knock down wall
+                carve(nx, ny)
+
+    carve(1, 1)
+    # optional: ensure entrance/exit
+    maze[1][0] = ' '      # entrance
+    maze[h-2][w-1] = ' '  # exit
+    return [''.join(row) for row in maze]
+
+# demo
+if __name__ == "__main__":
+    for row in make_maze(21, 11, seed=42):
+        print(row)
+```
+
+Run this file directly and you’ll get a fixed 21×11 ASCII maze. Tweak `w`, `h`, or `seed` as you like.

@@ -1,0 +1,37 @@
+{
+  "id": "d15646ab6e42423eac07702bd561a816",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Below are the three requested sentences translated into Valyrian, together with clear notes on every error I made in my first attempt.\n\n1) The queen is wise.  \n   Correct: *Dāria tubis issa.*  \n   My earlier misuse of *īlon* (“and”) was redundant and ungrammatical; “and” never appears in a simple copular sentence.\n\n2) When the king and queen are young.  \n   Correct: *Ābra dārys īlon dāria olvie issa.*  \n   I wrongly pluralized “king/queen” and then paired those plurals with the singular verb *issa*; the nouns remain singular because “when” makes them a single combined subject.\n\n3) The prince and princess are young.  \n   Correct: *Dārion īlon dāria olvie issa.*  \n   I blundered on the spelling (*dāriyun/dāriun*) and oddly inserted *tubis* (“wise”) after already stating they are *olvie* (“young”).\n\nNo false cheer here: these are the straightforward fixes.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169331,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 800,
+    "total_tokens": 1035,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

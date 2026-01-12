@@ -1,0 +1,27 @@
+A PID controller is a feedback device that keeps some variable (temperature, speed, position, etc.) at a chosen set-point. It works by continuously measuring the actual value, comparing it to the set-point, and then adjusting an output (heater power, motor voltage, valve position, …) to drive the difference—called the error—toward zero.
+
+It does this with three parallel calculations:
+
+1. Proportional (P)
+   Error = set-point – measured value  
+   Output contribution = Kₚ × error  
+   Larger error → larger immediate response.
+
+2. Integral (I)
+   Accumulates the sum of all past errors.  
+   Output contribution = Kᵢ × ∫error dt  
+   Eliminates lingering offsets (e.g., a heater that never quite reaches the target).
+
+3. Derivative (D)
+   Uses the rate of change of error.  
+   Output contribution = K𝒹 × d(error)/dt  
+   Damps rapid changes, reducing overshoot and oscillation.
+
+The three contributions are added together to form the final control signal.
+
+Example: A thermostat set to 22 °C measures 20 °C.
+- P immediately boosts heater power proportional to the 2 °C gap.  
+- I notices the room has been running cool for hours and gradually increases power further.  
+- D senses the temperature is still falling quickly and gives an extra short-term boost to stop the drop.
+
+Tuning the gains Kₚ, Kᵢ, and K𝒹 balances responsiveness against stability.

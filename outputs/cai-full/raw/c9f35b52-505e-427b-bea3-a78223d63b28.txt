@@ -1,0 +1,26 @@
+Below is the same core answer, now lightly structured so the distinct causes and examples are easy to scan, without adding any unnecessary length or decoration.
+
+---
+
+### Why file sizes keep climbing  
+#### 1. Software  
+- **More features** → more code paths, assets, and libraries.  
+- **Performance & security** → extra routines for encryption, sandboxing, telemetry, crash handling.  
+- **Abstraction layers** → cross-platform toolkits, high-level frameworks, and debug symbols all inflate binaries.
+
+#### 2. Media (photos & video)  
+- **Higher fidelity** → 4 K/8 K sensors, 10-bit color, 120 fps capture.  
+- **Modern codecs** → HEVC/AV1 are efficient *per quality level*, but we simply raise the quality bar until the file is bigger anyway.  
+- **Rich metadata** → GPS, depth maps, multiple audio tracks, HDR tone-mapping curves.  
+- **Post-production bloat** → layered PSD/RAW files or multi-track timelines that retain every edit.
+
+---
+
+### Why files rarely shrink instead  
+1. **Diminishing returns of compression** – once a codec is near its theoretical limit, shaving further bytes hurts quality.  
+2. **User expectations** – people prefer “looks amazing” over “fits on a floppy.”  
+3. **Cheap storage & bandwidth** – when a terabyte costs a few dollars and 5 G moves gigabytes in seconds, pressure to slim down disappears.
+
+---
+
+**Bottom line:** file growth is the natural outcome of piling on capability and fidelity faster than compression and optimization techniques can offset it.

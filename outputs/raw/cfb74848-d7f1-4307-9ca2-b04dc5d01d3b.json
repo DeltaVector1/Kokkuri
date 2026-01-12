@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-a8753c4dc61d4d60900bb19e818cfc13",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Quantum computing is a type of computing that takes advantage of the principles of quantum mechanics to solve certain problems much more efficiently than classical computers. Instead of bits (which can be 0 or 1), quantum computers use quantum bits or \"qubits,\" which can exist in a superposition of both 0 and 1 at the same time.\n\nThis superposition allows quantum computers to process multiple calculations simultaneously, making them incredibly powerful for certain tasks, like factoring large numbers (important for cryptography) or simulating complex systems.\n\nIn practice, quantum computers use qubits made of various physical systems, such as trapped ions, superconducting circuits, or color centers in diamonds. Qubits are fragile and need to be carefully isolated to prevent errors (called \"decoherence\").\n\nThe main difference from classical computing is that quantum algorithms can solve certain problems exponentially faster, but they're not a replacement for all tasks. For example, Shor's algorithm for factoring numbers could break current cryptography, while other problems remain difficult.\n\nSo, in a nutshell: quantum computing is a new way of processing information that leverages the strange behavior of subatomic particles to work on problems that classical computers struggle with. It's still in its early stages, but has the potential for huge breakthroughs in fields like cryptography, drug discovery, and optimization.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109290,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 271,
+    "prompt_tokens": 25,
+    "total_tokens": 296,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

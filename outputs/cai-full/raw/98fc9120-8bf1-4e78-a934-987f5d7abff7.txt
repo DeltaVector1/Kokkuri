@@ -1,0 +1,92 @@
+Let me give you a **practical**, end-to-end snippet that you can copy-paste and run on a folder of cat and dog JPGs sitting on your disk (the classic Kaggle “train” folder is fine).  
+It covers the boring but necessary details—directory structure, resizing, scaling, train/val split, data augmentation, and a compact ConvNet—so you can focus on iterating rather than debugging.
+
+```python
+# 1. Imports
+import tensorflow as tf
+from tensorflow.keras import layers, models
+import os, pathlib
+
+# 2. Point TensorFlow to your images
+data_dir = pathlib.Path("cats_vs_dogs/train")   # expects sub-folders:  cats/   dogs/
+batch_size = 32
+img_size   = (150, 150)
+
+# 3. Split into train / validation (80 / 20)
+train_ds = tf.keras.utils.image_dataset_from_directory(
+    data_dir,
+    validation_split=0.2,
+    subset="training",
+    seed=123,
+    image_size=img_size,
+    batch_size=batch_size)
+
+val_ds = tf.keras.utils.image_dataset_from_directory(
+    data_dir,
+    validation_split=0.2,
+    subset="validation",
+    seed=123,
+    image_size=img_size,
+    batch_size=batch_size)
+
+# Optional: cache & prefetch for speed
+AUTOTUNE = tf.data.AUTOTUNE
+train_ds = train_ds.cache().shuffle(1000).prefetch(buffer_size=AUTOTUNE)
+val_ds   = val_ds.cache().prefetch(buffer_size=AUTOTUNE)
+
+# 4. Data augmentation (on-the-fly)
+data_augmentation = tf.keras.Sequential([
+    layers.RandomFlip("horizontal"),
+    layers.RandomRotation(0.1),
+    layers.RandomZoom(0.1),
+])
+
+# 5. Model
+model = models.Sequential([
+    data_augmentation,
+    layers.Rescaling(1./255, input_shape=img_size + (3,)),
+    
+    layers.Conv2D(32, 3, activation='relu'),
+    layers.MaxPooling2D(),
+    
+    layers.Conv2D(64, 3, activation='relu'),
+    layers.MaxPooling2D(),
+    
+    layers.Conv2D(128, 3, activation='relu'),
+    layers.MaxPooling2D(),
+    
+    layers.Flatten(),
+    layers.Dropout(0.5),
+    layers.Dense(64, activation='relu'),
+    layers.Dense(1, activation='sigmoid')   # binary output
+])
+
+# 6. Compile & train
+model.compile(optimizer='adam',
+              loss='binary_crossentropy',
+              metrics=['accuracy'])
+
+history = model.fit(
+    train_ds,
+    epochs=10,
+    validation_data=val_ds,
+    callbacks=[tf.keras.callbacks.EarlyStopping(patience=3, restore_best_weights=True)]
+)
+
+# 7. Evaluate
+val_loss, val_acc = model.evaluate(val_ds)
+print(f"Validation accuracy: {val_acc:.3f}")
+```
+
+Directory structure the code expects:
+
+cats_vs_dogs/
+└── train/
+    ├── cats/
+    │   ├── cat001.jpg
+    │   └── ...
+    └── dogs/
+        ├── dog001.jpg
+        └── ...
+
+That’s it—run the script and you’ll start training immediately on your own cat-vs-dog dataset.

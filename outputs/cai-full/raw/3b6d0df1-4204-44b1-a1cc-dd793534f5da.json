@@ -1,0 +1,37 @@
+{
+  "id": "a92cb9791f3f45ada67078bcd7b7a939",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts\n\n- Offer A (big company): higher base salary, full benefits (health, dental, 401(k) match, etc.), job security, but day-to-day work appears routine.  \n- Offer B (startup): lower cash compensation, minimal benefits, equity grant, fast-moving environment, work that excites you.  \n- Your current financial obligations (rent, loans, family support) and risk tolerance are *not* specified.  \n- The startup’s runway (months of cash remaining), valuation trajectory, and vesting schedule for equity are *not* specified.  \n- Your long-term career goals (industry leadership, entrepreneurship, work-life balance, geographic location) are *not* specified.  \n- The culture fit with each team and your potential manager’s reputation are *not* specified.  \n- Macroeconomic conditions that could affect either company’s stability are *not* specified.\n\nUnknowns to surface before you decide\n\n1. Exact dollar value of Offer A’s total comp vs. Offer B’s “all-in” upside.  \n   – Ask startup for equity valuation (preferred price, strike price, % ownership), vesting schedule, and a 409A price if available.  \n2. Startup runway—how many months of cash left at current burn.  \n   – This tells you the realistic timeframe for either more funding or layoffs.  \n3. Manager and team chemistry.  \n   – Ask to meet the people you’d work with daily; one 30-minute Zoom is usually granted.  \n4. Exit timing expectations.  \n   – Ask each company how long they expect you to stay before either promotion, role pivot, or equity liquidity event (IPO or acquisition).  \n5. Personal runway.  \n   – Calculate your minimum monthly cash requirement. If the startup offer is below that, negotiate or walk.\n\nActionable steps that maximize helpfulness within the known-unknown boundary\n\n1. Build a one-page spreadsheet.  \n   – Column A = fixed monthly expenses.  \n   – Column B = post-tax cash from Offer A.  \n   – Column C = post-tax cash from Offer B + best-estimate equity value (use 4× and 0× scenarios).  \n   – Flag how many months you can afford the lower cash.  \n\n2. Quantify the delta.  \n   – If Offer B’s cash shortfall is $1,500/month, can you cut $500/month of expenses and negotiate $1,000/month more salary from the startup? Many seed-stage founders will trade 5–8 % more salary for 0.25 % less dilution.  \n\n3. Risk-mitigation clauses.  \n   – Ask startup for a 6-month salary review baked into the offer letter.  \n   – Ask big company for a 6-month internal transfer clause if the work becomes mind-numbing.\n\n4. Create a reversible decision.  \n   – Accept big-company offer while asking the startup for a two-week window; use it to test the startup’s willingness to improve terms.  \n   – If startup counters, you can switch before onboarding at big company (no bridge burned if you decline before day 1).  \n\n5. Gut-check via time-boxed immersion.  \n   – Ask startup for a paid weekend sprint or shadowing day; you’ll learn more in 8 hours than in 8 interviews.  \n\n6. Scenario write-up.  \n   – Draft a one-paragraph future news headline for each path (“In 2025 I’m promoted to senior PM at BigCo” vs. “In 2025 our startup’s Series C made my equity worth $400k”). Which headline triggers more excitement? More dread? The emotional response is data.\n\nBottom line\n\nBecause we do not know your exact financial cushion, the startup’s cash runway, or your risk tolerance, a definitive go/no-go is impossible. However, by surfacing the *specific unknowns* above and running the quantitative plus emotional exercises, you turn the abstract trade-off into a bounded, reversible experiment.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173619,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 818,
+    "prompt_tokens": 542,
+    "total_tokens": 1360,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

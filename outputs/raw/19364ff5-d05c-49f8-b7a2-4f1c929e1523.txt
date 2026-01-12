@@ -1,0 +1,44 @@
+The provided code defines a function called `soln` which finds the number of pairs of elements in a given array `arr` where the first element is greater than the second element.
+
+### Code Analysis
+
+```python
+def soln(arr):
+    count = 0
+    n = len(arr)
+    for i in range(n):
+        for j in range(i+1, n):
+            if arr[i] > arr[j]:
+                count += 1
+    return count
+```
+
+#### Step-by-Step Explanation:
+
+1. **Initialization:**
+   - `count` is initialized to 0, which will store the total count of valid pairs.
+   - `n` is the length of the input array `arr`, used to keep track of the indices.
+
+2. **Outer Loop:**
+   - The first `for` loop iterates over each element in the array starting from index 0.
+   - The second `for` loop iterates over the elements starting from index `i+1` to the end of the array (index `n-1`), ensuring we don't compare each element to itself.
+
+3. **Pair Comparison:**
+   - `if arr[i] > arr[j]`: This condition checks if the current element `arr[i]` is greater than the element at index `j`.
+   - If true, the count is incremented by 1, meaning we've found a valid pair.
+
+4. **Return Result:**
+   - After the loops, the function returns the `count`, which represents the total number of pairs where the first element is greater than the second.
+
+### Example Execution
+
+For the array `[5, 4, 3, 2, 1]`:
+- `arr[0] = 5` is greater than `arr[1] = 4`, so count += 1.
+- `arr[1] = 4` is greater than `arr[2] = 3`, so count += 1.
+- `arr[2] = 3` is greater than `arr[3] = 2`, so count += 1.
+- No other pairs meet the condition, so the final count is 3.
+
+Thus, the function correctly counts the number of pairs where the first element is greater than the second in the array.
+
+### Key Takeaway:
+This code efficiently counts such pairs by using nested loops to iterate over all possible pairs while avoiding redundant comparisons. The outer loop handles the starting index, and the inner loop skips comparisons with elements already evaluated.

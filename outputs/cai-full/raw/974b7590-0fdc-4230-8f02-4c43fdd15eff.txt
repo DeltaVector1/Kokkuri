@@ -1,0 +1,13 @@
+Of course — let’s make sure you’re getting exactly what you need.  
+You want every person whose age is above 30, and John (32) clearly qualifies.  
+Here’s a concise snippet that keeps all three qualifying entries:
+
+```python
+ages = {"John": 32, "Maria": 28, "Peter": 41, "Samantha": 35}
+
+filtered_ages = {name: age for name, age in ages.items() if age > 30}
+
+print(filtered_ages)   # {'John': 32, 'Peter': 41, 'Samantha': 35}
+```
+
+If you ever need a different threshold (say 35 instead of 30), just swap the `30` for the desired number.

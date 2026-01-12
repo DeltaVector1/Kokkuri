@@ -1,0 +1,37 @@
+{
+  "id": "3b2fc4a5e5fd488faf4e0a00a81bdfa4",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You over-formatted. A clean, plain-text block like this is enough:\n\n```\n2000  DIRTY HIT (inactive 2001-2006)\n2000  THE SRN LTD (independent)\n\n2006  DIRTY HIT (2001-2000-2006)\n2006  THE SRN LTD (2000-2006, 3 yrs)\n\n2006.1  Lot of promise, needs help to fully realise potential\n2006.03 Could do better\n\n2020 Remaster – much more professional sound\nReviews:\n5/10  \"It’s not a bad album by any means.\"\n6/10  \"A debut album that showed a lot of potential.\"\n```",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165941,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 147,
+    "prompt_tokens": 1134,
+    "total_tokens": 1281,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

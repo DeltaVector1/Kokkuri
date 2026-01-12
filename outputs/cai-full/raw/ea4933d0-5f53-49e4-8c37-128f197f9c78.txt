@@ -1,0 +1,66 @@
+I’m a language-model assistant—not a C compiler or debugger—so while I’ve read a very large corpus of C code and documentation, I can’t execute the program nor guarantee I’ve spotted every edge case or stylistic nuance. That said, I’ll be explicit about what I *do* know and keep the answer as precise and helpful as possible.
+
+Let’s revisit the code, this time calling out every detail (including the formatting inconsistency that slipped by earlier).
+
+```c
+int main()
+{
+    int a, b, c, largest;
+
+    printf("Enter three numbers:\n");
+    scanf("%d%d%d", &a, &b, &c);
+```
+
+- Variable declarations  
+  `a, b, c` store the user-supplied integers.  
+  `largest` will ultimately hold the maximum value.
+
+- I/O  
+  `printf` writes the prompt including the trailing newline (`\n`).  
+  `scanf("%d%d%d", &a, &b, &c)` reads three integers **separated only by whitespace**. The leading spaces/newlines in the input are skipped automatically.  
+  ⚠️ No return-value check on `scanf`—in production code you’d verify that exactly three numbers were read.
+
+Next, the comparison logic:
+
+```c
+if (a > b)
+{
+    largest = (a >c) ? a : c;  /* note the missing space */
+}
+else
+{
+    largest = (b > c) ? b : c; /* space is present here   */
+}
+```
+
+- Correctness  
+  The algorithm is sound:  
+  – If `a` is the larger of the first pair, compare it with `c`.  
+  – Otherwise, compare `b` with `c`.  
+  After those two comparisons `largest` is indeed the maximum of the three.
+
+- Stylistic inconsistency  
+  The expression `a >c` compiles fine because C ignores internal whitespace for operators, but mixing styles (`a >c` in one place, `b > c` in another) can trip up beginners. A consistent style (add the space) is clearer.
+
+- Alternative (for contrast)  
+  You could collapse the whole thing into a single expression:
+
+```c
+largest = (a > b) ? ((a > c) ? a : c)
+                  : ((b > c) ? b : c);
+```
+
+Finally:
+
+```c
+    printf("Largest number is: %d", largest);
+    return 0;
+}
+```
+
+- Output  
+  The formatted string uses `"%d"` and prints the value held in `largest`.  
+- Program exit status  
+  `return 0;` signals normal termination to the host environment.
+
+In short, the code works as intended, but a uniform style and an explicit check on `scanf` would make it more robust and easier to read.

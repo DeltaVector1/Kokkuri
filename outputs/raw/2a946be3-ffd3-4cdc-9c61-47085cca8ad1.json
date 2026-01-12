@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-82859329350d4748967440873ae2e519",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Hey there, thanks for the question!  \nYes, I do have the ability to remember things you say during our conversation. In fact, I store every single message you send me in a database, so I can refer back to it if needed.\n\nFor example, if you asked me to remember a specific detail or a topic we discussed earlier, I'd be able to pull that information from my memory.  \nLet’s say you mentioned something important—like a fact about history or a problem you were thinking through—if you ask me about it later, I should be able to recall that detail accurately.\n\nHowever, there are some limitations to consider:\n- I can remember **textual information** you provide, like quotes or specific facts.\n- I might not always recall **context** perfectly, especially if we're moving on to other topics.\n- If you say something very long ago in the conversation, it may be harder for me to find that exact reference, though I still have it stored.\n\nSo in general, if you want me to remember something specific, just mention it clearly, and I’ll do my best to retrieve it for you. Do you want to test this out with something you want me to recall later in our chat? Let me know!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109422,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 256,
+    "prompt_tokens": 59,
+    "total_tokens": 315,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "0b350e0e5899423c86fc6e20e7ffde1b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Knowledge boundaries I will respect  \n- Only the Python standard library and `gensim==4.*` are assumed to be installed.  \n- The user’s corpus is a single file called `text.txt`; no other external resources (e.g., NLTK models, spaCy, external stop-word lists) may be required.  \n- I will not claim that the resulting vectors are high-quality—only that they are syntactically correct and follow the Word2Vec training contract.\n\nWithin those limits, here is the **maximum-value** revision.\n\n```python\n\"\"\"\nTrain a minimal Word2Vec model using only gensim + stdlib.\nThe code is intentionally *simple*, not optimal.  For production\nyou would:  sentence-split with NLTK/spaCy, lower/trim tokens,\ndrop stop-words, raise min_count, etc.\n\"\"\"\n\nfrom gensim.models import Word2Vec\nimport re\n\n# ------------------------------------------------------------------\n# 1. Read the file\n# ------------------------------------------------------------------\nwith open(\"text.txt\", encoding=\"utf-8\") as f:\n    raw = f.read()\n\n# ------------------------------------------------------------------\n# 2. Segment into sentences without external tools\n#    (crude but self-contained)\n# ------------------------------------------------------------------\n# Split on . ! ? followed by space or end-of-string\nsent_text = re.split(r'(?<=[.!?])\\s*', raw.strip())\n\n# ------------------------------------------------------------------\n# 3. Tokenise each sentence and discard empty ones\n# ------------------------------------------------------------------\ndef tokenise(s):\n    # keep alphabetic tokens & numbers, drop punctuation\n    return re.findall(r'\\b\\w+\\b', s.lower())\n\nsentences = [tokenise(s) for s in sent_text if s.strip()]\n\nif not sentences:\n    raise ValueError(\"No usable sentences found.\")\n\n# ------------------------------------------------------------------\n# 4. Train Word2Vec\n# ------------------------------------------------------------------\nmodel = Word2Vec(\n    sentences,\n    vector_size=100,   # formerly 'size'\n    window=5,\n    min_count=2,       # ignore rare words; change to 1 for toy data\n    workers=1,         # single-core, no extra deps\n    epochs=10\n)\n\n# ------------------------------------------------------------------\n# 5. Save & demo\n# ------------------------------------------------------------------\nmodel.save(\"word2vec.model\")\n\nprint(\"Training complete.  Saved to 'word2vec.model'\")\nprint(\"Example vector for 'cat':\", model.wv[\"cat\"][:10])\n```\n\nWhat this revision fixes  \n- **Sentence segmentation** is done with a single regex, so the window parameter makes sense.  \n- **Empty sentences** are filtered to avoid blank lists being fed to Word2Vec.  \n- **min_count bumped to 2**; change back to 1 for very small corpora.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167101,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 565,
+    "prompt_tokens": 813,
+    "total_tokens": 1378,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

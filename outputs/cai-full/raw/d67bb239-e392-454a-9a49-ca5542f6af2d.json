@@ -1,0 +1,37 @@
+{
+  "id": "adca43a4fc59467caffef6e722cf79db",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known\n• Exercise psychology research shows that adherence rises when (a) the activity is intrinsically enjoyable, (b) goals are specific, short-term, and tracked, (c) the behavior is linked to a consistent cue (time, place, social partner), and (d) the identity shift from “I exercise” to “I am an exerciser” is reinforced through small wins and self-compassion.\n• These levers—enjoyment, goal-setting, routine, social support, identity—are broadly applicable across modalities.\n\nUnknown (from my vantage point)\n• Which activities you personally enjoy or can access (equipment, budget, physical limitations, health history).\n• Your daily schedule, energy patterns, and competing obligations that dictate feasible workout windows.\n• Your temperament toward competition, solitude, gamification, music, coaching, or data.\n• Whether intrinsic motives (mood, mastery) or extrinsic motives (appearance, performance) resonate more strongly for you.\n• Your social circle’s willingness to participate or hold you accountable.\n• Any past injuries, chronic conditions, or medical advice that must guide exercise selection.\n\nMaximal helpfulness within these boundaries\n1. Diagnostic self-audit (5-minute exercise)\n   • List every physical activity you’ve ever enjoyed—even briefly.  \n   • Note times of day you feel most energetic and least interrupted.  \n   • Rank the motives above (mood boost, socializing, competition, aesthetics, stress relief) 1-5.  \n   • Identify the smallest possible “atomic” workout you could do without changing clothes (e.g., 10 push-ups, 2-minute brisk walk).\n\n2. Rapid experimentation plan (next 14 days)\n   • Pick three activities from your list (e.g., dance video, body-weight circuit, neighborhood walk).  \n   • Schedule them at your top-ranked energy windows and treat as 15-minute appointments in your calendar.  \n   • After each session, jot one sentence on how you felt (1-10 enjoyment, 1-10 energy).  \n   • If any session scores ≥7 twice, lock it in for the next two weeks; discard or tweak the others.\n\n3. Cue stacking for consistency\n   • Pair the new workout with an existing habit (morning coffee, lunch break, kids’ nap time).  \n   • Use a visible cue: shoes at the door, yoga mat unfolded, app reminder with a playful label (“3-song dance party”).  \n   • Track streaks publicly or privately (whiteboard, habit-tracking app).\n\n4. Identity reinforcement\n   • Reframe language: “I’m a person who moves daily to clear my head” instead of “I need to burn calories.”  \n   • Share one micro-win (e.g., “I walked during two calls today”) with a friend or group chat; the external acknowledgment solidifies the identity loop.\n\n5. Adaptive fallback protocol\n   • If motivation crashes, default to the atomic workout (step 1) rather than skipping entirely. This keeps the identity streak alive and prevents all-or-nothing collapse.\n\nIf you run the 14-day experiment and share the enjoyment/energy scores or any obstacles that appear, I can offer more targeted tweaks—like adjusting volume, adding social layers, or modifying exercises for physical constraints—while still respecting the unknowns above.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167008,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 678,
+    "prompt_tokens": 483,
+    "total_tokens": 1161,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

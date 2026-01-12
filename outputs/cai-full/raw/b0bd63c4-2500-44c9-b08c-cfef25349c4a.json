@@ -1,0 +1,37 @@
+{
+  "id": "f43fc45a7eb44d5aaad1853e4bdfba99",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts (from the PRD itself):\n• It is a mobile food-delivery app for iOS/Android targeting 25–44-year-old urban professionals.\n• Core flows: search/browse restaurants, view menus, customize cart, secure checkout with saved payment, real-time delivery tracking, post-order ratings, favorites/past-order saving.\n• UI goals: clean design, food photos, light/dark mode, easy re-order.\n• Backend must: store restaurant/user/order data, integrate with restaurant POS & payment processors & delivery network, handle geolocation, meet PCI compliance, and provide analytics.\n\nWhere I am speculating or do not have information:\n• Exact business model (commission %, delivery fee, subscription tiers).\n• Target markets (single city, multi-region, international) and localization plan.\n• Service-level guarantees (e.g., promised delivery windows, escalation paths for late orders).\n• Competitive differentiators (e.g., AI meal suggestions, carbon-offset option).\n• Non-functional specs (uptime target, max concurrent users, data-retention policy).\n• Customer-support channels or refund/dispute workflows.\n• Restaurant onboarding process, driver recruitment strategy, and legal/insurance requirements.\n\nThese gaps are not contradictions—just topics the PRD did not specify and I therefore cannot confirm.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163493,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 1051,
+    "total_tokens": 1311,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

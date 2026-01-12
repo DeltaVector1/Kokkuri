@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-f0aaa1d3c38a4d5c872f81d0d6a5a661",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The sky appears blue because of a phenomenon called **Rayleigh scattering**. This happens when light from the sun interacts with the molecules and particles in Earth's atmosphere. Light consists of different wavelengths (colors), and blue light has a shorter wavelength than red or green.\n\nWhen sunlight passes through the atmosphere, blue light scatters more than other colors. This scattering occurs because the small molecules (such as nitrogen and oxygen in the air) that make up our atmosphere effectively scatter blue light in all directions.\n\nSo, even though the sun emits all colors, blue light is scattered more strongly by these molecules, creating a blue sky. The effect is even more pronounced at midday when the sun is high in the sky and blue light has a shorter distance to travel through the atmosphere.\n\nIn contrast, at sunset or sunrise, the light has to travel through a longer path in the atmosphere, and most of the blue light is scattered away, leaving only the red and yellow colors we see. That's why sunsets are often red, orange, or golden.\n\nSo, in summary, the sky is blue because blue light is scattered more by the air molecules, making it the color we see when looking up. Let me know if you'd like more details!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108741,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 21,
+    "total_tokens": 272,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,28 @@
+Certainly! Here's the SQL query that meets your requirements:
+
+```sql
+SELECT 
+    ProdId ProdId,
+    ProdName ProductName,
+    (SELECT SUM(UnitPrice) * AvailableQty 
+     FROM Product 
+     WHERE ProdId = :prodId AND AvailableQty > 20) Total
+FROM 
+    Product
+WHERE 
+    Supplier = :supplier
+```
+
+**Key points:**
+- The subquery `WHERE ProdId = :prodId AND AvailableQty > 20` calculates the total if the product has more than 20 units available.
+- The main query filters by the `Supplier` you provide (prompted by the user).
+- If no matching record is found for the entered `ProdId`, it returns "No such product".
+- The `UnitPrice` is multiplied by `AvailableQty` to get the total if available quantity is sufficient.
+
+**Example usage:**
+```
+SELECT ProdId, ProdName, (SELECT SUM(UnitPrice) * AvailableQty FROM Product WHERE ProdId = 'Prd1' AND AvailableQty > 20) Total FROM Product WHERE Supplier = 'SupplierName';
+```
+You'd replace `'Prd1'`, `'SupplierName'`, and the calculation for `AvailableQty > 20` based on your actual data.
+
+This query combines the logic you described efficiently and dynamically calculates "Total" based on the available quantity for the given `ProdId`.

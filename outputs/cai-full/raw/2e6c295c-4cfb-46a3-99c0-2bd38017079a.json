@@ -1,0 +1,37 @@
+{
+  "id": "a0f74bbcc3dd49a895e1dfb3e2b41b6e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "To prevent default indentation and align text to the left edge of its container:\n\n1. Use a `<div>` instead of `<p>`  \n   `<div>` elements do not apply the default left-margin or text-indent that browsers add to paragraphs.  \n   ```html\n   <div class=\"container\">\n     <div class=\"content\">\n       This text will sit flush against the left side.\n     </div>\n   </div>\n   ```\n\n2. Explicit `text-align`  \n   Even though left alignment is the default for Latin scripts, explicitly declare it to override any framework or reset styles:  \n   ```css\n   .container { text-align: left; }\n   ```\n\n3. Remove margins that may create visual offset  \n   ```css\n   .container,\n   .content {\n     margin: 0;\n     padding: 0;\n   }\n   ```\n\n4. Leverage Flexbox if the layout requires precise alignment  \n   ```css\n   .container {\n     display: flex;\n   }\n   .content {\n     flex: 0 0 auto;\n   }\n   ```\n\nThese steps ensure the text starts at the container’s left edge without any indentation.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166228,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 748,
+    "total_tokens": 985,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

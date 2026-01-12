@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-602b316060834497af7436d98e8ddbae",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Coordination bonds, also known as coordinate covalent bonds, occur between metal ions and ligands in coordination complexes. These bonds form when a ligand donates a pair of electrons to a metal ion, which accepts them, resulting in a shared electron pair. Here's a breakdown of the key aspects:\n\n1. **Formation**: The ligand provides a lone pair of electrons to the metal ion. This requires the ligand to have unshared pairs, such as in NH₃ (ammonia), H₂O (water), or Cl⁻. The metal ion, typically a metal with an incomplete valence shell, accepts these electrons to achieve a full octet or stable electron arrangement.\n\n2. **Types of Coordination Bonds**:\n   - **Single Bonds**: One pair of electrons is shared between a ligand and metal ion, represented by a single line in Lewis structures (e.g., NH₃ in [Ni(NH₃)₆]²⁺).\n   - **Double Bonds**: Two pairs of electrons are shared, indicated by two lines (e.g., O₂⁻ in [Cu(OH)₂]²⁺).\n   - **Triple Bonds**: Three pairs of electrons are shared, shown by three lines (e.g., I⁻ in [AgI₃⁻]).\n\n3. **Ligand Types**:\n   - **Univalent Ligands**: Donate one pair of electrons (e.g., Cl⁻, CN⁻).\n   - **Bidentate Ligands**: Donate two pairs (e.g., ethylenediamine, EDTA).\n   - **Polydentate Ligands**: Donate multiple pairs (e.g., oxalate, cyclopentadienyl).\n\n4. **Metal Ion Properties**:\n   - **Central Metal Ion**: Often transition metals, such as Ni²⁺, Cu²⁺, or Ag⁺. They have d-orbitals available to accept electrons.\n   - **Charge**: A positively charged metal ion (e.g., Cu²⁺) will accept more ligands compared to a neutral metal (e.g., Cu⁺).\n\n5. **Structural Implications**:\n   - **Coordination Number**: The number of ligands coordinating with the metal ion (e.g., 4 for [Fe(CN)₆]⁴⁻).\n   - **Molecular Geometry**: The arrangement of ligands around the metal determines the shape (e.g., tetrahedral, octahedral).\n\nIn summary, coordination bonds are formed through the donation of lone pairs by ligands to metal ions, enabling the metal to achieve a stable electronic configuration. The strength of these bonds varies, with single bonds being weaker than multiple bonds, and the stability of the complex often depending on the metal's oxidation state and the ligands' ability to coordinate.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108757,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 569,
+    "prompt_tokens": 22,
+    "total_tokens": 591,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

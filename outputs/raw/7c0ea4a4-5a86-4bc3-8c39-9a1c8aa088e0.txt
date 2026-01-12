@@ -1,0 +1,35 @@
+It looks like you're encountering an issue with how you're building the `string` variable in the forEach loop. Here's the problem and how to fix it:
+
+**The issue:**
+When you use `string += '<li>' + user.name + '</li>'` inside the forEach loop, each new `<li>` element gets appended **to the end of the string**, not as a separate list item. This means all the `<li>` tags are stacked on top of each other, and only the last one (from the 10th iteration) is rendered in the DOM.
+
+**The solution:**
+You need to create a **new list** inside `string` for each user. Here's the corrected code:
+
+```javascript
+const users = document.getElementById('users');
+const string = '';
+
+fetch('https://jsonplaceholder.typicode.com/users')
+  .then(res => res.json())
+  .then(data => {
+    data.forEach(user => {
+      console.log(user.name);
+      // Create a new list element for each user
+      string += `<li>${user.name}</li>`;
+    });
+
+    users.innerHTML = string;
+  });
+```
+
+### Explanation:
+- **`string += '<li>' + user.name + '</li>'`:** This appends a `<li>` tag with the user's name, but it's all treated as a single string, so it becomes `<li>John Doe<li><li>Jane Doe<li>` etc.
+- **Create new lists with **`<ul>`:** To display multiple `<li>` items as separate list items, you need to wrap each group of `<li>`s in `<ul>` tags. So, after each user iteration, append a `<ul>` to start a new list:
+  ```javascript
+  string += '<ul>' + string + '</ul>';
+  ```
+
+**With this correction, the `users.innerHTML = string;` will render all 10 `<li>` elements as separate list items, even though they're all in the same `<ul>` parent.**
+
+Let me know if you need further clarifications!

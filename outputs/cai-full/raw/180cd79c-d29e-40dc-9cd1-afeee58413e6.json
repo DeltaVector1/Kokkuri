@@ -1,0 +1,37 @@
+{
+  "id": "5938aca6650047219845abbe9567fe83",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Fastest way to highlight every number ≥ 10 in red:\n\n1. Select the numbers (click the first cell and drag, or Ctrl + Shift + ↓ if the list is a column).\n2. On the **Home** tab click **Conditional Formatting ▼ > Highlight Cells Rules > Greater Than…**\n3. In the box type **10**, pick the red fill, and hit **OK**.\n\nDone—Excel marks every value 10 or larger in red, without formulas.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163098,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 100,
+    "prompt_tokens": 442,
+    "total_tokens": 542,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

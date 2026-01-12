@@ -1,0 +1,37 @@
+{
+  "id": "5f4fc07bc21b4223a00399a6f429cf90",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You were right to flag that my last reply was too generic.  \nLooking back, I gave you a textbook walk-through for an imaginary site instead of engaging with your actual work. That’s unhelpful; you already know how to import Selenium and loop through elements.  \n\nWhat I should have done is ask:\n\n- What specific site(s) are you targeting?  \n- Which images you want (hero shots, secondary shots, thumbnails, hidden hi-res versions, etc.)?  \n- What anti-bot measures have you already run into?  \n\nUntil we have those facts, any sample code is just noise.  \n\nLet’s start over: please tell me the URL or at least the first site you want to tackle, and point to one or two products whose images you’d like to collect. I’ll then write or debug code for that exact case, test any edge conditions with you, and we’ll iterate.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171803,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 185,
+    "prompt_tokens": 789,
+    "total_tokens": 974,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "b5f66866e4c44b7aa55f3cc1e99075b7",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Buying bonds is usually just two clicks (or one phone call) away once you decide which “door” you want to walk through.\n\n1. The quickest door: a brokerage account  \n   • Where: Vanguard, Fidelity, Schwab, TD Ameritrade, etc.—even the app you already use for stocks.  \n   • What you’ll see: a bond “shopping list” that you can filter by maturity, yield, or credit rating.  \n   • How it feels: like buying an ETF, but you’ll enter a quantity (usually $1,000 increments) and a price limit if you want.  \n   • Typical cost: $0–$25 per bond online; phone trades cost more. The price already includes a small markup—ask the rep to show you the “net-yield-to-maturity” so you know exactly what you’re earning.\n\n2. The most direct door: the issuer itself (best for U.S. Treasuries)  \n   • TreasuryDirect.gov lets you buy new-issue Treasuries straight from the government in $100 increments, no broker, no markup.  \n   • The trade-off: you can’t resell until maturity without first moving the bond to a broker, so it’s less flexible.\n\n3. What most first-time investors do  \n   • Open or use the brokerage account you already have.  \n   • Buy one or two U.S. Treasuries or a low-cost bond ETF (e.g., BND, AGG) to get familiar.  \n   • Once you’re comfortable, branch into municipal or corporate issues.\n\nIf you want help picking, call the fixed-income desk at your broker and say, “I’m looking for a bond ladder totaling $X—can you email me a short list?” They’ll usually do it for free and list every fee upfront.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164322,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 376,
+    "prompt_tokens": 714,
+    "total_tokens": 1090,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

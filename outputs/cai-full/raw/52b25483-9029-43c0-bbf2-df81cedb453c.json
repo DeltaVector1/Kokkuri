@@ -1,0 +1,37 @@
+{
+  "id": "ade6bf4169684f6b87fff6024cc966a2",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here are a few quick pointers I usually give teammates when they’re starting a data-science side project.\n\nFirst, get super clear on the real question you’re trying to answer. If you can’t explain to a non-technical friend why the result matters, you’re not ready to open a notebook.\n\nNext, spend way more time cleaning the data than you think you need. Weird date formats and stray commas always hide where you least expect them. A quick histogram or scatter plot is usually enough to spot the worst offenders.\n\nBuild a dead-simple baseline model early—plain logistic regression or a basic decision tree. It won’t win any prizes, but it gives you something to beat and keeps you honest about whether the fancy stuff is actually helping.\n\nKeep a running journal in whatever tool you like—Jupyter, RStudio, or even a simple text file. Future-you will thank you when someone asks, “Wait, which version of the pipeline did we actually ship?”\n\nAnd when you share results, start with the headline insight: “We could cut churn by eight percent if we reach out to customers who…” People remember stories, not ROC curves.\n\nIf you ever want deeper dives—time-series tricks, recommender patterns, whatever—just say the word.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156859,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 254,
+    "prompt_tokens": 899,
+    "total_tokens": 1153,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

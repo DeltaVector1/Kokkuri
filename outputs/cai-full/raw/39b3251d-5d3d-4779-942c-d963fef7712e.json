@@ -1,0 +1,37 @@
+{
+  "id": "0a5dec42cc8041c5a542a9cf377cd286",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sam: Hey, Jordan, did you get the email about the all-hands meeting this afternoon?\n\nJordan: No, I must have missed it. What's it about?\n\nSam: It’s a company-wide meeting to launch next-quarter goals. Here’s what I gathered:\n\n• **Purpose**  \n  – Roll out new project priorities  \n  – Share last month’s performance snapshot  \n\n• **Logistics**  \n  – **When:** 2:30 p.m.  \n  – **Where:** New conference suite (they moved it after the last one was too small)  \n  – **How to attend:** In-person or via Zoom link in the invite  \n\nJordan: Got it—setting a reminder now. Can’t hurt if they’re also talking incentives, right?\n\nSam: Exactly. Might be some surprise perks on the agenda.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171736,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 169,
+    "prompt_tokens": 596,
+    "total_tokens": 765,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

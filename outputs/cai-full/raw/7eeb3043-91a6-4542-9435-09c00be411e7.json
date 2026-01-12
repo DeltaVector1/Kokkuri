@@ -1,0 +1,37 @@
+{
+  "id": "a93a0a12f6484f50b217eac1f9e09384",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You asked whether my reply is tailored to you or pulled from a template.  \n\nIn short: I do not retain a profile of you between turns. Each time you send text, the model generates new output conditioned on the entire conversation so far. For a single word like “hey,” the first tokens often follow high-probability patterns, but the rest is composed afresh, influenced by whatever you add next.  \n\nSo any similarity you notice is a statistical artifact, not evidence of a canned response.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164533,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 663,
+    "total_tokens": 764,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

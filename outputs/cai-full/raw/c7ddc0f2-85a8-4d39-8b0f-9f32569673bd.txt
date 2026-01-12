@@ -1,0 +1,18 @@
+Here’s a concise, working Python snippet.  
+It’s intentionally the smallest thing you can drop straight into your code:
+
+```python
+import re
+email_re = re.compile(r"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$")
+```
+
+Usage:
+
+```python
+>>> email_re.fullmatch("goodemail@gmail.com")
+<re.Match object>  # valid
+>>> email_re.fullmatch("invalidone@gmail-com") is None
+True               # invalid
+```
+
+That’s it—no extra explanation unless you want more.

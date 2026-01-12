@@ -1,0 +1,18 @@
+Honest critique, focused on the explanation itself:
+
+1. Over-attribution to “rotation effects.”  
+   The reply repeatedly claims the rotation itself causes elbows to flex or wrists to extend. In truth the dominant load is the **centripetal force** acting on the heavy masses; the joints must counteract that outward pull to keep the arms straight. The “tendency to flex/extend” phrasing implies new torques appear purely because the torso spins, when the real source is the inertia of the end mass.
+
+2. Inconsistent coordinate frame.  
+   It talks about “right shoulder pushed outward” and “left shoulder pulled inward” without stating the axis convention. A clearer statement would be: “Each shoulder motor must supply the torque τ = m r² α, where m is the mass in the hand, r is the fore-arm length, and α is the torso’s angular acceleration.”
+
+3. Elbow/wrist joint loads understated.  
+   If the arms are fully extended and the elbows are at a fixed angle, the **elbow motors experience only reaction torques that resist the centripetal load**, not a bending/flexing torque per se. Similarly, the wrists mainly resist shear and torsion rather than “flex/extend” motion.
+
+4. Missing gyroscopic term.  
+   Once spinning at constant angular velocity, the motors must still supply torque to counter the gyroscopic moment produced by the rotating arms, proportional to the product of the spin rate and the angular momentum of the outstretched arms. This is distinct from the initial centripetal load.
+
+5. “Imbalance in elbow forces” is misleading.  
+   If one hand holds a heavier object, the entire torso torque balance changes; the shoulder on the heavier side must generate a larger counter-moment, **not the elbow**.
+
+In short, the explanation confuses geometric descriptions (“forward arm,” “palm rotates outward”) with the actual physics of centripetal loading and gyroscopic precession.

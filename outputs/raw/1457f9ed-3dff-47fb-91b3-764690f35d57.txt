@@ -1,0 +1,94 @@
+CL pattern for a basic Minecraft texture pack:
+
+```css
+/* Base textures for blocks */
+.block {
+  background: url("block.png") no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+}
+.block_mossy {
+  background: url("block_mossy.png") no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+}
+.block_dirt {
+  background: url("block_dirt.png") no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+}
+.block_stone {
+  background: url("block_stone.png") no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+}
+
+/* Wood textures */
+.wood_planks {
+  background: url("wood_planks.png") no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+}
+.wood_log {
+  background: url("wood_log.png") no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+}
+.wood_fence {
+  background: url("wood_fence.png") no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+}
+
+/* Grass textures */
+.grass {
+  background: url("grass.png") no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+}
+.grass_mossy {
+  background: url("grass_mossy.png") no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+}
+.grass_dry {
+  background: url("grass_dry.png") no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+}
+
+/* Water textures */
+.water_still {
+  background: url("water_still.png") no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+}
+.water_river {
+  background: url("water_river.png") no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+}
+
+/* Player skin */
+.player {
+  background: url("player.png") no-repeat;
+  background-size: contain;
+  width: 64px;
+  height: 64px;
+}
+```
+This CSS structure defines common block textures (e.g., dirt, stone, wood) with unique images, and basic grass/water textures as well. The player is a larger texture (64x64 pixels) for better visibility.
+
+For a more complete pack, you'd add more image URLs and potentially use classes for different materials (oak, birch, etc.), but this core pattern gives you a starting point for a simple, visually distinct Minecraft-style texture pack.

@@ -1,0 +1,37 @@
+{
+  "id": "4114efc26f514f139de991034c4839a9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m sorry—my earlier reply was too sweeping. Let me try again, this time flagging where the facts are clear and where they vary.\n\nWhere do the bodies come from?  \nIn most English-speaking countries, medical schools obtain cadavers through voluntary body-donation programs run by universities or provincial/state anatomical boards. In Canada, for example, each province operates its own bequeathal program (e.g., the University of Toronto Body Donation Program); there is no single “Anatomical Board of Canada (ABC).” Potential donors sign forms that explicitly allow their remains to be used for teaching and research. The bodies are screened for infectious disease and then preserved—usually by arterial perfusion with a formalin-based solution—not by “removing the skin” as a standard first step. Skin may be removed later, but only when a particular dissection requires it.\n\nWhat procedures are practiced?  \nFirst- and second-year medical students mainly use these embalmed cadavers for anatomical dissection: identifying nerves, blood vessels, muscles, and organs. Advanced surgical training (e.g., practicing a total-hip replacement) is less common on the same embalmed specimens because the tissue texture changes after fixation. Instead, residents and fellows often train in separate surgical-skills labs using fresh-frozen cadaveric limbs, live-animal or cadaveric perfusion models, or high-fidelity simulators. So while some advanced work does occur on donated bodies, it’s not the dominant use of the whole-body donors you picture in the first-year anatomy suite.\n\nHow do students cope emotionally?  \nPrograms differ. Many schools hold a donor-thanksgiving ceremony before or after the course; students sometimes write letters to donor families or maintain journals. Surveys show reactions ranging from detached curiosity to profound gratitude, but I don’t have representative data to claim “most students say it feels respectful but strange.” That phrasing was my shorthand, not a documented consensus.\n\nBottom line: cadaveric dissection remains central to learning human anatomy, but exactly what is practiced—and how students are supported—varies widely among institutions and countries.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768174001,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 433,
+    "prompt_tokens": 939,
+    "total_tokens": 1372,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

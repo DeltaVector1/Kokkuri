@@ -1,0 +1,77 @@
+**Problem:** Given a 2D array of 1s and 0s, count the number of regions of 1s that are connected horizontally or vertically (not diagonally).
+
+**Approach:**
+1. Use a **BFS/DFS** approach to explore neighboring 1s.
+2. Keep track of visited cells to avoid revisiting.
+3. Use a queue (BFS) or a depth-first search stack to expand cells.
+4. Each new cell visited adds to the count of regions.
+
+**Code (Python):**
+```python
+import sys
+
+def count_regions(matrix):
+    """
+    Count regions of 1s in a 2D array.
+
+    Args:
+        matrix (list of lists): 2D array of integers (0/1).
+
+    Returns:
+        int: Total number of regions.
+    """
+    rows, cols = len(matrix), len(matrix[0])
+    if not matrix:  # Empty array
+        return 0
+
+    # Initialize region count
+    regions = 1  # Initial region: all cells alone
+    visited = [[False] * cols for _ in range(rows)]
+
+    # BFS/DFS from a random cell
+    queue = [(0, 0)]
+    visited[0][0] = True
+
+    while queue:
+        r, c = queue.pop(0)
+        if 0 <= r < rows and 0 <= c < cols and matrix[r][c] == 1 and not visited[r][c]:
+            regions += 1
+            visited[r][c] = True
+
+            # Explore neighbors (except diagonals)
+            if c + 1 < cols and not visited[r][c + 1]:
+                queue.append((r, c + 1))
+            if c - 1 >= 0 and not visited[r][c - 1]:
+                queue.append((r, c - 1))
+            if r + 1 < rows and not visited[r + 1][c]:
+                queue.append((r + 1, c))
+            if r - 1 >= 0 and not visited[r - 1][c]:
+                queue.append((r - 1, c))
+
+    return regions
+
+def main():
+    lines = sys.stdin.read().strip().split('\n')
+    matrix = []
+    for line in lines:
+        row = list(line)
+        matrix.append(row)
+    
+    result = count_regions(matrix)
+    print(result)
+
+if __name__ == "__main__":
+    main()
+```
+**Example Usage:**
+```python
+input_array = [
+    [1, 1, 0, 0, 0],
+    [1, 1, 0, 0, 0],
+    [0, 0, 1, 0, 0],
+    [0, 0, 1, 0, 0]
+]
+print(count_regions(input_array))  # Output: 3
+```
+
+This code efficiently counts regions by expanding connected 1s using a queue-based approach. Each new region is marked as visited to prevent double-counting. The time complexity is O(rows \* cols), making it efficient for moderate-sized inputs. The DFS/queue choice depends on personal preference, but both give the same result here. తిరుగుతున్నాయి

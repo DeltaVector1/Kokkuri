@@ -1,0 +1,27 @@
+Certainly! To list the names and emails of all employees in the **Marketing** department, I'll use a simple SQL query.
+
+Here's the query:
+
+```sql
+SELECT 
+    name, 
+    email 
+FROM 
+    employees 
+WHERE 
+    department = 'Marketing';
+```
+
+### Explanation:
+- `SELECT name, email` specifies the columns to include in the result.
+- `FROM employees` tells the database which table to use.
+- `WHERE department = 'Marketing'` filters the results to only include rows where the `department` column is set to "Marketing".
+
+Running this query on your table would give you:
+
+| name      | email       |
+|-----------|-------------|
+| Sarah Johnson | sarah.johnson@company.com |
+| David Miller | david.miller@company.com |
+
+Let me know if you want it formatted differently!

@@ -1,0 +1,82 @@
+在Python中，類的打印輸出結果可以通過 `__repr__` 方法進行控制，這個方法返回當類的對象被轉換成字符串時的結果，通常用於提供更具信息性的表示方式。
+
+### 基本概念
+
+- `__repr__` 是 Python 中的魔法方法之一。
+- 它的作用是為了類的對象提供一個更加“人類可讀”的表示，而不是默認的 `str` 轉換結果。
+- 在調試時，常常使用 `__repr__` 來直觀地查看對象的內部狀態。
+
+### 具體例子
+
+假設我們有一個簡單的 `Person` 類：
+
+```python
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def __repr__(self):
+        return f"Person(name={self.name}, age={self.age})"
+```
+
+#### 打印一個 `Person` 實例：
+
+```python
+p = Person("張三", 25)
+print(p)  # 默認打印結果
+```
+
+打印的結果如下：
+
+```
+Person(name='張三', age=25)
+```
+
+這個輸出展示了對象的名字和年齡，更清晰地表示出 `Person` 的內容。
+
+#### 比較 `str` 轉換
+
+```python
+print(str(p))  # 默認轉換
+```
+
+結果可能類似：
+
+```
+<__main__.Person object at 0x7f2346fd0790>
+```
+
+這個結果不如 `__repr__` 那樣直觀，因為它僅僅是對象的引用地址。
+
+### 其他案例
+
+- 如果類有複雜的屬性，可以在 `__repr__` 中顯示更多細節：
+
+```python
+class ComplexPerson:
+    def __init__(self, name, age, address):
+        self.name = name
+        self.age = age
+        self.address = address
+
+    def __repr__(self):
+        return f"ComplexPerson(name={self.name}, age={self.age}, address={self.address})"
+```
+
+- 可以添加格式化，例如包含單引號或雙引號的字符：
+
+```python
+class QuotedPerson:
+    def __init__(self, name):
+        self.name = name
+
+    def __repr__(self):
+        return f"'{self.name}'"
+```
+
+### 總結
+
+- `__repr__` 提供了類對象的“原始”表示。
+- 使用它可以控制對象的打印格式，加強調試和理解的便利性。
+- 這是進行類設計時常用的一個技巧，有助於代碼的可讀性。

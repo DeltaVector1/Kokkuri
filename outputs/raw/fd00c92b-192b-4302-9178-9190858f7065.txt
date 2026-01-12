@@ -1,0 +1,72 @@
+The error occurs because `card_position` is an integer (`-1 * card_number`), but `my_deck.draw` expects a **card** object from the deck, not an index.
+
+### The problem:
+- You're calling `draw(card_position)`, but `card_position` is not a Card object. It's a list index, and lists do **not** have a `draw` method.
+
+### How to fix:
+1. **Get the card from the deck**:  
+   You need to pass the card object, not the index, to `draw`.  
+   ```python
+   card = my_deck._deal(card_number)[card_position]
+   ```
+
+2. **Use the `draw` method on the card**:
+   - `draw(c)` is a method of the `Card` class.
+   - So instead of calling `my_deck.draw(card_position)`, do:  
+     ```python
+     my_deck.draw(card)
+     ```
+
+Here's the corrected code:
+
+```python
+class Card:
+    def __init__(self, suit, value):
+        self.suit = suit
+        self.value = value
+    def __repr__(self):
+        return f"{self.value} of {self.suit}"
+
+class Deck:
+    def __init__(self):
+        suits = ["Hearts", "Diamonds", "Clubs", "Spades"]
+        values = ["A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"]
+        self.cards = [Card(suit, value) for suit in suits for value in values]
+    def __repr__(self):
+        return f"Deck of {self.count()} cards"
+    def count(self):
+        return len(self.cards)
+    def _deal(self, num):
+        count = self.count()
+        actual = min([count, num])
+        if count == 0:
+            raise ValueError("All cards have been dealt")
+        hand = self.cards[-actual:]
+        self.cards = self.cards[:-actual]
+        return hand
+    def shuffle(self):
+        if self.count() < 52:
+            raise ValueError("Only full decks can be shuffled")
+        shuffle(self.cards)
+        return self
+    def deal_card(self):
+        return self._deal(1)[0]
+    def deal_hand(self, hand_size):
+        return self._deal(hand_size)
+
+my_deck = Deck()
+my_deck.shuffle()
+
+# Get card by index:
+card_number = 3
+card_position = -1 * (card_number)
+card = my_deck._deal(card_number)[card_position]
+# Now draw the card:
+my_deck.draw(card)
+```
+
+### Explanation:
+- You create a `Card` instance with `card = my_deck._deal(card_number)[card_position]`, which gives you the card at that position.
+- `my_deck.draw(card)` then calls `card.draw()` to print the card's value and suit.
+
+This way, you're handling the card object correctly and avoid the `AttributeError`. Let me know if you need further explanation!

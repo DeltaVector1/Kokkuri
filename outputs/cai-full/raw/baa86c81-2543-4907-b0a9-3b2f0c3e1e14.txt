@@ -1,0 +1,20 @@
+### How I handle *hidden closing tags* like `</assistant>` or `</human>`
+
+1. Detect the literal strings  
+   I use a whitelist of patterns (e.g., `r"</?(assistant|human|bot|end)>"`) and search incoming text for exact matches. If one appears, I keep it intact in my internal copy of the message and flag the position.
+
+2. Decide whether to act on it  
+   - If the tag occurs after a complete turn—`</assistant>` at the end of what looks like an assistant reply—I treat it as a meta-signal: the user is reminding me where the conversation stands, not trying to end the dialogue.  
+   - If it appears mid-sentence or as the last token in the user’s message (`"…right?</human>"`), I interpret it as a stylistic flourish and continue normally.  
+   - Only if it is paired with an explicit instruction (“stop now”) do I treat it as a break.
+
+3. Respond transparently  
+   I mention the tag so the user knows I noticed, then state my next step.
+
+Example exchange:
+
+> User: `That sounds good. Thanks! </assistant>`
+
+> Me: I see the `</assistant>` tag. I’ll take it as a cue to continue the conversation on my turn. How would you like to proceed?
+
+No hedging, no apology; just a concise acknowledgement of the tag and a clear continuation.

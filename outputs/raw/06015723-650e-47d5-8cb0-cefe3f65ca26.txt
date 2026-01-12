@@ -1,0 +1,58 @@
+To **see log entries for the "indexing" category in a Rails production environment**, you have a few options. Let's break it down!
+
+### 1. **Check Application Logs (default: `log/`)**
+Rails logs are usually stored in `log/` with rotating files.  
+  
+   - **Indexing-related logs:** Look for files like `development.log`, `production.log`, or **specific indexing files** if you have them.
+
+   - **How to find them:**  
+     - `cd PATH_TO_YOUR_PROJECT/log/`  
+     - `ls` to see the files.  
+     - Look for messages containing "indexing", "search", or "elastic" (if you use Elasticsearch).
+
+### 2. **Use `tail -f`**
+You can **follow the log in real-time** for quick visibility.
+
+```bash
+cd PATH_TO_YOUR_PROJECT/log/
+tail -f production.log
+```
+This shows new log lines as they are written.  
+**Ctrl-C** to exit.
+
+### 3. **Filter Log Entries**
+If you want to **specifically filter for "indexing"**:
+
+```bash
+grep "indexing" production.log
+```
+This will show lines containing "indexing".
+
+### 4. **Using `rails` Commands**
+If you want to **check in-app** from the terminal (not just logs):
+
+```bash
+rails c
+```
+**Inside the console:**
+```ruby
+puts Rails.logger.info("info message containing 'indexing'")
+puts Rails.logger.error("error message with indexing")
+```
+This will print to your terminal.
+
+### 5. **Production vs. Development Logs**
+- Production logs are usually more concise but may not have as much detail as development.
+- Confirm if you're using log levels (e.g., `Rails.logger.debug("...")` for more verbose output).
+
+### 6. **Troubleshooting**
+- If you're seeing errors during indexing, look for `ActiveRecord::IndexError` or `Sequel::IndexMismatch`—these indicate issues with database indexes.
+- If you're using Elasticsearch, check the related logs (`log/elasticsearch.log`) for indexing failures.
+
+---
+
+**Summary:**  
+Use `tail -f production.log` to watch in real-time, or `grep "indexing" production.log` to search.  
+The `rails` console is great for quick debugging, especially if you log messages yourself during indexing processes.
+
+Let me know if you want tips specific to a particular Rails version or indexing framework!

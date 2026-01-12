@@ -1,0 +1,37 @@
+{
+  "id": "a780c06a3ae7499598e57a3c4f648849",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "ATP-dependent glucose transport uses the sodium-glucose symporter SGLT1 (intestine, kidney) to pull glucose uphill, powered by the Na⁺ gradient that ATP-driven pumps maintain. Facilitated diffusion uses GLUT transporters: they let glucose slide down its own gradient without ATP.\n\nAn obligate uniporter is a membrane protein that can only move a single solute in one direction; all GLUT transporters are obligate uniporters for glucose.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168517,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 864,
+    "total_tokens": 962,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "9fd2e29ce57549e791d109dee2179cb9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "```python\nprint(\"Hello World!\")\nprint(\"This is a test of the AI code interpreter.\")\n```\n\n```plaintext\nHello World!\nThis is a test of the AI code interpreter.\n```\n\nI execute code deterministically, yet I’m still an LLM—my runtime is simulated, not a true Python interpreter. Still, for snippets like this, the output above is exactly what the CPython REPL would return.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167087,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 212,
+    "total_tokens": 297,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

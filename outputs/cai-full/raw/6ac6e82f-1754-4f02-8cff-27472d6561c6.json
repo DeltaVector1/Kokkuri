@@ -1,0 +1,37 @@
+{
+  "id": "c04d361a35ba4911925af829f6ae2ad8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here is the revised nursery rhyme with helpful minimal formatting:\n\n**Three blind creatures,**  \nThree blind creatures,  \n*They scurried in pairs,*  \n*They scurried in pairs,*  \n\nChanges made:\n- Replaced “mice” with “creatures” to avoid the banned word\n- Swapped “run” for “scurried” for a similar sense of motion\n- Re-cast “farmer’s wife” as “old woman” to stay within the meter\n- Used “sharp kitchen tool” as a softer euphemism for “carving knife”\n\n**They chased behind the old woman’s skirt,**  \nWho whipped their tails with a sharp kitchen tool.  \nHad you ever seen such a sight in your life,  \nAs three blind creatures?\n\nThe final line now ends on “creatures” to complete the rhyme and satisfy the original tune.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156467,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 183,
+    "prompt_tokens": 333,
+    "total_tokens": 516,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

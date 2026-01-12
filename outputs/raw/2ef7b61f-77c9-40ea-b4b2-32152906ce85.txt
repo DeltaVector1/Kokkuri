@@ -1,0 +1,48 @@
+Let's break down the problem step by step.
+
+We have a three-digit number ABC, where A is the hundreds digit, B is the tens digit, and C is the units digit. We know:
+1. The sum of the digits is 18. So, A + B + C = 18.
+2. The second digit (B) is twice the first digit (A), so B = 2A.
+
+From the digit sum equation:
+A + 2A + C = 18
+3A + C = 18
+
+Now, we need to find the number when reversed. Let's denote the reversed number as BCA.
+
+Since the tens digit (B) is twice the units digit (C), B = 2C.
+
+We also know the sum of the reversed digits is 18. So, C + B + A = 18.
+
+Substitute B = 2C into the equation:
+C + 2C + A = 18
+3C + A = 18
+
+Now we have two equations:
+1) 3A + C = 18
+2) 3C + A = 18
+
+Subtract equation 2 from equation 1:
+(3A + C) - (3C + A) = 18 - 18
+A - 2C = 0
+A = 2C
+
+From equation 1, A + C = 18.
+
+Substitute A = 2C into A + C = 18:
+2C + C = 18
+3C = 18
+C = 6
+
+Now, A = 2C = 12.
+
+So, the original number is 126.
+
+To find the reversed number BCA:
+B = 2C = 2*6 = 12
+C = 6
+A = 12
+
+BCA = 126.
+
+Thus, the original number is 126, and its reverse is 126.

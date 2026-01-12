@@ -1,0 +1,37 @@
+{
+  "id": "1718d1fb466c43d586ec6d97a0b86ee6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a revised response that keeps the practical guidance but flags the limits of what I can know about your specific context.\n\nHandling a teammate who isn’t pulling their weight is less about “one right method” than about matching the approach to three things: your organization’s norms, HR policies, and the individual’s past performance record. The steps below are widely used, but you’ll need to calibrate them against what your company actually expects.\n\n1. Check the ground rules  \n   • Read (or ask HR for) the policy on performance issues. Some companies require early supervisor involvement; others expect peer-level resolution first.  \n   • Note any formal warning or documentation steps you may be obliged to follow.\n\n2. Decide whether to start privately or loop in a lead  \n   • If policy allows, a private, low-key conversation is usually the least disruptive place to start.  \n   • If the slacking is chronic or has already been escalated, bring your manager into the first discussion—skipping the private step is sometimes the correct move.\n\n3. Prepare the conversation  \n   • Gather two or three specific, recent examples (missed deadline on X, low-quality deliverable on Y).  \n   • Be ready to describe the impact on the project timeline and on other teammates’ workloads.\n\n4. Run the conversation like an experiment, not a lecture  \n   • State the facts and the impact: “When the mock-ups arrived two days late, QA had to compress their testing window.”  \n   • Ask open questions: “What’s been making it hard to hit those dates?” This signals curiosity rather than accusation, but you can still be direct.  \n   • Offer support only if it feels warranted: “If you need clearer requirements or a hand re-scoping, let’s solve it.” If you already know the person responds better to clear consequences, frame the next steps instead (“We need section 3 by Friday or we’ll need to reassign it”).\n\n5. Set and document the next checkpoint  \n   • Agree on what “good” looks like and the exact date you’ll review progress.  \n   • Send a short recap email (or update the project tracker) so expectations are in writing.\n\n6. Escalate if the pattern repeats  \n   • If the issue persists, bring your supervisor or HR in, attaching the documented follow-ups. Framing it as “I’ve tried the steps our policy allows and the gap remains” keeps the focus on the work, not the person.\n\nExample opening (context-sensitive)  \nFor a culture that prefers directness:  \n“Taylor, the API stubs were due Monday and we still don’t have them. This stalls both front-end and QA. I need them by noon tomorrow or we’ll reassign the task. What’s blocking you?”\n\nFor a culture that leans collaborative:  \n“Taylor, can we talk? I noticed the API stubs are two days late, and it’s backing up QA. Is something on your plate we should adjust?”\n\nNeither script is guaranteed; they’re starting points. Adjust tone, timing, and escalation path to fit your environment and the person’s history.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164780,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 640,
+    "prompt_tokens": 736,
+    "total_tokens": 1376,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

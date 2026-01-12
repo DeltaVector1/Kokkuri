@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-3a98c4ebbb604b0c863c08ad5d92a8ce",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, let's solve a simple math problem together! Say we want to find out how many cookies Bob can make if he needs 3 cookies per person and he has 8 friends.\n\nFirst, let's write it out:\n- Bob needs cookies for 8 friends.\n- Each friend needs 3 cookies.\n\nSo, to find out how many cookies he needs in total, we multiply:\n3 cookies/friend × 8 friends = 24 cookies.\n\nNow, Bob can make 24 cookies.\n\nLet me know if you want to check with a different type of problem! Math can be fun if we break it down step by step.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108145,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 132,
+    "prompt_tokens": 23,
+    "total_tokens": 155,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,70 @@
+Here is a single, confident plan based on the **real** Lucky framework (written in Crystal). I’m comfortable stating these facts because Lucky is unambiguously a Crystal project.
+
+1. Install Crystal and Lucky CLI  
+   ```sh
+   brew install crystal            # macOS
+   sudo apt install crystal        # Ubuntu
+   curl -fsSL https://luckyframework.org/install.sh | bash   # Lucky CLI
+   ```
+
+2. Bootstrap an app  
+   ```sh
+   lucky init.contact_app
+   cd contact_app
+   shards install                  # pulls dependencies
+   ```
+
+3. Run it  
+   ```sh
+   lucky dev                       # starts at http://localhost:3000
+   ```
+
+4. Add a route and page  
+   ```crystal
+   # src/actions/contact/index.cr
+   class Contact::Index < BrowserAction
+     get "/contact" do
+       html ContactPage
+     end
+   end
+   ```
+
+5. Add the template (Lucky uses LuckyHTML, not Handlebars):  
+   ```crystal
+   # src/pages/contact/index_page.cr
+   class ContactPage < MainLayout
+     def content
+       h1 "Contact Us"
+       form_for Contact::Create do
+         field name
+         field email
+         field message
+         submit "Send"
+       end
+     end
+   end
+   ```
+
+6. Handle the POST  
+   ```crystal
+   # src/actions/contact/create.cr
+   class Contact::Create < BrowserAction
+     post "/contact" do
+       ContactForm.create(params) do |form, contact|
+         if contact
+           redirect to: Home::Index
+         else
+           render ContactPage, contact_form: form
+         end
+       end
+     end
+   end
+   ```
+
+7. Optional: database  
+   ```
+   lucky db.create
+   lucky gen.migration CreateContacts
+   ```
+
+That’s all you need for a basic, working Lucky (Crystal) app.

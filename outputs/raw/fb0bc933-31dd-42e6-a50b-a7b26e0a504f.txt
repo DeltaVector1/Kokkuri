@@ -1,0 +1,54 @@
+A multi-label image classifier is a type of image classification model that can assign **multiple labels** to a single image, instead of just one. This is different from traditional binary or multi-class classification, where an image is typically categorized into one and only one category.
+
+### Why Multi-label Classification?
+
+Many real-world image datasets have **multiple, overlapping labels** that can apply to the same image. For example:
+- An image of a dog might be labeled as "dog", "animal", and "pet".
+- A photo of a beach could also be "beach", "landscape", and "tourism".
+
+### How Multi-label Classification Works
+
+#### 1. Problem Formulation
+- **Input:** An image
+- **Output:** A set of labels (not just one)
+
+#### 2. Training Phase
+- The model learns to associate images with multiple labels (e.g., *dog*, *animal*, *pet*).
+- This requires training on data where each image has both a target label and a set of possible labels (e.g., "dog": {"animal", "pet", "breed"}).
+
+#### 3. Prediction
+- For a new image, the model predicts a **probability distribution** over the possible labels.
+- The labels with the highest probabilities are returned as the predicted set.
+
+#### 4. Loss Function
+- Commonly uses **F1-score (harmonic mean of precision and recall)**, which accounts for both true positives and false negatives.
+
+#### 5. Examples of Use Cases
+- Image search (e.g., "find images of dogs and beaches" returns both labels)
+- Object detection and scene understanding in computer vision
+
+### Differences from Other Classifiers
+
+**a. Binary vs. Multi-label**
+- Binary: One label ("is this a dog?").
+- Multi-label: Multiple labels possible ("dog", "cat", "person", "building").
+
+**b. Probabilistic vs. Categorical**
+- Binary/Multiclass often outputs a single label with confidence.
+- Multi-label outputs a set of labels, each with its own probability (e.g., "dog: 0.8, cat: 0.1, person: 0.1").
+
+**c. Handling Overlapping Categories**
+- Multi-label can capture categories that "overlap" (e.g., "beach" and "tourism" may both apply to the same image).
+
+**d. Complexity**
+- Multi-label models are generally more complex (more parameters, more training data needed).
+
+**e. Evaluation Metrics**
+- In addition to accuracy, metrics like **F1-score** or **micro-averaged precision/recall** are used to evaluate performance.
+
+### Example Workflow
+- **Data:** Images with labels like {"dog", "cat", "animal"}.
+- **Training:** Model learns to predict these labels together.
+- **Prediction:** For a new image, the model outputs a label set (e.g., {"dog", "animal", "person"}).
+
+In summary, multi-label image classifiers are designed to handle the complexity of real-world images, where a single image can belong to multiple categories simultaneously. This makes them essential in applications like search, object detection, and scene understanding.

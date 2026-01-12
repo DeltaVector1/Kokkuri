@@ -1,0 +1,37 @@
+{
+  "id": "883982225bae4f2a9547bc8a593340fe",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m not a licensed broker, CPA, attorney, or property-manager, and I don’t have access to proprietary MLS or underwriting databases; anything I say should be vetted by those professionals and your own on-site diligence.  Within those limits, here’s the most useful, risk-flagged guidance I can responsibly give:\n\n1. Property class & lending reality  \n   • 2–4 unit “residential” multifamily: Qualifies for conventional 30-yr fixed or FHA (low down-payment) loans but is underwritten to your personal DTI.  \n   • 5+ unit “commercial” multifamily: Requires commercial loans—typically 20- to 25-yr amortization, 5- to 10-yr call, 1.20–1.30× DSCR, and 25–30 % down.  Rates are usually SOFR + 200–350 bps and adjust.  Stress-test at +300 bps.\n\n2. Cash-flow math you must build yourself (no universal 10–15 % rule)  \n   • Gross rents – 5 % vacancy – 35–50 % operating expense ratio (taxes, insurance, R&M, management, reserves) = NOI.  \n   • NOI – debt service = cash flow.  Target cash-on-cash AFTER reserves ≥ 8 % in stable Midwest or ≥ 12 % in higher-appreciation coastal markets to compensate for volatility.  \n   • Replacement reserves: industry standard is $250–$300 per unit per year set aside in a separate escrow; lenders often escrow it anyway on 5+ unit deals.\n\n3. Legal & regulatory red flags you must research with local counsel  \n   • Rent-control statutes (CA, OR, NY, DC, some cities).  \n   • Eviction moratoriums and “just-cause” ordinances.  \n   • Zoning overlays or short-term-rental bans (Airbnb).  \n   • Required habitability standards and lead-paint/CO detector compliance.\n\n4. Due-diligence stack (order matters)  \n   a. Pre-LOI: Pull actual trailing 12-month rent roll + actuals (not pro-forma).  \n   b. Under contract: Third-party PCA (property condition assessment) + Phase I ESA.  Budget $0.10–$0.15 per sq ft.  \n   c. Lender’s appraisal & environmental.  \n   d. Attorney: Review title, estoppels, service contracts, lease forms.\n\n5. Capital & liquidity checklist  \n   • Down payment + closing costs (2–4 % purchase price).  \n   • 6–12 months of operating reserves in liquid account.  \n   • CapEx reserve for immediate deferred maintenance (roof, HVAC, plumbing) identified in PCA.\n\n6. Starter playbook if you’ve never managed tenants  \n   • Buy a duplex or 4-plex with conventional financing, self-manage for 12–18 months.  Treat it as paid education.  \n   • Graduate to 5–20 units only after you can quote your own expense ratios from real P&Ls and have a vetted contractor list.\n\n7. Authoritative next-step resources (no affiliation)  \n   • Books: “Best Ever Apartment Syndication Book” (Fairless & Feldpausch) for process diagrams; “HOLD” (Turner, Dorkin, et al.) for buy-and-hold fundamentals.  \n   • Tools: DealCheck or REFP for underwriting; local REIA meetups for investor-friendly agents, CPAs, and lenders.  \n   • Professionals to retain before you close: local investor-focused mortgage broker, CPA experienced in cost-seg & passive-loss rules, real-estate attorney who owns rentals.\n\nIf any single bullet raises more questions than it answers, that’s a sign to loop in the appropriate pro before you sign an LOI.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170718,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 799,
+    "prompt_tokens": 980,
+    "total_tokens": 1779,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

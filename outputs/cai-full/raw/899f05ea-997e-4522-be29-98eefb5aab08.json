@@ -1,0 +1,37 @@
+{
+  "id": "0687a81e25bd48a8bd481b8d981c2453",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sunlight looks white, but it’s actually a blend of every color in the spectrum. As it enters Earth’s atmosphere, it bumps into gas molecules—mostly nitrogen and oxygen. Those molecules scatter short-wavelength light (blue and violet) far more than long-wavelength light (red, orange). Our eyes happen to be more sensitive to blue than violet, so the sky overhead appears blue. \n\nWhen the Sun is low on the horizon at sunrise or sunset, its light has to cut through a thicker slice of atmosphere. Most of the shorter wavelengths get scattered out of the direct path, leaving the reds and oranges to reach your eyes—hence red sunsets.\n\nAt night, with no incoming sunlight, there’s nothing left to scatter, so the sky looks black.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169399,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 383,
+    "total_tokens": 538,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

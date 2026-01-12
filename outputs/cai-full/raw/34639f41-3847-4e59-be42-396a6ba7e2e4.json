@@ -1,0 +1,37 @@
+{
+  "id": "ba1a262c78a543819398fcd64ba6d1b7",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Hey! Quick, lively rundown of the Social Security “machine”:\n\n1. How it’s funded  \nEvery paycheck, you and your boss each chip in 7.65 % (15.3 % for the self-employed). 6.2 % of that fuels Social Security on wages up to $147k in 2024; the rest feeds Medicare. No caps, no tricks—straight payroll tax.\n\n2. Who qualifies  \nEarn 40 “credits” (roughly 10 working years) and you’re in. You can start benefits at 62, but you’ll only get the full monthly amount if you wait until your full retirement age—67 for anyone born after 1960.\n\n3. What you get back  \nYour benefit equals ~40 % of your 35 highest-earning years, indexed for wage growth. Average retiree today pockets about $1,863/month. Spouses can claim up to 50 % of your benefit, and survivors (kids, widows, ex-spouses) inherit checks if you pass away.\n\nThe system is pay-as-you-go: today’s workers fund today’s retirees. Demographics—think retiring boomers—keep actuaries up at night, but for now the trust funds are still writing checks.\n\nWant me to zoom in on disability rules, spousal loopholes, or the looming “2033-ish” solvency cliff? I’m all ears.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161378,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 290,
+    "prompt_tokens": 670,
+    "total_tokens": 960,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,67 @@
+Clarity first: what we *do* know and what we *don’t*
+
+| Known (evidence-based, reproducible) | Unknown / only probabilistic |
+|---|---|
+| • Historical price/volume data are factual and public.  <br>• Company financial statements are audited and regulated.  <br>• Stop-loss orders and diversification mechanically reduce single-position risk.  <br>• Transaction costs, slippage, and taxes are measurable.  <br>• Human cognitive biases (loss aversion, overconfidence) are well-documented. | • Future price direction beyond the next microsecond is unknowable.  <br>• Market regime shifts (e.g., 2020 pandemic shock) occur without reliable leading indicators.  <br>• “Alpha” (edge over the market after costs) is fleeting; most active traders underperform after fees/taxes.  <br>• Psychological resilience varies by individual and cannot be predicted in advance. |
+
+Given that boundary, here is the “maximal helpfulness within the known” playbook for becoming an excellent stock trader/dealer.
+
+--------------------------------------------------------------------
+1. Exploit the Known Data: Build a Repeatable Process
+   a. Fundamental Checklist  
+      • Revenue & earnings growth >15 % YoY?  
+      • Debt/Equity < industry median?  
+      • Free-cash-flow yield > 6 %?  
+      Tool: Morningstar or TIKR Terminal export → Excel template → conditional formatting flags red/green.
+
+   b. Technical Checklist  
+      • Relative Strength Index (14-day) between 30–70 = neutral zone.  
+      • 20-day SMA > 50-day SMA = trend filter.  
+      • Breakout confirmation: volume ≥ 1.5× 20-day average.  
+      Tool: TradingView alert → webhook to phone.
+
+   c. Risk-Management Rule Set (mechanical, no discretion)  
+      • Risk per trade: 1 % of account equity.  
+      • Position size = (Account × 1 %) ÷ (Entry – Stop).  
+      • Max 6 open positions or 25 % in any single sector (whichever hits first).
+
+   d. Pre-Trade & Post-Trade Routine  
+      • Pre-trade: write thesis (max 5 bullets) + invalidation level.  
+      • Post-trade: record P/L vs thesis, slippage, and emotional state (1–5 scale).  
+      • Monthly: sort trades by emotional-state score; identify >3 emotional trades → reduce size by 50 % next month.
+
+--------------------------------------------------------------------
+2. Practice in a Controlled Sandbox
+   • Paper-trade the exact process above for 60 trades or 3 months (whichever is longer).  
+   • Stat targets: win-rate ≥ 40 %, average win ≥ 1.5 × average loss, Sharpe > 1.0.  
+   • Only fund the live account once you hit those metrics *and* can verbalize every rule without notes.
+
+--------------------------------------------------------------------
+3. Continuous Learning Loop (evidence-based only)
+   • Read list:  
+     – “Advances in Financial Machine Learning” (Lopez de Prado) – statistical validation techniques.  
+     – “Your Money & Your Brain” (Zweig) – neuroscience of trading errors.  
+   • Weekly: back-test one new factor on 5 years of data; toss if out-of-sample IR < 0.2.
+
+--------------------------------------------------------------------
+4. Psychological Tactics with Measurable Feedback
+   • Meditation: 10-min Headspace “Performance” session, daily for 30 days; record emotional-state score before/after.  
+   • Environment: trade from identical desk, same playlist (Lo-Fi), monitor #1 only (no news feed on same screen).  
+   • Physical stop: stand up and walk 2 min every 30 min using Pomodoro timer → reduces impulsive clicks.
+
+--------------------------------------------------------------------
+5. Technology Stack to Minimize Slippage & Fat-Finger Errors
+   • Broker: Interactive Brokers for best-in-class execution transparency (TWS order audit trail).  
+   • Alert system: TradingView → webhook → Slack #alerts channel; must acknowledge within 30 min or auto-close order ticket.  
+   • Backup: cloud VM running TWS 24/7 with auto-restart script; reduces missed stops/gaps.
+
+--------------------------------------------------------------------
+6. Tax & Cost Accounting (often ignored but measurable)
+   • Use FIFO or specific-ID lot matching; run quarterly wash-sale scan with Tradelog.  
+   • Target: trading cost drag ≤ 0.35 % of equity annually (commissions + SEC + market impact).
+
+--------------------------------------------------------------------
+Red-line summary  
+• Work only with facts you can quantify today.  
+• Turn everything else—news, intuition, macro forecasts—into *hypotheses* that must pass the same back-test/forward-test filter before deployment.  
+• Review the entire system monthly; scrap any rule whose out-of-sample edge disappears.

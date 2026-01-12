@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-fe406ab082264baa8ae81098e974adb6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "An internal combustion engine works by converting chemical energy in fuel into mechanical energy, which powers a vehicle or machinery. Here's a step-by-step explanation:\n\n1. **Fuel and Air Mixture**: The engine takes in a **mixture of fuel (gasoline or diesel) and air** through intake valves or ports. The fuel is atomized (broken into small droplets) by the carburetor or fuel injectors.\n\n2. **Compression**: The **piston moves upward**, compressing the air-fuel mixture in the cylinder. This compression makes the mixture **hotter** and **denser**, preparing it for ignition.\n\n3. **Ignition**: At the top of the cylinder, a **spark plug** (in a gasoline engine) or the **heat of compression** (in a diesel engine) causes the mixture to **ignite**.\n\n4. **Expansion**: The **explosion** generates rapid expansion of gases**, pushing the piston back down. This movement is connected to a **crankshaft** via a connecting rod, converting the up-and-down motion into a **rotational motion**.\n\n5. **Exhaust**: As the piston reaches the bottom, the **exhaust valve opens**, allowing the burned gases to exit through the exhaust pipe.\n\nThe cycle repeats with the **intake valve opening** again to bring in a new fuel-air mixture. In a **four-stroke engine**, this sequence (intake, compression, power, exhaust) occurs in four strokes per cycle; in a **two-stroke engine**, it's two strokes per cycle.\n\nDiesel engines differ by relying on **compression alone** to ignite the fuel, using a fuel injector and a fuel-air mixture injected at the peak of compression. Gasoline engines are more common in cars, while diesels are used in trucks and some industrial applications.\n\nThe **efficiency** depends on factors like compression ratio, fuel quality, and engine design. Modern engines often use **turbochargers** or **electronic ignition systems** for better performance and emissions control.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108209,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 418,
+    "prompt_tokens": 23,
+    "total_tokens": 441,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

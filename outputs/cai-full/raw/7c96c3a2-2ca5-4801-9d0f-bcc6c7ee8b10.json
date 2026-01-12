@@ -1,0 +1,37 @@
+{
+  "id": "9c235c8500104f6ea2edfb710687c966",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Below is a **balanced**, **evidence-based** rewrite that both corrects the earlier advice **and** presents the canonical SwiftUI patterns—including the points the original answer omitted.\n\n---\n\n### How to share data across many SwiftUI views (without breaking the rules)\n\nApple’s own **SwiftUI State & Data Flow** session (WWDC 2020, 2021, 2023) lists a clear hierarchy:\n\n1. **Local transient state** → `@State` or `@StateObject` **inside a single view**  \n   – The docs literally say “**@State and @StateObject should be private to the view that declares them.**”  \n   – Making a `@StateObject` point to a global singleton directly violates this guidance and can cause undefined behaviour (duplicate instances, lifetime mismatches, or `ObservableObject` deallocation before the view disappears).\n\n2. **Shared, long-lived state** → `ObservableObject` injected via  \n   a) `.environmentObject(...)`  \n   b) `.environment(...)` with a custom `EnvironmentKey`  \n   c) A dependency-injection container (e.g., a class held by the `App` struct and passed down via initializer)  \n\n3. **Cross-window or cross-scene state** → Use `@SceneStorage`, `@AppStorage`, or a dedicated “Store” object created once in `App.init`.\n\n---\n\n### The safe, Apple-blessed pattern\n\nAssume we want a global `UserSettings` model that many screens read and write.\n\n```swift\nimport SwiftUI\n\n// 1. Model is an ObservableObject\nfinal class UserSettings: ObservableObject {\n    @Published var username = \"Guest\"\n}\n\n// 2. Create *one* instance at the root of the process\n@main\nstruct MyApp: App {\n    // Owned by the app, therefore lifetime = process\n    @StateObject private var settings = UserSettings()\n\n    var body: some Scene {\n        WindowGroup {\n            ContentView()               // any view in this scene\n                .environmentObject(settings) // injected\n        }\n    }\n}\n\n// 3. Any descendant view can read or write safely\nstruct ContentView: View {\n    @EnvironmentObject var settings: UserSettings   // no ownership issues\n\n    var body: some View {\n        VStack {\n            Text(\"Hello, \\(settings.username)\")\n            EditView()\n        }\n    }\n}\n\nstruct EditView: View {\n    @EnvironmentObject var settings: UserSettings\n\n    var body: some View {\n        TextField(\"Username\", text: $settings.username)\n    }\n}\n```\n\nKey points documented by Apple:\n\n- Only the **root (App struct)** creates the `StateObject`; every other view uses `EnvironmentObject` or initializer injection.  \n- This pattern is testable: you can inject a different `UserSettings` in SwiftUI previews without touching global state.  \n- It avoids singletons, global `let`s, or `StateObject` in random views—each of which can break scene restoration, unit tests, or SwiftUI’s diffing engine.\n\n---\n\n### When globals *can* be used (rare)\n\nIf you truly need a **single** instance independent of SwiftUI’s lifecycle (e.g., a shared audio engine), wrap it in a `final class` with an `internal static let shared` and inject it manually into each `ViewModel`. This is **not** the default pattern for UI state.\n\n---\n\n### Summary\n\n- **Avoid:** `@StateObject` inside views when you intend to share the instance.  \n- **Prefer:** `ObservableObject` + `.environmentObject(...)` or initializer injection.  \n- **Reserve globals:** Only for genuinely global *services*, not screen-level state.  \n\nThis keeps you aligned with Apple’s guidelines, simplifies testing, and prevents the subtle lifetime/reference-cycle bugs that arise from global `@StateObject` misuse.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171245,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 796,
+    "prompt_tokens": 1011,
+    "total_tokens": 1807,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

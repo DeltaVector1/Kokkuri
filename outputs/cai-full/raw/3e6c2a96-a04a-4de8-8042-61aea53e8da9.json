@@ -1,0 +1,37 @@
+{
+  "id": "a8f0b94b85794a41bdd20678661af573",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The heaviest nucleus whose existence has been confirmed is oganesson-294 (Z = 118).  Elements just beyond it—up to about Z = 120—have been glimpsed fleetingly in heavy-ion accelerator experiments, but their half-lives drop below a millisecond.  \n\nTheoretical models that combine the liquid-drop model, shell corrections, and Coulomb-energy estimates converge on Z ≈ 172–175 as an absolute ceiling.  Beyond this point the Coulomb repulsion becomes so dominant that the nucleus would fission essentially instantaneously; no force we know of can bind that many protons together.  \n\nSo, while the periodic table may ultimately stretch a few steps past 118, any nucleus with more than ~172 protons is almost certainly beyond reach—even in principle—because the nucleus would tear itself apart faster than any known process could create it.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171673,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 179,
+    "prompt_tokens": 452,
+    "total_tokens": 631,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

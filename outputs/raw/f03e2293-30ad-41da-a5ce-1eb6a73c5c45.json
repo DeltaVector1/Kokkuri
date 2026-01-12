@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-f3b95d2f3d2348adb4fbc374cbf5bea8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here's a TypeScript type definition for the given JSON data:\n\n```typescript\ninterface Todo {\n  id: number;\n  text: string;\n  completed: boolean;\n}\n\n// Example usage:\nconst todos = [\n  { id: 1, text: \"Take out the trash\", completed: true },\n  { id: 2, text: \"Buy groceries\", completed: false },\n  { id: 3, text: \"Do laundry\", completed: false }\n];\n\nfor (const todo of todos) {\n  console.log(`Task: ${todo.text}, Completed: ${todo.completed ? \"Yes\" : \"No\"}`);\n}\n\nconsole.log(\"All tasks:\", todos.length);\n```\n\n### Explanation:\n- **`Todo` interface**: Defines the shape of each todo item with `id` (number), `text` (string), and `completed` (boolean).\n- **TypeScript's \"object literal type\"**: Each item in the array is an object matching the `Todo` interface.\n- **Type safety**: The `todo` variable in the for loop is correctly inferred as an array of `Todo` objects.\n- **Logging**: We use template strings to format the output, and the type system ensures the `id`, `text`, and `completed` properties are correctly accessed.\n\nYou can use this definition to:\n- Validate the input data against the type when parsing JSON.\n- Access and manipulate the data safely in your application.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108329,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 298,
+    "prompt_tokens": 122,
+    "total_tokens": 420,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

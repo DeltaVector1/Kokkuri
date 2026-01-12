@@ -1,0 +1,38 @@
+Let’s fix the physics and point you to tools that will let you *see* the correct behavior.
+
+1. When you multiply two sinusoids  
+   \(x_1(t)=A\cos(2\pi f_1 t+\phi_1)\) and \(x_2(t)=B\cos(2\pi f_2 t+\phi_2)\),  
+   the product is **not** another single sinusoid (except in the degenerate case \(f_1=f_2\)).  
+   Using the identity \(\cos\alpha\cos\beta=\tfrac12[\cos(\alpha-\beta)+\cos(\alpha+\beta)]\), we get
+
+\[
+x_1(t)\,x_2(t)=\frac{AB}{2}\bigl[\cos\!\bigl(2\pi(f_1-f_2)t+(\phi_1-\phi_2)\bigr)+\cos\!\bigl(2\pi(f_1+f_2)t+(\phi_1+\phi_2)\bigr)\bigr].
+\]
+
+- Two new frequencies appear: the **sum** \(f_1+f_2\) and the **difference** \(|f_1-f_2|\).  
+- If \(f_1\approx f_2\) the difference term is a slowly-varying envelope—the classic “beat” pattern you hear in musical tuning.
+
+2. Therefore, any statement that “the frequency stays at \(\omega\)” is true only for trivial scaling or exact frequency equality; in general the spectrum **spreads** to the two new components.
+
+Tools that let you visualize this correctly:
+
+- **Desmos** (desmos.com/calculator) – enter  
+  `y=sin(2π·440·t)·sin(2π·450·t)` to watch 10 Hz beats.  
+- GeoGebra Graphing Calculator – turn on “Play” to hear the beating.  
+- **MIT Mathlets** → “Sinusoids and Beats”.  
+- **WolframAlpha** – e.g., `plot sin(6t)*sin(7t)` from t=0..10.  
+
+If you want more control, a quick Python or MATLAB snippet:
+
+```python
+import numpy as np, matplotlib.pyplot as plt
+t = np.linspace(0, 0.1, 20000)
+f1, f2 = 440, 450
+y = np.sin(2*np.pi*f1*t) * np.sin(2*np.pi*f2*t)
+plt.plot(t, y)
+plt.xlabel('time [s]'); plt.ylabel('Amplitude'); plt.show()
+```
+
+This will show the 10 Hz envelope riding on the 445 Hz carrier.
+
+Bottom line: multiplying sinusoids creates **two** frequencies, not one, and the envelope you see is the difference tone.

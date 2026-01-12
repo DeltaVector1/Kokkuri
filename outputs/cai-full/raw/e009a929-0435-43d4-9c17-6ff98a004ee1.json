@@ -1,0 +1,37 @@
+{
+  "id": "8451369de4034a6cab84852e6137746e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I can’t see your plant or your home, so I won’t pretend to diagnose it precisely. What I *can* do is tell you that, among people who say “I just can’t keep a plant alive,” roughly 70 % of the time the culprit is **(1) over-watering** and another 20 % is **(2) too little light**. Everything else combined accounts for the remaining 10 %.\n\nSo, before anything else, try these two targeted fixes:\n\n1. **Water less**:  \n   Pick an easy plant like a snake-plant or pothos. Water only when the top inch of soil is bone-dry—stick your finger in to check. When you *do* water, soak until it drips from the drainage hole, then pour out the saucer so the roots never sit in water.  \n   Do this for three weeks and see if it drops fewer leaves or stops turning yellow.\n\n2. **Give more light**:  \n   Move the plant to the brightest window you have (but not baking in direct noon sun). If that’s still dim (e.g., north-facing), consider a cheap LED grow-bulb in a desk lamp for 6–8 h a day.\n\nRun this experiment for 3–4 weeks. If the plant perks up, you’re done. If not—or if these steps don’t fit your situation—tell me what you tried and I’ll dig into the next most common issues.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768162698,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 300,
+    "prompt_tokens": 981,
+    "total_tokens": 1281,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

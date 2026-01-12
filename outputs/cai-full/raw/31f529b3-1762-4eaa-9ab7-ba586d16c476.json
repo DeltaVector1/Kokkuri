@@ -1,0 +1,37 @@
+{
+  "id": "49d626017b65497c8e1b501f3730b34f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m not certain that any single study has definitively proven how grammar-checkers affect long-term writing ability. The evidence is mixed: some classroom experiments show small but reliable gains in self-editing skill after using software for a semester; others find that students who rely solely on auto-correct actually regress on timed essay tasks. Until more longitudinal research is available, we can’t be sure whether tools reliably “teach” writers or simply mask weaknesses.\n\nProvisional guidance, given the current evidence:\n\n1. Treat the checker’s output as a diagnostic, not a prescription.  \n   • When it flags a passive sentence, open a style handbook and compare its rule to the checker’s suggestion.  \n   • If you don’t understand the rule, write a 2–3 sentence test case, rewrite it three ways, and ask a teacher or peer which version reads best.\n\n2. Systematize your feedback loop.  \n   • Use the tool’s summary of error types (e.g., 12 comma splices vs. 3 subject-verb disagreements) to target one pattern per week.  \n   • After each writing session, choose the single most frequent error and manually correct every instance in the next piece before running the checker. This forces active recall.\n\n3. Schedule “tool-free” writing.  \n   • Once a week draft a 250-word paragraph with the checker turned off. The next day, run the tool and compare its output to your own edits; note any blind spots.\n\n4. Layer human feedback.  \n   • Share the checker-revised and the original, tool-free versions with an experienced reader. Ask which sounded more natural and why. That dialogue fills the explanatory gap the software cannot provide.\n\nIn short, use grammar checkers as an error radar and a prompt for deliberate practice, but pair them with explicit rule study, conscious rewriting, and human commentary.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164695,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 382,
+    "prompt_tokens": 530,
+    "total_tokens": 912,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

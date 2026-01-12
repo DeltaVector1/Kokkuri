@@ -1,0 +1,37 @@
+{
+  "id": "d487d23d41d64e8daf7fbab75f3a6266",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I don’t have live access to the internet. My knowledge comes from a fixed dataset that was last updated in October 2023. I can’t browse the web, pull in new pages, or check current headlines, stock prices, or sports scores. What I can do is draw on that pre-existing body of information—and on any sources you share with me directly—to help answer questions or dig into topics.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163841,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 363,
+    "total_tokens": 446,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

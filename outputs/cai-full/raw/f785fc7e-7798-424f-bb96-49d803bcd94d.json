@@ -1,0 +1,37 @@
+{
+  "id": "918ad50a8fc4413296ef87fedf306b43",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The dress code depends on how formal the dinner is. If the invitation does not specify, assume a conservative interpretation of “fancy”:\n\n1. Semi-formal  \n   - Men: dark suit, white or light shirt, polished shoes.  \n   - Women: knee-length cocktail dress or tailored separates, closed-toe heels.\n\n2. Black-tie optional  \n   - Men: tuxedo or dark suit with black bow or long tie.  \n   - Women: floor-length gown or sophisticated cocktail dress; jewelry understated.\n\nAvoid: jeans, sneakers, loud prints, or excessive skin.\n\nCall the venue or host if the details remain unclear.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170742,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 131,
+    "prompt_tokens": 758,
+    "total_tokens": 889,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

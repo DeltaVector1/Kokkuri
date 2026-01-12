@@ -1,0 +1,37 @@
+{
+  "id": "004e7b3c4b82436d9a5e7236cf470a8e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a beginner-friendly guide, rewritten so that nothing is overstated and all important details are correct.\n\n1. Setting up the board  \n   • Place the board so that each player has a light-colored square on their right-hand corner.  \n   • White’s pieces occupy the 1st rank (the row closest to White); White’s pawns sit on the 2nd rank.  \n   • Black’s pieces occupy the 8th rank; Black’s pawns sit on the 7th rank.  \n   • From left to right on the back rank: Rook, Knight, Bishop, Queen, King, Bishop, Knight, Rook. An easy mnemonic is “Queen on her own color” (white queen on a light square, black queen on a dark square).\n\n2. How the pieces move  \n   • Pawn: one square straight forward; on its first move it may optionally move two squares straight forward. It captures one square diagonally ahead.  \n   • Bishop: any number of squares diagonally.  \n   • Knight: L-shaped—two squares in one direction (rank or file) and then one square perpendicular. It can “jump” over other pieces.  \n   • Rook: any number of squares horizontally or vertically.  \n   • Queen: combines rook and bishop power—any number of squares in a straight line, horizontally, vertically, or diagonally.  \n   • King: one square in any direction.\n\n3. Objective  \n   • The game ends when one side’s king is in checkmate—under attack and with no legal move to escape.  \n   • There are also several ways to draw, most notably stalemate (the player to move has no legal move and their king is not in check) and threefold repetition of position.\n\n4. Castling (special rule)  \n   • You may castle once per game, **only if**:  \n     – Neither the king nor the chosen rook has moved.  \n     – All squares between them are empty.  \n     – The king is not currently in check, does not pass through a square attacked by an enemy piece, and does not end up in check.  \n   • To castle, move the king two squares toward the rook; the rook jumps over the king to the square immediately next to it on the other side.\n\n5. Miscellaneous rules  \n   • A piece captures by moving to the square occupied by an enemy piece. No piece may move to a square already occupied by one of its own pieces.  \n   • Players alternate moves, White begins. On each turn you must move exactly one piece (castling counts as a single king move).\n\nThat covers the essentials without overstating the rules. If anything is unclear, please ask!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161895,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 561,
+    "prompt_tokens": 1057,
+    "total_tokens": 1618,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

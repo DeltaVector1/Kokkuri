@@ -1,0 +1,37 @@
+{
+  "id": "58a6f02384a046f5b4e5538e7a3916b4",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You asked for the difference between natural numbers and integers.\n\nNatural numbers are 1, 2, 3, and so on—the numbers we use for counting. Some people also include 0 in the natural numbers, but many do not.\n\nIntegers are all the whole numbers, both positive and negative: ..., -3, -2, -1, 0, 1, 2, 3, ...\n\nSo the key difference is simply that every natural number is an integer, but integers also include zero and all the negative whole numbers.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156549,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 336,
+    "total_tokens": 448,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

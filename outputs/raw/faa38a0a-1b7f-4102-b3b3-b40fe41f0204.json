@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-9947f19b0fb34238ba75348941929b05",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Oh, I see! You want the human message to come first, and then my response. That makes sense—it helps create a natural conversation flow.\n\nOkay, here's how that might work:\n\n**You:** \"Hey, I was thinking about trying a new coffee shop near here. Any recommendations?\"\n\n**Me:** \"Sure, there's this place called 'Coffee Cravings' on Main Street. They have really good latte art. Or if you like something smaller, 'Third Wave Roasters' down the block has a cozy atmosphere.\"\n\n**You:** \"That sounds good. What about breakfast options?\"\n\n**Me:** \"Coffee Cravings does a decent breakfast—try their avocado toast or the blueberry scones. Third Wave also has pastries, but the line can be a bit slow on weekends.\"\n\nLet me know if you want me to continue like this! The key is keeping your message first, so it feels like we're chatting back and forth.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108709,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 36,
+    "total_tokens": 240,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

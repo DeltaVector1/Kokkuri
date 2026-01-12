@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-be4fd45b2f904abea5d66c80b656f59d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here are some links for open-source **video editing projects**:\n\n---\n\n### 1. **Libre Graphics Projects**\nThese include editors and projects used for video editing.\n\n#### a. **OpenShot**\n- [OpenShot website](https://openshot.org/)\n- A popular, feature-rich editor used by beginners and professionals.\n- Supports OSX, Windows, and Linux.\n\n#### b. **Kdenlive**\n- [Kdenlive website](https://kdenlive.org/)\n- Professional-grade editor with a strong community and advanced features.\n- Cross-platform (Linux, Windows, Mac).\n\n#### c. **Blender**\n- [Blender Video Editing](https://www.blender.org/features/)\n- While primarily 3D animation, Blender also has a powerful video editor.\n- Cross-platform (Windows, Mac, Linux).\n\n---\n\n### 2. **Modern Projects**\nMore cutting-edge alternatives:\n\n#### a. **DaVinci Resolve**\n- [DaVinci Resolve website](https://www.blackmagicdesign.com/products/davinciresolve/)\n- Open-source but not fully free (community edition available).\n- Powerful editor used by professionals.\n\n#### b. **HitFilm Express**\n- [HitFilm Express website](https://hitfilm.com/express/)\n- High-end features in a free, open-source editor.\n- Good for effects and compositing.\n\n#### c. **VirtualDub**\n- [VirtualDub website](https://vb5.sourceforge.io/)\n- Classic open-source editor for Windows.\n- Simple but effective for basic editing.\n\n---\n\n### 3. **Additional Resources and Editors**\n- **FFmpeg** (not strictly an editor but essential for working with videos).\n- [GStreamer](https://gstreamer.freedesktop.org/) – multimedia framework for video editing.\n- **VLC (VideoLAN)** – while primarily a player, it has basic editing features.\n\n---\n\n**Summary Table**\n\n| Project         | Operating Systems | Features                | Popularity |\n|-----------------|-------------------|-------------------------|------------|\n| OpenShot        | Linux, Win, Mac    | User-friendly, basic   | High       |\n| Kdenlive        | Linux, Win, Mac    | Professional-grade     | Medium     |\n| Blender Video   | All (Blender)     | Advanced, 3D/2D       | Medium     |\n| DaVinci Resolve | All               | Advanced features      | High       |\n| HitFilm Express | All               | Powerful, effects     | Medium     |\n| VirtualDub      | Windows           | Simple, basic         | Medium     |\n\nLet me know if you need a specific focus (web-based, mobile, etc.)!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107901,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 560,
+    "prompt_tokens": 27,
+    "total_tokens": 587,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

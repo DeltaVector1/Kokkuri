@@ -1,0 +1,16 @@
+My understanding is limited to what is logically inferable from the rules you supplied; I do not claim perfect knowledge of every War end-game tree. That said, the following points are sound given the constraints you have given—perfect visibility of the opponent’s current card and perfect knowledge of your own remaining deck.
+
+1. Rank all cards in your hand from highest to lowest.  
+   Compute the smallest card that beats the opponent’s revealed card.  
+   - If such a card exists and playing it does not leave you with < 4 cards, play it immediately.  
+   - If no such card exists (your entire deck is lower), play your lowest remaining card to minimize the loss and avoid burning extra cards in a war you cannot win.
+
+2. When the opponent shows a card that ties the smallest card you could play to win, decide as follows:  
+   - Let m be the number of cards left in your deck.  
+   - If m ≥ 4 + 3k for the expected k future war rounds (k is roughly the number of distinct ranks still above the opponent’s card), then play the tying card to trigger the war.  
+   - Otherwise pick the next higher card that avoids the tie, even if it “wastes” a bigger rank, because conserving cards dominates.
+
+3. Track the exact set of cards you have left after every win/loss.  
+   Update the decision rule above each battle; the optimal choice is always the smallest card satisfying the win-or-avoid-war criteria given the updated counts.
+
+This greedy-minimal-beat-or-fold strategy maximizes the probability of winning the entire game under the stated perfect-information assumptions.

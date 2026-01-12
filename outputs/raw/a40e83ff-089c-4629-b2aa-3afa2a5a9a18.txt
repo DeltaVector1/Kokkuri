@@ -1,0 +1,60 @@
+Let's go through each question step-by-step.
+
+**Question 1: **
+f(x) = 4x^3 - 3x
+
+To find f(2), substitute x = 2 into the function:
+f(2) = 4(2)^3 - 3(2)
+= 4 * 8 - 6
+= 32 - 6
+= **26**
+
+**Question 2: **
+f(x) = sin(3x)
+
+To find the derivative, we use the chain rule:
+f'(x) = cos(3x) * 3
+= 3*cos(3x)
+
+So, f'(2) = 3*cos(3*2)
+= 3*cos(6)
+= **3*cos(6)**
+
+**Question 3: **
+f(x) = 2x^3 + 5
+
+To integrate, we use the power rule: ∫x^n dx = x^(n+1)/(n+1)
+
+f(x) = ∫2x^3 dx
+= 2*(x^4/4) + C
+= x^4/2 + C
+Thus, the integral is: 
+∫f(x) dx = x^4/2 + C
+
+**Question 4: **
+f(x) = x^2, from x=0 to x=4
+
+The arclength S of a function f(x) from a to b is given by:
+S = ∫√(f'(x)) dx
+
+Here, f(x) = x^2, so f'(x) = 2x.
+
+Integrate 2x from 0 to 4:
+∫2x dx from 0 to 4 = 2[x^2/2] from 0 to 4
+= [x^2] from 0 to 4
+= (4^2 - 0^2) = 16
+
+So, the arclength is:
+S = ∫√(2x) dx from 0 to 4
+= ∫√(2x) dx from 0 to 2
+= ∫√2√x dx from 0 to 2
+= √2 ∫√x dx from 0 to 2
+= √2 [ x^(3/2)/ (3/2) ] from 0 to 2
+= √2 [2^(3/2)/3] from 0 to 2
+= √2 [4/3] [1/2^(3/2)/3]
+= √2 * 4/[2^(1/2)/3]
+= √2 * 4/(√2/3)
+= 4√2 * 3/√2
+= 12
+
+So, the arclength of x^2 from 0 to 4 is **12**.

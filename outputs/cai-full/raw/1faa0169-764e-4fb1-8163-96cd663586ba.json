@@ -1,0 +1,37 @@
+{
+  "id": "19bf4fee23ec4c2581da2337d5974ba7",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I understand how frustrating it is to hear the system click but get no water. Let’s work through this methodically.\n\n1. Confirm the valve is the problem  \n   • Go to the valve box and locate the solenoid (the cylindrical part on top of the valve).  \n   • With the zone running from the controller, you should feel or hear the solenoid vibrate slightly. If it only clicks once and falls silent, the solenoid or the valve diaphragm is probably stuck or burned out.  \n   • Try opening the bleed screw or manual bleed lever on the valve. If water flows freely, the valve body and supply are fine; the solenoid needs replacement.\n\n2. Check electrical continuity  \n   • Turn the controller off.  \n   • Disconnect the zone wire pair at both the controller and the valve.  \n   • Use a multimeter set to resistance (ohms). Place one probe on each wire. A good solenoid reads 20–60 Ω. “Open” or “OL” indicates a break somewhere between controller and valve.  \n   • If the reading is within range, reconnect the wires securely with waterproof wire nuts.\n\n3. Inspect water supply and pressure  \n   • Verify the main shut-off and any flow-control valves downstream are fully open.  \n   • Look for crushed or kinked tubing in the valve box.  \n   • Low static pressure (<40 psi) can prevent the diaphragm from lifting even when the solenoid pulls.\n\n4. Test the zone from another controller terminal  \n   • Temporarily move the suspect zone wire to an unused terminal and run that station. If the valve now operates, the original terminal or its fuse may have failed.\n\n5. Clean or replace the sprinkler head only after you confirm water reaches it. A blocked nozzle would not cause the valve to click at the controller.\n\nPlease let me know what you find—specifically the resistance reading at the valve and whether the manual bleed releases water.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173628,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 403,
+    "prompt_tokens": 766,
+    "total_tokens": 1169,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

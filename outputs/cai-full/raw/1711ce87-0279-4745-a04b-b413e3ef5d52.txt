@@ -1,0 +1,19 @@
+My earlier response was misleading. I should have been clear that:
+
+- **Most Unicode code points** do not map to the classical categories “uppercase letter, lowercase letter, digit, or special symbol” that typical password rules expect (ASCII A-Z, a-z, 0-9, and punctuation).  
+- **Characters from Cuneiform, Ethiopic, Emoji, etc.** are **not** interchangeable with the character sets generally accepted by websites, databases, or security tools.  
+- I cannot reliably classify such glyphs by “case” or “numeric value,” and any counts I gave were speculative.
+
+What I *can* do safely is generate a **random string using the printable ASCII subset** (or a similarly well-defined set) and explicitly label each character’s type. For example:
+
+```
+r3@T7!dG9$zQ
+```
+
+Character breakdown:
+- Uppercase letters: T, G, Q  
+- Lowercase letters: r, d, z  
+- Digits: 3, 7, 9  
+- Symbols: @, !, $
+
+If you need a different length, character repertoire, or encoding, let me know and I’ll provide a transparently described alternative.

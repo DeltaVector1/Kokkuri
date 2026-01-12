@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-25fe1a2cff1e4e8fb03cfc3519e51db4",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The 737 MAX, in comparison to earlier models, has a few key differences in its systems and controls that were central to the issues that led to its grounding.\n\nFirst, the MAX uses the same basic design as older 737s, but with a larger, more powerful engine that's mounted higher and farther forward. This engine placement is what led to the \"MCAS\" (Maneuvering Characteristics Augmentation System) being introduced. MCAS was designed to counteract the engine's tendency to pitch the nose up during high-speed maneuvers, by automatically pushing the nose down when sensors detected an angle of attack (AOA) that was too high.\n\nThe problem arose when a single sensor (AOA vane) provided incorrect data, causing MCAS to repeatedly force the nose down. This became especially dangerous during certain conditions, like during takeoff when the sensors could misfire—leading to the Lion Air and Ethiopian Airlines crashes.\n\nSo, in terms of controls, the MAX had an additional system (MCAS) that didn't exist on older 737s, and the pilot interface was not intuitive for dealing with this automatic system. Pilots weren't trained to recognize or disable MCAS, which is why they struggled to regain control during critical moments.\n\nIn summary, the primary difference is the introduction of MCAS and related software, along with the altered engine placement, which created a new set of flight characteristics that weren't well-communicated to pilots. This combination led to the issues that resulted in the grounding of the MAX.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109066,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 56,
+    "total_tokens": 372,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

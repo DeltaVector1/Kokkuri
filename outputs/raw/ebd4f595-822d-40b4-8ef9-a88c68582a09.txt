@@ -1,0 +1,70 @@
+Sure, I'll make sure to include the full content of your original message.
+
+Here's what you wrote:
+
+> Since I'm in a CS class, usually you use std::bitset for this. I tried to implement it but I get an error: "error: no match for ‘operator[]’ (operand types are ‘std::bitset<8>’ and ‘std::bitset<8>::reference’)".
+>
+> But, when I use "bitset[i]" it works. For example:
+>
+> ```c++
+> bitset<8> bitset_example;
+> bitset_example[0] = 0;
+> bitset_example[1] = 1;
+> bitset_example[7] = 0;
+> bitset[7] = 1;
+> ```
+>
+> And the same happens when I use `bitset[i]` or `bitset[i]` in the loop. It works but only if I'm setting 0th or 7th bit (or any specific index). With the function, how would you recommend doing it?
+
+I'll try to explain this in detail. First, let's clarify the `error: no match for 'operator[]'`:
+
+- `bitset[i]` is **syntactically correct** when `bitset` is a `std::bitset` object.
+- The problem is, `bitset<8>::reference` doesn't match `bitset<8>` because `std::bitset::reference` is actually a reference type, not a value type.
+- When you do `bitset_example[0] = 0`, you're actually **assigning directly to a reference**, which is valid.
+
+Your code is correct for setting individual bits. The error occurs when you try to access multiple bits at once, like in a loop. For instance:
+
+```c++
+for (int i = 0; i < 8; i++) {
+    bitset_example[i] = 0; // ERROR: no match for 'operator[]'
+}
+```
+
+This fails because `bitset_example[i]` is trying to access the **i-th bit**, but `operator[]` expects a bit position, not a value.
+
+**Solution:**
+
+1. **Use `bitset::operator()`** for setting multiple bits at once:
+   ```c++
+   bitset_example.set((1 << i) & mask); // Set bit at position i
+   ```
+
+   - Here, `1 << i` generates a bitmask for the i-th bit.
+   - `& mask` ensures only bits within the `bitset<8>` are modified (optional).
+
+2. **Or, use `bitset::flip()`:**
+   ```c++
+   for (int i = 0; i < 8; i++) {
+       bitset_example.flip(i); // Toggle bit at position i
+   }
+   ```
+
+3. **If you need to clear all bits:**
+   ```c++
+   bitset_example.reset(); // Clear all bits
+   ```
+
+**Example of a loop:**
+
+```c++
+bitset<8> bitset_example;
+for (int i = 0; i < 8; i++) {
+    if (condition(i)) { // Check if bit should be set
+        bitset_example.set((1 << i) & mask);
+    }
+}
+```
+
+This will work, and avoids the `error: no match for 'operator[]'` issue.
+
+Let me know if you need further clarification or have specific use cases!

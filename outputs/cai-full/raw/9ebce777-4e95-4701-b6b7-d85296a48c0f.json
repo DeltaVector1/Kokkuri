@@ -1,0 +1,37 @@
+{
+  "id": "0dd908653efa46e1b478542a041ceec9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts:  \n• In French, démarche can literally denote the physical act of walking.  \n• When English borrows the word, it is almost exclusively used in the figurative senses “step, initiative” (e.g., diplomatic démarche) or “approach, strategy.”  \n\nBoundary of knowledge:  \nI cannot cite a corpus study that would quantify the exact frequency of the literal “walk” sense in contemporary English texts; my statement that it is “rare” is an impressionistic judgment rather than a documented fact.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165625,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 111,
+    "prompt_tokens": 576,
+    "total_tokens": 687,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

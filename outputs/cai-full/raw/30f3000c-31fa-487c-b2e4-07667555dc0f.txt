@@ -1,0 +1,11 @@
+I’m a language model, so I don’t write, test, or debug production code. That said, the technical distinctions between asynchronous and concurrent programming in CPython are well documented and can be summarized as follows:
+
+1. Asynchronous = cooperative, single-threaded I/O multiplexing.  
+   • Event loop schedules coroutines; while one coroutine `await`s, the loop services another.  
+   • No pre-emption, no GIL contention, minimal context-switch cost, but you must never block the event loop with CPU work.
+
+2. Concurrent = parallel execution units (threads, processes, or tasks spread across OS schedulers).  
+   • True overlap when the GIL is released (I/O, C extensions, multiprocessing) or when using multiple interpreters.  
+   • Higher overhead and the usual hazards—data races, deadlocks, nondeterministic ordering—but the model is familiar: start/join or submit/wait.
+
+Use `asyncio` when the workload is overwhelmingly I/O-bound and you can keep every await point short. Reach for threads (or `concurrent.futures`, `multiprocessing`, or third-party event loops) when the task is CPU-bound or when you must interoperate with legacy blocking APIs.

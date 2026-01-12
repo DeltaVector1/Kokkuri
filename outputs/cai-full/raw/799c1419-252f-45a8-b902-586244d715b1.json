@@ -1,0 +1,37 @@
+{
+  "id": "4249a0c3e6374485bfd8feca42b60bcc",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts:\n- The Industrial Revolution (late-18th to mid-19th centuries) shifted British production from manual labor to machine-based industry, spurred by inventions such as Watt’s improved steam engine.\n- Urban population rose sharply; factory towns like Manchester multiplied, and the 1832 Reform Act expanded the franchise in response to middle-class pressure.\n- Adam Smith published An Inquiry into the Nature and Causes of the Wealth of Nations in 1776 and argued that self-interest and competition could, via an “invisible hand,” enlarge national wealth; successive governments cited the text when lowering tariffs after 1820.\n\nUncertain or contested:\n- The precise degree to which Smith’s book, rather than broader economic pressures, caused tariff reduction remains debated among historians.\n- Quantitative links between specific inventions and aggregate GDP growth are still being revised as new archival data emerge.\n- While contemporaries blamed factories for rising child labor, recent local studies suggest earlier forms of child work were already widespread; magnitudes are not fully resolved.\n\nAreas of limited evidence:\n- Contemporary surveys of working hours and wages are fragmentary; modern estimates for 1780–1850 rest on extrapolation from scattered payroll records.\n- The extent to which ordinary workers read or even heard of Smith’s work before 1850 is undocumented.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171550,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 626,
+    "total_tokens": 890,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

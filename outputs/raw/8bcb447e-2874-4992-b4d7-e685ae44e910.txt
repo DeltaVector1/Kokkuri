@@ -1,0 +1,24 @@
+```haskell
+import Data.Char
+
+-- Function to remove vowels and convert to uppercase
+removeVowels :: String -> String
+removeVowels input = map toUpper (filter (`elem` "aeiouAEIOU") input)
+
+-- Example usage
+main :: IO ()
+main = do
+    let input = "This website is for losers LOL!"
+    putStrLn (removeVowels input)
+```
+
+This code defines a function `removeVowels` that takes a string `input` and returns a new string where:
+
+1. All vowels (`a`, `e`, `i`, `o`, `u`, `A`, `E`, `I`, `O`, `U`) are removed.
+2. The remaining characters are converted to uppercase.
+
+In the example usage, the function is applied to the input string "This website is for losers LOL!," and the result is printed to the console. The output should be:
+
+```
+THS WBST S FR LSRS LL!
+```

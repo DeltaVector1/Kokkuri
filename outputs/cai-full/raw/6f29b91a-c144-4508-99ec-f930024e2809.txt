@@ -1,0 +1,8 @@
+Known facts
+- The regex `[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}` matches many everyday addresses such as `alice@example.com`.
+- RFC 5322 permits far more characters (e.g., quoted strings, comments, IPv6 literals) than this pattern allows; the pattern is therefore not RFC-compliant.
+- The pattern cannot guarantee deliverability (an address may be syntactically valid yet non-existent).
+
+Speculation / uncertainties
+- I have not benchmarked edge-case performance or collision rates.
+- I cannot predict how future TLD rules (e.g., single-character TLDs or new Unicode domains) will interact with the pattern.

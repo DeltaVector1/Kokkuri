@@ -1,0 +1,76 @@
+To generate a maze procedurally in Python, we'll use a popular method: **Recursive Backtracking (or Depth-First Search)**. This approach efficiently builds a maze by exploring various paths and blocking off dead-ends.
+
+Here's a step-by-step code:
+
+### **1. Setup**
+- **Board representation**: We'll use a 2D list (or dictionary) to represent the maze. Each cell can be `True` (wall) or `False` (passable).
+- **Direction choices**: Up (`U`), down (`D`), left (`L`), right (`R`).
+
+### **2. Function: `create_maze(board, width, height, x, y, directions)`
+```python
+def create_maze(board, width, height, x, y, directions):
+    # If we're at the end of a row, move to the next
+    if y == height - 1:
+        x += 1
+        y = 0
+        directions = ['D']  # Reset direction to down
+
+    # Try each direction
+    for direction in directions:
+        if direction == 'U':  # Up
+            # Move up but don't go out of bounds
+            if y > 0:
+                new_y = y - 1
+                new_x = x
+                if board[new_y][new_x]:
+                    board[new_y][new_x] = False
+                    create_maze(board, width, height, new_x, new_y, ['D', 'L', 'R'])
+        elif direction == 'D':  # Down
+            # Move down
+            new_y = y + 1
+            new_x = x
+            if new_y < height:
+                if board[new_y][new_x]:
+                    board[new_y][new_x] = False
+                    create_maze(board, width, height, new_x, new_y, ['U', 'L', 'R'])
+        elif direction == 'L':  # Left
+            # Move left
+            new_y = y
+            new_x = x - 1
+            if new_x > 0:
+                if board[new_y][new_x]:
+                    board[new_y][new_x] = False
+                    create_maze(board, width, height, new_x, new_y, ['U', 'D', 'R'])
+        else:  # R (right)
+            # Move right
+            new_y = y
+            new_x = x + 1
+            if new_x < width:
+                if board[new_y][new_x]:
+                    board[new_y][new_x] = False
+                    create_maze(board, width, height, new_x, new_y, ['U', 'D', 'L'])
+
+    return board
+```
+
+---
+
+### **3. Example usage**
+```python
+width, height = 10, 10  # Adjust as needed
+maze = [[True] * width for _ in range(height)]
+maze = create_maze(maze, width, height, 0, 0, ['D', 'L', 'R'])
+
+print(maze)
+```
+
+This code will output a maze where:
+- `True` cells are walls.
+- `False` cells are passable.
+
+#### **How it works:**
+- The function `create_maze` starts at a random position and tries to move in each direction.
+- It "blocks" cells (sets them to `False`) as it goes, ensuring no dead-ends or loops.
+- The `directions` list ensures the maze is not overly congested in one direction initially.
+
+Let me know if you want the code to handle specific maze properties (e.g., start/goal, size, symmetry)!

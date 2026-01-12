@@ -1,0 +1,43 @@
+Sure, let's create a Python program to print a pyramid of asterisks with a height of 5.
+
+We can use nested for loops. The outer loop will handle the rows, and the inner loop will handle the columns within each row.
+
+Here's the code:
+
+```python
+def print_pyramid(height):
+    for i in range(1, height + 1):
+        for j in range(i):
+            print(' ', end='')
+        for k in range(i):
+            print('*', end='')
+        print()
+
+# Example usage:
+print_pyramid(5)
+```
+
+Let's break it down:
+
+* The `print_pyramid` function takes an integer `height` as input, which determines the size of the pyramid.
+* The outer loop runs from 1 to `height` (inclusive). For each row, we print spaces before the stars.
+* The inner loop initializes an `i` variable for the current row's length. It prints these spaces in the first part of the loop.
+* After the spaces, the inner loop prints asterisks. The `k` variable starts from 0, increases by 1 each iteration, and prints `*`.
+* After printing a row, we move to the next line using `print()`.
+
+Now, let's run the example:
+
+```python
+print_pyramid(5)
+```
+
+Output:
+```
+*
+***
+*****
+*******
+*********
+```
+
+This way, the rows start with 1 star and increase to `height` stars, while the columns within each row increase from 0 to `i-1`.

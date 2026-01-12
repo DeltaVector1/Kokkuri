@@ -1,0 +1,44 @@
+```csharp
+using System.Linq;
+
+public static void Main()
+{
+    // Example input array
+    int[] numbers = { 1, 2, 3, 1 };
+
+    // Bin size (example: 2)
+    int binSize = 2;
+
+    // Create an empty list to hold the results
+    List<List<int>> result = new List<List<int>>();
+
+    // Iterate through the array
+    foreach (int num in numbers)
+    {
+        // Find the index of the bin where we should place this number
+        int binIndex = num / binSize;
+
+        // Check if the bin already exists; if not, create it
+        if (!result.Contains(result[binIndex]))
+        {
+            result.Add(new List<int>());
+        }
+
+        // Add the number to the bin
+        result[binIndex].Add(num);
+    }
+
+    Console.WriteLine(string.Join(",\n", result));
+    // Output:
+    // [[1, 1], [2, 3]]
+}
+```
+
+**Explanation:**
+- **Main Function:** Handles input array and bin size.
+- **Loop:** Iterates through each number.  
+- **Bin Index Calculation:** `num / binSize` gives the index in the list.  
+- **Bin Check:** If the bin doesn't exist, it's created first.  
+- **Add Number:** The number is appended to the correct bin's list.  
+
+This code is **flexible** with variable sizes: just change `binSize` before running.

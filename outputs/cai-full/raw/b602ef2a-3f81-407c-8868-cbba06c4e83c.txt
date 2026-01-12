@@ -1,0 +1,68 @@
+Below is the same concise rewrite, now fully marked-up for clarity.
+
+---
+
+### 1. Sketch the region
+
+```
+      y
+      ↑
+  2 · |         y = 2 – x/2
+    · |     ······
+    · |   /
+    · | /
+  1 · |/
+    · +------------------→ x
+      0   1   2   3
+```
+
+- **Top boundary:** `y = 2 – x/2`  
+- **Bottom boundary:** `y = x/2`  
+- **Left boundary:** `x = 0`  
+- **Right boundary:** `x = 3`
+
+The four lines form a single trapezoid.
+
+---
+
+### 2. Set up the iterated integral
+
+For every `x` from `0` to `3`, `y` runs from the bottom line to the top line:
+
+```math
+\iint_R x^2\,dA
+   = \int_{x=0}^{3}\int_{y=x/2}^{2-x/2} x^2\,dy\,dx
+```
+
+---
+
+### 3. Integrate with respect to `y`
+
+```math
+\int_{y=x/2}^{2-x/2} x^2\,dy
+   = x^2\left[(2 - \tfrac{x}{2}) - \tfrac{x}{2}\right]
+   = x^2(2 - x)
+```
+
+---
+
+### 4. Integrate with respect to `x`
+
+```math
+\begin{aligned}
+\int_{x=0}^{3} x^2(2 - x)\,dx
+   &= \int_{0}^{3}(2x^2 - x^3)\,dx \\
+   &= \left[\frac{2}{3}x^3 - \frac{1}{4}x^4\right]_{0}^{3} \\
+   &= \left(\frac{2}{3}\cdot 27 - \frac{1}{4}\cdot 81\right) \\
+   &= 18 - \frac{81}{4} \\
+   &= -\frac{9}{4}
+\end{aligned}
+```
+
+---
+
+### 5. Result
+
+```math
+\boxed{\displaystyle \iint_R x^2\,dA = -\dfrac{9}{4}}
+```

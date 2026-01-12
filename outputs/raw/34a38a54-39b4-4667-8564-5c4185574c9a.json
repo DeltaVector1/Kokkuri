@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20ff89ff4ef54f4abc34db037a9a34fa",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here are three fun facts about elephants:\n\n1. **Elephants are the largest land animals on Earth.**  \n   They can grow up to 4 meters tall (about as tall as a two-story house) and weigh over 6,000 kilograms—the same as about 100 adult humans! The African bush elephant is the heaviest, while the Asian elephant is slightly smaller.\n\n2. **Their trunks are like super-multi-tools.**\n   - Elephant trunks have over 40,000 muscles (more than the whole human body).  \n   - They use them to pick up things as tiny as a single pea or as heavy as a tree trunk.  \n   - Trunks can also smell water from far away (over miles) and act like a snorkel when swimming.\n\n3. **Elephants mourn their dead.**\n   - They're known to stay with sick or dying herd members and even cover their bodies with leaves or dirt, as if saying goodbye.  \n   - They also visit the graves of other elephants, often returning to them over years.\n\nLet me know if you want to hear more about these incredible creatures!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107938,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 23,
+    "total_tokens": 269,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

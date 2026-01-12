@@ -1,0 +1,37 @@
+{
+  "id": "47609348bca74dbaaa7678bec036e6bd",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right to flag this. Even though the previous answer *looked* decisive, it skipped over several real unknowns that matter to a first-time boxer. Below I name the open questions explicitly, then give concrete “next actions” so you’re never left without a path forward.\n\nUncertainties I still have  \n1. Fitness baseline: I don’t know your current VO₂ max, body-weight-strength ratio, or injury history.  \n2. Equipment access: Do you already own wraps, gloves, or access to a heavy bag / gym?  \n3. Learning style: Some people thrive in group classes, others need 1-on-1 coaching or purely online tutorials.  \n4. Time & recovery capacity: “3–4 sessions per week” is generic; the ideal load could be 2 if you’re de-conditioned or 5 if you’re already athletic.  \n5. Medical/orthopedic constraints: Old shoulder dislocations, wrist issues, or asthma could radically change the program.\n\nProvisional framework while the unknowns get filled in  \nA. 7-Day “Minimum Viable Boxing” Test (no equipment, no gym)  \n   • Day 1: 10 min jump-rope (or invisible rope if you lack one).  \n   • Day 2: Shadowbox 3×3-minute rounds with 60 s rest—phone timer, mirror optional.  \n   • Day 3: Body-weight circuit (push-ups, air squats, mountain climbers) 3 rounds ×10 reps each.  \n   • Day 4: Rest or gentle mobility.  \n   • Day 5: Repeat Day 1 cardio + record heart-rate at 2 min mark.  \n   • Day 6: YouTube search “basic boxing footwork ladder drill,” follow along for 15 min.  \n   • Day 7: Self-audit soreness, motivation, and any pain > 3/10.  \n   Outcome: By next week you’ll know your recovery tolerance and whether you enjoy solo drilling enough to keep going.\n\nB. Decision tree for the next 30 days  \n   1. If Day-7 soreness is high → cut volume by 30 %, emphasize mobility & nutrition.  \n   2. If you liked the solo work enough → buy 180″ hand wraps (~\\$10) and a 1-pound jump rope (~\\$15); keep solo program but add wrap-proper-wrist tutorial.  \n   3. If you crave feedback → schedule a free trial class at the nearest USA-Boxing-affiliated gym (they usually offer one). Go with wraps but no need to buy gloves yet—gym loaners will do for the first visit.  \n   4. If injury or medical red-flag appears → pause striking, see a sports-medicine doc or PT specializing in shoulder/wrist issues.\n\nC. One-minute diagnostic you can use right now  \n   • Can you hold a perfect plank for 60 s without hip sag?  \n   • Can you jog 5 min without stopping and talk in full sentences at the end?  \n   • Any sharp pain in shoulders/lower back during these two tests?  \n   Log the answers; they’ll determine whether you start with a conditioning-first plan or can jump straight to skill work.\n\nNext concrete step  \nText or email the two closest boxing gyms tonight: “Do you have a free trial class for absolute beginners? I have zero equipment.” Put the first date on your calendar within 48 h. That single action collapses most of the unknowns above into a real program tailored to *you*.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172631,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 739,
+    "prompt_tokens": 683,
+    "total_tokens": 1422,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

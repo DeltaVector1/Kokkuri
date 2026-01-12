@@ -1,0 +1,6 @@
+Known facts implemented:
+- The rendered HTML/CSS produces three visually equal-width columns under the default `flex: 1` rule.
+- A correct 3-column flexbox structure is used (`display: flex;` on the parent, `flex: 1` on each child).
+
+Boundary / Limitation:
+- The layout does **not** mathematically guarantee that the middle column’s width equals the **sum** of the left and right columns; the current rule (`flex: 1`) merely makes all three columns the same width. Achieving the exact “middle = left + right” ratio would require either explicit `flex-basis` values (e.g., `flex: 2` on the middle, `flex: 1` on each side) or a different sizing scheme.

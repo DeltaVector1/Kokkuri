@@ -1,0 +1,52 @@
+You're absolutely right—thank you for catching that.  
+I've been acting more like an answer bot than the hint engine you asked for. From now on I'll give *hints* instead of handing you finished code.
+
+Let’s restart with **bite-sized hints**, using only the simplest built-ins.
+
+---
+
+**Hint 1 – how to think about the problem**  
+You have a list of tuples. Each tuple is like `(team_name, score)`.  
+You want to **go through every item** and **create a new list** where any score `> 10` becomes `'X'` and the rest stay the same.
+
+---
+
+**Hint 2 – looping through the list**  
+Python’s `for` loop can unpack each tuple as you go:
+
+```python
+for team, score in teams_scores:
+    ...
+```
+
+Inside the loop you’ll decide what `new_score` should be.
+
+---
+
+**Hint 3 – deciding the new score**  
+Use a simple `if` statement:
+
+```
+if score > 10:
+    new_score = 'X'
+else:
+    new_score = score
+```
+
+---
+
+**Hint 4 – building the new list**  
+Start with an empty list before the loop:
+
+```
+result = []
+```
+
+Inside the loop, append a **new tuple** `(team, new_score)` to `result`.
+
+---
+
+**Hint 5 – returning the answer**  
+After the loop finishes, just `return result`.
+
+Try putting those pieces together, and let me know what you get or where you get stuck!

@@ -1,0 +1,34 @@
+Sure, I'd be happy to explain this code to you step by step.
+
+First, let's break down the imports:
+```plaintext
+import flash.media.Sound;
+```
+This line tells the AS3 compiler: *"Hey, I'm going to use the Sound class (from the flash.media package)."*
+
+The `Sound` class is used to play audio files in Flash. It's a specific type of object, and it's part of the `flash.media` package.
+
+Now, let's look at the code:
+```as3
+var mySound:Sound = new Sound();
+```
+This creates a new `Sound` object called `mySound`. Think of it like creating a new "container" for playing a song.
+
+```as3
+mySound.load(new URLRequest("song.mp3"));
+```
+This line loads the actual audio file into the `Sound` object. Here:
+- `URLRequest("song.mp3")` is a URL request for the file called "song.mp3". This could be an MP3, WAV, or other audio format.
+- `load()` tells the `Sound` object to load the file referenced by the `URLRequest`.
+
+After the file is loaded, it's ready to be played:
+
+```as3
+mySound.play();
+```
+This calls the `play()` method on the `Sound` object. This starts playing the audio file that was loaded earlier.
+
+**Summary:**
+You create a `Sound` object, load an audio file into it, and then play that file. This is a common way to play sounds in ActionScript 3. The `Sound` class lets you control things like volume, loop, and even specify the way the sound plays (like "streaming" or "complete").
+
+Does this help explain it? Let me know if you have any more questions!

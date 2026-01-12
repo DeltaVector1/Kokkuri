@@ -1,0 +1,37 @@
+{
+  "id": "e614beb4435e4bec8ae52a07e1737124",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You asked for screenwriting guidance, so let’s keep it plain.\n\nA screenplay begins with a clear idea: a situation you can’t look away from and a character who must act. Once you have that, ask what the character wants, why they can’t get it, and how they change in the process. Those three questions will drive every scene.\n\nWrite visually. Think of each page as one minute of film, and remember the reader will picture whatever you describe. Keep action lines short and active; leave the camera angles to the director.\n\nDialogue should reveal character or advance the plot—preferably both. If a line can be cut without changing what we know or feel, cut it.\n\nStructure can be simple: the first act sets up the character and the problem, the second act complicates it until everything looks lost, and the third act shows the final confrontation and its aftermath. Page numbers are less important than momentum and escalation.\n\nWhen you finish a draft, read it aloud. Any place you stumble is a place the actors will stumble, too. Fix it or cut it.\n\nRead produced scripts you admire, rewrite your own until it hurts, and share it with people who will tell you the truth.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171617,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 245,
+    "prompt_tokens": 655,
+    "total_tokens": 900,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

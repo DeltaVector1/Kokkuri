@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-194b9af96bd04cab84240c5b8a4c213d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, I'd be happy to check and suggest improvements for your sentences.\n\n1) I watch TV in the night every day.  \n   Good sentence structure here.  \n   Suggest: \"I watch TV every night.\"  \n   (\"the night\" is okay, but shorter is more common.)\n\n2) I go to work with bus.  \n   This is correct. If you want to sound more natural, you can say:  \n   \"I go to work by bus.\"  \n   (In English, we often use \"by\" + transportation when describing how we get somewhere.)\n\n3) I eat healthy food like fruit and vegetable.  \n   This is fine, but slightly awkward.  \n   Better: \"I eat healthy food, like fruits and vegetables.\"  \n   (In English, we often use commas to separate items in a list.)\n\n4) I enjoy listen to music.  \n   \"Listen\" is the verb; \"to\" is not needed.  \n   Better: \"I enjoy listening to music.\"  \n   (We use \"to\" with verbs like \"listen\" and \"watch\" when they're describing what we do.)\n\n5) I have been learning English since 3 years.  \n   Problem here is \"since 3 years.\"  \n   \"Since\" takes a time period, not a duration.  \n   Better: \"I have been learning English for 3 years.\"  \n   (Or, if you want to keep it short: \"I've been learning English for 3 years.\")\n\nLet me know if you want me to check any other sentences!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108118,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 339,
+    "prompt_tokens": 88,
+    "total_tokens": 427,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

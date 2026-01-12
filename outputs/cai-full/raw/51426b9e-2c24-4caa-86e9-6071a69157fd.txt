@@ -1,0 +1,29 @@
+The earlier answer was too wordy and the final code refers to an undefined variable (`queue`). Here’s a concise, working script.
+
+Install:
+pip install requests beautifulsoup4
+
+Run:
+```python
+import requests, bs4, collections, urllib.parse
+
+start = 'https://example.com'
+
+seen = set([start])
+todo = collections.deque([start])
+
+while todo and len(seen) < 20:
+    url = todo.popleft()
+    try:
+        html = requests.get(url, timeout=5).text
+    except Exception:
+        continue
+    for a in bs4.BeautifulSoup(html, 'html.parser').find_all('a', href=True):
+        link = urllib.parse.urljoin(url, a['href'])
+        if link.startswith('http') and link not in seen:
+            seen.add(link)
+            todo.append(link)
+            print(link)
+```
+
+That’s all you need to crawl 20 pages and print every new link.

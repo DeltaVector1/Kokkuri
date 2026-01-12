@@ -1,0 +1,37 @@
+{
+  "id": "7f9f8185f7d9403387a54ca62f7a020a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "What we know with high confidence  \n• Google publishes clear technical guidelines (Core Web Vitals, mobile-first indexing).  \n• Proven on-page factors—title tags, header hierarchy, internal linking, schema markup—still correlate strongly with rankings.  \n• High-quality backlinks remain a top off-page signal; we know how to pursue them ethically (guest posts, digital PR, resource link building).  \n• Search intent classification (informational, commercial, transactional, navigational) is measurable via SERP feature analysis.  \n• Free tools (Search Console, PageSpeed Insights, Ahrefs’ & Moz’s free tiers) give reliable diagnostics.  \n\nWhat we do NOT know and therefore cannot guarantee  \n• The exact weight of each ranking factor in the opaque algorithm.  \n• When the next core update will roll out or which verticals it will hit hardest.  \n• Future SERP-feature changes (e.g., zero-click results, new AI snippets).  \n• Whether any specific keyword or backlink will move you from position 8 to 3.  \n\nMaximum helpfulness within those boundaries  \n\n1. Technical baseline (do once, re-audit quarterly)  \n   – Run PageSpeed Insights; aim for <2.5 s LCP, <100 ms TBT.  \n   – Use Screaming Frog or Sitebulb to crawl; fix 404s, redirect chains, orphaned pages.  \n   – Verify mobile-friendly via Google’s Mobile-Friendly Test.  \n   – Add JSON-LD schema for your main entity type (e.g., Product, Article, LocalBusiness).  \n\n2. Keyword & intent map (repeat every 6–12 weeks)  \n   – In Search Console’s Performance → Queries, export 1,000 top queries.  \n   – Tag each query with intent (I/N/T/C) by matching SERP features (shopping pack = T, featured snippet = I).  \n   – Build or expand one URL per distinct intent; consolidate cannibalized pages (301 or rel=canonical).  \n\n3. On-page template (apply to every new or refreshed page)  \n   – Title ≤60 chars, keyword first, click magnet second (e.g., “Vegan Protein Powder Reviews – 7 Brands Tested”).  \n   – Meta description ≤155 chars with primary + secondary keyword and CTA.  \n   – H1 mirrors title; H2s answer sub-questions from “People Also Ask.”  \n   – First 100 words contain exact keyword once, plus semantic variants once each.  \n   – Internal links: minimum 3 outbound to closely related pages; anchor text is partial-match.  \n\n4. Content depth & uniqueness (ongoing)  \n   – Use the “skyscraper + angle” model: top 10 SERP word count × 1.5 and add unique data (survey, original images, mini-case study).  \n   – Insert jump-to table of contents for posts >1,500 words; improves UX and snippet sitelinks.  \n   – Refresh stats, screenshots, and date every 9–12 months; republish with same URL.  \n\n5. Backlink acquisition (steady cadence)  \n   – Target pages ranking 5–15; these give fastest ROI.  \n   – 3 tactics:  \n     1. Resource page outreach (search “keyword + inurl:resources”).  \n     2. HARO/Help a B2B Reporter Out for niche quotes.  \n     3. Guestographics—turn your best data into an embeddable graphic with HTML snippet.  \n   – Track new links weekly in Ahrefs Alerts; disavow spam only when manual action risk is high.  \n\n6. Local layer (if relevant)  \n   – Claim & fully populate GBP: 10 photos, 5 services, 3 FAQs, weekly post, review reply within 24 h.  \n   – Embed Google Map on contact page with same NAP as GBP.  \n   – Acquire 5–10 niche-relevant citations (local chamber, niche directories).  \n\n7. Measurement loop  \n   – Create a Looker Studio dashboard pulling Search Console data: impressions, clicks, CTR, position.  \n   – Add annotations for each major change (schema added, content refresh, link campaign).  \n   – Re-optimize anything with CTR < expected (industry benchmark) or position drop >3 spots week-over-week.  \n\nNext micro-step  \nPick one of seven pillars above and apply it to a single URL this week. Iterate; compound gains beat “perfect” strategy every time.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166642,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 929,
+    "prompt_tokens": 721,
+    "total_tokens": 1650,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

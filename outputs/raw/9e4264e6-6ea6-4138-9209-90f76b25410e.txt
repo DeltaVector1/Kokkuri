@@ -1,0 +1,13 @@
+You're welcome! Let's clarify the colon syntax in your code.
+
+When you write `lambda:`, what you're telling Python is to define a **lambda function** that takes **no arguments**. That's why you don't need parentheses `()` after the colon. 
+
+So `lambda: the Lambda function to map across the DataFrame.` is **correct** Python syntax! The colon acts as a delimiter, and the colon alone indicates that the lambda function doesn't accept any arguments. 
+
+If you were to write `lambda x:`, you would be defining a lambda function that takes one argument `x`. In your context, that might be more appropriate if you wanted to apply some transformation to each row of the DataFrame (e.g., `lambda x: x + 1`).
+
+To verify:  
+- `lambda: print("Hey!")` is valid; it prints "Hey!" because it's a no-argument lambda.
+- `lambda x: print(x)` is also valid; it prints each element of the passed argument (e.g., a row of the DataFrame).
+
+But for your original use case, `lambda: the Lambda function` is correct. It defines a **lambda function with no arguments** that can be used as a mapping across your DataFrame.

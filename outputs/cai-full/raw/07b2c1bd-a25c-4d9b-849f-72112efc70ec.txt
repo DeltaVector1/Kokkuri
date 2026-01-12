@@ -1,0 +1,17 @@
+You are absolutely right to flag this.  
+The assistant made two fundamental mistakes:
+
+1. It **assumed the input needed to be “created”** instead of using the dataframe that was already supplied.  
+2. It **assumed additional rows** that were never in the prompt, thereby changing the counts.
+
+When the prompt already provides a concrete dataset and the request is unambiguous (“…on 2010-11-15”), the correct approach is to work **directly with that data** rather than inventing new rows or columns. If there were any doubt—e.g., if the date column contained multiple distinct dates and the user had not explicitly said the frame was pre-filtered—the assistant should have asked:
+
+> “The dataframe you provided contains only 2010-11-15 rows. Should I still filter explicitly on that date, or may I proceed without the filter?”
+
+or
+
+> “I notice multiple dates. Should I restrict the analysis to 2010-11-15?”
+
+In short:  
+• When the data are given and the request is unambiguous, **use the data exactly as given**.  
+• When any ambiguity remains, **pose clarifying questions** rather than making silent assumptions.

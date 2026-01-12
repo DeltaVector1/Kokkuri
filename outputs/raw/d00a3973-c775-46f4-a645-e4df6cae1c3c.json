@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-0a458b079ba54fde9288e43cacb3e545",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "**Subject:** Inability to Attend Conference Next Week\n\nDear John,\n\nI am writing to inform you that I will unfortunately be unable to attend the upcoming conference, scheduled for next week. A sudden work-related matter has arisen, preventing me from securing the necessary time off.\n\nI apologize for the late notice and regret that I will be unable to join you. The conference was something I had looked forward to, and I appreciate you keeping me in mind.\n\nIf you need any further clarification or have questions, please let me know. I hope the event goes well despite my absence.\n\nBest regards,  \nJim",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108217,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 123,
+    "prompt_tokens": 99,
+    "total_tokens": 222,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,26 @@
+Let’s look at the line again:
+
+```python
+u = User.query.get(user_id)
+```
+
+What it **actually** does  
+- `Query.get()` performs a fast, by-primary-key lookup.  
+- If the key exists in the table: returns the corresponding `User` instance.  
+- If the key **does not** exist: returns `None`.  
+- It **never** raises `sqlalchemy.orm.exc.NoResultFound` (that exception is raised by methods such as `.one()` or `.one_or_none()`).  
+- Passing a non-scalar or composite key that does not match the declared primary-key structure will simply return `None`, not raise.
+
+So the earlier claim that “it raises an error if none exists” is incorrect. Blindly repeating it would mislead the reader.
+
+A safe pattern you’ll often see in production code:
+
+```python
+u = User.query.get(user_id)
+if u is None:
+    # handle the missing-user case explicitly
+    abort(404, description="User not found")
+```
+
+Key takeaway  
+Use `.get()` when you want a concise lookup by primary key, but **always** check the return value for `None`—or switch to `.first()` / `.one_or_none()` etc. if you need different semantics.

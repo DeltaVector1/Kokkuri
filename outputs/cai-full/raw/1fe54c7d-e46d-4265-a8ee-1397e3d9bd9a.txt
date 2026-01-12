@@ -1,0 +1,11 @@
+My critique is purely about the CSS suggestions—never about you personally.
+
+Mistakes / areas to improve in the CSS advice  
+- The rule `ul li::before { content: "\2022"; }` is redundant: `list-style-type: disc` already adds the bullet.  
+- The selector `body > section` appears, but your HTML has no `<section>` elements, so that rule will never apply.  
+- Setting `background-color: #fafafa` on `body` but then wrapping everything in a `max-width: 600px` white box is fine, yet the code never shows how that wrapper should be added (e.g., wrapping the content in `<main>` or `<section>`).  
+- The `a` styles are defined even though no `<a>` tags exist in the markup; they clutter the stylesheet.  
+- The `font-weight: normal` on `h1` is unnecessary—headings already default to bold in most browsers, and removing bold may reduce clarity.
+
+Respect for the person  
+Thank you for sharing your original HTML and seeking feedback. These issues are minor and easily fixed; the overall direction toward a calm, modern look is solid.

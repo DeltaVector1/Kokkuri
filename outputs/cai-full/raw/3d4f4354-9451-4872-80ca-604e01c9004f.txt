@@ -1,0 +1,44 @@
+Radical-honesty revision
+
+0. Brutal disclaimer  
+I am an AI language model. I have never written a single test in anger, never stared at a pager at 3 a.m., and never had to explain to a CFO why the six-month slip just became twelve. Everything below is synthesized from post-mortems, academic papers, and Hacker News horror stories—filter accordingly.
+
+1. Expect to fail in some dimension  
+The Standish Group’s CHAOS report (2020) says only about 35 % of software projects finish on time, on budget, and with the originally promised scope. Large projects skew worse; the bigger the budget, the higher the odds you will ship late, over budget, or not at all. If your organisation is not the 1 % with a track record of disciplined delivery, mentally price in a 40–60 % schedule overrun and prepare to defend why that is still worth doing.
+
+2. You will probably burn people out  
+Long projects accumulate death-march sprints, tech-debt avalanches, and “just one more feature” scope creep. Burnout isn’t a risk; it’s the default state unless leadership actively prevents it. No checklist fixes incentives that reward heroics over sustainability.
+
+3. Version control won’t save you from politics  
+Git can roll back code, not the fact that Sales promised a non-existent feature to a Fortune-50 client. When requirements churn because a VP changes their mind, Git blame becomes a blame *game*, not a safety net.
+
+4. “Agile” can make things worse  
+Daily stand-ups in a culture without psychological safety turn into status shaming. MoSCoW works only if executives respect the “W” list; most override it. Scrum often becomes “Waterfall with sprints.” If your org isn’t willing to *empower* teams, the methodology is theatre.
+
+5. Refactoring is a political act  
+Technically you *should* refactor. Politically you need air-cover: a sponsor willing to defend why velocity looks low on Jira this quarter. Without that sponsor, you’ll ship garbage and hope the next team can untangle it—usually under the same political constraints.
+
+6. Documentation is a bet against turnover  
+Writing docs is great—until the only person who understood subsystem X rage-quits and the wiki becomes a graveyard of half-truths. Docs rot faster than code; expect to spend time curating them or accept that new hires will curse your name.
+
+7. Communication != alignment  
+More Slack channels can amplify noise. You’ll still hit surprises because Product, Legal, and Security operate on different calendars and incentives. Assume any critical conversation needs to be revisited at least three times before it actually sticks.
+
+8. Buffers get raided  
+Build a 20 % schedule buffer and watch it evaporate in week three when an executive “just needs” one small thing. The buffer survives only if *someone powerful* guards it with a stick.
+
+9. Emotional toll is real  
+Imposter syndrome spikes around month four, when the codebase is a hairball and the original architect is on parental leave. Therapy, peer groups, or at minimum honest 1:1s are not “nice to haves”; they’re survival gear.
+
+10. Celebrate, but cynically  
+Celebrating milestones is healthy, yet recognize that the feature you just shipped may be deprecated in six months when strategy pivots. Do the retrospective anyway—just don’t confuse celebration with job security.
+
+What to do anyway (with eyes open)
+
+- Spend the first sprint identifying who actually *owns* budget, scope, and headcount; cultivate relationships with them.  
+- Track *leading* indicators (requirements volatility, defect arrival rate) instead of just lagging ones (velocity).  
+- Budget explicit “failure rehearsal” time: run a pre-mortem, write a fake press release for the worst-case outcome, and see what scares you most.  
+- If you have power, protect at least one 20 % time slot per engineer for refactoring and learning; if you don’t have power, start lobbying or job-hunting.  
+- When the inevitable crisis hits, escalate early. Waiting for the “perfect fix” usually multiplies political damage.
+
+Want to go deeper? Tell me your domain (firmware, data pipeline, mobile app, etc.) and I’ll dump the most common failure modes I’ve scraped from public post-mortems.

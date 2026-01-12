@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-7f41b45c3567457d9c3e0d760399b68d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "To find all documents that contain the exact phrase \"the quick brown fox jumped over the lazy dog\", we'll use a combination of text search and query operators in a common search tool (like Elasticsearch or a simple text file search).\n\n### 1. **Using a Text File Search Tool**\nIf you're working with simple text files:\n\n```bash\ngrep -r \"the quick brown fox jumped over the lazy dog\" *\n```\n\n- **`-r`** (recursive): searches all files in the current directory and subdirectories.\n- **`*`**: matches any file.\n- This will output all files containing the exact phrase, including where it appears in the file.\n\n---\n\n### 2. **Using Elasticsearch**\nElasticsearch (ES) is a popular search engine that supports full-text search.\n\n#### Step-by-step:\n- **Load** your documents into Elasticsearch. Each document should be a JSON object with a `text` field containing the content.\n- **Query** using the `match_phrase` operator (since we want the exact phrase):\n\n```bash\nPUT myindex\n{\n  \"settings\": {\n    \"analysis\": {\n      \"analyzer\": {\n        \"standard\": {\n          \"tokenizer\": \"standard\",\n          \"filter\": [\"lowercase\"]\n        }\n      }\n    }\n  },\n  \"mappings\": {\n    \"doc\": {\n      \"properties\": {\n        \"text\": {\n          \"type\": \"text\",\n          \"analyzer\": \"standard\"\n        }\n      }\n    }\n  }\n}\n\nPOST myindex/doc/_bulk\n{ \"text\": \"the quick brown fox jumped over the lazy dog\" }\n{ \"text\": \"he quickly jumped over the slow dog\" }\n```\n\n- **Query** (in `GET`):\n\n```bash\nGET myindex/_search\n{\n  \"query\": {\n    \"match_phrase\": {\n      \"text\": \"the quick brown fox jumped over the lazy dog\"\n    }\n  }\n}\n```\n\nThis will return all documents containing the exact phrase, case-insensitive.\n\n---\n\n### 3. **Regular Expressions (Advanced)**\nIf you want to search for the phrase in any order or with wildcards:\n\n- Use regex like: `quick.*brown.*fox.*jumped.*over.the.*dog`\n- **Example:**  \n  `GET /_search?query={\"match\":{\"text\":{\"query\":\"quick.*brown.*fox.*jumped.*over.the.*dog\"}}}` within ES\n\n---\n\n### 4. **Using Python with Elasticsearch**\n```python\nfrom elasticsearch import Elasticsearch\n\nes = Elasticsearch()\n\ndocs = [\n    {\"text\": \"the quick brown fox jumped over the lazy dog\"},\n    {\"text\": \"a quick brown fox ran over the lazy dog\"}\n]\n\nfor doc in docs:\n    es.index(index=\"myindex\", doc_type=\"doc\", body=doc)\n\nbody = {\n    \"query\": {\n        \"match_phrase\": {\n            \"text\": \"the quick brown fox jumped over the lazy dog\"\n        }\n    }\n}\nresult = es.search(index=\"myindex\", body=body)\nfor hit in result[\"hits\"][\"hits\"]:\n    print(hit[\"_source\"][\"text\"])\n```\n\n---\n\n### **Summary**\n- **Text file:** Use `grep -r \"phrase\"`.\n- **Elasticsearch:** Use `match_phrase`, load data as JSON objects with a text field.\n- **Regular expressions:** For fuzzy matches or out-of-order terms.\nChoose the tool based on your data format and complexity requirements.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107806,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 730,
+    "prompt_tokens": 66,
+    "total_tokens": 796,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

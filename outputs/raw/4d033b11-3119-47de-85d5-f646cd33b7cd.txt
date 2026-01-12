@@ -1,0 +1,120 @@
+Certainly! Let's create ASCII hexagons of increasing widths, starting from 5, 10, 15, and so on.
+
+### 5-Wide Hexagon
+
+A simple 5-wide hexagon is made up of three lines:
+
+```
+    /\
+   /  \
+  /    \
+ /      \
+|       |
+|       |
+|       |
+```
+
+Here's the code:
+
+```
+    /\
+   /  \
+  /    \
+ /      \
+|       |
+|       |
+|       |
+```
+This uses backslashes (`\`), pipes (`|`), and slashes (`/`) to form the six points. The center is left empty.
+
+### 10-Wide Hexagon
+
+For a 10-wide hexagon, we'll space it out more:
+
+```
+   /  /\  \
+  /    /    \
+ /      /      \
+|       |       |
+|       |       |
+|       |       |
+```
+
+Here, the `/` lines are spaced out by a pipe (`|`) on each side.
+
+```
+   /  /\  \
+  /    /    \
+ /      /      \
+|       |       |
+|       |       |
+|       |       |
+```
+
+### 15-Wide Hexagon
+
+For 15, we'll add more space:
+
+```
+    /  /  /  /  \
+   /    /    /    \
+  /      /      /      \
+ /        /        /        \
+|         |         |         |
+|         |         |         |
+|         |         |         |
+```
+
+This increases the spacing between `/` lines and adds extra pipes (`|`) to fill the gaps.
+
+```
+    /  /  /  /  \
+   /    /    /    \
+  /      /      /      \
+ /        /        /        \
+|         |         |         |
+|         |         |         |
+|         |         |         |
+```
+Between the main lines, add:
+
+```
+\      /
+ \    /
+  \  /
+   \/
+```
+
+### Larger Widths
+
+You can keep going: 20-wide, 25-wide, etc. Just add more pipes (`|`) and space them out according to the width:
+
+```
+    /  /  /  /  /  /  \
+   /    /    /    /    /    \
+  /      /      /      /      \
+ /        /        /        /        \
+|         |         |         |         |
+|         |         |         |         |
+|         |         |         |         |
+|         |         |         |         |
+```
+
+Each row adds two more pipes on the ends, and the spacing between the `/` lines increases.
+
+### Example Output
+
+Here's a visual for clarity:
+
+```
+    /  /  /  /  \
+   /    /    /    \
+  /      /      /      \
+ /        /        /        \
+|         |         |         |
+|         |         |         |
+|         |         |         |
+|         |         |         |
+```
+
+You can use this pattern to create hexagons of any width by adjusting the number of pipes and the spacing between the `/` lines. Let me know if you want a specific width or a different style!

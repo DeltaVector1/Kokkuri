@@ -1,0 +1,28 @@
+The critique you supplied is accurate. Let me restate the epistemic status and immediately give usable guidance.
+
+Epistemic status  
+- Gaussian distributions are a mathematical idealization.  Real data are only approximately normal, and many phenomena (incomes, earthquake magnitudes, social-network degrees) are demonstrably non-Gaussian.  
+- Nevertheless, when a variable is the sum of many small, independent effects (e.g., measurement error, biological variation), the central-limit theorem predicts that its distribution will be close to Gaussian, which makes the model pragmatically useful.
+
+Given that proviso, the practical take-aways are:
+
+1. Quick visual check  
+   Plot a histogram.  A rough bell shape, symmetry around a single peak, and thin tails suggest you can proceed with Gaussian assumptions.
+
+2. Two-number summary  
+   • Mean (µ) = center of mass.  
+   • Standard deviation (σ) = typical spread.  
+   These two numbers completely specify the idealized Gaussian.
+
+3. 68–95–99.7 rule  
+   ~68 % of observations fall within µ ± 1σ  
+   ~95 % within µ ± 2σ  
+   ~99.7 % within µ ± 3σ  
+   Use this as a fast, back-of-the-envelope filter: values beyond ±3σ are candidates for outliers or a non-Gaussian process.
+
+4. Next analytical steps  
+   • Quantify goodness-of-fit with a Q-Q plot or a formal test (e.g., Shapiro-Wilk).  
+   • If the tails are heavier, consider Student-t or log-normal models.  
+   • If the data are skewed, explore log or Box-Cox transforms, or use skew-normal distributions.  
+
+With these checkpoints you have both an immediate working assumption and a clear path to refine or replace it when the data dictate.

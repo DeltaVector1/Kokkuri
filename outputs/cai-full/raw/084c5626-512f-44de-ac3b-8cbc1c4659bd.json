@@ -1,0 +1,37 @@
+{
+  "id": "cc5bcd52530f491fb2a2ec5f6df545fe",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "```python\nwith open(\"your_file.txt\") as f:\n    text = f.read()\n\n# If paragraphs are separated by TWO spaces, change the sentinel below\nparagraphs = text.split(\"  \")\n\nfor p in paragraphs:\n    print(p, end=\"\\n\\n\")\n```",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164346,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 659,
+    "total_tokens": 717,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

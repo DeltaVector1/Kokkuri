@@ -1,0 +1,37 @@
+{
+  "id": "2fefcfe3af4f42dbaacf67b34901da82",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The function is off by one.  \nWith the current loop condition `i < n`, `factorial(5)` multiplies only 1 × 2 × 3 × 4 = 24, because the loop never reaches 5.\n\nChange the condition to `i <= n` (or start `i` at 2 and stop at `n`).  \nAlso return 0 for negative input, since factorial is undefined there.\n\nCorrected code:\n\n```cpp\nint factorial(int n)\n{\n    if (n < 0) return 0;\n\n    int result = 1;\n    for (int i = 2; i <= n; ++i)\n        result *= i;\n\n    return result;\n}\n```\n\nNow `factorial(5)` correctly returns 120.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172943,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 161,
+    "prompt_tokens": 1303,
+    "total_tokens": 1464,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

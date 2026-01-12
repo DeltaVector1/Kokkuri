@@ -1,0 +1,22 @@
+I jumped ahead too quickly.  
+Here is what I should have done instead:
+
+1. Point out that the code as written does exactly one thing reliably: it upper-cases the **first alphabetic character** of every *space-separated token* and lower-cases the rest of the token’s alphabetic characters (`.capitalize()`’s documented behaviour).  
+2. Warn that several edge-cases *could* be the reason the judge rejects it, but we cannot know which without seeing the test:  
+   - Repeated spaces or tabs are collapsed (`'a  b'` → `'A B'`).  
+   - Leading/trailing spaces disappear (`'  a  '` → `'A'`).  
+   - Empty input (`''`) returns `''`, which may or may not be acceptable.  
+   - Non-ASCII letters (e.g., `'café'` → `'Café'` vs. `'CafÉ'`).  
+   - Different capitalisation rules (e.g., keep inner capitals: `iPhone` → `Iphone`).  
+   - Leading symbols/numbers (`$hello`, `_foo`, `42nd`) behave as `.capitalize()` behaves: it only affects the first **alphabetic** character it finds, leaving preceding symbols untouched. That might be right, or it might be wrong.  
+   - Style rules like `hello-world` → `Hello-world` (hyphens) or `o'clock` → `O'Clock` are undefined.  
+
+3. Ask clarifying questions instead of rewriting code under unstated assumptions:
+
+   - Do you want to preserve all original spacing and tabs exactly (`'a   b'` → `'A   B'`)?  
+   - When the **first character** is not a letter, should you capitalise the first **letter** that appears later in the same word, or leave the whole word as-is?  
+   - Are there additional delimiters (hyphens, apostrophes) that should trigger a new “word” to capitalise?  
+   - Are non-ASCII letters (accents, Cyrillic, etc.) supposed to be handled?  
+   - Is the only requirement to capitalise the first alphabetic character of each *space-separated* token, or is a more sophisticated rule expected?
+
+Without answers to those, any “fix” is just a guess.

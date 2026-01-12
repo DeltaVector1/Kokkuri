@@ -1,0 +1,37 @@
+{
+  "id": "306718a2e56643a9851e6ada29db2a0d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts  \n- The speaker asserts loving “the new Batman movie” and liking the portrayal of the Riddler.  \n- The text is short, first-person, and informal.\n\nUncertain or speculative  \n- I do not know which specific Batman film (year, director, title) is referred to.  \n- I cannot confirm whether the text was posted on social media; “casual review” is an inference based only on its style and tone.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163704,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 509,
+    "total_tokens": 602,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

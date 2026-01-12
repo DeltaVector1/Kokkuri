@@ -1,0 +1,23 @@
+Sure—let’s keep the same solid advice, just dial it down a notch in length and put the key steps in a quick-look format. The moment you say, “Give me more detail,” I’ll happily expand.
+
+```python
+import pandas as pd
+
+# 1. Load
+df = pd.read_csv('data.csv')
+
+# 2. Peek
+df.head()
+df.info()
+
+# 3. Fix types
+df['price'] = pd.to_numeric(df['price'], errors='coerce')
+
+# 4. Fill gaps
+df = df.fillna(method='ffill')
+
+# 5. Categorical → integer
+df['category'] = pd.Categorical(df['category']).codes
+```
+
+Need anything deeper (time-series, joins, scaling, etc.)? Just ask.

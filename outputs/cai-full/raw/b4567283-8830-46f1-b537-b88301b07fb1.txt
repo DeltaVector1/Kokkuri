@@ -1,0 +1,40 @@
+I really enjoyed digging into this query! It feels like we’re trying to answer the business question: *“Who were our big spenders in 2022 and what did each of their individual orders cost?”*—a classic year-end analysis.
+
+Let me walk through how the query pieces that together, step by step.
+
+1. **Joining the three tables**  
+   We need three things: order header (`orders`), the line items in that order (`order_items`), and who placed it (`customers`).  
+   ```sql
+   FROM orders o
+   JOIN order_items  oi ON o.order_id  = oi.order_id   -- grab each item's qty & price
+   JOIN customers    c  ON o.customer_id = c.customer_id
+   ```
+   No surprises so far—these are textbook one-to-many joins.
+
+2. **Keeping only 2022 orders**  
+   ```sql
+   WHERE o.order_date BETWEEN '2022-01-01' AND '2022-12-31'
+   ```
+   Quick sanity check: if your database stores times, this is inclusive at both ends (00:00–23:59:59). If your dates are stored as `DATE` (no time), this is perfect.
+
+3. **Rolling up line items to the order level**  
+   ```sql
+   GROUP BY o.order_id, c.customer_id, c.first_name, c.last_name
+   ```
+   Notice we group by the *order*, not the customer. That keeps separate orders from the same customer apart—exactly what we want when we ask, “How much did *this* specific order cost?”
+
+4. **Filtering out the small fry**  
+   ```sql
+   HAVING SUM(oi.quantity * oi.unit_price) > 100
+   ```
+   The `HAVING` acts post-aggregation, so we drop any order whose grand total is ≤ 100.
+
+5. **Ranking from biggest to smallest**  
+   ```sql
+   ORDER BY total_order_amount DESC
+   ```
+   Now the report shows the priciest 2022 orders first—great for spotting VIP customers or auditing unusually large transactions.
+
+One tiny tweak to consider: if you ever switch to a system that supports window functions, you could rank orders with `ROW_NUMBER()` over the same `SUM`, but the current approach is 100 % portable and clear.
+
+Does this line up with the dashboard or report you had in mind, or are you planning to slice the data differently (e.g., monthly roll-ups or customer lifetime totals)?

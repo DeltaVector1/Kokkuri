@@ -1,0 +1,41 @@
+Let's break down this Python script line by line to understand what it's doing:
+
+```python
+import math
+```
+
+This line tells Python to use the `math` module, which provides mathematical functions like `pi` (π), `sqrt` (square root), `pow` (power/raising to a power), `sin`, `cos`, etc.
+
+```python
+radius = 5
+```
+
+Here, we define a variable `radius` and set it to the value 5. This will be the radius of our circle.
+
+```python
+area = math.pi * radius ** 2
+```
+
+This line performs the calculation to find the area of the circle. It uses the `math.pi` constant (which is approximately 3.14159) and multiplies it with the square of the radius (`radius ** 2`). The `**` operator raises the number to the power of 2.
+
+```python
+print(f'The area of a circle with radius {radius} is {area:.3f}')
+```
+
+The `print()` function is used to output the result to the console. The `f'` string format allows us to include variables (`{}`) and control the number of decimal places (`:.3f`). The `{radius}` part will insert the value of `radius` (5), and `{area:.3f}` will format `area` to have 3 decimal places.
+
+**What does this code do?**
+
+- It calculates the area of a circle given its radius using the formula \(A = \pi r^2\).
+- The `import math` line allows access to the `math.pi` constant.
+- `math.pi` is used directly in the formula, so the result is in terms of π.
+- The radius is specified as 5 (you can change this to any value).
+- The result is printed to the screen, showing the area with 3 decimal places.
+
+**Additional context:**
+- This is a fundamental example of using Python for basic math operations.
+- The `math.pi` constant is a more precise version of 3.14, which is often used as a shortcut.
+- The `print()` function with f-strings is a modern way to format output in Python.
+- The exponentiation (`**`) is a concise way to calculate \(r^2\) without nested multiplication.
+
+This script is simple but illustrates several important Python concepts: importing modules, using constants, basic arithmetic, and formatted output.

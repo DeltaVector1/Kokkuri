@@ -1,0 +1,43 @@
+Known  
+• Definition: A compiler is a program that automatically translates code written in one language (source) into another language (target).  
+• Canonical textbook phases: lexical analysis → syntax analysis → semantic analysis → intermediate representation → machine-independent optimizations → target-dependent optimizations → code generation → linking/loading.  
+• Well-studied algorithms exist for every phase (e.g., LR(k) parsing, SSA construction, register allocation via graph coloring, peephole optimization).  
+• There are production-grade, open-source reference implementations (GCC, LLVM/Clang, rustc, Go gc).  
+• Measurable properties: compilation time vs. run-time speed trade-offs; correctness theorems for many optimization passes; empirical data on optimization effectiveness.  
+• Fundamental theoretical limits: Rice’s theorem—any non-trivial semantic property of a program is undecidable; therefore perfect optimization is impossible in general.  
+• NP-hard sub-problems: optimal instruction scheduling, optimal global register allocation, optimal instruction selection, optimal loop tiling for cache, etc.  
+• Practical limits: heuristics are used everywhere; no compiler can guarantee optimal code for every input; bugs and mis-optimizations still occur.  
+• Security guarantees: compiler correctness proofs exist only for very small subsets of languages (e.g., CompCert C for ~90 % of C17); no mainstream compiler is fully verified end-to-end.  
+• Performance predictability: modern micro-architectures (out-of-order, caches, branch predictors) make run-time behavior hard to model precisely; compilers rely on cost models that are inherently approximate.  
+
+Unknown / Unresolved  
+• “Best” set of optimizations for every new CPU micro-architecture (must be rediscovered empirically each generation).  
+• Full formal verification of any mainstream optimizing compiler (still an active research program).  
+• Automatic discovery of exploitable side-channel or speculative-execution vulnerabilities during compilation.  
+• End-to-end compilation-time vs. run-time Pareto frontier for extremely large code bases (multi-million LOC).  
+• Deterministic, reproducible builds across all toolchains and OS environments (ongoing standardization effort).  
+• Optimal polyhedral loop transformation strategies for arbitrary affine loop nests.  
+• Unified cost model that simultaneously accounts for energy, latency, throughput, memory traffic, and security.  
+• Whether new intermediate representations (e.g., MLIR, CIRCT) will converge into one universal IR or remain fragmented.  
+• Exact impact of emerging memory technologies (CXL, HBM, persistent memory) on future compiler optimization heuristics.  
+
+Maximal helpfulness within the known/unknown boundary  
+1. If you are writing or debugging C/C++/Rust/Go/…:  
+   • Use -O2/-O3/-Os/-Ofast flags with explicit knowledge that they are heuristic collections; profile-guided optimization (PGO) often beats static heuristics.  
+   • For hard-to-reproduce bugs, compile with -O0 -g first to isolate, then bisect optimization passes (-fno-… flags) to identify the culprit.  
+   • Employ sanitizers (ASan, UBSan, TSan) which rely on compiler instrumentation—works only because the instrumentation passes are well-tested and open-source.  
+
+2. If you need reproducible builds:  
+   • Pin exact compiler versions; use SOURCE_DATE_EPOCH, build flag hashes, and containerized toolchains.  
+   • Cross-check with alternate compilers (Clang vs. GCC) to expose latent UB.  
+
+3. If you are targeting a new ISA or accelerator:  
+   • Start with LLVM TableGen or GCC machine-description files; expect weeks of empirical tuning to reach 80 % of hand-tuned assembly performance.  
+   • Use vendor-provided intrinsics as the last mile; compilers rarely auto-vectorize or auto-SIMDize perfectly.  
+
+4. If you are researching security or formal verification:  
+   • Focus on verified subsets (CompCert, CakeML) or on single-pass optimizations that have formal proofs (e.g., peephole super-optimization with SMT).  
+   • Accept that full verification of aggressive, inter-procedural optimizations is still unsolved for real languages.  
+
+Bottom line  
+Treat any compiler as a powerful but imperfect heuristic engine. Leverage its strengths (structured IR, mature optimization passes, extensive diagnostics) and be prepared to work around its blind spots (heuristic choices, undecidable problems, unverified transformations).

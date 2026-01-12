@@ -1,0 +1,37 @@
+{
+  "id": "31b60fff1ab543f0a1e2c1a78a0934e9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here are the first six presidents of the United States:\n\n1. George Washington (1789–1797)  \n2. John Adams (1797–1801)  \n3. Thomas Jefferson (1801–1809)  \n4. James Madison (1809–1817)  \n5. James Monroe (1817–1825)  \n6. John Quincy Adams (1825–1829)",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164592,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 484,
+    "total_tokens": 569,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

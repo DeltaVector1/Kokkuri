@@ -1,0 +1,78 @@
+To save the submitted form data to a SQLite database, we'll need to set up the database connection and handle saving the data. Let's fill in the missing code.
+
+First, we'll connect to the SQLite database. 
+
+```python
+import sqlite3
+
+def connect_to_db():
+    """Connect to the SQLite database."""
+    db = sqlite3.connect('form_data.db')
+    db.execute('''
+        CREATE TABLE IF NOT EXISTS forms
+        (id INTEGER PRIMARY KEY AUTOINCREMENT,
+         name TEXT NOT NULL,
+         email TEXT NOT NULL,
+         message TEXT NOT NULL)
+        ''')
+    return db
+
+def save_form_data(db, name, email, message):
+    """Insert form data into the SQLite database."""
+    cursor = db.cursor()
+    cursor.execute(
+        'INSERT INTO forms (name, email, message) VALUES (?, ?, ?)',
+        (name, email, message)
+    )
+    db.commit()
+```
+
+Now, in the `submit` function, we'll use this save function:
+
+```python
+@app.route('/submit', methods=['POST'])
+def submit():
+    name = request.form['name']
+    email = request.form['email']
+    message = request.form['message']
+    
+    db = connect_to_db()
+    save_form_data(db, name, email, message)
+    db.close()
+    
+    return redirect(url_for('thankyou'))
+```
+
+This connects to the database on each request, saves the form data, and closes the connection. 
+
+For the thank you page, we can show a confirmation message:
+
+```python
+@app.route('/thankyou')
+def thankyou():
+    return render_template('thankyou.html', message='Your message has been saved.')
+```
+
+If you want to see all form submissions, you can query the database:
+
+```python
+@app.route('/view')
+def view():
+    db = connect_to_db()
+    cursor = db.cursor()
+    cursor.execute('SELECT * FROM forms')
+    forms = cursor.fetchall()
+    db.close()
+    
+    return render_template('view.html', forms=forms)
+```
+
+Just replace `'SELECT * FROM forms'` with a more specific query if needed. 
+
+**Summary:**
+- Connect to SQLite in `connect_to_db()`.
+- Save form data with `save_form_data(db, ...)`.
+- Use in `submit` to persist data.
+- For viewing, query the database in a separate route. 
+
+Let me know if you want to store attachments or use a different database!

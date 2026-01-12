@@ -1,0 +1,37 @@
+{
+  "id": "6a59719620b54e0b8e548c6549f45d04",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Let’s set the record straight and give you the **simplest, idiomatic way** to split the DataFrame by **columns**, not rows.  \n(It’s literally one line each.)\n\n```python\n# first two columns\ndf1 = df.iloc[:, :2]\n\n# last two columns\ndf2 = df.iloc[:, 2:]\n```\n\nThat’s it—no copying of single rows, no confusing `head`/`tail`.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165539,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 1026,
+    "total_tokens": 1116,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

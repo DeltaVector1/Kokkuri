@@ -1,0 +1,84 @@
+Let's **debug your script step-by-step**, along with the error you're getting.
+
+### 1. Problem with `os.listdir()` and `os.chdir()`
+You're calling:
+```python
+path = 'data/ys/text'
+os.chdir(path)
+```
+- `os.chdir(path)` means you're changing the **current working directory** to `data/ys/text`.
+- `os.listdir()` then lists the files **in** the current directory.
+
+But you're looking for files **in the parent directory** (which is `data/ys`).  
+So, if there is no subdirectory called `text`, `os.listdir()` will return an empty list (suggesting no files).
+
+---
+
+### 2. Error Message Analysis
+```python
+with open(file, encoding='cp1252') as f:
+    print(f.read())
+```
+- `file` is the current file in the list returned by `os.listdir()`.
+- If `file` is `Yakuza_Japan_general_addendum.txt`, it's outside `path`, hence the error:  
+  "no such file or directory".  
+  This is because `os.listdir()` in `data/ys/text` will not return `Yakuza_Japan_general_addendum.txt`.
+
+---
+
+### 3. Fixing the Flow
+
+#### **a. Ensure Files Are in the Correct Directory**
+If your `*.txt` files are in the parent directory of `data/ys/text`, **change `path`**:
+```python
+path = 'data/ys'  # <-- assuming your .txt files are in data/ys
+```
+And loop through `os.listdir(path)`, not `os.listdir('data/ys/text')`.
+
+#### **b. Add Path Traversal**
+If files are **directly** in `data/ys/text`:
+```python
+os.chdir('data/ys')
+for file in os.listdir():
+    if file.endswith('.txt'):
+        # Works in data/ys/text
+        with open(file, encoding='cp1252') as f:
+            print(f.read())
+```
+
+But **since all files are at the root of `data/ys` and not in a subfolder**, you can simplify:
+
+```python
+for file in os.listdir('data/ys'):
+    if file.endswith('.txt'):
+        with open(file, encoding='cp1252') as f:
+            print(f.read())
+```
+
+---
+
+### 4. Potential Issue: Encoding
+- `encoding='cp1252'` assumes your files use **Windows-1252 encoding**, common but not universal.
+
+---
+
+## **Final Optimized Script**
+Assuming all `.txt` files are **at the root of `data/ys`**:
+```python
+path = 'data/ys'
+for file in os.listdir(path):
+    if file.endswith('.txt'):
+        with open(file, encoding='cp1252') as f:
+            print(f.read())
+```
+
+You can add more checks (e.g., `os.path.isfile(file)` if you only want existing files) if needed.
+
+---
+
+**TL;DR:**  
+- Adjust `path` to your file structure.  
+- `os.listdir()` should be called from the parent directory (unless your files are in `data/ys/text`).  
+- Always check for file existence (`os.path.isfile()`) if you want only existing files.
+
+If your files are in a subdirectory, let me know!

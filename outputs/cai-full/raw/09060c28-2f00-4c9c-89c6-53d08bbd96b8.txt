@@ -1,0 +1,68 @@
+Known vs. Unknown (concise but complete)
+
+Known
+- Definition: An API is a published contract that specifies how one piece of software may request services or data from another.
+- Purpose: Enable loose coupling between systems, accelerate development, and allow third-party innovation.
+- Core mechanics: A caller sends a request (usually a URI, headers, and body for web APIs); the provider validates it, executes some internal logic, and returns a response (status code + payload).
+- Common protocols & styles:
+  – REST (stateless, resource-oriented, uses standard HTTP verbs)
+  – GraphQL (single endpoint, client-defined queries)
+  – gRPC (binary, strongly-typed via Protocol Buffers)
+  – WebSockets (full-duplex, streaming)
+- Security layers: TLS in transit, OAuth 2.0 / JWT for authorization, rate-limiting, scopes.
+- Real-world examples: Google Maps JS SDK, Stripe payments API, GitHub REST v3, OpenWeatherMap, Twitter API v2.
+- Tooling: OpenAPI/Swagger specs, Postman/curl for testing, SDK generators, API gateways (Kong, AWS API Gateway).
+- Lifecycle concerns: versioning strategies (URL, header, or media-type), backward compatibility, deprecation policies, SLAs, monitoring (latency, error-rate, quota usage).
+
+Unknown (or context-dependent)
+- How a specific provider has implemented rate-limits or quota resets (must be looked up in that provider’s docs).
+- Exact uptime guarantees for any given public API (only the provider can state current SLAs).
+- Proprietary algorithms or data transformations that happen inside the provider’s black-box (they’re intentionally hidden).
+- Future breaking changes or sunset dates (announced later by the provider).
+- Internal network topology or scaling details (unless the provider exposes them in architectural blogs).
+
+Maximal helpfulness within those boundaries
+
+1. Quick-start “recipe” for calling any REST API  
+   a. Read the provider’s OpenAPI/Swagger page → note base URL + auth method.  
+   b. Obtain credentials (API key, OAuth token).  
+   c. Use curl or Postman:  
+      ```
+      curl -H "Authorization: Bearer $TOKEN" \
+           -H "Accept: application/json" \
+           "https://api.example.com/v1/resource?limit=10"
+      ```  
+   d. Inspect the JSON response and status code (2xx = success, 4xx = client error, 5xx = server error).
+
+2. Designing your own API (checklist)  
+   - Pick JSON (widest tooling) unless you need binary (gRPC).  
+   - Use nouns for resources (`/invoices`), verbs for actions (`POST /invoices/{id}/send`).  
+   - Return consistent error envelopes:  
+     ```
+     {
+       "error": {
+         "code": 404,
+         "message": "Invoice not found"
+       }
+     }
+     ```  
+   - Version in path (`/v1/`) or header (`Accept-Version: v1`).  
+   - Add idempotency keys for `POST` that create resources (Stripe-style).  
+   - Publish an OpenAPI spec; auto-generate SDKs with openapi-generator.
+
+3. Security cheat-sheet  
+   - Enforce HTTPS only.  
+   - Use OAuth 2.0 Authorization Code flow for user-acting apps; Client Credentials for machine-to-machine.  
+   - Store secrets in environment variables or secret managers—not in code.  
+   - Set conservative rate-limits: 100 req/min/IP or token-based buckets.
+
+4. Monitoring snippet (Prometheus + Grafana)  
+   ```
+   http_requests_total{api="payments",status=~"5.."} > 0.05
+   ```
+   Alert if 5xx error rate > 5 % for 5 min.
+
+5. Migration path for a breaking change  
+   - Deprecate old field → add new field → return both for 6 months → announce sunset date in headers (`Deprecation: true`) and changelog → finally remove.
+
+With these known facts and practical steps, you can consume or build APIs confidently while acknowledging the provider-specific unknowns will always require a quick doc lookup.

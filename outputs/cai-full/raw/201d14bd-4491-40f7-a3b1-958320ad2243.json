@@ -1,0 +1,37 @@
+{
+  "id": "1a5bcc4423a744f181d5d9b97af9494d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Powder X-ray Diffraction (PXRD)  \n• Principle: A monochromatic X-ray beam interacts with a finely ground powder; the resulting diffraction pattern is a direct consequence of the crystal lattice.  \n• Key information: phase identification, crystal symmetry, lattice parameters, degree of crystallinity, and the presence of preferred orientation or strain.\n\nDifferential Scanning Calorimetry (DSC)  \n• Principle: The sample and a reference material are heated or cooled at a controlled rate; the instrument records the differential heat flow required to maintain identical temperatures.  \n• Key information: glass-transition temperature (Tg), melting or crystallization temperatures, enthalpies of reaction, thermal stability limits, and the presence of polymorphic or dehydration events.\n\nScanning Electron Microscopy (SEM)  \n• Principle: A focused electron beam is rastered across the specimen; secondary or back-scattered electrons yield high-resolution images, while emitted X-rays provide compositional data.  \n• Key information: surface morphology, particle size and distribution, porosity, fracture features, and qualitative/quantitative elemental composition via energy-dispersive X-ray spectroscopy (EDS).\n\nThese techniques are complementary: PXRD establishes crystallographic identity, DSC quantifies thermal behavior, and SEM elucidates microstructure and local chemistry.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165545,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 263,
+    "prompt_tokens": 805,
+    "total_tokens": 1068,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

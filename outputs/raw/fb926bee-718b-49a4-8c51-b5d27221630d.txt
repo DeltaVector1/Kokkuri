@@ -1,0 +1,103 @@
+Sure, let's break down the code step-by-step for a beginner.
+
+### 1. **Importing the Random Module**
+```python
+import random
+```
+This line allows the program to generate a random choice for the computer.
+
+---
+
+### 2. **Defining the Options**
+```python
+options = ['rock', 'paper', 'scissors']
+```
+This creates a list of all possible player choices.
+
+---
+
+### 3. **Endless Loop to Keep Playing**
+```python
+while True:
+    ...
+```
+This loop continues until the player types "quit".
+
+---
+
+### 4. **Prompting the Player**
+```python
+print("Let's play Rock Paper Scissors! Enter your choice (or 'quit' to stop playing):")
+user_choice = input().lower()
+```
+- It prints a message to the player.
+- `input().lower()` converts the user's input to lowercase to ignore case differences.
+
+---
+
+### 5. **Checking for Quit**
+```python
+if user_choice == 'quit':
+    break
+```
+If the user types "quit", the loop breaks and the game ends.
+
+---
+
+### 6. **Validating the Input**
+```python
+if user_choice not in options:
+    print("Invalid input. Please enter 'rock', 'paper', or 'scissors'.")
+    continue
+```
+- If the user's input is not in the `options` list, it prints an error.
+- `continue` skips the rest of the loop body and goes back to prompting the player.
+
+---
+
+### 7. **Choosing the Computer's Move**
+```python
+computer_choice = random.choice(options)
+```
+This randomly selects one of the three options using `random.choice()`.
+
+---
+
+### 8. **Printing the Choices**
+```python
+print(f"The computer chose {computer_choice}.")
+```
+- It displays which move the computer made.
+
+---
+
+### 9. **Comparing the Choices**
+```python
+if user_choice == computer_choice:
+    print("It's a tie!")
+```
+- If both choices are the same, it's a draw.
+
+```python
+elif (user_choice == 'rock' and computer_choice == 'scissors') or ...
+```
+- **Rock vs Scissors**: If the player's choice is rock and the computer's is scissors, the player wins.
+- **Paper vs Rock**: If the player's choice is paper and the computer's is rock, the player wins.
+- **Scissors vs Paper**: If the player's choice is scissors and the computer's is paper, the player wins.
+
+```python
+else:
+    print("You lose!")
+```
+- If none of the above conditions are met, the player loses.
+
+---
+
+### 10. **Ending the Game**
+```python
+print("Thanks for playing!")
+```
+This message appears after the game ends.
+
+**In summary:**  
+The code creates a simple game where the user enters their choice, the computer chooses randomly, and wins/loses/ties are determined based on the classic Rock Paper Scissors rules. It keeps repeating until the player types "quit". The `continue` statement is used to handle invalid inputs and keep prompting the player.

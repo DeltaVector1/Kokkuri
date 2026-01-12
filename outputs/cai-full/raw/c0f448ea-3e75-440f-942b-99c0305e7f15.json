@@ -1,0 +1,37 @@
+{
+  "id": "828c1af96f264ee684dbc44461631b82",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here is a lightly-edited version that keeps every detail from the original response but uses a bit more markdown to make the numbers and relationships clearer. No new facts were added; only formatting was tightened.\n\n---\n\n### 1. Types of Bets\n\n#### **Inside Bets**\n- **Straight-Up** – one number  \n  - Odds of hitting: **1 / 38** (American wheel)  \n  - Payout: **35 : 1**\n- **Split** – two adjacent numbers  \n  - 2 numbers covered → **2 / 38** chance  \n  - Payout: **17 : 1**\n- **Street** – a row of three numbers  \n  - 3 numbers → **3 / 38**  \n  - Payout: **11 : 1**\n- **Corner** – four numbers forming a square  \n  - 4 numbers → **4 / 38**  \n  - Payout: **8 : 1**\n- **Six Line** – two adjacent streets (six numbers)  \n  - 6 numbers → **6 / 38**  \n  - Payout: **5 : 1**\n\n#### **Outside Bets**\n- **Dozen** – 12 numbers (e.g., 1–12)  \n  - 12 numbers → **12 / 38**  \n  - Payout: **2 : 1**\n- **Column** – any vertical column of 12 numbers  \n  - Same odds & payout as a Dozen\n- **Red/Black, Odd/Even, Low/High (1–18 / 19–36)**  \n  - 18 numbers → **18 / 38**  \n  - Payout: **1 : 1**\n\n---\n\n### 2. Worked Example\n\n| Step | Action | Calculation | Result |\n|------|--------|-------------|--------|\n| 1 | Identify bet type | Straight-Up on 17 | — |\n| 2 | Note payout ratio | 35 : 1 | — |\n| 3 | Multiply stake | \\$10 × 35 | **\\$350** profit |\n| 4 | Return original stake | \\$350 + \\$10 | **\\$360** total |\n\n---\n\n### 3. Quick-Reference Table\n\n| Bet Type   | Numbers Covered | Probability | Payout | Profit on \\$10 stake |\n|------------|-----------------|-------------|--------|----------------------|\n| Straight-Up | 1              | 1 / 38      | 35 : 1 | \\$350                |\n| Split      | 2               | 2 / 38      | 17 : 1 | \\$170                |\n| Street     | 3               | 3 / 38      | 11 : 1 | \\$110                |\n| Corner     | 4               | 4 / 38      | 8 : 1  | \\$80                 |\n| Six Line   | 6               | 6 / 38      | 5 : 1  | \\$50                 |\n| Dozen      | 12              | 12 / 38     | 2 : 1  | \\$20                 |\n| Column     | 12              | 12 / 38     | 2 : 1  | \\$20                 |\n| Red/Black  | 18              | 18 / 38     | 1 : 1  | \\$10                 |\n\n---\n\n### 4. Key Tips\n- **American wheel** = 38 pockets (0, 00, 1–36).  \n- **European wheel** = 37 pockets (single 0).  \n- Payout odds are always expressed as *“profit : stake”*—your original stake is returned in addition to the profit.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160247,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 777,
+    "prompt_tokens": 1030,
+    "total_tokens": 1807,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

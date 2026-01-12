@@ -1,0 +1,28 @@
+¡Genial! Si estás creando una lista de planetas y quieres mostrarla en pantalla, hay varias formas de hacerlo en Python. Te mostraré un ejemplo sencillo utilizando una lista y un bucle de for.
+
+Supongamos que tu lista de planetas se llama `planets` y contiene nombres de planetas, como:
+```python
+planets = ["Mercurio", "Venus", "Tierra", "Marte", "Júpiter", "Saturno", "Urano", "Neptuno"]
+```
+Para mostrar la lista en pantalla, puedes usar un bucle de for para cada planeta:
+```python
+for planet in planets:
+    print(planet)
+```
+
+Esto imprimirá cada planeta en una nueva línea. Si quieres que se muestre de forma más legible, puedes agregar un pequeño espacio entre los planetas:
+```python
+for planet in planets:
+    print(planet, end="  ")
+    # end="  " agrega un espacio al final de cada impresión
+```
+
+Si deseas un resultado más elegante, puedes usar una función de formateo de cadenas para mostrar el nombre de cada planeta en una fila horizontal:
+```python
+for planet in planets:
+    print(f"  {planet}")
+```
+
+Esta última versión imprimirá los planetas en una sola línea, separados por espacios. Si quieres que sean nombres completos en lugar de solo la primera letra, puedes cambiar `planet` a `planets[0]` en la última línea.
+
+¿Cuál prefieres? ¿Quieres que los planetas estén en una lista simple o tal vez como un párrafo de nombres separados por comas?

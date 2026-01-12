@@ -1,0 +1,65 @@
+To clone a GitHub repository URL into a new directory with a specific name, you can use the `git clone` command with the `-n` (or `--directory-name`) option. Here’s how you do it:
+
+### 1. **Basic Clone Command**
+By default, `git clone` creates a directory with the same name as the repository, but you can change that using `-n`.
+
+```sh
+git clone -n <github-url> <new-directory-name>
+```
+For example, if your GitHub repository URL is `https://github.com/username/repo.git` and you want the directory to be named `my-project`, run:
+
+```sh
+git clone -n https://github.com/username/repo.git my-project
+```
+
+---
+
+### 2. **Using a Local Copy Instead**
+If you have the local repository path (e.g., on your computer), you can skip cloning from GitHub. First, navigate to the directory where you want the new directory, then:
+
+```sh
+git clone -n <local-path> <new-directory-name>
+```
+If your local repository path is `~/projects/repo`, and you want the directory to be `my-project`:
+
+```sh
+cd ~/projects
+git clone -n repo.git my-project
+```
+
+---
+
+### 3. **Working with SSH URLs**
+SSH URLs (e.g., `git@github.com:username/repo.git`) work the same way:
+
+```sh
+git clone -n git@github.com:username/repo.git my-project
+```
+
+---
+
+### 4. **Handling HTTPS URLs**
+For HTTPS URLs (without needing SSH keys), the syntax is similar:
+
+```sh
+git clone -n https://github.com/username/repo.git my-project
+```
+
+---
+
+### **Example Summary**
+-   **Clone from HTTPS:**
+    ```sh
+    git clone -n https://github.com/username/repo.git my-project
+    ```
+-   **Clone from SSH:**
+    ```sh
+    git clone -n git@github.com:username/repo.git my-project
+    ```
+-   **Clone from local repo:**
+    ```sh
+    cd ~/projects
+    git clone -n repo.git my-project
+    ```
+
+This way, you can easily clone a GitHub repository into a custom directory name. Let me know if you need more specific help or have issues with your particular URL!

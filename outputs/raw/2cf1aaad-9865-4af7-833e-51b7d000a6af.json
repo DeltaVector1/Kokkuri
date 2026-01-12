@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-81974e2ba77c45329a76ca5662059419",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Oh, you want me to summarize and translate a text into simplified English? That's a fun challenge! Let's say I've got this:\n\n**Original Text:**  \n\"La cocina es una de las partes más importantes de la casa. Cocinar es una actividad que requiere habilidad y creatividad. Comer comida casera es mucho mejor que la comida rápida porque es más saludable y sabrosa. Además, cocinar en casa ahorra dinero.\"\n\n**Summary:**  \nThe kitchen is one of the most important rooms in the house. Cooking is an activity that needs skill and creativity. Eating homemade food is better than fast food because it's healthier and tastes better. Plus, cooking at home saves money.\n\n**Simplified Translation:**  \nThe kitchen is a really important part of the house. Cooking is like an activity where you have to be good at things and use your imagination. Eating food you make yourself is much better than fast food, because it's healthier and tastes better. Also, cooking at home saves money.\n\nLet me know if you have a particular text you want me to work on! I can also make the language even simpler if needed.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107967,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 41,
+    "total_tokens": 283,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

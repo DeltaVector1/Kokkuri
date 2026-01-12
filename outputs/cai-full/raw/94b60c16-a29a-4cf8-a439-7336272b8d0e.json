@@ -1,0 +1,37 @@
+{
+  "id": "1e0d635b63ea48ff8b34da9678e80bcd",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The real issue isn’t “give me a question list.”  \nThe real issue is: “How do I, as the interviewer, reliably separate the signal from the noise so that I don’t make a costly mis-hire?”\n\nBelow is a short playbook that reframes every technical or behavioral bullet you ask into a *process* that protects you from the four classic failure modes of DS interviews:\n\n1. **False-positive** (hire someone who sounds good but can’t deliver).  \n2. **False-negative** (reject a great candidate because they stumbled on an artificial puzzle).  \n3. **Bias amplification** (let unconscious preferences override facts).  \n4. **Noise** (scores vary wildly between interviewers for the same candidate).\n\n----------------------------------------------------------------\n1. Decide the exact *business question* you want the candidate to solve  \n   Example: “Predict which customers will churn in the next 30 days and quantify the expected revenue loss.”  \n   → This anchors every subsequent step; it prevents you from drifting into generic “quiz mode.”\n\n2. Design a 3-stage loop, not a single Q&A  \n   A. Context (5 min) – Give them the problem statement, the data schema, the constraints.  \n   B. Diverge (15 min) – Let them ask clarifying questions. Record:  \n      - Are they asking about business impact before they mention algorithms?  \n      - Do they propose a validation strategy that respects temporal leakage?  \n   C. Converge (15 min) – Ask them to choose *one* path and sketch the *first* experiment or notebook cell they would write.  \n   This loop is short enough for an onsite slot, long enough to see depth.\n\n3. Use a *rubric*, not gut feeling  \n   Create a 1–5 scale for five dimensions:  \n   - Problem framing  \n   - Data realism / bias awareness  \n   - Model choice & validation  \n   - Communication clarity  \n   - “Would you stake your bonus on this analysis?” (stakes sensitivity)  \n   Before the interview, decide what score in each dimension is “must-have” vs “nice-to-have.” Share the rubric with every interviewer to reduce noise.\n\n4. Ask *meta* questions deliberately  \n   - “What would you do if the stakeholder rejects your first result?”  \n   - “How would you know if your model is silently failing in production?”  \n   These surface ownership and operational mindset, which are bigger predictors of success than knowing the fourth moment of a Poisson distribution.\n\n5. Control for culture-add, not culture-fit  \n   Replace “Do we like them?” with “Do they bring a perspective we currently lack?”  \n   End every panel debrief with: “What did this candidate teach us that we didn’t already know?”  \n   If no one can answer, that’s a red flag regardless of technical brilliance.\n\n6. De-risk the offer with a *paid take-home* (optional)  \n   4–6 hours max, scoped around a 1 GB subset of real data, with clear deliverable: a short notebook and 5-slide deck.  \n   Evaluate using the same rubric to see how answers align (or diverge) from the onsite performance.\n\n----------------------------------------------------------------\nIn short, stop handing out isolated questions. Instead, run a *mini-consulting engagement* in 45 minutes. The candidate who can scope, question, execute, and defend one coherent plan is the one who will actually ship value on your team.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173023,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 714,
+    "prompt_tokens": 755,
+    "total_tokens": 1469,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

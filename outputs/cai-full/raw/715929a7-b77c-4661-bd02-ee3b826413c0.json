@@ -1,0 +1,37 @@
+{
+  "id": "0032262e090c42e19ae3d6e11e5cffd1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Alright—let’s scrap the cooking and toy metaphors and just speak plainly.\n\nWhen you write code you have two big toolkits you can reach for.\n\n1. Functional programming (FP)  \n   - Treat the computer like a very smart calculator.  \n   - Give it a value, run a short calculation, get a new value.  \n   - The old value stays untouched.  \n   Example in plain English:  \n   “Take the list [1, 2, 3], double every number, return a brand-new list [2, 4, 6].”  \n   Nothing about the original list changes; there’s no hidden side effect.\n\n2. Object-oriented programming (OOP)  \n   - Treat the computer like a set of little robots you can build and boss around.  \n   - Each robot keeps its own little notebook (its state) and can do certain jobs (its methods).  \n   Example in plain English:  \n   “Robot named `account` starts with $100. Tell it `account.deposit(50)` and its notebook now reads $150.”  \n   The robot’s state *did* change; you can ask it later and it remembers.\n\nWhy pick one over the other?\n\n- Need to crunch data fast and be sure nothing accidentally changes? FP is usually simpler and safer.  \n- Need to model something with lots of moving parts—like a game character or a shopping cart? OOP feels closer to how we talk about real-world things.\n\nMost modern languages let you mix both styles, so you can start with whichever feels clearer and learn the other when a new problem shows up.\n\nIf you want a tiny snippet in JavaScript or Python to see it side-by-side, just say the word.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169151,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 356,
+    "prompt_tokens": 769,
+    "total_tokens": 1125,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

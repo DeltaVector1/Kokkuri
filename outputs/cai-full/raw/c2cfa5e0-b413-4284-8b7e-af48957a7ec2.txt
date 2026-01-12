@@ -1,0 +1,21 @@
+Here is a concise “second-pass” answer that explicitly targets the hidden concern rather than the literal wording.
+
+The real worry is not “will the string column become sortable?”—it is  
+“will my *identifier* (even if it looks like a number) lose precision or get reformatted when I export the file?”
+
+Short answer  
+• If the column is **not numeric in pandas** (dtype `object`, `string`, or `int64`), `to_csv(..., float_format='%.6e')` (or any other scientific-notation option) **simply ignores it**; the exact characters you see in `df['id']` are exactly what is written.  
+• The danger arises only if the identifier column is **accidentally float in pandas**. Then scientific notation *will* kick in and you can silently lose digits (e.g. `12345678901234567890` → `1.234568e+19`).
+
+How to bullet-proof yourself  
+1. Force the dtype of every identifier column to string **before** exporting:  
+   ```python
+   df['id'] = df['id'].astype('string')
+   ```
+   or  
+   ```python
+   df = df.astype({'id': 'str'})
+   ```
+2. After that, you can safely use any `float_format=` you like for the numeric columns—your identifiers remain untouched.
+
+In short: scientific formatting only touches floats; cast IDs to string once and the export cannot corrupt them.

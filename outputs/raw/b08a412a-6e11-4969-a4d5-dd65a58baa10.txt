@@ -1,0 +1,56 @@
+Boolean algebra is a branch of mathematics that deals with logical operations and binary variables. It's foundational in computer science, digital electronics, and any system that uses "true" or "false" (represented typically as 1 or 0).
+
+### 1. **Basic Operators**
+   - **AND (∧, .)**: True only if both inputs are true (0 and 0 = 0, 0 and 1 = 0, 1 and 1 = 1). **Symbol: 0.0 (in programming, && in C-like languages)**
+   - **OR (∨, +)**: True if either input is true (0 and 0 = 0, 0 and 1 = 1, 1 and 1 = 1). **Symbol: 0+1 (in programming, ||)**
+   - **NOT (¬, ~)**: Changes true to false and false to true (¬0 = 1, ¬1 = 0). **Symbol: 1, !**
+   
+   Example:
+   - **3 AND 5 = 1**
+   - **3 OR 5 = 1**
+   - **NOT 3 = 0**
+
+### 2. **Truth Tables**
+   Truth tables show how each operator behaves for all possible inputs. For AND:
+
+| A | B | A ∧ B |
+|---|---|--------|
+| 0 | 0 | 0      |
+| 0 | 1 | 0      |
+| 1 | 0 | 0      |
+| 1 | 1 | 1      |
+
+For OR:
+
+| A | B | A ∨ B |
+|---|---|--------|
+| 0 | 0 | 0      |
+| 0 | 1 | 1      |
+| 1 | 0 | 1      |
+| 1 | 1 | 1      |
+
+### 3. **De Morgan's Laws**
+   - **¬(A ∧ B) = ¬A ∨ ¬B** (NOT of AND = OR of NOTs)
+   - **¬(A ∨ B) = ¬A ∧ ¬B** (NOT of OR = AND of NOTs)
+
+Example:
+   - **¬(A = B) = ¬A ∧ ¬B** (if A = 1 and B = 1, ¬A = 0, ¬B = 0, so 0∧0 = 0; if A = 0 or B = 0, it's 1)
+
+### 4. **Commutativity**
+   - A ∨ B = B ∨ A (order doesn't matter in OR)
+   - A ∧ B = B ∧ A (order matters in AND)
+
+### 5. **Implication**
+   - **A ⇒ B = ¬A ∨ B** (if A is false, B must be true for implication to be true)
+   - **A = B ⇒ A ∧ B = B ∧ A**
+
+### 6. **Tips for Understanding**
+   - **Binary Thinking:** Everything is either 0 (false) or 1 (true).
+   - **Visualize with Gates:** Think of AND as a lock (both keys needed), OR as an open door (any key works).
+   - **Practice:** Write down truth tables for example equations (e.g., (A ∨ B) ∧ ¬C).
+
+### 7. **In Computer Science**
+   - Logic gates (AND, OR, NOT) form the basis of digital circuits.
+   - Many programming languages use these operators (C, Python, Java).
+
+Let me know if you want more examples or a deeper dive into any topic!

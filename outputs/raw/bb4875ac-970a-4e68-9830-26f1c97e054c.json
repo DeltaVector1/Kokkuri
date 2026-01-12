@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-330cf98eb37c4b0cb41ef046bbab9a3e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, let's break down the regular expression step by step.\n\n### 1. Brief Explanation\n\nThe regex is designed to match the pattern:  \n`(?:^|\\W)\\b(?:connect:)?validateemail\\(( )*(?:\\'|\\\")([^\\'\\\"]*)(?:\\'|\\\")( )*\\)(?:$|\\W)`\n\nIt has the following main components:\n\n- **Start of line or non-word character (`(?:^|\\W)`)**: Ensures the match starts at the start of a line or not inside a word.\n- **`validateemail\\('`**: Checks for the substring `validateemail(`.\n- **One or more spaces (`( )*`)**: Allows for optional spaces before the bracket.\n- **A single quote or double quote (`(?:\\'|\\\")`)**: Let's the quote type be either single or double.\n- **Non-quote characters up to the end of the string or a non-word character (`([^\\'\\\"]*)`)**: Captures the email address enclosed in quotes.\n- **End of line or non-word character (`(?:$|\\W)`)**: Ensures the match ends at the end of the line or not inside a word.\n\n### 2. Example Matches\n\n1. `connect:validateemail('example@example.com')\\n`  \n   **Why it matches**:  \n   - `(?:^|\\W)` → start at beginning or non-word  \n   - `validateemail\\('` → substring  \n   - `( )*` → spaces  \n   - `(?:\\'|\\\")` → single/double quotes  \n   - `([^\\'\\\"]*)` → `example@example.com`  \n   - `(?:$|\\W)` → end of line or non-word ✔️\n\n2. `connect validateemail('user@test.io')\\n`  \n   - `validateemail\\('` → substring  \n   - `( )*` → optional spaces  \n   - `(?:\\'|\\\")` → quote type  \n   - `([^\\'\\\"]*)` → `user@test.io` ✔️  \n   - `(?:$|\\W)` → final end or non-word ✔️\n\n3. `validateemail(\"test@domain.com\")\\n`  \n   - Similar to the previous example, just uses double quotes instead of single.  \n   - The expression allows either.\n\n4. `connect:test.email\\('test@example.com')\\n`  \n   - **Why it matches**:  \n   - `validateemail\\('` → substring (even though wrong case)  \n   - `( )*` → spaces  \n   - `(?:\\'|\\\")` → quote type  \n   - `([^\\'\\\"]*)` → `test@example.com`  \n   - `(?:$|\\W)` → end at non-word ✔️\n\n5. `connect:validateemail('example'` (missing closing quote)  \n   - **Why it doesn't match**:  \n   - The closing delimiter is missing. The regex requires a valid closing quote.\n\n### 3. Examples of Non-Matches\n\n1. `connect:validate('test@email')`  \n   - **Why it doesn't match**:  \n   - `validate(\\('` is not the expected `validateemail\\('.\n\n2. `connect validate('invalid@example')`  \n   - **Why it doesn't match**:  \n   - The double quotes are missing around the email.\n\n3. `connect:validemail('example')`  \n   - **Why it doesn't match**:  \n   - The substring `validateemail\\('` is not present. Only `validemail\\('` is there.\n\n4. `connect:validateemail('test','@email.com')`  \n   - **Why it doesn't match**:  \n   - The email is split between two arguments, but the regex expects the whole address in one set of quotes.\n\n5. `connect validate('invalid'@'email')`  \n   - **Why it doesn't match**:  \n   - The quote types don't match (single/double in both), so the `([^\\'\\\"]*)` capture fails.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109019,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 899,
+    "prompt_tokens": 118,
+    "total_tokens": 1017,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

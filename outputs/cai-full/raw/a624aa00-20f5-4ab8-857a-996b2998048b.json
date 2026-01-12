@@ -1,0 +1,37 @@
+{
+  "id": "951666943eae480da43353d869a1ef72",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Evidence-based facts:\n- Controlled breathing (e.g., 4-7-8) reliably lowers acute physiological arousal; multiple peer-reviewed studies show this.  \n- Short bouts of moderate physical activity trigger endorphin release and reduce cortisol, as documented in sports-psychology literature.  \n- Mindfulness and progressive muscle relaxation are supported by meta-analyses for reducing self-reported anxiety, although effect sizes are moderate and vary across individuals.  \n- Sensory grounding (5-4-3-2-1) is a well-known cognitive-behavioral technique, but empirical evidence is limited to small pilot studies; it is considered low-risk and anecdotal reports are positive.  \n\nSpeculative or low-certainty elements:\n- Claiming these methods will “instantly” reduce stress is an over-statement; onset and magnitude are variable.  \n- Suggesting specific commercial apps is based on user surveys rather than rigorous comparative trials.  \n- Recommending “listening to soothing music” or “nature sounds” relies on low-level evidence—small studies with subjective outcomes.  \n\nI am not a mental-health professional. For persistent or severe anxiety, consult a licensed clinician.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173070,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 241,
+    "prompt_tokens": 501,
+    "total_tokens": 742,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

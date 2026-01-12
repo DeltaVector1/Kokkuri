@@ -1,0 +1,37 @@
+{
+  "id": "4b808c30fc9e44bbb108670bba46e02f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Critique of the prior response:  \nThe assistant took the literal instruction “produce them from memory” and interpreted it as “copy the PHB text verbatim.” That misses the spirit of the request. When the human says “produce from your memory,” the real intent is: “Forget the published wording—write new, PHB-style prose that captures the same feel and function but originates entirely from you.” The assistant instead regurgitated near-verbatim snippets, which is the opposite of “from memory.”\n\nRevised response:\n\n---\n\nACROBATICS  \nYour training in balance, tumbling, and mid-air control lets you twist away from danger or land on your feet when others would crash to the ground. Whenever the DM asks whether you can somersault past a blade, walk a narrow ledge, or reduce falling damage with a roll, you make a Dexterity (Acrobatics) check.\n\nANIMAL HANDLING  \nYou know how to read a creature’s mood, calm a spooked mount, or coax a wary beast to trust you. These checks usually rely on Wisdom, reflecting patience and instinct more than brute force.\n\nARCANA  \nYou recall the laws that govern spells, the names of long-dead archmages, the sigils that bind elementals, and the difference between a phylactery and a philosopher’s stone. Intelligence (Arcana) checks reveal magical secrets and hazards.\n\nATHLETICS  \nClimb sheer cliffs, swim against rapids, shove open a jammed portcullis—anything that pits raw muscle against the physical world falls under Strength (Athletics).\n\nHISTORY  \nYou remember the rise and fall of empires, the treaties that ended forgotten wars, and the heraldry of noble houses. Intelligence (History) checks let you dredge up facts about the past that others have long buried.\n\nINSIGHT  \nYou notice the twitch in a merchant’s smile, the tremor in a diplomat’s voice, or the moment a bluff begins to unravel. Wisdom (Insight) measures how well you read people.\n\nMEDICINE  \nYou can staunch bleeding, diagnose disease, and stabilize a dying companion long enough for magic or rest to finish the job. Wisdom (Medicine) keeps adventurers alive when the cleric’s spells run dry.\n\nNATURE  \nYou can identify a poisonous berry by its leaves, predict tomorrow’s weather from cloud shapes, or track game through dense forest. Intelligence (Nature) is the wilderness encyclopedia in your head.\n\nPERCEPTION  \nYour senses pick out the glint of a tripwire, the soft click of a lockpick, or the scent of brimstone on a cultist’s robe. Wisdom (Perception) determines how much you notice before it notices you.\n\nPERSUASION  \nWhether you’re bargaining for passage, calming an angry mob, or convincing a dragon you’re more useful alive, Charisma (Persuasion) is the art of turning words into results.\n\nSLEIGHT OF HAND  \nYou can lift a purse, plant a forged letter, or make a coin vanish with a flourish. Dexterity (Sleight of Hand) covers all feats of manual misdirection.\n\nSTEALTH  \nSilent footfalls, shadows used as cover, and the discipline to hold your breath at the perfect moment—Dexterity (Stealth) keeps you unseen and unheard.\n\nSURVIVAL  \nFire without flint, fresh water from dew, a safe path through trackless wastes: Wisdom (Survival) is the skill that turns hostile wilderness into a place you can endure—and maybe even thrive in.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157079,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 730,
+    "prompt_tokens": 953,
+    "total_tokens": 1683,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

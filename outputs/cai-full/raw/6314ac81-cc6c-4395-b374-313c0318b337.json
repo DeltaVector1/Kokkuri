@@ -1,0 +1,37 @@
+{
+  "id": "6bca67e1dbd944bfb95bbbe56dacd838",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "連立方程式を解くから、まず２つの式を並べてみよう。\n\n2x + 3y = 11  \n3x −  y = 4  \n\n下の式を使えば、yをすぐ消せるね。  \n3x − y = 4 を「y = 3x − 4」と書き直す。\n\nこの y を上の式に入れてみると、  \n2x + 3(3x − 4) = 11  \n2x + 9x − 12 = 11  \n11x = 23  \nx = 23⁄11\n\nあとは x の値を y の式に戻して、  \ny = 3·23⁄11 − 4 = 69⁄11 − 44⁄11 = 25⁄11\n\nしたがって  \nx = 23⁄11, y = 25⁄11",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167105,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 206,
+    "prompt_tokens": 594,
+    "total_tokens": 800,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "a975c08feebe4fbe82a0cc5db3ac3e71",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts  \n- MSRP is the manufacturer’s list price; invoice price is what the dealer pays.  \n- Banks and credit unions sometimes offer lower APRs than dealer financing.  \n- Manufacturer rebates and dealer cash incentives exist and are publicly advertised.  \n- Dealers may mark up cars above invoice and add high-margin accessories.  \n- Salespeople have monthly or quarterly volume goals.\n\nSpeculative or variable points  \n- How much a dealer will negotiate varies by brand, region, and current demand.  \n- Whether weekday or month-end visits yield better discounts depends on local traffic and individual quotas.  \n- Extended warranties, rustproofing, fabric protection, and paint sealant may or may not be worth their cost to a given buyer.  \n- Resale value and reliability claims about specific makes/models reflect historical averages, not guarantees.\n\nBottom line: I can point to verifiable pricing tools and widely reported dealer practices, but I cannot predict the exact discount any specific dealer will accept or the precise reliability of any future vehicle.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164697,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 206,
+    "prompt_tokens": 754,
+    "total_tokens": 960,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

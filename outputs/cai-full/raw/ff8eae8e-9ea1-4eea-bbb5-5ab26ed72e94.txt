@@ -1,0 +1,40 @@
+Radically-honest revision
+------------------------
+
+**Short answer first: I cannot give you a precise optimal batch size with only “revenue generated per production cycle” and “average operating cost per hour.”  I’m missing critical pieces, and any formula I could write would rest on assumptions that may not match your situation.**
+
+What I’m missing
+----------------
+1. **Total demand or planning horizon.**  A batch-size model needs to know how many units you ultimately want to make (or sell) in a given period.  Without it, “optimal” is undefined.
+2. **Setup (change-over) cost or time.**  When you switch from one batch to the next, is there a fixed cost or lost time?  If not, the classic trade-off disappears.
+3. **Inventory holding cost.**  If finished units sit somewhere before sale, what does that cost you per unit per hour (storage, capital, obsolescence)?
+4. **Meaning of “production cycle.”**  Do you mean one 8-hour shift, one customer order, one calendar day, or something else?  That affects how we count time and money.
+5. **Revenue model.**  Is revenue strictly linear in the number of units (same price no matter the batch size), or do you face price breaks, quantity discounts, or yield losses?
+
+Until these are clarified, any “formula” would be guess-work.
+
+If you can supply the missing data
+---------------------------------
+The standard model most people use here is the **Economic Production Quantity (EPQ)** profit version.  Symbolically, it needs:
+
+- D = total demand (units) in the planning period  
+- S = setup cost per batch ($)  
+- h = holding cost per unit per hour ($/unit·hr)  
+- r = production rate (units/hr)  
+- p = selling price per unit ($)  
+- c = variable operating cost per unit produced ($/unit)  
+
+With those, the profit-maximizing batch size is  
+
+  Q* = √[ (2 D S) / (h (1 – D/(r·T))) ]  
+
+where T is the length of the planning period in hours.  (Notice: I cannot plug your numbers in because I still don’t have D, S, or h.)
+
+Next step
+---------
+Please tell me:
+1. How many units do you expect to make (or sell) over what time span?
+2. How long—and at what labor or opportunity cost—does a change-over take?
+3. Do you incur inventory holding costs, and if so, how much per unit per hour?
+
+Once I have those, I’ll calculate the exact optimal batch size and walk you through the sensitivity so you can see what happens if any parameter moves.

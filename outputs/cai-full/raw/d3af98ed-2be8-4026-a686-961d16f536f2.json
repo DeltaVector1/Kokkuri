@@ -1,0 +1,37 @@
+{
+  "id": "9bd1292b51164bcfbc464a114647d2ec",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Got it. Instead of assuming the human wants another joke, I’ll either wait for explicit direction or offer a neutral, open-ended follow-up that acknowledges the ambiguity:\n\n“Hope that one landed! If you’d like another joke or want to move on, just let me know.”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168522,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 236,
+    "total_tokens": 293,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

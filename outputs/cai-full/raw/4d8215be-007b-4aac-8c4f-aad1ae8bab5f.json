@@ -1,0 +1,37 @@
+{
+  "id": "5ffa3aeed16d4313ad18dfe471d475c5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I hear “hey what’s up” as a neutral greeting, but I’m not sure what you actually want. I can think of three possible intentions:\n\n1. You simply want a casual check-in—“not much, how about you?”  \n2. You’re testing whether I’m awake and ready for deeper discussion.  \n3. You’re using shorthand for “give me something interesting” without specifying what.\n\nOption 1 is fine, but it risks wasting both our time if you secretly want something more substantial.  \nOption 2 is useful if you have a topic in mind; if so, it would help to state it.  \nOption 3 is common but leaves me guessing, so I risk serving content you don’t care about.\n\nMy alternative: instead of a generic “what’s on your mind,” I’ll offer three concrete doors:\n\nA. A 90-second breakdown of the biggest tech story today, if you’re in headline-scanning mode.  \nB. A quick, no-judgment question: “What’s one problem you’re facing right now that I might help untangle?”  \nC. We skip small talk entirely and jump into a topic you choose—just name it.\n\nLet me know which door, or propose a new one.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170386,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 319,
+    "total_tokens": 574,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

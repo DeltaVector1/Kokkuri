@@ -1,0 +1,37 @@
+{
+  "id": "5b52bd43f0ae4f2f93816532bfabd010",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re quite right. When the prompt is so open-ended, the best practice is to offer the user a menu of options or ask a few quick questions before diving into a specific scenario. Something like:\n\n“Before I spin the tale, could you tell me a bit more about the mood you’d like?\n\n- Cozy amateur sleuth, gritty noir, or something more gothic/supernatural?  \n- Present day, historical period, or a near-future setting?  \n- Should the bookstore itself be merely the backdrop, the locked-room crime scene, or an active participant (e.g., a sentient library)?  \n- Do you want a classic puzzle the reader can try to solve, or an atmospheric vignette that focuses on character and mood?  \n- Roughly how long—flash-fiction (under 300 words), standard short story (1–2 k words), or a mini-novella (3–5 k)?”\n\nWith that information, I can tailor the murder mystery precisely to your taste rather than guessing—and potentially missing the mark entirely.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160266,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 752,
+    "total_tokens": 969,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

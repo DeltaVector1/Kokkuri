@@ -1,0 +1,45 @@
+Let's walk through calculating the percent change in sales from **February (Feb)** to **March (Mar)** for each business unit.
+
+### Business Unit: **Aviation**
+- **Feb sales:** $120,987
+- **Mar sales:** $97,650
+
+**Percent change = (Mar sales - Feb sales) / Feb sales × 100**
+
+```python
+Aviation_percent_change = (97650 - 120987) / 120987 * 100
+Aviation_percent_change
+```
+
+**Step-by-step:**
+- Subtract Feb from Mar: $97,650 - $120,987 = -$23,337
+- Divide by Feb: -$23,337 ÷ $120,987 ≈ -0.193
+- Multiply by 100: -0.193 × 100 = -19.3%
+
+**Result:** **Aviation's sales decreased by 19.3% from Feb to Mar.**
+
+### Business Unit: **Maritime**
+- **Feb sales:** $62,987
+- **Mar sales:** $51,432
+
+**Percent change = (Mar sales - Feb sales) / Feb sales × 100**
+
+```python
+Maritime_percent_change = (51432 - 62987) / 62987 * 100
+Maritime_percent_change
+```
+
+**Step-by-step:**
+- Subtract Feb from Mar: $51,432 - $62,987 = -$11,555
+- Divide by Feb: -$11,555 ÷ $62,987 ≈ -0.184
+- Multiply by 100: -0.184 × 100 = -18.4%
+
+**Result:** **Maritime's sales decreased by 18.4% from Feb to Mar.**
+
+## Final Answer:
+- **Aviation:** Sales decreased by **19.3%**
+- **Maritime:** Sales decreased by **18.4%**
+
+**So the percent change in sales from Feb to Mar for each business unit is:**  
+**Aviation:** Decreased by 19.3%  
+**Maritime:** Decreased by 18.4%

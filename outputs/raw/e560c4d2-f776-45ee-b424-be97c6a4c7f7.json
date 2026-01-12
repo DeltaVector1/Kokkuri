@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-6aecde2f17d44190b103694831a39d1b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "To effectively structure a **bed frames product category landing page** for SEO and structured data (Schema.org), here's a recommended schema with key properties to target keywords like \"best bed frames,\" \"queen bed frames,\" etc.\n\n### 1. **Schema.org Type: CategoryPage**\nThe **primary container** for the structured data. This signals the page is a category listing.\n\n```html\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"CategoryPage\",\n  \"name\": \"Bed Frames\",\n  \"description\": \"Shop for the best mattress companion: queen bed frames, twin bed frames, adjustable bed frames.\",\n  \"url\": \"https://example.com/bed-frames\"\n}\n</script>\n```\n\n### 2. **Main Product List**\n- **MainEntity** collection: A list of individual bed frames.\n- Each product should have:\n  - `name` (ex: \"Queen Adjustable Bed Frame\")\n  - `description` (brief but keyword-rich: \"Twin bed frame with adjustable height.\"\n  - `itemReviewed` (linked to the product): `\"https://example.com/products/queen-bed-frame\"`\n  - `aggregateRating` (star rating):\n    ```html\n    <script type=\"application/ld+json\">\n    {\n      \"@context\": \"http://schema.org\",\n      \"@type\": \"AggregateRating\",\n      \"ratingValue\": \"4.8\",\n      \"reviewCount\": \"150\",\n      \"averageRating\": \"4.8\",\n      \"bestRating\": \"5\",\n      \"worstRating\": \"1\"\n    }\n    </script>\n    ```\n\n### 3. **Filter Options**\nUsers often filter by size (queen, twin, etc.).  \n- List available filters in `breadcrumb` format:\n  ```html\n  <nav>\n    <ul>\n      <li><a href=\"https://example.com/bed-frames\">All Bed Frames</a></li>\n      <li><a href=\"https://example.com/bed-frames/queen-bed-frames\">Queen Bed Frames</a></li>\n      <li><a href=\"https://example.com/bed-frames/twin-bed-frames\">Twin Bed Frames</a></li>\n    </ul>\n  </nav>\n  ```\n  This signals Google about popular filters.\n\n### 4. **Featured/Recommended Products**\n- **RecommendedAction** property:\n  ```html\n  <script type=\"application/ld+json\">\n  {\n    \"@context\": \"http://schema.org\",\n    \"@type\": \"RecommendedAction\",\n    \"actionStatus\": \"Finished\",\n    \"itemOffered\": {\n      \"@type\": \"Product\",\n      \"name\": \"Top Selling Bed Frame\",\n      \"description\": \"Best choice for comfort.\",\n      \"url\": \"https://example.com/best-bed-frame\",\n      \"aggregateRating\": {\n        \"ratingValue\": \"4.9\",\n        \"reviewCount\": \"200\",\n        \"bestRating\": \"5\",\n        \"worstRating\": \"1\"\n      }\n    }\n  }\n  </script>\n  ```\n\n### 5. **Additional Properties**\n- **Brand** and **manufacturer**:\n  ```html\n  <script type=\"application/ld+json\">\n  {\n    \"brand\": {\n      \"@type\": \"Brand\",\n      \"name\": \"Company Name\",\n      \"description\": \"Established 2005.\"\n    },\n    \"manufacturer\": {\n      \"@type\": \"Organization\",\n      \"name\": \"Company Name\",\n      \"url\": \"https://example.com/about-us\"\n    }\n  }\n  </script>\n  ```\n\n### 6. **Conversion Intent**\nInclude **call-to-action** (CTA) elements with structured data, like:\n```html\n<a href=\"https://example.com/shop/bed-frames\" data-schemaorg-type=\"Offer\">\n  Shop All Bed Frames\n</a>\n```\nThis helps Google understand the page's purpose.\n\n### 7. **Mobile Friendly**\nEnsure the layout is responsive, as Google prioritizes mobile-friendly schema markup.\n\n### Bonus: **Images**\n- For every product, include `image` property with alt text:\n\n```html\n<img src=\"queen-bed-frame.jpg\" alt=\"Queen Adjustable Bed Frame\" />\n```\n\nBy integrating these elements, your page will be better understood by search engines, potentially ranking for \"best bed frames,\" \"queen bed frames,\" etc. Let me know if you need a more specific example!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107630,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 958,
+    "prompt_tokens": 91,
+    "total_tokens": 1049,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

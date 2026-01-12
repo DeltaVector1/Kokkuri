@@ -1,0 +1,68 @@
+Let's break down the example step-by-step:
+
+**Given:**
+Array `nums = [4, 3, 8, 5, 1, 7, 9, 2]` and index `i = 5`.
+
+**Initial array:**
+```
+[4, 3, 8, 5, 1, 7, 9, 2]
+```
+
+### Iteration 0: k = 0
+- `nums[k] = 4 <= 7`: Swap `nums[0]` and `nums[0]`.
+```
+[4, 3, 8, 5, 1, 7, 9, 2] → [4, 3, 8, 5, 1, 7, 9, 2]
+```
+j = 1; **no change in position**.
+
+### Iteration 1: k = 1
+- `nums[k] = 3 <= 7`: Swap `nums[1]` and `nums[1]`.
+```
+[4, 3, 8, 5, 1, 7, 9, 2] → [4, 3, 5, 8, 1, 7, 9, 2]
+```
+j = 2; **no change in position**.
+
+### Iteration 2: k = 2
+- `nums[k] = 8 > 7`: No swap.
+
+### Iteration 3: k = 3
+- `nums[k] = 5 <= 7`: Swap `nums[3]` and `nums[2]`
+```
+[4, 3, 5, 8, 1, 7, 9, 2] → [4, 3, 5, 1, 8, 7, 9, 2]
+```
+j = 3; **move to position 3**.
+
+### Iteration 4: k = 4
+- `nums[k] = 1 <= 7`: Swap `nums[4]` and `nums[3]`
+```
+[4, 3, 5, 1, 8, 7, 9, 2] → [4, 3, 5, 1, 7, 8, 9, 2]
+```
+j = 4; **move to position 4**.
+
+### Iteration 5: k = 5
+- `nums[k] = 7 <= 7`: Swap `nums[5]` and `nums[4]`
+```
+[4, 3, 5, 1, 7, 8, 9, 2] → [4, 3, 5, 1, 7, 2, 9, 8]
+```
+j = 5; **move to position 5**.
+
+### Iteration 6: k = 6
+- `nums[k] = 9 > 7`: No swap.
+
+### Iteration 7: k = 7
+- `nums[k] = 2 <= 7`: Swap `nums[7]` and `nums[5]`
+```
+[4, 3, 5, 1, 7, 2, 9, 8] → [4, 3, 5, 1, 7, 2, 9, 8]
+```
+j = 6; **final position**.
+
+**Resulting array:**
+```
+[4, 3, 5, 1, 7, 2, 9, 8]
+```
+Elements ≤ 7 are: `4, 3, 5, 1, 7, 2` at positions 0-5.
+
+**Function partition returns:** `j - 1 = 6 - 1 = 5`
+
+This index corresponds to the last element less than or equal to 7. The element at index 5 is 7, so the function correctly returns 4. …«
+

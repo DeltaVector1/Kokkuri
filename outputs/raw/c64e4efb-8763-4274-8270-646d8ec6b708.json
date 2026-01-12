@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-05d8753a0e2746d2b5090deef6f98a72",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, here's a short story about a lost dog:\n\nMeet Buddy, a friendly golden retriever with a floppy tail and ears that always seem to be listening. One sunny morning, he sneaks out the front door while his family is busy loading groceries into the car.\n\nHe explores the neighborhood, nose to the ground, following an unfamiliar scent. In no time, he's out of sight of his own street.\n\nBuddy gets tired and hungry, but he's too curious to turn back. He wanders past a park and into a quiet alley, where he spots a young girl feeding pigeons. She reaches out to pet him, but Buddy's cautious—he's been alone too long.\n\nAs evening falls, Buddy finds shelter under an old porch, watching the city lights flicker. He whimpers a little, missing his warm bed and the familiar sound of his family's voices. But he keeps moving, sniffing along walls until he smells something familiar—a hint of his owner's cologne mixed with the smell of home-cooked dinner.\n\nDawn breaks, and as Buddy makes his way back home, he hears a door opening. It's his family, searching for him with flyers and dog treats. He runs towards them, tail wagging furiously, and they all cry with relief as they scoop him up.\n\nBack inside, Buddy curls up by the fire, safe and sound, and for the first time in days, he's not worried about being lost. He knows he'll never wander alone again.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109068,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 315,
+    "prompt_tokens": 32,
+    "total_tokens": 347,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

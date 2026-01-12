@@ -1,0 +1,50 @@
+Let's break down your 20-year savings and investment plan. Given:
+
+- Monthly savings: $100
+- Annual rate of return: 6% (annualized, compounded monthly)
+
+### Step 1: Calculate Monthly Growth Rate
+
+The monthly rate (r) is the annual rate divided by 12:
+\[ r = \frac{0.06}{12} = 0.005 \]
+
+The future value (FV) of a series of monthly payments can be calculated using the formula:
+\[ FV = P \times \left( \frac{(1 + r)^n - 1}{r} \right) \]
+
+Where:
+- \( P = 100 \) (monthly savings)
+- \( n = 20 \) (number of years)
+
+Substituting the values:
+\[ FV = 100 \times \left( \frac{(1 + 0.005)^{240} - 1}{0.005} \right) \]
+
+### Step 2: Calculate the Monthly Growth Factor
+
+First, find \( (1 + 0.005)^{240} \):
+\[ (1 + 0.005)^{240} \approx 1.268935 \]
+
+Now, compute the factor:
+\[ FV = 100 \times \left( \frac{1.268935 - 1}{0.005} \right) \]
+\[ FV = 100 \times 253.787 \]
+\[ FV \approx 25,378.70 \]
+
+### Step 3: Total Over 20 Years
+
+Total savings:
+\[ \text{Total} = 100 \times 12 \times 20 = 24,000 \]
+
+Compound interest adds up:
+\[ \text{Total} = 25,378.70 + 24,000 = 49,378.70 \]
+
+### Key Points:
+- **Initial Savings:** $24,000
+- **Final Value:** $49,378.70
+
+### Visual Summary:
+- **Year 0:** $24,000
+- **Year 10:** $42,299.28
+- **Year 20:** $49,378.70
+
+**Rounding to the nearest dollar, you'll end up with approximately $49,379** at the end of 20 years.
+
+**Let me know if you need this in a different format or with more detail!**

@@ -1,0 +1,66 @@
+Here is the same guidance, but with the factual errors fixed and the certainty level adjusted.
+
+---
+
+### 1. What “computational complexity” usually means  
+Most of the time, we talk about **time complexity** (how running time grows with input size \(n\)) and **space complexity** (how memory usage grows with \(n\)).  “Energy” is occasionally discussed in power-aware algorithm design, but it is *not* part of the standard Big-O framework.
+
+---
+
+### 2. Common growth-rate classes  
+- **O(1)** – constant time, e.g., array indexing  
+- **O(n)** – linear time, e.g., scanning an unsorted list once  
+- **O(n²)** – quadratic time, e.g., two nested loops over the same list  
+- **O(2ⁿ)** – exponential time, e.g., brute-force enumeration over all subsets of an n-element set
+
+---
+
+### 3. How to estimate the complexity of a piece of code  
+
+#### a. Iterative (nested loops)  
+Count the total number of elementary operations.  
+
+```python
+for i in range(n):
+    for j in range(n):
+        ...                 # constant-time body
+```
+The body runs \(n \times n = n^2\) times, so the complexity is Θ(n²).
+
+#### b. Simple linear recursion  
+Look at *how many* recursive calls are made *per level*.
+
+```python
+def f(n):
+    if n == 0:
+        return 0
+    else:
+        return 1 + f(n - 1)
+```
+Only **one** recursive call is spawned, and it shrinks \(n\) by 1 each time.  
+Total calls = \(n\), so running time is Θ(n).  
+(Be careful: many online examples labeled “recursive” are *not* exponential unless each call produces *multiple* new calls.)
+
+#### c. Divide-and-conquer recursion  
+When the problem is split into sub-problems whose sizes add up to \(n\) and whose number is constant:
+
+```python
+def merge_sort(arr):
+    if len(arr) <= 1:
+        return arr
+    mid = len(arr) // 2
+    left = merge_sort(arr[:mid])     # size n/2
+    right = merge_sort(arr[mid:])    # size n/2
+    return merge(left, right)        # Θ(n)
+```
+Recurrence: \(T(n) = 2T(n/2) + Θ(n)\) → solution is Θ(n log n).
+
+---
+
+### 4. Caveats  
+- “Try small inputs and see how the algorithm scales” is a good *heuristic*, but it is not a proof.  
+- If you are unsure, sketch the recurrence relation or count the actual work done at each level.
+
+---
+
+If you have a specific snippet of code or recurrence, feel free to share it—happy to walk through the analysis together.

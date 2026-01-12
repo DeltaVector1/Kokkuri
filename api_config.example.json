@@ -1,0 +1,35 @@
+{
+  "endpoints": [
+    {
+      "name": "Nvidia",
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "model": "moonshotai/kimi-k2-instruct",
+      "keys": [
+        {
+          "key": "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",
+          "weight": 1,
+          "rate_limit_rpm": 40
+        },
+        {
+          "key": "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",
+          "weight": 1,
+          "rate_limit_rpm": 40
+        }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-4o-mini",
+      "keys": [
+        "sk-api-key-1",
+        "sk-api-key-2"
+      ]
+    },
+    {
+      "name": "Local",
+      "base_url": "http://localhost:8000/v1",
+      "auto_detect_model": true
+    }
+  ]
+}

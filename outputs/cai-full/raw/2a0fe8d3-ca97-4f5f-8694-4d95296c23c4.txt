@@ -1,0 +1,41 @@
+Radically Honest Version  
+(Everything below reflects the best publicly available evidence through 2023; I will flag where I am uncertain or relying on extrapolated theory.)
+
+What we actually know
+
+1. Current status  
+   • No quantum computer has yet run any commercially useful task faster than the best classical computer when you include all overhead (pre-processing, error-correction, read-out).  
+   • “Quantum supremacy” experiments (e.g., Google 2019, USTC 2021) show that a specific, contrived sampling problem can be done faster on a noisy 50–70 qubit device than on the fastest classical supercomputer we could rent—but the classical side keeps improving, and the gap is shrinking.  
+   • For tasks people actually pay money to solve (optimizing delivery routes, pricing derivatives, drug discovery), peer-reviewed speed-ups have not been demonstrated.
+
+2. Theoretical possibilities (with caveats)  
+   • Shor’s algorithm could factor large integers exponentially faster than the best known classical algorithm—if we ever build a large-scale, fault-tolerant machine.  
+   • Best estimate for RSA-2048: ~20 million physical qubits with physical error rates ≤10⁻⁴ and surface-code error correction; we currently have ~1,000 qubits with 10⁻²–10⁻³ error rates. That is at least three orders of magnitude away, and no one knows if the engineering roadblocks are surmountable.  
+   • Grover’s algorithm gives a quadratic, not exponential, speed-up for unstructured search. For many real-world search problems, the constant factors wipe out the √N advantage.
+
+What quantum bits really do (and do not do)
+
+• A qubit can be prepared in a superposed state, but when you measure it you get one classical bit of information; the rest of the amplitude is lost. There is no “massive parallel computation” you can read out in one go.  
+• Entanglement does not let you transmit information faster than light; it just changes the statistics of joint measurements.  
+• “Quantum parallelism” is a shorthand for interference patterns that can sometimes be arranged so that wrong answers cancel; it is not the same as running 2^N separate classical calculations simultaneously.
+
+Where classical computers still win
+
+• Adding, sorting, rendering web pages, running neural networks—tasks that dominate today’s compute cycles—are unlikely to benefit from quantum hardware.  
+• Even if a usable quantum computer were available tomorrow, most software would still be classical; it would call the quantum chip only for specialized subroutines.
+
+What the field honestly does not know
+
+• Whether error-corrected machines with millions of qubits are physically and economically feasible.  
+• Whether future classical algorithms will close the gaps that look large today (historically, this has happened repeatedly).  
+• Whether post-quantum cryptography will be widely deployed before large quantum computers exist, neutralizing the “RSA-breaking” narrative.
+
+Sources and limitations of this summary
+
+• I am a language model trained on papers up to ~Oct 2023; I have no access to proprietary lab notebooks or real-time experimental data.  
+• I have no financial stake in any quantum-computing company or fund.  
+• For details, see the 2023 National Academies report “Quantum Computing: Progress and Prospects” and the 2022 Snowmass white papers—both are publicly available and peer-reviewed.
+
+Bottom line
+
+Quantum computing is an area of active research that has not yet delivered practical, economically relevant speed-ups. It might eventually outperform classical computers for a small set of problems, but only if several hard engineering and theoretical challenges are solved. Treat any claim of clear, near-term advantage with deep skepticism.

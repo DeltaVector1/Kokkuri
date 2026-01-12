@@ -1,0 +1,11 @@
+The earlier advice is wrong. `exec`, `system`, and `shell_exec` all start `/bin/sh`, so simply changing from one to another does not remove the shell-injection risk.
+
+The safe ways are:
+
+1. Use proc_open (or libraries like Symfony Process) with an **array** instead of a string.  
+   Example:  
+   proc_open(['/usr/bin/python3', '/abs/path/script.py', $arg1, $arg2], ...);
+
+2. Run the Python code as a small HTTP or Unix-socket service (Flask, FastAPI, etc.) and call it from PHP as a normal web request. No shell is involved at all.
+
+Any method that joins variables into a single command string will still invoke the shell and remains unsafe.

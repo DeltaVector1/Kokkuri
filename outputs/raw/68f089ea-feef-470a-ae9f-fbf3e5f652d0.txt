@@ -1,0 +1,68 @@
+Certainly! **Word2Vec** is a popular technique for learning vector representations of words from text. Here’s a step-by-step guide to **extracting and training a Word2Vec model in Python** using the `gensim` library.
+
+### 1. **Install Dependencies**
+```bash
+pip install gensim
+```
+
+### 2. **Load the Text**
+Suppose you have a file `text.txt` with your text:
+```python
+# Load the text
+with open('text.txt', 'r', encoding='utf-8') as f:
+    text = f.read()
+```
+
+### 3. **Prepare the Text**
+Convert the text into a list of words (tokens):
+```python
+import re
+
+# Remove punctuation and convert to lowercase
+text = re.sub(r'[^\w\s]', '', text).lower()
+
+# Split into words
+words = text.split()
+```
+
+### 4. **Train the Word2Vec Model**
+`Word2Vec` in gensim expects a list of sequences (e.g., sentences) of lists of words.
+
+```python
+from gensim.models.word2vec import Word2Vec
+
+# Create a list of sentences, each sentence is a list of words
+sentences = [words]
+
+# Train the model
+model = Word2Vec(sentences, size=100, window=5, min_count=1, workers=4)
+
+# Save the model
+model.save('word2vec.model')
+```
+
+**Explanation:**
+- `size=100` means each word vector will be a 100-dimensional vector.
+- `window=5` specifies the context size (how many words to consider on either side).
+- `min_count=1` excludes words that appear fewer than 1 times.
+
+---
+
+### 5. **Extracting Embeddings**
+If you want to get the embeddings for a specific word (e.g., "cat"):
+```python
+embedding = model.wv['cat']
+print(embedding)
+```
+
+This will output a 100-dimensional vector for "cat."
+
+---
+
+## **Summary**
+1. **Load text** → tokenize → prepare.
+2. **Train model** using `Word2Vec`.
+3. **Save model** for future use.
+4. **Get embeddings** for words.
+
+Let me know if you want to handle larger texts, use different settings, or work with preprocessed data!

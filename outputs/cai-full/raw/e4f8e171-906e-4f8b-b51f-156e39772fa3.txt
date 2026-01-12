@@ -1,0 +1,11 @@
+Here is a concise revision that keeps the tone respectful but removes the soft-padded language and clearly separates the two distinct meanings of “A.I.”
+
+------------------------------------------------
+1. Core meaning (computing)  
+A.I. = any computer system that performs tasks normally requiring human reasoning, learning, or perception.
+
+2. Second, domain-specific meaning (finance)  
+In the credit-card industry, “A.I.” is the shorthand for the **Authorization Indicator** byte in the ISO-8583 message. It is exactly one byte (0x00–0xFF) that tells the network whether the transaction was approved, declined, or routed elsewhere.
+
+Concrete example  
+A Visa terminal sends an authorization request. The issuer’s host replies with ISO field 39 set to the byte 0x00. Any downstream system sees that A.I. value and knows instantly: “transaction approved, no further action required.”

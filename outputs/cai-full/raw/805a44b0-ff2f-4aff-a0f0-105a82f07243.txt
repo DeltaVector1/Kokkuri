@@ -1,0 +1,68 @@
+Knowledge boundaries I will respect  
+- Only the Python standard library and `gensim==4.*` are assumed to be installed.  
+- The user’s corpus is a single file called `text.txt`; no other external resources (e.g., NLTK models, spaCy, external stop-word lists) may be required.  
+- I will not claim that the resulting vectors are high-quality—only that they are syntactically correct and follow the Word2Vec training contract.
+
+Within those limits, here is the **maximum-value** revision.
+
+```python
+"""
+Train a minimal Word2Vec model using only gensim + stdlib.
+The code is intentionally *simple*, not optimal.  For production
+you would:  sentence-split with NLTK/spaCy, lower/trim tokens,
+drop stop-words, raise min_count, etc.
+"""
+
+from gensim.models import Word2Vec
+import re
+
+# ------------------------------------------------------------------
+# 1. Read the file
+# ------------------------------------------------------------------
+with open("text.txt", encoding="utf-8") as f:
+    raw = f.read()
+
+# ------------------------------------------------------------------
+# 2. Segment into sentences without external tools
+#    (crude but self-contained)
+# ------------------------------------------------------------------
+# Split on . ! ? followed by space or end-of-string
+sent_text = re.split(r'(?<=[.!?])\s*', raw.strip())
+
+# ------------------------------------------------------------------
+# 3. Tokenise each sentence and discard empty ones
+# ------------------------------------------------------------------
+def tokenise(s):
+    # keep alphabetic tokens & numbers, drop punctuation
+    return re.findall(r'\b\w+\b', s.lower())
+
+sentences = [tokenise(s) for s in sent_text if s.strip()]
+
+if not sentences:
+    raise ValueError("No usable sentences found.")
+
+# ------------------------------------------------------------------
+# 4. Train Word2Vec
+# ------------------------------------------------------------------
+model = Word2Vec(
+    sentences,
+    vector_size=100,   # formerly 'size'
+    window=5,
+    min_count=2,       # ignore rare words; change to 1 for toy data
+    workers=1,         # single-core, no extra deps
+    epochs=10
+)
+
+# ------------------------------------------------------------------
+# 5. Save & demo
+# ------------------------------------------------------------------
+model.save("word2vec.model")
+
+print("Training complete.  Saved to 'word2vec.model'")
+print("Example vector for 'cat':", model.wv["cat"][:10])
+```
+
+What this revision fixes  
+- **Sentence segmentation** is done with a single regex, so the window parameter makes sense.  
+- **Empty sentences** are filtered to avoid blank lists being fed to Word2Vec.  
+- **min_count bumped to 2**; change back to 1 for very small corpora.

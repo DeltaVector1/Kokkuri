@@ -1,0 +1,43 @@
+Knowledge boundaries (what I can and cannot assert)
+
+I can:
+- Explain how the Solidity language works, ERC-721/2981 standards, and the gas-cost mechanics of every opcode.
+- Point to **historical** main-net gas data and give **formulaic** ways to recalculate estimates (so you can plug in today’s base fee and your own assumptions).
+
+I cannot:
+- Quote tomorrow’s ETH price, tomorrow’s base-fee, or tell you how often users will resell.
+- Re-price IPFS pinning services or L2 sequencer fees six months from now.
+
+Maximum value within those boundaries
+(think of this as a reusable “spreadsheet template” rather than a single dollar figure)
+
+1. Gas-cost template for the happy path  
+   opcode-level spreadsheet example (all numbers in gas units, multiply by base-fee to get USD):
+
+   • ERC-721 mint + storage slot + one event: 110 k gas  
+   • First sale transfer: 30 k gas  
+   • Each resale transfer: 60 k gas (includes 10 % royalty split)  
+   • Escrow lock/unlock (optional): +60 k gas each side  
+
+   Formula:  
+   USD ≈ (Σ gas) × (ETH price) × (base-fee in gwei) / 1e9  
+   Plug any two of the three variables into etherscan-gas-tracker at deployment time.
+
+2. Metadata cost model  
+   • One-time IPFS add: free if you pin locally; $0.05–$0.15 per GB-month on Pinata/Infura.  
+   • On-chain storage if you mutate metadata (EIP-4883): 20 k gas / 32-byte slot → ~$3–$12 per update at current base-fee.  
+   Give users a choice: immutable (IPFS only) vs. mutable (on-chain pointer) so they decide.
+
+3. UX mitigation levers (with no dollar cost until used)  
+   • Meta-transactions: Biconomy, Gelato or OpenZeppelin Defender Relay—deploy once, sponsors pay gas later.  
+   • L2 rollups: Arbitrum or Optimism; same Solidity code, 3×–10× cheaper base-fee.  
+   • Gas-free onboarding: send each user 0.001 ETH at faucet time (you decide budget).
+
+4. Edge-case checklist (what to hard-code vs. parameterize)  
+   • Royalty denominator: make it a constructor arg (e.g., 100 = 10 %) so you can change without redeploy via proxy.  
+   • Transfer lock: add optional block.timestamp window per NFT—default to 0 (no lock).  
+   • Duplicate mint protection: keccak256(contentHash) → tokenId mapping to avoid “same post” re-minting.  
+   • Malicious metadata: store contentHash on-chain so users can verify IPFS return.
+
+Key takeaway  
+Use the templates above, plug in today’s numbers, and you’ll have a defensible estimate instead of a static “$150–$300” figure that ignores the very volatility we acknowledged.

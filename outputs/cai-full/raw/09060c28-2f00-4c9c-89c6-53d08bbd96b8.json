@@ -1,0 +1,37 @@
+{
+  "id": "24922b76eadc4b959883ee11dc3fad6f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known vs. Unknown (concise but complete)\n\nKnown\n- Definition: An API is a published contract that specifies how one piece of software may request services or data from another.\n- Purpose: Enable loose coupling between systems, accelerate development, and allow third-party innovation.\n- Core mechanics: A caller sends a request (usually a URI, headers, and body for web APIs); the provider validates it, executes some internal logic, and returns a response (status code + payload).\n- Common protocols & styles:\n  – REST (stateless, resource-oriented, uses standard HTTP verbs)\n  – GraphQL (single endpoint, client-defined queries)\n  – gRPC (binary, strongly-typed via Protocol Buffers)\n  – WebSockets (full-duplex, streaming)\n- Security layers: TLS in transit, OAuth 2.0 / JWT for authorization, rate-limiting, scopes.\n- Real-world examples: Google Maps JS SDK, Stripe payments API, GitHub REST v3, OpenWeatherMap, Twitter API v2.\n- Tooling: OpenAPI/Swagger specs, Postman/curl for testing, SDK generators, API gateways (Kong, AWS API Gateway).\n- Lifecycle concerns: versioning strategies (URL, header, or media-type), backward compatibility, deprecation policies, SLAs, monitoring (latency, error-rate, quota usage).\n\nUnknown (or context-dependent)\n- How a specific provider has implemented rate-limits or quota resets (must be looked up in that provider’s docs).\n- Exact uptime guarantees for any given public API (only the provider can state current SLAs).\n- Proprietary algorithms or data transformations that happen inside the provider’s black-box (they’re intentionally hidden).\n- Future breaking changes or sunset dates (announced later by the provider).\n- Internal network topology or scaling details (unless the provider exposes them in architectural blogs).\n\nMaximal helpfulness within those boundaries\n\n1. Quick-start “recipe” for calling any REST API  \n   a. Read the provider’s OpenAPI/Swagger page → note base URL + auth method.  \n   b. Obtain credentials (API key, OAuth token).  \n   c. Use curl or Postman:  \n      ```\n      curl -H \"Authorization: Bearer $TOKEN\" \\\n           -H \"Accept: application/json\" \\\n           \"https://api.example.com/v1/resource?limit=10\"\n      ```  \n   d. Inspect the JSON response and status code (2xx = success, 4xx = client error, 5xx = server error).\n\n2. Designing your own API (checklist)  \n   - Pick JSON (widest tooling) unless you need binary (gRPC).  \n   - Use nouns for resources (`/invoices`), verbs for actions (`POST /invoices/{id}/send`).  \n   - Return consistent error envelopes:  \n     ```\n     {\n       \"error\": {\n         \"code\": 404,\n         \"message\": \"Invoice not found\"\n       }\n     }\n     ```  \n   - Version in path (`/v1/`) or header (`Accept-Version: v1`).  \n   - Add idempotency keys for `POST` that create resources (Stripe-style).  \n   - Publish an OpenAPI spec; auto-generate SDKs with openapi-generator.\n\n3. Security cheat-sheet  \n   - Enforce HTTPS only.  \n   - Use OAuth 2.0 Authorization Code flow for user-acting apps; Client Credentials for machine-to-machine.  \n   - Store secrets in environment variables or secret managers—not in code.  \n   - Set conservative rate-limits: 100 req/min/IP or token-based buckets.\n\n4. Monitoring snippet (Prometheus + Grafana)  \n   ```\n   http_requests_total{api=\"payments\",status=~\"5..\"} > 0.05\n   ```\n   Alert if 5xx error rate > 5 % for 5 min.\n\n5. Migration path for a breaking change  \n   - Deprecate old field → add new field → return both for 6 months → announce sunset date in headers (`Deprecation: true`) and changelog → finally remove.\n\nWith these known facts and practical steps, you can consume or build APIs confidently while acknowledging the provider-specific unknowns will always require a quick doc lookup.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163771,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 867,
+    "prompt_tokens": 447,
+    "total_tokens": 1314,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

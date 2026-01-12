@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-aab140b50dff4cb296c9e50194da60c3",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Great, let's break down how to handle data across views in a SwiftUI app. You're likely using a **Struct** or a **ViewModifier** to store and pass data, and you want to make it accessible to different views.\n\n### 1. **Use a Global Constant or Property**\nThe most straightforward way is to use a **Global Property** or a **Global Structure** (e.g., a `struct` named after your data, like `ViewModel` or `Data`).\n\n```swift\n// In your ViewModifier or in a global file\nlet sharedData = ViewModel(initialData: \"Hello, World\")\n```\n\nThen, in views that need the data:\n\n```swift\nstruct MyView: View {\n    @StateObject var sharedData = sharedData // @StateObject makes it reactive\n    var body: some View {\n        Text(\"\\(sharedData.data)\")\n            .onTap { // update sharedData here, not in ViewModifier!\n                sharedData = ViewModel(initialData: \"Updated!\")\n            }\n    }\n}\n```\n\n### 2. **Passing Data Between Views**\n- **Global Property:**  \n  Use `@StateObject`, which makes the property reactive:\n  ```swift\n  // In ViewA\n  @StateObject var data = MyData()\n  \n  // In ViewB\n  @StateObject var data = data // same instance!\n  ```\n\n- **ViewModifier:**  \n  You can use a **ViewModifier** to update data:\n  ```swift\n  struct ViewModifier: ViewModifier {\n    let data: MyData\n    var body: some View {\n        Text(\"\\(data.value)\")\n            .onTap { data.updateValue(\"Updated!\") }\n    }\n  }\n  ```\n\n  **To use it:**  \n  ```swift\n  ViewModifier(data: myDataInstance)\n  ```\n\n### 3. **Avoid Binding Issues**\n- Don't use `@State` inside a ViewModifier unless you need it for UI logic.\n- Use `@StateObject` or pass the data explicitly from one view to another.\n\n### 4. **Example: Global Struct**\n```swift\nstruct GlobalData: Hashable {\n    let data: String\n    init(initialData: String) { data = initialData }\n    var isUpdated: Bool { data == \"Updated!\" }\n}\n\nstruct MyView: View {\n    @StateObject var sharedData = GlobalData(data: \"Default\")\n    var body: some View {\n        Text(\"\\(sharedData.data)\")\n            .onTap { sharedData = GlobalData(data: \"Updated!\") }\n    }\n}\n```\n\n---\n\n**TL;DR:**  \n- Use a global variable (like `@StateObject`) or a struct.\n- Pass data explicitly from one view to another, or use view modifiers for logic.\n- Don't update state inside view modifiers unless you want a side effect.\n\nLet me know if you want an example with more views or a specific use case!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108961,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 617,
+    "prompt_tokens": 28,
+    "total_tokens": 645,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

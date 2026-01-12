@@ -1,0 +1,37 @@
+{
+  "id": "2ad690223e6d4acd9c2f1cad814e76ea",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a single, internally consistent answer.\n\nA McDonald’s Happy Meal is sold as a bundle: entrée + side + drink.  \nUsing the U.S. menu nutrition facts (rounded):\n\nCheeseburger 210 kcal  \nHamburger  250 kcal  \n4-piece McNuggets 170 kcal  \nSmall French Fries 230 kcal  \nApple Slices 15 kcal  \n1 % Low-fat Milk (8 fl oz) 100 kcal  \nHonest Kids Appley Ever After juice box 35 kcal  \nSmall fountain soda (Coca-Cola) 150 kcal  \n\nLowest-calorie legal combination:  \n4-piece McNuggets + Apple Slices + Honest Kids juice box = 170 + 15 + 35 = 220 kcal.\n\nHighest-calorie common combination:  \nCheeseburger + Small Fries + Small Coca-Cola = 210 + 230 + 150 = 590 kcal.\n\nTherefore:\n\n- Any Happy Meal that swaps in apple slices instead of fries and a milk or juice box instead of soda will land well under 500 kcal.  \n- The “default” cheeseburger/fries/soda trio is about 590 kcal, i.e., not under 500 kcal.\n\nSo the statement “a Happy Meal can be under 500 calories” is accurate only if you choose the lower-calorie side and drink.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168994,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 285,
+    "prompt_tokens": 673,
+    "total_tokens": 958,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

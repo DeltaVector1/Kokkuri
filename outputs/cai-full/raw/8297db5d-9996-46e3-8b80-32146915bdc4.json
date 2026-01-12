@@ -1,0 +1,37 @@
+{
+  "id": "97b0d65bb9c344b9a05117c04c3b8664",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You know, the more I think about it, the more I realize “summarize and translate into simplified English” can mean very different things to different people. Before we dive in, I’d love to know a little more so I can give you exactly what you need:\n\n1. **Audience** – Are we aiming this summary for elementary-school readers, adult ESL learners, or maybe policy-makers who just want the gist?  \n2. **Length preference** – Do you want a one- or two-sentence ultra-brief, a short paragraph, or something longer that still counts as “simple”?  \n3. **Topic** – A dense academic article, a legal contract, a poem, or a set of product instructions will each need a different simplification strategy.  \n4. **Level of simplification** – Should I keep technical terms but explain them, or swap them out entirely for everyday words?  \n5. **Format** – Would you like the summary and the simplified version side-by-side, or one after the other?\n\nIf you can share even one example of the kind of text you have in mind, I can do a quick pilot and we can fine-tune from there.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163490,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 465,
+    "total_tokens": 707,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

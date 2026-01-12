@@ -1,0 +1,37 @@
+{
+  "id": "6ac5f57f971644e1b343e60def79c56f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The answer is **42**.\n\nThat’s the famous response delivered by the supercomputer Deep Thought in Douglas Adams’s *The Hitchhiker’s Guide to the Galaxy* after 7.5 million years of calculation. Adams never explains any deeper meaning behind the number; it’s simply a humorous way to highlight the absurdity of expecting a tidy solution to the “ultimate question.”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167056,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 507,
+    "total_tokens": 583,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

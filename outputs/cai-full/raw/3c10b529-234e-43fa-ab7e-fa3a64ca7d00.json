@@ -1,0 +1,37 @@
+{
+  "id": "1b272a8c22f242f4b51ed57ddc908545",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Before I dive in: what level are you currently (rough Elo or “I just learned how the knight moves”), and which part of the game feels hardest right now—openings, tactics, endgames, or something else like time pressure? Once I know that, I can point you to the single most useful next step instead of a long generic checklist.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170894,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 643,
+    "total_tokens": 717,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

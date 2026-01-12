@@ -1,0 +1,78 @@
+Absolutely! Here's a simple 2D text adventure in Python. We'll have a basic world map, a player location, and simple commands like "go north/south/east/west" or "look".
+
+First, we set up some constants and globals:
+```python
+# Constants
+START = 1  # Starting position
+MAP = [
+    ['start', 'north', 'east', 'exit'],
+    ['forest', 'south', 'west', 'hole']
+]
+
+# Global variables
+current_room = START
+player_room = START
+commands = ['go', 'north', 'south', 'east', 'west', 'look', 'help']
+```
+
+Then, we define the game's main loop:
+```python
+def game():
+    while True:
+        print("\n> ")
+        cmd = input().strip().lower()
+        if cmd == 'quit':
+            print("Goodbye!")
+            return
+        if cmd == 'help':
+            print("Commands: go north/south/east/west look")
+        elif not cmd:
+            continue
+        # Strip whitespace
+        tokens = cmd.split()
+        if tokens and tokens[0] == 'go':
+            direction = tokens[1]
+            # Move player
+            move_player(direction)
+        elif tokens and tokens[0] == 'look':
+            print(f"You are in {current_room}. You see:")
+            print(MAP[current_room])
+        else:
+            print("Unknown command. Type 'help' for help.")
+
+def move_player(direction):
+    if direction == 'north':
+        if current_room == 1:
+            print("You can't go north here.")
+            return
+        else:
+            current_room = 1
+            player_room = 1
+            print("You move north into the forest.")
+    elif direction == 'south':
+        if current_room == 2:
+            print("You can't go south here.")
+            return
+        else:
+            current_room = 3
+            player_room = 2
+            print("You move south towards the exit.")
+    elif direction == 'east':
+        if current_room == 3:
+            print("You can't go east here.")
+            return
+        else:
+            current_room = 3
+            player_room = 1
+            print("You move east into the exit.")
+    elif direction == 'west':
+        if current_room == 3:
+            print("You can't go west here.")
+            return
+        else:
+            current_room = 1
+            player_room = 2
+            print("You move west back into the forest.")
+```
+
+Run this code, and you can type commands like "go north" or "look" to navigate and explore the game world. The game ends if you reach the exit or type "quit". This is a very basic example, but it demonstrates the concept of a 2D text adventure in Python. Let me know if you want to expand it!

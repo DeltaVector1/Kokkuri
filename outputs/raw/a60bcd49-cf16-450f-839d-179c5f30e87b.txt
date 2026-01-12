@@ -1,0 +1,22 @@
+Let's analyze the situation. 
+
+You have 10 coins, and you can give me 1, 2, or 3 coins on each turn. 
+
+If you give me 1 coin, I'll return 1 coin. Then you'll have 9 coins, I'll have 10. 
+But since the game ends when one of us has 10 coins, giving me 1 wouldn't win for you.
+
+Giving me 2 coins: you'd have 8, I'd have 8. Still short of 10—draw.
+Or 3 coins: you'd have 7, I'd have 7. You'd need to get to 10 on my next move, but that's unlikely if you're short.
+
+The key is not to let me get close to 10, while maintaining a good position for yourself.
+
+Let me think... if you give me 1, I might respond with 2 or 3. 
+But if you give me 3, I'm stuck—then you can take my return of 1-3 coins to quickly get to 10.
+
+Hmm... the best move is to give me 3 coins on your first turn.
+
+You:  
+"Okay, I'm giving you 3 coins."  
+
+(After that, the game continues with you now having 7 coins and me 7.)  
+Now I have to respond to keep you from getting to 10 quickly.

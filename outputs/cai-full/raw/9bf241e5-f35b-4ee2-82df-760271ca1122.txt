@@ -1,0 +1,27 @@
+Think of “TCP/IP” the way you think of “bread and butter.”  
+You spread the butter on the bread, but you can still taste each one separately if you pay attention.  
+The same thing happens every time you open a web page.
+
+1. What you **see and do**
+   - Type https://example.com and hit Enter.  
+   - The browser shows the page a second later.
+
+2. What **IP** does in that second
+   - Your computer asks DNS, “What’s the IP address of example.com?” → 93.184.216.34.  
+   - Every chunk of data that leaves your laptop is wrapped in an IP “envelope” that says,  
+     *“To: 93.184.216.34, From: 192.168.1.15.”*  
+   - Routers on the Internet read only that envelope and keep forwarding the chunk city-to-city, continent-to-continent.
+
+3. What **TCP** does in that same second
+   - First, it knocks on the server’s door:  
+     “Hi, I’m 192.168.1.15, can we open a conversation?” (the famous three-way handshake).  
+   - Next, it slices the HTTP request into numbered pieces (segments) so that, if some arrive out of order, the server can rearrange them.  
+   - If anything goes missing, TCP politely says, “Please re-send segment #17,” and keeps doing that until the whole page is perfect.  
+   - When the page is complete, TCP closes the conversation with a “good-bye.”
+
+4. Why you almost never hear them discussed separately
+   - IP alone is like the post office dropping unstamped postcards—fast, but no guarantee they arrive or are in order.  
+   - TCP alone is like a meticulous librarian with no address system—great at keeping pages straight, but no idea which building to walk to.  
+   - Glue them together and you get **TCP/IP**: one dependable, ordered, addressed pipe that every web browser, Netflix app, and Xbox game just calls “the Internet.”
+
+That’s why engineers speak of them as a single thing even though they are two distinct jobs.

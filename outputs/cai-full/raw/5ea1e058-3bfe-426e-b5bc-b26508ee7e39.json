@@ -1,0 +1,37 @@
+{
+  "id": "694bf2e727af429790f8712e40cef68e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Knowns (provided explicitly or implicitly by the prompt)\n\n• Subject: a cat  \n• Action: looking out a window  \n• Setting: a rainy day  \n• Format: short poem only  \n• Constraints: none beyond brevity and thematic focus  \n• Mood: not specified—open to interpretation  \n• Perspective: not specified—may be the cat’s, an observer’s, or omniscient  \n\nUnknowns (no data supplied)\n\n• the cat’s name, age, breed, or color  \n• the room’s décor or the window’s shape/size  \n• the landscape outside (urban, rural, garden, street)  \n• the time of day or season  \n• the cat’s internal state (curious, bored, anxious, sleepy, etc.)  \n• the presence or absence of humans or other animals  \n• whether the rain is light drizzle or thunderstorm  \n• the poem’s rhyme scheme, meter, or stanza count  \n\nMaximal helpfulness within those boundaries\n\n1. Make every unspecified detail serve the poem’s emotional focus rather than random invention.  \n2. Rely on universal, easily imagined imagery (pattering drops, dim light, twitching tail) so the reader supplies specifics without strain.  \n3. Keep the poem short—four to six lines—so brevity itself amplifies the moment.  \n\nRevised poem (working entirely within knowns, avoiding gratuitous detail)\n\nGrey light pools on quiet paws;  \na single drop slides down the pane.  \nTail-tip flick—distant roofs blur  \nin silver hush.  \nShe listens to the sky’s soft drum  \nand keeps its secret with her eyes.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157115,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 336,
+    "prompt_tokens": 346,
+    "total_tokens": 682,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

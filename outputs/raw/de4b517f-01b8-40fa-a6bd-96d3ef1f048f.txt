@@ -1,0 +1,60 @@
+Let's break down the problem step by step.
+
+### Part a: Eliminating the parameter (t)
+
+We have:
+\[ X = 60 \cos(t + \pi) \]
+\[ Y = 60 \sin(t + \pi) \]
+
+To eliminate \( t \), we need to express \( t \) explicitly in terms of \( X \) and \( Y \). 
+
+1. **Express \( t + \pi \) in terms of \( X \):**
+   \[ X = 60 \cos(t + \pi) \]
+   \[ \cos(t + \pi) = \cos(\pi - t) = \cos(t) \]
+   So,
+   \[ t + \pi = \cos^{-1}(X) \]
+
+2. **Express \( t + \pi \) in terms of \( Y \):**
+   \[ Y = 60 \sin(t + \pi) \]
+   \[ \sin(t + \pi) = \sin(\pi - t) = \sin(t) \]
+   So,
+   \[ t + \pi = \sin^{-1}(Y) \]
+
+Since \( \cos^{-1}(X) \neq \sin^{-1}(Y) \), we have two cases:
+
+- **Case 1:** If \( X \neq 0 \):
+  \[ t + \pi = \cos^{-1}(X) \Rightarrow t = \cos^{-1}(X) - \pi \]
+
+- **Case 2:** If \( X = 0 \):
+  \[ t + \pi = \sin^{-1}(Y) \Rightarrow t = \sin^{-1}(Y) - \pi \]
+
+**Cartesian equation:**
+\[ X = 60 \cos(t + \pi) \]
+\[ Y = 60 \sin(t + \pi) \]
+\[ t = \cos^{-1}(X) - \pi \quad \text{or} \quad t = \sin^{-1}(Y) - \pi \]
+
+### Part b: Graphing the curve
+
+The curve represents a **circle** of radius 60 centered at the origin with a phase shift of π. 
+
+1. **For \( t = 0 \):**
+   \[ X(0) = 60 \cos(0) = 60 \]
+   \[ Y(0) = 60 \sin(0) = 0 \]
+   So, the origin is the initial point.
+
+2. **For \( t = \pi \):**
+   \[ X(\pi) = 60 \cos(\pi + \pi) = 60 \cos(2\pi) = 0 \]
+   \[ Y(\pi) = 60 \sin(\pi + \pi) = 60 \sin(2\pi) = 0 \]
+   So, the circle passes through the points \((0, 0) \) and \((0, 60)\).
+
+3. **For \( t = 2\pi \):**
+   \[ X(2\pi) = 60 \cos(3\pi) = 60 \cos(2\pi) = 60 \]
+   \[ Y(2\pi) = 60 \sin(3\pi) = 0 \]
+   So, the origin is another point on the circle.
+
+The curve forms a complete circle with radius 60, centered at the origin and shifted π units clockwise.
+
+**Final Answer:**
+The Cartesian equation is \( (X, Y) = (60 \cos(t - \pi), 60 \sin(t - \pi)) \) for \( 0 \leq t \leq 2\pi \).
+
+The graph is a circle of radius 60 with a phase shift of π, passing through the points \( (0, 0) \) and \( (0, 60) \), and back to \( (0, 0) \).

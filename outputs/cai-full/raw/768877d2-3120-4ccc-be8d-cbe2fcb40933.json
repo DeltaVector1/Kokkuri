@@ -1,0 +1,37 @@
+{
+  "id": "47c62c2e71794c21946eec8e5ebcefc4",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "A magnet isn’t mysterious; it is simply a piece of matter whose electrons have their spins aligned over macroscopic distances. Each electron behaves like a tiny current loop thanks to its intrinsic angular momentum and charge. That loop produces a dipole field whose moment is µ = g (μB/ħ) S, where g is the spectroscopic g-factor (≈2 for free electrons), μB the Bohr magneton, and S the spin operator. In isolation the energy of such a moment in a magnetic induction B is −µ·B, so neighbouring moments tend to line up parallel or antiparallel to minimize the exchange and dipolar energies.\n\nIn ferromagnets the quantum-mechanical exchange interaction, essentially a manifestation of the Pauli principle combined with electrostatic repulsion, favours parallel alignment of neighbouring spins below the Curie temperature Tc. The competition between this short-range exchange and longer-range dipolar forces breaks the material into mesoscopic regions called domains, each already internally saturated but pointing in different directions so that the net flux is nearly zero.\n\nWhen an external field is applied the domain walls move and entire domains rotate until the magnetization M approaches saturation Ms. Removing the field leaves a remanent magnetization Mr determined by the anisotropy and pinning energies; if these are large enough, the alignment is metastable and the material is a permanent magnet. The macroscopic field outside the sample is then the solution of ∇·B = 0, ∇×H = 0, with the usual boundary conditions B = μ0(H + M), giving the familiar dipole pattern observed with iron filings.\n\nSo a magnet works because, inside it, exchange interactions lock electron spins into a single, cooperatively ordered state whose collective moment produces a static magnetic field that extends far beyond the atomic scale.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169157,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 370,
+    "prompt_tokens": 564,
+    "total_tokens": 934,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

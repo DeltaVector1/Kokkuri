@@ -1,0 +1,37 @@
+{
+  "id": "9b4db7a432d94dbaaa1f52ac3ecc258f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "A complex manifold M is called Kähler when it carries a Hermitian metric g whose associated (1,1)-form\n\n  ω(X,Y)=g(JX,Y)\n\nis closed, i.e. dω=0.  Equivalently, the almost-complex structure J is integrable and parallel with respect to the Levi-Civita connection of g.  This single extra differential condition ties complex, Riemannian and symplectic geometry together in a particularly rigid way.\n\nStandard examples\n\n• ℂⁿ with the Euclidean Hermitian metric (flat).  \n• Complex tori ℂⁿ/Λ, inheriting the flat metric from the universal cover.  \n• Complex projective spaces ℂℙⁿ with the Fubini–Study metric.  \n• Smooth projective algebraic varieties (by restriction of the ambient Fubini–Study form).  \n• Stein manifolds embedded in ℂ^N with the induced Kähler structure.\n\nLess trivial examples include flag varieties, compact Calabi–Yau hypersurfaces, and many moduli spaces arising from gauge theory.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157574,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 1524,
+    "total_tokens": 1755,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

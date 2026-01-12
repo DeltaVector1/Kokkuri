@@ -1,0 +1,66 @@
+Below is the same functionality, but this time I’ll walk through the questions I actually asked myself while writing the code, the pitfalls I spotted, and the trade-offs I made.
+
+--------------------------------------------------
+Step-0 – What does “most common words” really mean?
+• Case-insensitive? If we keep “The” and “the” separate we’ll over-count.  
+• Punctuation? “dog.” vs “dog” are identical tokens after stripping punctuation.  
+• Hyphenated words? I’ll keep them as single tokens for now, but note it as a tunable choice.  
+• Redundant stop-word list? The original set accidentally contains “for” twice. I’ll remove the duplicate.
+
+--------------------------------------------------
+Step-1 – Should we reach for NLTK?
+NLTK’s tokenizer is convenient, but for a simple one-off task we can stay in the standard library with `re.findall(r"[A-Za-z']+")` and avoid an extra dependency. I’ll show both paths so the caller can decide.
+
+--------------------------------------------------
+Step-2 – How to count?
+The idiomatic tool is `collections.Counter`.  Two lines give us the entire frequency table, plus `Counter.most_common(k)` for the top-k list (no need to hard-code “10”).
+
+--------------------------------------------------
+Step-3 – Code (concise, case-insensitive, no NLTK)
+
+```python
+import re
+from collections import Counter
+
+# 1. Stop-word set (removed the duplicate "for")
+STOP = {
+    "a", "an", "the", "and", "but", "or", "for", "nor", "so", "yet",
+    "at", "by", "from", "in", "into", "of", "on", "to", "with", "as", "is"
+}
+
+# 2. Example corpus
+sentences = [
+    "The quick brown fox jumps over the lazy dog.",
+    "But the cat is sleeping.",
+    "For or against, this is the question."
+]
+
+# 3. Tokenize, lowercase, strip punctuation
+tokens = []
+for sent in sentences:
+    tokens.extend(re.findall(r"[A-Za-z']+", sent.lower()))
+
+# 4. Filter stop-words and count
+filtered = [tok for tok in tokens if tok not in STOP]
+freq = Counter(filtered)
+
+# 5. Display results
+print("Most common words:")
+for word, count in freq.most_common():
+    print(f"{word}: {count}")
+```
+
+--------------------------------------------------
+Optional NLTK variant (if you already use NLTK elsewhere)
+
+```python
+from nltk.tokenize import word_tokenize
+from collections import Counter
+
+tokens = [tok.lower() for sent in sentences
+          for tok in word_tokenize(sent) if tok.isalpha()]
+filtered = [t for t in tokens if t not in STOP]
+print(Counter(filtered).most_common())
+```
+
+Either version gives you accurate counts with none of the original oversights.

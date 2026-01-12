@@ -1,0 +1,36 @@
+Let me step back and interrogate the problem before jumping straight to the binomial‐coefficient answer.
+
+1. Does “deal out 4 cards” imply drawing without replacement?  
+   Standard phrasing in probability questions indeed means “without replacement,” so the hyper-geometric model is appropriate.  
+   → I’ll keep that assumption but note it explicitly.
+
+2. Is there any ambiguity in “none of them are hearts”?  
+   No—this is unambiguous: all four cards must come from the 39 non-hearts.
+
+3. Is the combinatorial route the only sound one?  
+   No. An equivalent sequential-probability argument is sometimes clearer:
+
+   - First card non-heart: 39⁄52  
+   - Second card non-heart (given the first was): 38⁄51  
+   - Third card non-heart: 37⁄50  
+   - Fourth card non-heart: 36⁄49  
+
+   Multiplying these gives  
+   (39·38·37·36)/(52·51·50·49) = C(39,4)/C(52,4),
+
+   so the two methods agree. The sequential view may be preferable because it avoids big factorials and highlights the shrinking sample space.
+
+4. Minor correction: the assistant wrote “42 cards minus 13 hearts” when the correct reference is 52 – 13 = 39 non-hearts. That wording should be fixed.
+
+5. Presentation: instead of approximating the intermediate binomial coefficients, I can leave the exact fraction.
+
+Revised explanation:
+
+There are 52 cards, 13 of which are hearts. We draw 4 cards without replacement. To have no hearts, all four must be chosen from the 39 non-hearts. The exact probability is therefore
+
+P = (39 choose 4) ÷ (52 choose 4)
+  = (39·38·37·36) / (52·51·50·49)
+  = 82 251 / 270 725
+  ≈ 0.3038.
+
+So the probability is exactly 82 251⁄270 725, or about 30.4 %.

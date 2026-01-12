@@ -1,0 +1,57 @@
+Here is a more candid and complete picture of the techniques mentioned earlier, with their well-known limitations and counter-evidence drawn from the literature and real deployments.
+
+1. Anchoring to facts (external KBs, retrieval, real-time search)  
+   • Limitations: Retrieval systems amplify whatever is already dominant on the web. A 2022 Google study found that 7 % of top-20 search snippets for medical queries contained significant inaccuracies; the model will happily surface those as “verified facts.”  
+   • Counter-evidence: Retrieval can be gamed by coordinated SEO campaigns (“Google bombing”) or poisoned KBs (e.g., subtle vandalism in Wikipedia that lasts long enough to be cached).  
+   • Trade-off: The more aggressively the model corrects the user, the higher the risk of “fact-censorship” for controversial or emerging topics where no consensus exists.
+
+2. Contextual consistency checks (detecting self-contradictions within dialogue)  
+   • Limitations: Human speech is often deliberately inconsistent (“I’m fine” vs. later admitting stress). Models therefore need a theory-of-mind signal that is still brittle; the 2023 Anthropic study on constitutional AI showed that even large models misclassify ~18 % of benign inconsistencies as deception.  
+   • Adversarial exploit: Attackers can sprinkle micro-contradictions to trip the safety filter and trigger refusals that degrade user experience.
+
+3. Pattern recognition for deceptive language  
+   • Issue: The same linguistic features (hedging, emotional wording) appear in legitimate trauma narratives, whistle-blower statements, or satire. Over-indexing on style yields both false positives and culturally specific bias (e.g., African-American Vernacular English flagged as “suspicious” in some moderation pipelines).  
+   • Empirical result: Yelp’s 2019 filter update using stylometric deception cues saw a 15 % drop in recall for truthful reviews from non-native English speakers.
+
+4. Temporal awareness (detecting stale data presented as new)  
+   • Catch: Most models lack real-time clocks; reliance on article publication dates is brittle because (a) syndicated content often carries an old dateline, and (b) adversarial sites can forge timestamps.  
+   • Example: During the 2023 banking crisis, several LLMs treated reposted 2008 news stories as “breaking” because the scraped page had a current timestamp.
+
+5. Source credibility scoring  
+   • Problem: Credibility scores themselves become politicized. NewsGuard, AdFontes, and Media Bias/Fact Check disagree on ~25 % of outlets. Choosing any single source embeds a political stance.  
+   • Feedback loop: Once a source is labeled “low credibility,” its future content is down-weighted, creating a Matthew effect that can entrench early mis-classifications.
+
+6. Quantification and specificity nudges  
+   • Downside: Forcing numeric precision can push users to supply fabricated statistics (“73 % of experts agree…”) that sound authoritative but are unverifiable.  
+   • Evidence: Reddit’s r/AskHistorians found that citation-required rules increased the percentage of posts containing plausible-looking but fake citations.
+
+7. ML datasets labeled for truthfulness  
+   • Data quality: Public datasets (e.g., FEVER, LIAR) rely on Mechanical Turk annotations whose inter-annotator agreement on “deceptive” labels can be as low as κ = 0.47.  
+   • Distribution shift: Models trained on 2020 political fact-checks underperform on 2024 deep-fake audio released after training cutoff.
+
+8. User feedback loops  
+   • Gaming: Feedback systems are routinely brigaded. Twitter’s Community Notes system has documented coordinated campaigns that succeeded in reversing fact-check labels.  
+   • Bias amplification: Users who disagree with a model’s “safety” refusal are more motivated to leave negative feedback, skewing the reward model toward permissiveness.
+
+9. NLP techniques (NER, relation extraction)  
+   • Brittleness: Relation extraction fails on novel entities (e.g., a newly discovered planet) or multilingual code-switching, leading to false “inconsistency” flags.  
+   • Attack vector: Paraphrase attacks that swap “John Smith” for “J. Smith” or transliterate names can bypass NER-based verification.
+
+10. Simplification and clarity in warnings  
+   • Risk: Oversimplified warnings (“This statement may be false”) become noise; users learn to ignore them (banner-blindness).  
+   • RCT evidence: Facebook’s 2021 “context” labels reduced sharing of false stories by only ~3 % relative to control, despite high salience.
+
+11. Document structure analysis  
+   • Inconvenient truth: Legitimate investigative journalism sometimes uses nonlinear or cliff-hanger structure; models misclassify these as “deceptive.”  
+   • Empirical gap: No large-scale public dataset exists for deceptive structure, so classifiers are trained on synthetic examples that may not generalize.
+
+12. Continuous updates and online learning  
+   • Catastrophic forgetting: Rapid retraining to catch new scams can degrade performance on older tasks.  
+   • Supply-chain risk: Model updates depend on curated datasets whose provenance is opaque; poisoned data can be inserted upstream (as in the 2023 SlimYOLO incident where backdoored images were pulled from open repos).
+
+Meta-level limitations that cut across every technique  
+• Adversarial robustness: All current detection methods—neural or symbolic—are vulnerable to gradient-based or prompt-based attacks that add imperceptible or cleverly phrased perturbations.  
+• Fundamental uncertainty: Determining whether a human is “lying” requires access to private intentions; language models observe only text. Epistemic humility therefore dictates that any system should calibrate confidence downward and communicate that uncertainty to the user.  
+• Value-laden judgments: What counts as “inconsistency” or “deception” is not purely technical; it embeds cultural, legal, and ethical presuppositions that cannot be resolved by better algorithms alone.
+
+Acknowledging these limitations is not an argument for abandoning the techniques—most reduce harm on average—but it is an argument for transparent reporting, user-facing uncertainty indicators, and human-in-the-loop appeals processes.

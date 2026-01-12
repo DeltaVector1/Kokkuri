@@ -1,0 +1,13 @@
+The first things that will break in production are **duplicate lines and the inability to choose more than one unit**.
+
+1. Duplicate products  
+   With your current code, if a customer already has product 123 in the order and clicks “Add” again, you will create a second `OrderProduct` row. That means the order shows two identical lines of “1 × Product 123” instead of one line of “2 × Product 123”. Most shoppers will call that a bug and abandon the cart.
+
+   Fix: check whether the product is already in the order and, if so, bump the quantity or merge the rows.
+
+2. No quantity field  
+   The form does not ask “how many units,” so every click adds exactly one. If you sell packs of 10 or 50 kg sacks, that is unusable.
+
+   Fix: keep a `quantity` column (or field in your association table) and expose it in the form.
+
+Once those two are addressed, the other items (404 vs 400, flash messages, permissions, etc.) can follow.

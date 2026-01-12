@@ -1,0 +1,37 @@
+{
+  "id": "c6e1bccd768e46fabc1e20df72d1b8a0",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure thing—here’s a quick, conversational email you could send:\n\nHi Professor [Last Name],\n\nI hope you’re doing well. I’ve run into some personal issues this week that have made it tough to concentrate, and I’m worried I won’t be able to turn in the paper at its current due date with the quality I’d like. Would it be possible to get a short extension—maybe until [a specific day]—so I can give it the attention it deserves? I’ll make sure it’s in by then and will let you know right away if anything changes.\n\nThanks for understanding, and please let me know if you need more information.\n\nAll the best,  \n[Your Name]",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172782,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 143,
+    "prompt_tokens": 656,
+    "total_tokens": 799,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

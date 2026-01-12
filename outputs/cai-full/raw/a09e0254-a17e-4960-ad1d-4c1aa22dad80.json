@@ -1,0 +1,37 @@
+{
+  "id": "5d63eecdeb7b46188fc019dfe592fef1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Below is the same beginner-friendly explanation, but with just a light sprinkle of markdown to keep things tidy **without** turning every line into a headline.\n\n---\n\n1. **Import the tools**  \n   `import random` lets us pick the computer’s move later.\n\n2. **Store the choices**  \n   We keep the three possible moves in a list called `options`.\n\n3. **Keep the game running**  \n   `while True:` means: “loop forever until the player types *quit*.”\n\n4. **Ask the player**  \n   We print  \n   ```\n   Let's play Rock Paper Scissors! Enter your choice (or 'quit' to stop playing):\n   ```  \n   Whatever the player types is saved as `user_choice`, converted to lowercase so “ROCK”, “Rock”, and “rock” all count.\n\n5. **Check for exit**  \n   If `user_choice` equals **quit**, we leave the loop with `break`.\n\n6. **Reject bad answers**  \n   If the player types something not in `['rock', 'paper', 'scissors']`, we warn them and start the loop again.\n\n7. **Computer makes its move**  \n   `computer_choice = random.choice(options)` randomly selects rock, paper, or scissors for the computer.\n\n8. **Show both choices**  \n   We say something like:  \n   ```\n   The computer chose rock.\n   ```\n\n9. **Decide who wins**  \n   - Same move → **tie**  \n   - `rock` beats `scissors`, `paper` beats `rock`, `scissors` beats `paper` → **you win**  \n   - Anything else → **you lose**\n\n10. **Good-bye**  \n    Once the player quits, we print **Thanks for playing!**\n\nThat’s it—simple rules in simple sentences, with a few code snippets and bold words only where they really help.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157998,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 394,
+    "prompt_tokens": 1079,
+    "total_tokens": 1473,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

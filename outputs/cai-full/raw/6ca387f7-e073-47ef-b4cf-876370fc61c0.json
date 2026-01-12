@@ -1,0 +1,37 @@
+{
+  "id": "5a60fc3fdbe84ac7a981dab8fd13dbec",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Cell checkpoints are built-in pauses that let the cell verify everything is in order before it moves on to the next phase of division. Think of them as the cell’s quality-control inspectors.\n\nMajor checkpoints:\n\n1. G1/S checkpoint (Restriction Point)  \n   Checks growth signals, cell size, and DNA integrity. Passing this gate commits the cell to replicate its DNA.\n\n2. S-phase checkpoint  \n   Monitors ongoing DNA replication; if errors appear, replication pauses so repair enzymes can fix them.\n\n3. G2/M checkpoint  \n   Scans for remaining DNA damage and confirms chromosomes are fully copied and properly condensed before mitosis begins.\n\n4. Spindle-assembly checkpoint (metaphase/anaphase)  \n   Ensures every chromosome is attached to the mitotic spindle before sister chromatids are pulled apart.\n\nImportance  \n• Prevents division of cells with damaged DNA or mis-segregated chromosomes.  \n• Gives repair pathways time to operate or triggers apoptosis if damage is irreparable.  \n• Maintains genomic stability; failure of these controls is a hallmark of many cancers.\n\nRather than ranking one checkpoint as definitively “most critical,” it is safer to say that each serves a non-redundant role; defects at any stage can undermine genomic integrity.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159872,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 259,
+    "prompt_tokens": 602,
+    "total_tokens": 861,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

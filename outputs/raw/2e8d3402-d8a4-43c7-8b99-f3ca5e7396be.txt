@@ -1,0 +1,99 @@
+Extracting financial metrics from a 10-K filing can be done using a combination of PDF parsing techniques and financial data analysis. Here's a step-by-step approach tailored for your PDF format:
+
+### **Step 1: Extract Text from the PDF**
+
+PDF files usually have financial sections in a structured format (tables, headers, columns). **Use a PDF parser tool** to convert the PDF to text (plain text or HTML). Tools like:
+
+- **Tabula**: A free, open-source plugin for extracting tables from PDFs.
+- **Acrobat Pro**: Has built-in table extraction, but might not be free.
+- **Python libraries**:
+  - [`pdfminer`](https://github.com/pdfminer/pdfminer) or [`tabula-py`](https://tabula-py.readthedocs.io/) for Python.
+
+Let's assume you're using **Python** for this example.
+
+```python
+import pdfminer.high_level
+
+# Open the PDF
+with open('10-K.pdf', 'rb') as f:
+    text = pdfminer.high_level.extract_text(f)
+
+# Save to a file
+with open('10-K.txt', 'w') as txt:
+    txt.write(text)
+```
+
+### **Step 2: Identify Financial Sections**
+
+Financial sections often have headings like:
+- **Income Statement**
+- **Balance Sheet**
+- **Cash Flow Statement**
+- **Key Financial Data**
+
+These sections typically have tables or lists of numbers. Use regular expressions (regex) to find them:
+
+```python
+# Example regex for income statement
+pattern = r'Income Statement.*\n\s*(?=(\d+)\.\d{2}\s*)'
+
+# Search in the text
+matches = re.findall(pattern, text)
+```
+
+### **Step 3: Parse Tables**
+
+For each match, check if it's a table by looking for:
+- Consistent columns
+- Row headers
+- Numerical data
+
+You can use libraries like [`beautifulsoup4`](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) to parse HTML (which `Tabula` often outputs):
+
+```python
+from bs4 import BeautifulSoup
+
+soup = BeautifulSoup(text, 'html.parser')
+
+# Find financial tables
+tables = soup.find_all('table', class_='financial-table')
+
+# Extract data
+for table in tables:
+    # Assume headers in first row, data in subsequent rows
+    headers = [th.get_text() for th in table.find_all('th')]
+    data = [td.get_text().strip() for td in table.find_all('td')]
+
+    # Example: Net Income
+    net_income = data[headers.index('Net Income') + 1]
+    market_cap = data[headers.index('Market Capitalization') + 1]
+```
+
+### **Step 4: Clean and Validate Data**
+
+- **Cleanup**: Remove non-numeric characters, format numbers uniformly.
+- **Validation**: Check values (e.g., positive numbers for net income, billions for market cap).
+
+### **Step 5: Output Metrics**
+
+Save the extracted values to a structured format (CSV, JSON) for easy analysis:
+
+```python
+import csv
+header = ['Net Income', 'Market Capitalization']
+data = [[net_income, market_cap]]
+
+with open('financial_metrics.csv', 'w', newline='') as f:
+    writer = csv.writer(f)
+    writer.writerow(header)
+    writer.writerows(data)
+```
+
+---
+
+**Tips:**
+- **10-K format**: Look for the **Part A: Financial Statements** section for detailed financial data.
+- **Alternative**: Use **SEC's Edgar database** (search for company, get the 10-K as XBRL format for structured data).
+- **Error handling**: Handle missing or malformed tables gracefully.
+
+If you provide the PDF's specific page or section, I can give a more targeted regex!

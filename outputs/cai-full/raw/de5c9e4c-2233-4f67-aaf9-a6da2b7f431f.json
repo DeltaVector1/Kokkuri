@@ -1,0 +1,37 @@
+{
+  "id": "6671f6c5bb83472f88f4bcef66029a61",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Thank you for the feedback—let me tighten that up.\n\nCritique of my own response  \n1. Premature interpretation: I leapt to “new job = juggling too many balls” before Sam had given any specifics. That subtly boxed Sam into the “work stress” narrative.  \n2. Leading options: By immediately listing “work stress, relationships, or something else,” I nudged Sam toward one of three buckets rather than letting Sam define the terrain.  \n3. Missed validation: I did not explicitly acknowledge how hard it feels simply to sit with “heavy” and “worry.”\n\nA more neutral, open follow-up might be:\n\nDr. Johnson: Thank you for sharing that, Sam. When that cloud of worry shows up—can you recall any moments recently when it felt especially thick? I’m curious what was happening right before or around those times.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169205,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 179,
+    "prompt_tokens": 506,
+    "total_tokens": 685,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

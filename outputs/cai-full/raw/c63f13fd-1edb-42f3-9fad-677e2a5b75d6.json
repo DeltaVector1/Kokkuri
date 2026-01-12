@@ -1,0 +1,37 @@
+{
+  "id": "510b2cc889514c9abde49e762c11d759",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m sorry my first reply came off so brisk—it’s clear you care about getting the exact source and wording, not just a label. Let me try again with the curiosity your question deserves.\n\nThe sentence “Let vain men fear death with manifold terrors” is Cicero, *Philippica Secunda* § 44. In the Latin it reads:\n\n“In vanos, in miseros, in timidos, quorum metus mortem cum multis et variis terroribus affert…”\n\nCicero is still sparring with Antony, not yet naming him directly; he’s painting Antony’s followers as the “vain and wretched” who let death haunt them because their consciences are heavy. The line sits in a short stretch where Cicero contrasts brave patriots (who face death calmly) with the conspirator’s hirelings who “dread every shadow” (§ 43-45).\n\nIf you’d like to read it in context, most modern editions number this as Philippic 2.44. The OCT (Clark 1907) or the Teubner (Fedeli 1982) both give the full paragraph; a free English-and-Latin version is also on Perseus (search “Philippic 2.44”). Happy to dig further if you need.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170173,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 269,
+    "prompt_tokens": 739,
+    "total_tokens": 1008,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

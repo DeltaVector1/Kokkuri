@@ -1,0 +1,37 @@
+{
+  "id": "4679d21a62b34f74b556d041b8b83145",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Absolutely—let’s play.\n\nTo confirm the rules:  \n- You supply any title.  \n- I invent a short, plausible-looking Wikipedia entry: 1-sentence lede, 3–4 made-up “facts,” and a one-line summary.  \n- No real sources, just light, concise improv.\n\nReady for your first title?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169657,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 632,
+    "total_tokens": 704,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

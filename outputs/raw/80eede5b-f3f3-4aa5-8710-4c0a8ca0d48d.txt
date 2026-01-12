@@ -1,0 +1,30 @@
+Sure, that works for me. Let's start with the algorithm you're developing.
+
+**Input:** You have a list of items and a target number you want to reach.
+
+**Output:** Ways to combine the items to get as close to the target as possible.
+
+So, off the top of my head, you could:
+
+* **Sort the list:** Put the biggest items first, to "bank" on the higher values early.
+
+* **Loop through each item:** For each item, try:
+  - Adding it directly to the total (simple)
+  - Adding multiples of it (like adding 2, then 3, then 4 if it works)
+  - Subtracting it (just in case overshooting)
+
+* **Track a running total:** Keep a running sum and check if adding more items moves closer to the target.
+
+For example, if target = 12 and items = [5, 2, 7, 3]:
+- Add 5 (gets to 5)
+- Add 2 (10)
+- Add 7 (13)
+- Add 3 (16 > 12, but subtract 3: 13)
+- Add 3 again (10 > 12, but subtract 2: 10)
+- Adding the 2 now works: 12.
+
+You could also **prune early:** If the current total is far from target, skip combinations that would only make it worse.
+
+**Visualize:** Imagine you're playing with blocks trying to reach a certain height. Each item is a different-sized block. Try different stackings until you get close.
+
+Let me know if any of that sparks ideas! I'm just going through the problem step-by-step.

@@ -1,0 +1,37 @@
+{
+  "id": "48847fa1a1c14064a306db6bd972cc1d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "My analysis is limited to the 495-word story I produced; everything else is inference.\n\nKnown facts  \n• The text itself: I can quote any sentence verbatim and confirm its wording is declarative (e.g., “a small bird fluttered,” “the fox smiled”).  \n• Word count: 495 words, as explicitly stated.\n\nSpeculation or uncertainty  \n• Any claim that the story is “good” is subjective and cannot be verified by me.  \n• I cannot verify that the story contains *zero* hedging phrases across all possible interpretations of hedging; I simply did not consciously include any.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166010,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 124,
+    "prompt_tokens": 547,
+    "total_tokens": 671,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

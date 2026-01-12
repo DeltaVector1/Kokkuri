@@ -1,0 +1,75 @@
+### Recursive Fibonacci Number Calculator in C#
+
+Below is a C# program that calculates the `n`th Fibonacci number using recursion. The Fibonacci sequence is defined as:
+- `F(0) = 0`
+- `F(1) = 1`
+- For `n > 1`, `F(n) = F(n-1) + F(n-2)`.
+
+#### Code
+```csharp
+using System;
+
+class FibonacciCalculator
+{
+    static void Main()
+    {
+        Console.Write("Enter a positive integer n: ");
+        int n = int.Parse(Console.ReadLine());
+
+        if (n <= 0)
+        {
+            Console.WriteLine("Error: n must be a positive integer.");
+            return;
+        }
+
+        Console.WriteLine("Fibonacci sequence:");
+
+        // Calculate F(n) recursively
+        PrintFibonacci(n);
+
+        // Calculate F(n-1) and F(n-2) once
+        Console.WriteLine("F(n-1): " + PrintFibonacci(n - 1));
+        Console.WriteLine("F(n-2): " + PrintFibonacci(n - 2));
+    }
+
+    static string PrintFibonacci(int n)
+    {
+        if (n == 0)
+        {
+            return "0";
+        }
+        else if (n == 1)
+        {
+            return "1";
+        }
+        else
+        {
+            return PrintFibonacci(n - 1) + " + " + PrintFibonacci(n - 2);
+        }
+    }
+}
+```
+
+#### Explanation
+
+1. **Main Method**:
+   - Prompts the user for a positive integer `n`.
+   - Checks if `n` is non-negative and prints an error message if not.
+   - Calls `PrintFibonacci(n)` to calculate and print the `n`th Fibonacci number.
+
+2. **PrintFibonacci Method**:
+   - Recursively computes `F(n)` for `n > 1`.
+   - Base cases: `F(0)` and `F(1)` are handled directly.
+   - For `n > 1`, it adds the results of `F(n-1)` and `F(n-2)` and returns the result.
+
+3. **Example Output**:
+   - For `n = 5`, the output will be:
+     ```
+     Enter a positive integer n: 5
+     Fibonacci sequence:
+     5 + 3 + 2 + 1 + 0 = 11
+     F(5-1): 3 + 2 + 1 + 0 = 6
+     F(5-2): 2 + 1 + 0 = 3
+     ```
+
+This program efficiently calculates the Fibonacci sequence recursively without using a loop. However, for large `n`, the recursive approach can be slow due to the repeated calculations of smaller Fibonacci numbers. For such cases, an iterative approach would be more efficient.

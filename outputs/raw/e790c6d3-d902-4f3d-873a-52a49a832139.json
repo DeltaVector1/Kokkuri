@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-aa502b6d2d6847059368215eb05388a2",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "In the U.S. criminal justice system, the **burden of proof** rests with the prosecution to prove a defendant's guilt **beyond a reasonable doubt**. This is a fundamental principle of the U.S. Constitution, enshrined in the Sixth Amendment.\n\n**Not the defendant's job to prove innocence:**\nA defendant is presumed innocent until proven guilty. They do not have to present any evidence or prove their innocence; instead, the prosecution must:\n\n1. **Present evidence:** The state must produce enough evidence to convince the jury (or judge) that the defendant committed the crime.\n2. **Reach \"beyond a reasonable doubt\":**\n\t* The standard is extremely high—almost impossible to meet by accident or guesswork.\n\t* The jury must be *absolutely certain* of guilt.\n\n**Defense strategy:**\nDefendants can still present a defense, but they don't have to prove anything. Instead, they can:\n\t* Challenge the prosecution's evidence\n\t* Call witnesses\n\t* Present alibis or explanations\n\t* Raise reasonable doubt in the minds of jurors\n\n**Exceptions:**\n* In **plea bargaining**, a defendant might accept a reduced charge in exchange for a guilty plea. Here, they're often agreeing to *not go to trial*, but this is still a choice, not an obligation to prove innocence.\n* **Self-defense** or similar affirmative defenses do require the defendant to raise some evidence, but the prosecution still bears the ultimate burden.\n\n**Summary:**\nIn essence, the U.S. criminal justice system says: \"We'll prove you're guilty. You don't have to prove you're innocent.\" The defendant's role is to create doubt, not to produce evidence of innocence. The prosecution must close the case **without a reasonable doubt remaining**.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109378,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 368,
+    "prompt_tokens": 41,
+    "total_tokens": 409,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

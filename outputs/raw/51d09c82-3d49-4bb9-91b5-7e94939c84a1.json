@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-348ecd9edd2947acad9ccc59b0c7cd2c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The size of the Earth is often defined by its **radius** or **diameter**.\n\n---\n\n### **Equatorial diameter**\nThe **equatorial diameter** is the distance across the Earth at the equator, which is approximately:  \n**~12,756 kilometers (7,926 miles)**.  \nThis is the largest diameter because Earth is slightly flattened at the poles, due to its rotation.\n\n---\n\n### **Polar diameter**\nThe **polar diameter** (the shortest distance across the Earth) is about:  \n**~12,714 kilometers (7,901 miles)**.  \nThe difference between the equatorial and polar diameters is a result of Earth's slight **oblate** shape.\n\n---\n\n### **Radius**\n- **Equatorial radius**: ~6,378 km  \n- **Polar radius**: ~6,356 km  \n\nThe polar radius is roughly **43 kilometers (27 miles) shorter** than the equatorial radius.\n\n---\n\n### **Quick reference**\n- **Earth's diameter:** ~12,700 km (7,887 miles)\n- **Equatorial radius:** ~6,357 km (3,949 miles)\n- **Polar radius:** ~6,356 km (3,946 miles)\n\n---\n\n**Summary:**  \nEarth's size is about **12,700 km (7,880 miles) across**, but it's slightly wider at the equator (12,756 km) and slightly narrower at the poles (12,714 km). The difference is due to its rotation, which causes it to bulge slightly at the equator.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108931,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 364,
+    "prompt_tokens": 23,
+    "total_tokens": 387,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

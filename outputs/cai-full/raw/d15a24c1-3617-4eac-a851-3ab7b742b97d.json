@@ -1,0 +1,37 @@
+{
+  "id": "2493a892cf9e448385cc3ba87e336398",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "What we know with high confidence  \n• A finite set of well-established, academically and commercially validated metrics exists for measuring customer satisfaction: Net Promoter Score (NPS), Customer Satisfaction Score (CSAT), Customer Effort Score (CES), social-listening/online-review sentiment, and retention/churn analytics.  \n• Each metric has a clearly defined calculation method, an accepted scale or data source, and a body of research linking it to business outcomes (loyalty, spend, advocacy).  \n• Organizations can combine these metrics to triangulate “satisfaction,” but no single metric is considered sufficient on its own.  \n\nWhat remains partly unknown or context-dependent  \n• The weight or relative importance of each metric differs by industry, customer segment, or purchase cycle length.  \n• Optimal survey wording, timing, and channel mix (email vs. SMS vs. in-app) must be tested empirically; best-practice ranges exist, but no universal “one-size” template.  \n• Sentiment-analysis algorithms vary in accuracy across languages and slang; manual coding of open text is still the gold standard for nuance.  \n• Correlation with financial outcomes is proven, yet the exact causal chain (which satisfaction lever drives which revenue lever) can only be inferred, not observed directly.  \n\nMaximal helpfulness within those boundaries  \nBelow are the five metrics, augmented with immediately actionable guidance and practical caveats rather than additional disclaimers.\n\n1. Net Promoter Score (NPS)  \n   • How to deploy: Send a single-question email within 24 h of purchase or support interaction. Use a 0-10 scale anchored by “extremely unlikely” and “extremely likely.”  \n   • Quick win: Segment promoters and offer them a frictionless referral link; reach out to detractors within 48 h with a short apology or remediation offer.\n\n2. Customer Satisfaction (CSAT) Surveys  \n   • How to deploy: 3-5 questions sent via the channel the customer used (chat, email receipt, in-app banner). End with one open-text prompt: “What almost stopped you?”  \n   • Quick win: Use a 5-point Likert scale; scores of 4-5 are “satisfied.” Aim for ≥80 % satisfied as a short-term target; benchmark against last quarter, not industry averages, to avoid false comfort.\n\n3. Social Listening & Online Reviews  \n   • How to deploy: Use a paid platform (Brandwatch, Sprout) or free alert tools (Google Alerts). Pull data weekly; tag mentions by sentiment and theme.  \n   • Quick win: Create a “rapid-response” playbook: negative review replied to within 1 h, positive review thanked publicly within 2 h. Track reply-to-resolution time as a leading indicator.\n\n4. Customer Effort Score (CES)  \n   • How to deploy: Ask immediately after a key interaction (checkout, ticket closure). Use the CES 2.0 wording: “[Company] made it easy for me to solve my issue.” Scale 1-7.  \n   • Quick win: Flag any score ≤4 for root-cause analysis; 70 % of customers who give low CES will churn within 90 days if unaddressed.\n\n5. Customer Retention / Churn Metrics  \n   • How to deploy: Calculate monthly churn % and 90-day repeat purchase rate from your CRM. Pair with CLV using simple cohort analysis.  \n   • Quick win: Set up an automated alert when churn in any segment rises >2 % month-over-month; trigger a win-back email series or discount.\n\nCheat-sheet for combining the five  \n• Run NPS quarterly for strategic insight.  \n• Use CSAT and CES continuously for tactical fixes.  \n• Social listening acts as the canary in the coal mine between formal surveys.  \n• Retention metrics close the loop by translating sentiment into dollars.\n\nThis provides the clearest possible guidance given what is known, while explicitly noting where experimentation or context-specific tuning is required.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157849,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 818,
+    "prompt_tokens": 542,
+    "total_tokens": 1360,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

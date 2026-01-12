@@ -1,0 +1,37 @@
+{
+  "id": "c8ee94c6eeb847168a4039a5a2f88d28",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "No structural editing is necessary.  \nThe assistant’s final turn is already a short, chatty paragraph. Because it conveys only casual remarks and ends with two friendly questions, no bullets, tables, or code would have improved clarity or usefulness.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168177,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 351,
+    "total_tokens": 400,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

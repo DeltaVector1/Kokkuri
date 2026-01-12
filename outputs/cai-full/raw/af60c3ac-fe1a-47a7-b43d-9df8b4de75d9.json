@@ -1,0 +1,37 @@
+{
+  "id": "03e5d3a889b841b69f0499e3532a9867",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I see no grounds for apology—the initial response already delivered everything you asked for. The C++ program I provided:\n\n- Declares and initializes two integers  \n- Displays their original values  \n- Performs the swap via a temporary variable  \n- Displays the swapped values  \n\nand it’s ready to compile and run. If you’d like any additional features—such as letting the user choose the numbers, handling duplicates, or swapping without a temporary variable—just let me know and I’ll be happy to expand on it.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157036,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 103,
+    "prompt_tokens": 670,
+    "total_tokens": 773,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

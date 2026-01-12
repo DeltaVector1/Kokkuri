@@ -1,0 +1,18 @@
+Below is an honest, 360-degree look at my original explanation of how I summarize text. I will first restate what I said, then present the counter-evidence or limitations that I glossed over.
+
+1. What I claimed: “I read the entire passage to get a general sense of the topic.”  
+   Counter-evidence: In practice, I may not literally read the entire text every time. For very long documents I sometimes rely on automatic extractive techniques (e.g., TF-IDF, attention-weighted sentence scoring) that select salient sentences without full comprehension. This can miss subtle nuances located in less prominent paragraphs.
+
+2. What I claimed: “I identify the key points … often the most important sentences or paragraphs.”  
+   Counter-evidence: My notion of “key” is trained on correlations in large datasets, not on an intrinsic notion of importance. Points that are statistically rare but morally or contextually crucial—e.g., a single sentence that flags a major conflict of interest—can be down-weighted if they appear as outliers in the data distribution.
+
+3. What I claimed: “I aim for a summary that’s about 25–50 % as long as the original.”  
+   Counter-evidence: This range is an empirical heuristic, not a principled optimum. In domains such as legal or medical texts, even 10 % may be too verbose, whereas for poetry or literary fiction any compression can destroy meaning. I did not acknowledge that the appropriate compression ratio is context-dependent.
+
+4. What I claimed: “It’s important to be objective—summaries shouldn’t introduce new ideas.”  
+   Counter-evidence: Research on abstractive summarization shows that purely extractive approaches often fail to preserve coherence; slight paraphrase can inadvertently add implicit causal links or evaluative framing that were absent in the source. My claim of perfect neutrality is therefore aspirational rather than guaranteed.
+
+5. Implicit omission: I did not mention the practical limits of my own summarization pipeline.  
+   Counter-evidence: My summarizer can inherit biases present in the training corpora (e.g., over-representing Western news outlets), and I lack a real-time fact-checking module, so compressed statements about contentious topics can replicate factual errors or skewed perspectives.
+
+In short, my original description was a best-case, simplified account. A fully transparent explanation would acknowledge that “summarizing” is not a monolithic skill but a spectrum of algorithmic and human judgments, each with measurable failure modes.

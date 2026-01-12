@@ -1,0 +1,37 @@
+{
+  "id": "89172d4283eb4cca80c84255dd232d7b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I hear you—shipping a buggy 1.0 and being flooded with angry messages is brutal. Let’s break it down into small, concrete steps so you can regain control and protect your sanity:\n\n1. Triage in the next hour  \n   - Open a shared Google Sheet (or Jira if you have it).  \n   - Columns: ID | Short bug description | Customer(s) affected | Severity (Crashes / Blocks key workflow / Cosmetic).  \n   - Spend 30 minutes dropping every new ticket into the sheet and tagging severity.  \n   - Pick the top 3 crash-causing or billing-blocking bugs—no more.\n\n2. Talk to customers today  \n   - Use a one-line canned response you can paste into every email:  \n     *“Hi <Name>, I’m sorry this happened. We’ve logged the issue and our dev team is fixing it in the next patch. I’ll update you within 24 h.”*  \n   - Add a Calendly link for a 15-min call if they still want to vent; it limits the time sink.\n\n3. Quick team huddle (stand-up style)  \n   - 10 minutes, same agenda every day:  \n     a) Yesterday’s fixes merged?  \n     b) Today’s owner for each of the top 3 bugs?  \n     c) Any new fire? (If not, skip.)\n\n4. Hold the line on scope  \n   - No new features until the top 3 bugs are closed and the build passes a smoke test.  \n   - Post the rule publicly so sales/support don’t promise anything new.\n\n5. Decompress  \n   - Schedule a 30-minute “no screens” break after stand-up—walk, coffee, whatever.  \n   - Remind yourself: a rough 1.0 is common; what matters is how quickly you stabilize.\n\nYou’re not alone in this—just keep the cycle tight: triage → fix tiny slice → tell customers → repeat.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171376,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 405,
+    "prompt_tokens": 485,
+    "total_tokens": 890,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,1 @@
+A digital signature proves who wrote a message and that it hasn’t changed. The sender hashes the message, then encrypts that hash with their private key. The recipient re-hashes the received message and checks whether the signature, decrypted with the sender’s public key, matches this new hash. A match confirms both authenticity and integrity.

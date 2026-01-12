@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-ce7b390c4fe44bdba3c12217a07009c8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Cells are the basic units of life. They're like tiny building blocks that make up all living things, from bacteria to humans.\n\nThere are two main types: **prokaryotic cells** (like bacteria) and **eukaryotic cells** (in plants, animals, and fungi).\n\n**Prokaryotic cells**:\n- Have no nucleus (DNA is in a region called the \"nucleoid\").\n- Smaller than eukaryotic cells.\n- Some examples: bacteria, archaea.\n\n**Eukaryotic cells**:\n- Do have a true nucleus, which holds most of the cell's DNA.\n- Larger and more complex than prokaryotic cells.\n- They can be **plant cells** (with cell walls and chloroplasts for photosynthesis) or **animal cells** (without cell walls).\n\n**Parts of a typical animal cell:**\n- **Cell membrane:** Outer layer that controls what enters and leaves the cell.\n- **Cytoplasm:** Jelly-like fluid inside the cell.\n- **Nucleus:** Contains DNA (genetic material).\n- **Mitochondria:** \"Powerhouses\" that produce energy.\n- **Ribosomes:** Make proteins.\n- **Endoplasmic reticulum:** Helps process and transport proteins.\n\nPlants add:\n- **Cell wall:** Rigid outer layer for support.\n- **Chloroplasts:** Where photosynthesis occurs (converts sunlight to energy).\n- **Giant vacuole:** Stores water and nutrients.\n\nCells communicate, grow, reproduce, and perform specialized functions in tissues and organs. They're fascinating because they're the smallest living units that can do all these things!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107336,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 332,
+    "prompt_tokens": 24,
+    "total_tokens": 356,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "9fbd7e87892a424bb4469c3503a111de",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Agent: Thank you for calling SkyLink, this is Alex. How can I help you?\n\nCustomer: You can start by explaining why my flight was cancelled and nobody bothered to tell me until I showed up at the airport.\n\nAgent: I’m very sorry that happened. Let me pull up your reservation—what’s the confirmation code?\n\nCustomer: XG9L2M. I left work early, dragged two kids through security, and then the board said cancelled. No text, no email.\n\nAgent: I see the record. The flight was indeed cancelled about five hours ago due to a mechanical issue. I’m sorry the notice didn’t reach you. I have seats on the next departure at 3:15 this afternoon—same destination, no extra fees.\n\nCustomer: Three-fifteen is late. I had meetings. Do you have anything earlier?\n\nAgent: There’s a 12:30 that’s completely booked, but I can put you on standby and guarantee the 3:15 as backup. I’ll also send you a meal voucher for the delay.\n\nCustomer: Fine. Just make sure I actually get a message this time.\n\nAgent: Absolutely. I’ve added your mobile number to priority alerts and you’ll receive both text and email confirmations within the next minute. Is there anything else I can do?\n\nCustomer: No, that’ll do.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173440,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 275,
+    "prompt_tokens": 701,
+    "total_tokens": 976,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

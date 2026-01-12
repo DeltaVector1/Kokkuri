@@ -1,0 +1,37 @@
+{
+  "id": "ac20939070a54060bedd54e020c7f242",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right. Rather than guessing, I should have asked a few simple questions first:\n\n- Have you played any guitar before, or are you starting from scratch?  \n- Do you prefer learning online, in-person with a teacher, or a mix of both?  \n- Are you interested in a particular style—acoustic, electric, classical, or something else?  \n- Do you have a budget or schedule constraints I should keep in mind?\n\nOnce I know these details, I can point you to the resources that fit you best.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160062,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 109,
+    "prompt_tokens": 704,
+    "total_tokens": 813,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

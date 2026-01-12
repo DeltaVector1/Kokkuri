@@ -1,0 +1,37 @@
+{
+  "id": "8d1d7d9e8bb343b48f98d5de70d4ebcb",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Critique (concise, respectful, and direct):\n\nYour reply started well by outlining your reasoning, but then broke the instruction to “not share your thought process.” Once you reached the sentence “So, I’ll frame my response…” you pivoted into meta-commentary instead of simply answering the question. That meta-commentary not only ignored the prompt’s constraint but also made the response longer and less engaging than a straightforward choice would have been. Next time, trust the outline you created privately and present only the final, polished answer.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156458,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 490,
+    "total_tokens": 598,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

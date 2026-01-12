@@ -1,0 +1,37 @@
+{
+  "id": "7bfb6e6371454b458ec03c516bf16e97",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Un poème sur le coucher de soleil\n\nSur l’eau calme, le soleil s’étire comme un chat doré.  \nLes nuages, en rubans soyeux, s’effilochent lentement.  \nDes reflets rouge-orange coulent sur la rivière,  \net les cimes des arbres empoignent des braises de lumière.\n\nUn oiseau glisse, silencieux, dans l’air tiède ;  \nses ailes effleurent l’incendie du ciel.  \nLe souffle du jour s’apaise, la terre soupire,  \net la nuit vient à pas feutrés, portant la fraîcheur  \net le parfum de l’ombre sur la peau de l’eau.\n\nDemain, la couleur reviendra, pareille et nouvelle,  \ncomme un cœur qui bat, obstiné, contre le silence.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163932,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 216,
+    "prompt_tokens": 357,
+    "total_tokens": 573,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

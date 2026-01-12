@@ -1,0 +1,37 @@
+{
+  "id": "d2961518571b4e2ab933fd2a19e94764",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "What I *do* know right now:  \n• I have already offered four well-defined trip types and 14 concrete destinations within them.  \n• I know **nothing** about how much time, money, or energy you have, or which of those 14 places already sparks a “yes!” reaction in you.\n\nSo the very next thing I can do—without asking you to re-explain everything—is to use the menu I just created.  \nPick **one** quick filter below, and I’ll shrink the list to 2-3 realistic options instantly:\n\n1. **Time**: “Week or less” → Paris, Tokyo, NYC, Cancun  \n   “Two weeks or more” → Costa Rica loop, New Zealand South Island, Peru (Inca Trail & Machu Picchu)\n\n2. **Budget (flights + lodging)**: “< $2 k USD” → Mexico, Costa Rica, Jordan, Athens  \n   “Happy to spend more” → Bora Bora, French Polynesia, Hawaii, New Zealand\n\n3. **Trip vibe**: “Chill and beachy” → Bora Bora, Cancun, Rio  \n   “Action & nature” → Costa Rica, Yellowstone, New Zealand  \n   “Culture & city energy” → Paris, Tokyo, Barcelona, NYC\n\nJust say “1, 2, or 3” (or name the item you care most about) and I’ll give you the short list with next-step logistics.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157870,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 303,
+    "prompt_tokens": 965,
+    "total_tokens": 1268,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,12 @@
+Yes—I know RISC-V.
+
+Here’s why it actually matters: imagine you’re building a new gadget or server and you need a processor that fits your exact job, not someone else’s. Until recently you had two main choices:
+
+- Pay ARM (or Intel/AMD) license and royalty fees, accept their fixed feature list, and maybe wait months for permission to change anything.  
+- Design your own ISA from scratch—technically possible, but you’d spend years convincing software people to support it.
+
+RISC-V gives you a third option: take a proven, 21st-century instruction set that’s already supported by GCC, LLVM, Linux, Android, TensorFlow, etc.—and shape it however you like without paying anyone for the privilege. That’s literally what companies like Google (TPU research), Tesla (Dojo training chip), and NVIDIA (RTX firmware cores) are now doing: they start with the free base spec, bolt on custom vector or matrix extensions, tape out a chip at TSMC, and ship within months instead of years.
+
+For startups, the difference is even starker. With ARM you might budget $1-10 M just in license fees; with RISC-V you can spin a custom SoC for the cost of fabrication alone. That’s why you’re suddenly seeing $5 RISC-V microcontrollers from Chinese fabs, open-source laptop motherboards from RISC-V International members, and experimental supercomputers built by national labs that want to avoid export-controlled IP.
+
+So the benefit isn’t just “no license fee.” It’s the freedom to innovate at silicon speed instead of legal speed—something impossible with the closed ecosystems of ARM, x86, or Apple Silicon.

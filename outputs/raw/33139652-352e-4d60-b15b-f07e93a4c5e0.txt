@@ -1,0 +1,22 @@
+A Turing machine is a simple but powerful model of computation. Imagine a "machine" with a tape (infinitely long in practice), a head that can read and write symbols, and a state register. At each step, the machine looks at the symbol under the head, consults its internal state, and decides what to do next:
+
+- It can move the head left or right.
+- It can change the symbol to something else.
+- It can change its internal state.
+- Optionally, it can halt.
+
+To be able to do **any arbitrary computation**, a Turing machine needs:
+1. **A tape**: Infinite for unlimited memory.
+2. **A finite set of states**: To keep track of what the machine is doing.
+3. **A set of rules**: Each state can transition to another state, write a symbol, and move left or right based on the current symbol.
+
+The key is that **the rules are universal**. No matter what the input (data on the tape), if you design the states and transitions right, the machine can simulate any computation. This is why the Turing machine is considered the "computational gold standard."
+
+The **minimum needed** is the ability to:
+- Store and manipulate information (tape).
+- Have a memory (states to track progress).
+- Be programmable via rules that can loop, branch, and handle different cases.
+
+Even with just a few states and simple rules, a Turing machine can compute anything a modern computer can (in theory). It's the **computability** aspect that matters—you can encode any algorithmic problem into the machine's rules.
+
+In practice, real computers are more efficient (using multiple tapes, parallel processing, etc.), but conceptually, a simple Turing machine with the right rules can tackle any problem. This is why Turing machines are so fundamental in computer science.

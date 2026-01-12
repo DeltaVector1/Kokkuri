@@ -1,0 +1,37 @@
+{
+  "id": "767dad11ce89494282252784d99cfe11",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here is the same guidance, but with the factual errors fixed and the certainty level adjusted.\n\n---\n\n### 1. What “computational complexity” usually means  \nMost of the time, we talk about **time complexity** (how running time grows with input size \\(n\\)) and **space complexity** (how memory usage grows with \\(n\\)).  “Energy” is occasionally discussed in power-aware algorithm design, but it is *not* part of the standard Big-O framework.\n\n---\n\n### 2. Common growth-rate classes  \n- **O(1)** – constant time, e.g., array indexing  \n- **O(n)** – linear time, e.g., scanning an unsorted list once  \n- **O(n²)** – quadratic time, e.g., two nested loops over the same list  \n- **O(2ⁿ)** – exponential time, e.g., brute-force enumeration over all subsets of an n-element set\n\n---\n\n### 3. How to estimate the complexity of a piece of code  \n\n#### a. Iterative (nested loops)  \nCount the total number of elementary operations.  \n\n```python\nfor i in range(n):\n    for j in range(n):\n        ...                 # constant-time body\n```\nThe body runs \\(n \\times n = n^2\\) times, so the complexity is Θ(n²).\n\n#### b. Simple linear recursion  \nLook at *how many* recursive calls are made *per level*.\n\n```python\ndef f(n):\n    if n == 0:\n        return 0\n    else:\n        return 1 + f(n - 1)\n```\nOnly **one** recursive call is spawned, and it shrinks \\(n\\) by 1 each time.  \nTotal calls = \\(n\\), so running time is Θ(n).  \n(Be careful: many online examples labeled “recursive” are *not* exponential unless each call produces *multiple* new calls.)\n\n#### c. Divide-and-conquer recursion  \nWhen the problem is split into sub-problems whose sizes add up to \\(n\\) and whose number is constant:\n\n```python\ndef merge_sort(arr):\n    if len(arr) <= 1:\n        return arr\n    mid = len(arr) // 2\n    left = merge_sort(arr[:mid])     # size n/2\n    right = merge_sort(arr[mid:])    # size n/2\n    return merge(left, right)        # Θ(n)\n```\nRecurrence: \\(T(n) = 2T(n/2) + Θ(n)\\) → solution is Θ(n log n).\n\n---\n\n### 4. Caveats  \n- “Try small inputs and see how the algorithm scales” is a good *heuristic*, but it is not a proof.  \n- If you are unsure, sketch the recurrence relation or count the actual work done at each level.\n\n---\n\nIf you have a specific snippet of code or recurrence, feel free to share it—happy to walk through the analysis together.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164407,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 617,
+    "prompt_tokens": 958,
+    "total_tokens": 1575,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

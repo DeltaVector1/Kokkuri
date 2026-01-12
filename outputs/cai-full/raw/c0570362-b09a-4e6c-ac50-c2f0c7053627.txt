@@ -1,0 +1,63 @@
+Known
+- Python 3 is assumed (input() returns str).
+- The symmetric-difference operator is the built-in method `set.symmetric_difference`.
+- The user must be able to type one item per line and terminate each set with a single sentinel character (we’ll pick the literal dot “.”).
+- The script must therefore:
+  – read arbitrary-length console input for two independent lists,
+  – convert each list to a set,
+  – print the symmetric difference between the two sets,
+  – exit cleanly after one run.  
+
+Unknown
+- Whether the user might want to loop and compute new pairs (we’ll skip looping to stay minimal).
+- Whether the items should be stripped of surrounding whitespace or kept exactly as typed (we’ll strip for safety).
+- Whether duplicate items within a single set should be silently collapsed (they will be, because we convert to set).
+
+Maximally helpful within those boundaries
+Here is a concise, ready-to-run script that satisfies everything that is known and makes minimal assumptions about what is unknown.
+
+```python
+#!/usr/bin/env python3
+"""
+sym_diff.py
+Interactive script that asks for two sets, then prints their symmetric difference.
+Terminate each set’s input with a single dot "." on its own line.
+"""
+
+def read_set(label: str) -> set[str]:
+    """Prompt the user for one set of items, line by line."""
+    items = []
+    prompt = f"Enter items for set {label} ('.' to finish):\n> "
+    while True:
+        line = input(prompt).strip()
+        if line == ".":
+            break
+        items.append(line)
+    return set(items)
+
+def main() -> None:
+    A = read_set("A")
+    B = read_set("B")
+    print("\nSet A:", A)
+    print("Set B:", B)
+    print("Symmetric difference:", A.symmetric_difference(B))
+
+if __name__ == "__main__":
+    main()
+```
+
+Usage example
+$ python3 sym_diff.py  
+Enter items for set A ('.' to finish):
+> apple  
+> banana  
+> orange  
+> .  
+Enter items for set B ('.' to finish):
+> banana  
+> cherry  
+> .  
+
+Set A: {'orange', 'apple', 'banana'}  
+Set B: {'banana', 'cherry'}  
+Symmetric difference: {'cherry', 'orange', 'apple'}

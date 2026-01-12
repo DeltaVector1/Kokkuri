@@ -1,0 +1,72 @@
+Let's break down the code for the `retirement` function:
+
+**Parameters:**
+- `age` (int): Your current age
+- `salary` (float): Your current annual salary
+- `pct` (float): Percentage of your salary you want to retire with, expressed as a decimal (e.g., 0.05 for 5%)
+
+**Return value:**
+- `int(total)`: The total amount you have accumulated by retirement
+
+---
+
+### **Step-by-Step Explanation**
+
+1. **Compute "Years until retirement":**
+   ```python
+   years = 65 - age
+   ```
+   - Example: If `age` is 40, `years` = 65 - 40 = **25**
+
+2. **Calculate the "Retirement ratio" (percentage of salary):**
+   ```python
+   ratio = pct/100
+   ```
+   - Example: If `pct` is 5%, `ratio` = 0.05 (since `pct` is expected in percentage points, not decimal form)
+
+3. **Initial total (start with $0):**
+   ```python
+   total = 0
+   ```
+
+4. **Simulate annual growth and retirement calculation:**
+   ```python
+   for x in range(years):
+       salary *= 1.02  # 2% annual growth
+       retirement = (salary) * (ratio)
+       total += retirement
+   ```
+
+   - **Why 1.02 in growth?**  
+     To simulate salary increasing by 2% each year.  
+     - Example: If salary = $50k,  
+       After 1 year: $50k * 1.02 = $51,000  
+       After 2 years: $51,000 * 1.02 = $52,020  
+     - Total "retirement" each year = `salary * (ratio)`
+
+5. **Return total as an integer:**
+   ```python
+   return int(total)
+   ```
+
+---
+
+### **Example Run**
+
+Suppose:
+- `age` = 40
+- `salary` = $50,000
+- `pct` = 0.05 (5%)
+
+1. **Years until retirement:** 65 - 40 = **25**
+2. **Retirement ratio:** 0.05
+3. **Total after 25 years:**
+   - Start: $0
+   - After year 1: $50,000 * 0.05 = $2,500 retired + $51,000 new salary = $53,500
+   - After year 2: $53,500 * 0.05 = $2,675 retired + $54,102 = $56,777
+   - Continue for 25 years
+   - **Final total:** Approximately $56,777
+
+So, the function calculates your accumulated savings assuming 2% annual growth and a given percentage of your salary to retire with.
+
+Would you like a Python code snippet with these numbers?

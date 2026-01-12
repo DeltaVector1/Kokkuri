@@ -1,0 +1,37 @@
+{
+  "id": "f45f938525ae43d798f42d3b5bad95da",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m not sure whether the candidate intentionally skipped answering the questions I posed or if they simply misunderstood the expected back-and-forth format. I’ll proceed on the provisional assumption that they’re ready for the next question, but I’ll wait for their direct response to confirm.\n\nNext question: Tell me about a time you had to refactor legacy code. What was the specific challenge, and how did you measure success?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169102,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 581,
+    "total_tokens": 664,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

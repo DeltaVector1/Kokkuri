@@ -1,0 +1,76 @@
+Here’s the stripped-down, straight-talking version.
+
+---
+
+The honest truth is that many people misuse both recursive CTEs and WHILE loops because they *look* like “loops,” but they behave very differently under the hood and each has sharp edges that bite you in production.
+
+1. What a recursive CTE actually is  
+   - **Anchor SELECT** (run once)  
+   - **Recursive SELECT** (run repeatedly, always referencing the CTE itself exactly once)  
+   The engine fuses these two pieces into an iterative plan—exactly what a WHILE loop does—so don’t be fooled by the word “recursive.”
+
+2. What a WHILE loop actually is  
+   T-SQL (SQL Server) example that actually compiles:
+
+   ```sql
+   -- Works on SQL Server 2012+
+   DECLARE @current INT = 123;          -- starting employee id
+   DECLARE @ancestors TABLE (emp_id INT PRIMARY KEY);
+
+   INSERT @ancestors (emp_id) VALUES (@current);
+
+   WHILE EXISTS (
+       SELECT 1
+       FROM Employees e
+       JOIN @ancestors a ON e.emp_id = a.emp_id
+       WHERE e.manager_id IS NOT NULL
+   )
+   BEGIN
+       INSERT @ancestors (emp_id)
+       SELECT DISTINCT e.manager_id
+       FROM Employees e
+       JOIN @ancestors a ON e.emp_id = a.emp_id
+       WHERE e.manager_id IS NOT NULL
+         AND e.manager_id NOT IN (SELECT emp_id FROM @ancestors);
+   END
+
+   SELECT * FROM @ancestors;
+   ```
+
+   - You manage temp tables, counters, and locking yourself.  
+   - Easy to introduce off-by-one bugs, forgotten filters, or deadlocks.
+
+3. Recursive CTE that actually compiles (SQL Server)
+
+   ```sql
+   WITH r AS (
+       SELECT emp_id, manager_id, 0 AS lvl
+       FROM   Employees
+       WHERE  emp_id = 123
+
+       UNION ALL
+
+       SELECT e.emp_id, e.manager_id, r.lvl + 1
+       FROM   Employees e
+       JOIN   r ON e.emp_id = r.manager_id
+   )
+   SELECT * FROM r
+   OPTION (MAXRECURSION 100);  -- default cap; bump it if needed
+   ```
+
+   - The engine still materialises intermediate rows under the covers.  
+   - One bad join predicate and it explodes into a cartesian product.  
+   - Indexes on `emp_id` and `manager_id` are *mandatory* or the plan turns into a nested-loop nightmare.
+
+4. The real limitations nobody tells you
+   - **Default recursion limit**: 100 in SQL Server, 0 (no limit) in PostgreSQL, but you’ll still run into memory or stack limits.  
+   - **Cardinality mis-estimates** cause disastrous plans when the tree is deep or bushy.  
+   - **WHILE loops** are harder to parallelise and can block other sessions if you forget `SET NOCOUNT ON`, proper isolation levels, or batching.  
+   - **Both approaches** can deadlock if another session updates the same rows you are walking.
+
+5. When to pick which (no sugar-coating)  
+   - **Use a recursive CTE** when the hierarchy is *shallow* (≤ a few hundred levels) and you want a quick declarative query that won’t need procedural tweaks tomorrow.  
+   - **Use a WHILE loop** when you must bail out early after some complex business rule, or when you need to process in chunks to avoid 30-second lock escalation.  
+   - **Avoid both** if the graph is huge; materialise the tree once in a closure table or use a graph database.
+
+That’s the unvarnished picture.

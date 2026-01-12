@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-d405d34417c743dfa6d86ebcb9790af3",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Dolphins are more closely related to fish, despite their mammal-like features. Both dolphins and fish belong to the Chordata phylum, but dolphins are actually mammals, while fish are vertebrates with gills and fins.\n\nThe key difference is that dolphins, like all whales, evolved from land-dwelling ancestors that returned to the sea. Their ancestors were terrestrial carnivores, such as the extinct Pakicetus, which had four legs and lived on land. Over time, these ancestors adapted to aquatic life, developing flippers, streamlined bodies, and internal fertilization—characteristics more like fish than sharks.\n\nSharks, on the other hand, are cartilaginous fish, with a different evolutionary history. They're more closely related to skates and rays, which are also fish. Dolphins, however, share traits with fish due to their aquatic lifestyle, such as streamlined forms and efficient swimming, but they're warm-blooded, breathe air through lungs, and give birth to live young—features more mammalian.\n\nSo, while dolphins share some fish-like traits, their evolutionary history and biology make them more closely related to other mammals like seals or whales than to sharks.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107500,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 42,
+    "total_tokens": 288,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

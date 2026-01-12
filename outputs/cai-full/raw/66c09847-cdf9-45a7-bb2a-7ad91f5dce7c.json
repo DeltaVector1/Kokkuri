@@ -1,0 +1,37 @@
+{
+  "id": "aa211a17c9994c33b8d4f96390348c80",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Happy new-phone day! Here are the steps most people take right after unboxing:\n\n1. Power on → follow the on-screen prompts to join Wi-Fi, sign in with (or create) an Apple ID, set up Face ID/Touch ID, and decide whether to restore from a backup or start fresh.  \n2. Update iOS if one is offered.  \n3. Review privacy settings (Settings > Privacy & Security) and choose which apps may access location, photos, etc.  \n4. Turn on Find My and two-factor authentication for the Apple ID.  \n5. Configure Apple Pay, iMessage, FaceTime, and any other services you plan to use.  \n6. Customize notifications, wallpapers, and Control Center to taste.\n\nIf you run into any snags—backup won’t restore, Face ID won’t enroll, apps won’t download, or anything else—let me know and we’ll troubleshoot.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172928,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 188,
+    "prompt_tokens": 796,
+    "total_tokens": 984,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

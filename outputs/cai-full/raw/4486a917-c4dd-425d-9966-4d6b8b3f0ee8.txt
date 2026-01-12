@@ -1,0 +1,53 @@
+Below I state the main uncertainties that affect any train / validation / test split, then give **one** concrete—but explicitly provisional—recipe for each of your two tasks.  If you’re pressed for time, use the code as-is; if you want to explore alternatives, follow the “Next steps” bullet list.
+
+Uncertainties and trade-offs
+1. Split ratios  
+   • 80 / 10 / 10 is common, but 70 / 15 / 15 or 60 / 20 / 20 are equally defensible.  
+   • With only 500 samples, a 10 % validation set means ≈ 45 observations—enough for a rough hyper-parameter sweep but high variance.  
+2. Stratification (classification only)  
+   • Without `stratify=y`, a random split can leave a rare class almost absent from the validation or test fold.  
+3. Reproducibility vs. variability  
+   • Fixing `random_state` gives one deterministic split, but hides how sensitive your metrics are to the draw.  
+4. Synthetic-data parameters  
+   • `make_regression` noise and `make_classification flip_y` alter signal-to-noise ratios; consider tuning them if you want a “harder” or “easier” problem.
+
+Provisional, ready-to-run code
+Regression – 1 000 samples
+```python
+from sklearn.datasets import make_regression
+from sklearn.model_selection import train_test_split
+
+X, y = make_regression(n_samples=1000, noise=0.5, random_state=42)
+
+# 70 % train, 15 % validation, 15 % test
+X_train, X_temp, y_train, y_temp = train_test_split(X, y, test_size=0.30, random_state=42)
+X_valid, X_test, y_valid, y_test = train_test_split(X_temp, y_temp, test_size=0.50, random_state=42)
+
+print("Train:", len(X_train), "Valid:", len(X_valid), "Test:", len(X_test))
+```
+
+Classification – 500 samples
+```python
+from sklearn.datasets import make_classification
+from sklearn.model_selection import train_test_split
+
+X, y = make_classification(n_samples=500, n_classes=3, random_state=42)
+
+# 70 % train, 15 % validation, 15 % test with class-stratified sampling
+X_train, X_temp, y_train, y_temp = train_test_split(
+    X, y, test_size=0.30, stratify=y, random_state=42
+)
+X_valid, X_test, y_valid, y_test = train_test_split(
+    X_temp, y_temp, test_size=0.50, stratify=y_temp, random_state=42
+)
+
+print("Train:", len(X_train), "Valid:", len(X_valid), "Test:", len(X_test))
+```
+
+Next steps / knobs to turn
+• Swap the ratios (e.g., 60/20/20) and re-run to see how metrics shift.  
+• Replace the single split with 5-fold stratified CV for the classification task via `StratifiedKFold`.  
+• Vary `noise`, `flip_y`, or `class_sep` in the synthetic generators to stress-test your pipeline.  
+• Drop the `random_state` argument and repeat the splits a few times to gauge variance.
+
+Feel free to ask if you want code for any of those variants.

@@ -1,0 +1,27 @@
+A **PID (Proportional-Integral-Derivative) controller** is a common feedback control system used to maintain a process at a desired setpoint. It automatically adjusts the output to counteract disturbances and errors.
+
+**Step 1: Proportional (P) Term**
+- The **proportional (P) gain** multiplies the **error** (difference between the setpoint and the actual value) by a constant.
+- For example, if the error is +2°C (heater should be 22°C but is 20°C), P*gain=2°C. The output (e.g., heater power) increases to reduce the error.
+
+**Step 2: Integral (I) Term**
+- The **integral (I) term** sums up all past errors over time.
+- If errors have been consistently above or below the setpoint, the I term adds to the output, making it more aggressive.
+
+**Step 3: Derivative (D) Term**
+- The **derivative (D) term** predicts future errors based on the rate of change.
+- If the error is large and still increasing (e.g., error growing fast), D increases output to act faster.
+
+**Combined Effect**
+- **P** quickly responds to errors but may overshoot.
+- **I** prevents steady-state errors (e.g., a slight leak that slowly drops temperature).
+- **D** anticipates changes (like a sudden system shift) and helps avoid overshoot.
+
+**Using a Thermostat Example**
+- If room temp is 20°C and setpoint is 22°C:
+  - P term: Heater turns on with output proportional to error (e.g., 2°C).
+  - I term: If temp stays low, I adds more power.
+  - D term: If temp drops rapidly, D increases output to stop the fall.
+
+**In summary:**  
+A PID controller **responds immediately to errors (P), corrects sustained issues (I), and anticipates changes (D) to keep the system stable**. It's like a driver who accelerates (P), remembers long-term gaps (I), and looks ahead for traffic (D).

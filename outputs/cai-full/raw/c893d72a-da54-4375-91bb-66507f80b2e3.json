@@ -1,0 +1,37 @@
+{
+  "id": "ef3f515c70734415a859baf7f4fb4889",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I want to give you genuinely useful ideas, so first let me ask: what does “healthy” breakfast mean to you right now?  \n- Are you trying to lose weight, keep blood sugar steady, gain muscle, or simply feed a house full of picky kids before school?  \n- Do you have any time or budget constraints—five minutes on weekdays or an hour on weekends?  \n- Any foods you avoid (dairy, gluten, eggs, etc.)?\n\nOnce I know the real target, I can suggest meals that fit—not just the usual “add oatmeal and fruit” list.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161944,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 503,
+    "total_tokens": 623,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

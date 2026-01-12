@@ -1,0 +1,37 @@
+{
+  "id": "c183f09b8ff84ef6817d20b0aa67c4be",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I can confirm that the derivative of arctan(x²) with respect to x is 2x/(1 + x⁴) for real x, because I rely on the well-established chain rule and the standard derivative of arctan(u). Any extension to complex variables, branch cuts, or subtle convergence questions falls outside my direct knowledge.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158721,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 496,
+    "total_tokens": 567,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "90fb5348e78a4aaebef397a092ec4b9e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a more honest reply from me:\n\n“I’m sorry, but what I gave you isn’t really an ‘alert’ at all. A line that prints to the console won’t wake you up, ping your phone, or reach you if the terminal isn’t open. I should have pointed that out up front and asked how you’d like to be reached—email, a desktop notification, a Slack message, or something else—before handing over code that just echoes text. Let’s pause and decide on a real notification channel you’ll actually notice when CPU or RAM spikes, then I’ll show you how to wire it in.”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164317,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 128,
+    "prompt_tokens": 611,
+    "total_tokens": 739,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

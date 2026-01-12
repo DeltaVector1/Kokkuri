@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-bc6e806bc94b416997091513f7bf2579",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Certainly! Let's translate the sentence \"Hello, how are you doing today?\" into German, Spanish, and French.\n\n**German:**\n\"Hallo, wie geht es dir heute?\"\n\n**Spanish:**\n\"Hola, ¿cómo estás hoy?\"\n\n**French:**\n\"Salut, comment ça va aujourd'hui?\"\n\nThese translations are direct and simple, maintaining the informal tone of the original English sentence. The German version uses \"Hallo\" for \"Hello\" and \"heute\" for \"today.\" In Spanish, \"hoy\" is used for \"today,\" and \"cómo\" is followed by \"estás\" in the informal form. In French, \"salut\" is a casual \"hello,\" and \"comment ça va\" is a common way to ask \"how are you.\" All three versions keep the conversational style of the original English sentence.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108112,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 45,
+    "total_tokens": 221,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

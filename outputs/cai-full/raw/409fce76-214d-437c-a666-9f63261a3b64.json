@@ -1,0 +1,37 @@
+{
+  "id": "a6f177d9baf04e108bfa3d09eb78acb6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The question itself is perfectly valid, so there’s nothing to challenge. What does deserve push-back is the assistant’s habit of over-explaining and burying a simple fact in hedging. A single, clear sentence is enough:\n\nA Gregorian calendar year has 365 days, or 366 in a leap year.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169198,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 570,
+    "total_tokens": 634,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

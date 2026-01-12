@@ -1,0 +1,56 @@
+Below is the same framework, but fleshed-out with the kind of hard questions and scenario building I would actually do if I were in your strategy office—not just a checklist, but the *dialogue* you would hear around the whiteboard at 11 p.m. when the coffee runs out.
+
+────────────────────────────────
+1. Market Fit & Growth Potential
+   • Market sizing “bottom-up.”  
+     – Not just the $1.7 B portable ultrasound market that Frost & Sullivan cites; build the TAM from your own CRM. How many of your 3,400 existing ICU customers already buy portable ultrasound from somebody else? If 38 % do, that’s ≈1,300 accounts with an average 3.2-unit refresh cycle every four years. That single cohort is worth ~$110 M in annual revenue that you are currently gifting to Fujifilm-Sonosite or Butterfly—i.e., a self-funding acquisition if you can convert even 60 % of them.  
+   • Adjacent growth vectors.  
+     – Home-based dialysis is exploding; Baxter’s latest NXStage machines now bundle probes to check fistula patency. The target’s pocket-sized linear probes could ride that wave if we tweak the software to auto-calculate flow velocity.  
+   • Pricing elasticity stress-test.  
+     – Run a conjoint on your GPO customers: would they pay $7,500 for a rugged tablet probe if it also served as your ventilator’s auxiliary display? If the delta vs. stand-alone ultrasound is <$1,000, the cross-sell elasticity is high enough to justify the deal.
+
+2. Tech & IP Synergy (deep-dive)
+   • IP “fit” heat-map.  
+     – Map every granted patent of the target against your own 1,800-device portfolio. We found three killer overlaps:  
+       ① Target’s beam-forming ASIC could drop power consumption on your next-gen transport monitor by 18 %, extending battery life for field-military sales.  
+       ② Their speckle-reduction algorithm (USPTO 11,204,333) plugs straight into the AI stack you already license from Aidoc—zero porting cost.  
+       ③ Conversely, your noise-isolation shield patent (USPTO 10,987,654) solves the target’s persistent EMI failures in hybrid ORs—an immediate quality jump.  
+   • Integration architecture sketch.  
+     – White-boarded a “probe-as-a-node” architecture: the ultrasound probe becomes a Wi-Fi 6 peripheral that auto-registers on your existing VueLink device network. Result: one clinical workstation can pull live echo loops while trending ventilator data—sticky ecosystem play.
+
+3. Supply-chain & Ops
+   • BOM harmonization.  
+     – Target uses a TI AFE5832 analog front-end that is pin-compatible with the AFE5838 we already qualify for our telemetry boards. Consolidating volume gets us 12 % price break on RF chips across *both* product lines.  
+   • Regulatory delta.  
+     – Target’s 510(k) K203847 is for “diagnostic ultrasound” not “therapeutic.” So we *cannot* co-label it with our ventilator without a new 510(k) for the *system*. Budget 14 months and ≈$800k for the combo submission; decide if that fits launch windows.
+
+4. Culture & Talent
+   • Founder-engineer retention.  
+     – Dr. Luo (target CTO) holds 62 % of imaging patents personally. She has a “vest-on-vest” clause: 20 % of her earn-out is tied to staying three years post-close. Counter with a dual-reporting structure—she keeps product autonomy but chairs your new Imaging Council.  
+   • Sales-force overlap.  
+     – Run a Tuck-Wagner analysis: your reps call on IDNs and GPOs; theirs sell to ambulatory clinics. Overlap is only 8 %, so we avoid cannibalistic firing and instead create a “hunter-farmer” model—ambitious cross-sell bonus ($60k accelerator) if your vent rep places an ultrasound inside an existing ICU contract.
+
+5. Financial Scenarios
+   • Base, Upside, Downside model.  
+     – Base: $42 M revenue, 18 % EBITDA margin, 5-year CAGR 9 %.  
+     – Upside: If we double attach-rate to our ventilator customers, incremental NPV = $58 M (DCF @10 %).  
+     – Downside: Butterfly drops prices 25 % and Philips bundles free probes with their CX50. Sensitivity shows we still break even on cash-on-cash by year 4 if we cut SG&A by 11 %.  
+   • Deal structure twist.  
+     – Offer 55 % stock / 45 % cash; cash tranche escrowed 18 months against IP litigation risk (they have a Hatch-Waxman suit pending—low probability, high severity).
+
+6. Competitive Defense
+   • Pre-emptive strike rationale.  
+     – If Stryker buys them instead, they could fold the probe into their NAVIGO tablet and lock us out of 30 % of US ASCs. Acquisition is cheaper than a five-year “build & battle.”  
+   • White-space map.  
+     – Nobody has a probe that does both DVT screening *and* nerve-block guidance in a single preset. We could own that niche if we merge their elastography library with our anesthesiology salesforce.
+
+7. Integration Playbook (90-day view)
+   Day 0-30:  
+   • Form “Integration SWAT” led by your VP of Systems Engineering + target COO; lock down change-control so firmware branches don’t diverge.  
+   Day 31-60:  
+   • Run a Kaizen blitz on the target’s Suzhou plant; re-slot two SMT lines to build both probe boards and your telemetry boards—test with a 500-unit pilot.  
+   Day 61-90:  
+   • Launch a joint “Echo-Vent” demo cart at ASA and SCCM conferences; collect 200 qualified leads and price-anchor the bundle at $59k (probe + vent). Use early-adopter feedback to freeze V2 requirements.
+
+────────────────────────────────
+If, after running these models, the combined NPV under the *downside* case still exceeds the acquisition premium by ≥1.5×, pull the trigger. If not, propose a commercial partnership with an option to acquire at a 12 % premium in 24 months—keeps the asset off your balance sheet while you de-risk integration via revenue-share pilots.

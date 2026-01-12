@@ -1,0 +1,52 @@
+Sure, let's break down the pseudocode step-by-step and then translate it to Python.
+
+### Step-by-Step Explanation
+1. **Initialize an empty array `items`:**
+   ```python
+   items = []
+   ```
+
+2. **Prompt the user for input:**
+   ```python
+   newItem = input("Enter a new item: ")
+   ```
+
+3. **Check if `newItem` is not `"DONE"` (could be a custom keyword to signal completion):**
+   ```python
+   while newItem != "DONE":
+       items.append(newItem)
+       newItem = input("Enter a new item: ")
+   ```
+
+   - This loop continues as long as the user enters something other than `"DONE"`. Each iteration, the new item is appended to `items`, then the user is prompted again.
+
+4. **Print the `items` array:**
+   ```python
+   print(items)
+   ```
+
+5. **Print the length of the `items` array:**
+   ```python
+   print(len(items))
+   ```
+
+### Python Code
+Here's the complete Python code based on the pseudocode:
+
+```python
+items = []
+while True:
+    newItem = input("Enter a new item (type 'DONE' to finish): ")
+    if newItem == "DONE":
+        break
+    items.append(newItem)
+print(items)
+print(len(items))
+```
+
+**Explanation:**
+- **Initialization:** `items` is an empty list.
+- **Input loop:** Asks the user for an item. If they type `"DONE"`, the loop ends. Otherwise, the item is appended to `items`, and the user is prompted again.
+- **Output:**
+  - **Print `items`:** Displays all collected items.
+  - **Print length (`len(items)`):** Shows how many items are in the list.

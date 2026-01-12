@@ -1,0 +1,37 @@
+{
+  "id": "aaae84dea43e46e4bf68a5b4b0611031",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Critique (specific, respectful, actionable):\n\n1. Temperature & humidity precision  \n   “Cool” is vague. Suggest concrete guidance: aim for 60–67 °F (16–19 °C) and 40–50 % relative humidity, verified with a $15 digital thermo-hygrometer.  \n   Action: append the range in parentheses next to “cool bedroom.”\n\n2. Screen-time nuance  \n   The 1–2-hour rule ignores night-shift modes and blue-light filters. Add: “If unavoidable, use device night-shift plus 40 % brightness cap; still limit to <30 min.”  \n   Action: insert the clarifying sentence under the bullet.\n\n3. Snack language  \n   “Some find… soothing” is softer than the rest. Replace with: “If needed, keep bedtime snack ≤150 kcal, low-sugar, 30 min pre-bed.”  \n   Action: tighten that bullet.\n\n4. Exercise timing  \n   “Avoid intense workouts close to bedtime” is vague. Specify: “Finish vigorous exercise ≥90 min before sleep; light stretching or yoga is fine within 30 min.”  \n   Action: append the precise cut-off.\n\n5. Cognitive wind-down  \n   Mention “10-minute worry-journal” and “4-7-8 breathing” as the two most evidence-backed micro-interventions.  \n   Action: add them as a sub-bullet under “Manage stress.”\n\n6. Naps  \n   Replace “avoid daytime naps” with: “Cap naps at 20 min before 3 p.m.; longer or later naps reduce sleep pressure.”  \n   Action: adjust the wording.\n\n7. Professional referral  \n   Provide a specific red-flag list (e.g., >30 min sleep latency ≥3 nights/week for >3 months) to prompt seeing a sleep-medicine physician.  \n   Action: add a concise bullet under the closing paragraph.\n\nEach change keeps the tone crisp and evidence-linked while removing residual softeners.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164193,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 408,
+    "prompt_tokens": 620,
+    "total_tokens": 1028,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

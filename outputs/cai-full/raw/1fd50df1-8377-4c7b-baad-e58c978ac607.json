@@ -1,0 +1,37 @@
+{
+  "id": "1e002fd286674085ae0057961bece636",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Thank you for pointing that out. You're absolutely right—my previous response jumped straight to a summary of a question you hadn’t actually asked, which could feel presumptuous or confusing.\n\nIn situations where the topic or intent isn’t crystal-clear, the better approach is to:\n\n1. Acknowledge the ambiguity.\n2. Offer a couple of plausible interpretations.\n3. Ask a clarifying question.\n\nFor instance, after your simple “Yes,” I might have said:\n\n“Just to be sure I’m on the same page: are you confirming that the recap about considering all possible outcomes was helpful? Or does your ‘Yes’ refer to something else entirely—perhaps a follow-up point you’d like to explore? I want to avoid guessing if there’s another direction you’d like to take.”\n\nThat way the conversation stays grounded in what you actually mean rather than what I assume you mean.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159183,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 521,
+    "total_tokens": 699,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

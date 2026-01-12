@@ -1,0 +1,37 @@
+{
+  "id": "d17c8079034a46fca0525bc02476e53a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "To reach the Moon you launch a multi-stage rocket, burning its fuel until the upper stage is moving fast enough—about 40 000 km h⁻¹—to escape Earth’s pull. Then you fire the upper stage again for a “trans-lunar injection” that sets you on a roughly three-day coast to lunar orbit.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166740,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 803,
+    "total_tokens": 870,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

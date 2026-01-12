@@ -1,0 +1,37 @@
+{
+  "id": "66692267db324456bd6d773d3fdddc57",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Clouds aren’t floating in the sense that a cork floats in water. Each microscopic droplet is obeying gravity and falling, but at only about 1 cm per second. Because the surrounding air is usually rising faster than that—often much faster—the droplets are carried upward faster than they descend, so the visible mass of the cloud stays in the sky.\n\nThat “visible mass” is not a single object; it’s a loose swarm of millions of separate droplets and ice crystals suspended in an updraft. That updraft is driven by larger-scale atmospheric processes: warm air parcels becoming buoyant, pressure gradients, and sometimes mountains forcing air upward. The updraft is not perpetual. Clouds constantly entrain drier air from their edges, which evaporates some droplets and cools the rising parcel. If the updraft weakens or the drier-air mixing becomes dominant, the cloud thins or vanishes.\n\nWhen droplets collide and coalesce into larger ones, their fall speed increases. Once it exceeds the updraft speed, they leave the cloud as precipitation. That process literally removes water from the cloud; the cloud can dissipate entirely as a result.\n\nIn short, a cloud “floats” only in the trivial sense that the air inside it is moving upward faster than the individual droplets are moving downward. Otherwise stated, clouds are a temporary, dynamic collection of constantly falling particles whose collective appearance persists only while the surrounding air rises.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161923,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 295,
+    "prompt_tokens": 1795,
+    "total_tokens": 2090,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

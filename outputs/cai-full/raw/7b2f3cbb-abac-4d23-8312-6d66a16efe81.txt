@@ -1,0 +1,42 @@
+A streamlined, 7-day kick-start plan for Python—with zero fluff and clear next steps.
+
+DAY 1 – Install & run your first script
+1. Download Python 3.11 from python.org and tick “Add Python to PATH”.  
+2. Open VS Code → install the Python extension → create a file hello.py:  
+   ```python
+   name = input("Seu nome: ")
+   print(f"Bem-vindo, {name}!")
+   ```
+3. Run it with `python hello.py` in the integrated terminal. Celebrate.
+
+DAY 2 – Core variables & flow
+45-minute micro-course (free): “Python Basics” lessons 1–3 on W3Schools.  
+Task: write a script that asks for two numbers and prints the larger one.  
+Push it to a new GitHub repo called “py-7day”. You now have version control.
+
+DAY 3 – Lists & loops
+Read Automate the Boring Stuff ch. 4 (lists) and ch. 5 (for/while).  
+Exercise: build a shopping-list app that keeps adding items until the user types “sair”.  
+Bonus: save the list to a file named `lista.txt`.
+
+DAY 4 – Functions & imports
+Codecademy free unit “Learn Python 3 – Functions”.  
+Refactor yesterday’s shopping list into three functions: `add_item`, `show_list`, `save_list`.  
+Import `datetime` to timestamp each save.
+
+DAY 5 – Debug & test
+1. Open the Debug panel in VS Code, set a breakpoint on `show_list`.  
+2. Step through each line.  
+3. Write a two-line test function that asserts `max(3, 7) == 7`. Run it with `pytest`. (pip install pytest).
+
+DAY 6 – Mini-project weekend
+Pick ONE:
+- Weather scraper: `requests` + `BeautifulSoup` to print today’s forecast for your city.  
+- Personal expense tracker: CSV input, output total per category.  
+Time-box: 3 hours max. Push to the same repo with a README.
+
+DAY 7 – Share & iterate
+Post your repo link on r/learnpython with the title “Week-one Python project – feedback welcome.”  
+Absorb two concrete suggestions and commit the improvements within 24 h.
+
+Next week: choose one track—data (pandas), web (Flask), or automation (selenium)—and find a free course that starts exactly at the beginner-plus level you just reached.

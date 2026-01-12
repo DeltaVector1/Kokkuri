@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-dc010c23448b419ea301a54969790cac",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, I can summarize the plot of **Moby Dick** by Herman Melville in a few sentences.  \n\nThe story follows **Captain Ahab**, who commands the whaling ship *Pequod*. Obsessed with hunting the legendary white whale named **Moby Dick**, a massive, vengeful creature that had destroyed his previous ship and maimed Ahab's leg.  \n\nAhab convinces his crew to join him on a quest for revenge. The *Pequod* sails with a diverse crew, including the wise, enigmatic **Starbuck** (the first mate), the Polynesian harpooner **Queequeg**, and the obnoxious **Stubb**.  \n\nAs the ship chases Moby Dick across the world's oceans, Ahab becomes increasingly unhinged. He lashes out at those who dare question his madness. The crew's lives are at risk, as Moby Dick is both a symbol of nature's untameable power and Ahab's own destructive obsession.  \n\nUltimately, in a climactic battle, Ahab is dragged under by Moby Dick, who destroys the ship. Most of the crew perishes, including Ahab. The narrator, **Ishmael**, survives to tell the tale—but the quest for the whale ends in tragedy and madness. The book is as much about human nature as it is about a whale.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107282,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 29,
+    "total_tokens": 318,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

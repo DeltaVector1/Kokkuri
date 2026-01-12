@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-51dfed9045074d4abb12217b2c6807fd",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, let's create a simple language! We'll call it **Nolisa**.\n\n### Structure\n\n**Nolisa** uses a mixture of Latin, Germanic, and Slavic sounds. Here's a basic framework:\n\n#### Phonology\n- **Vowels**: a, e, i, o, u, plus short schwa (ə) for unstressed syllables.\n- **Consonants**: b, c (as \"ts\"), d, f, g (as \"g\" or \"gh\"), h, j (as \"y\"), k, l, m, n, p, q (rare), r, s, t, v, w, x (as \"ks\"), z.\n\n#### Word Structure\n- **Nouns** usually end in -a (e.g., **lira** \"book\"), -o (plural ending: **libo**), -i (diminutive: **libin** \"little book\").\n- **Verbs** end in -a (present), -e (past), -o (negative past): **nadra (to write)**, **nadrae (wrote)**, **nanra** \"did not write\".\n\n#### Sample Sentence\nLet's translate \"The cat is on the mat.\":\n\n**Nolisa:**\n| The | is | cat | on | (the) mat |\n|------|------|------|-----|-----------|\n| *li* | *e-ni* | *kat* | *u* | *mato* |\n\nSo, *\"Li e-ni kat u mato.\"* = \"The cat is on the mat.\"\n\n---\n\n### Vocabulary\n\n**Common words:**\n- **li** (the)\n- **kat** (cat)\n- **u** (on)\n- **mato** (mat)\n- **na** (is)\n- **nadra, nadrae** (to write)\n- **no** (not)\n- **nanra, nanrae** (wrote)\n\n---\n\n### Grammar\n\n- **Plurals** form with -o: **libo** (books)\n- **Negatives** with no: **nanra** (did not write)\n- **Adjectives** before nouns: **u kato liba** (the big cat)\n\n---\n\n### Phrases\n\n**Hello:** **li ol!**\n**Good morning:** **li ol, ni ghores!**\n**Thank you:** **ni dara!**\n\n---\n\nLet me know if you want more sentences, vocabulary, or a sample story in this language!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108851,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 540,
+    "prompt_tokens": 18,
+    "total_tokens": 558,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

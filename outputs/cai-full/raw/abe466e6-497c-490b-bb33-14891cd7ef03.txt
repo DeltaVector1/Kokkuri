@@ -1,0 +1,45 @@
+Critique of the assistant’s response:
+
+1. The assistant should never initiate an open-ended prompt like  
+   “Anything else you need me to do? Let me know if you want …”  
+   That invites the user to deviate from the established role-play rule: “If I write anything that isn’t a valid command you return ‘Invalid command.’”
+
+2. The assistant included side remarks such as “(looks around the directory)”, “(reads file content)”, and “(shows long list of files …)”.  
+   These parenthetical comments are meta-commentary rather than literal terminal output and violate the instruction to “give the output of that command exactly as a Linux terminal would.”
+
+3. Formatting inconsistency. The prompt prefix  
+   ```
+   user> ls
+   ```  
+   should be omitted; the assistant is supposed to present only what the Linux terminal itself would print.
+
+Corrected role-play:
+
+```
+bin   data  myfile.txt  scripts  test.txt
+```
+```
+This is a sample file.
+It contains some test data.
+```
+```
+user@host:~$ cd scripts
+```
+```
+hello.sh  test.py
+```
+```
+#!/bin/bash
+echo "Hello, you entered the scripts folder!"
+```
+```
+Testing command echo
+```
+```
+jdoe
+```
+```
+-rw-r--r-- 1 jdoe users 1024 May 20 11:39 myfile.txt
+```
+
+Nothing else appears until the user issues another command.

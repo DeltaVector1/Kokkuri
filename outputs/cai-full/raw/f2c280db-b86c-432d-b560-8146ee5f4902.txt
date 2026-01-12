@@ -1,0 +1,52 @@
+Below is the same “five questions” framework, but now you can watch me build it—why I picked them, how I’d use them in the room, and what I’d do if the conversation stalls.  This is the expanded, behind-the-curtain version.
+
+1.  Starter: “Tell me about a recent project you’re proud of.”  
+    •  Why this one?  It’s the safest ice-breaker: the analyst already has a mental slide-deck ready.  
+    •  While they talk, I’m silently tagging three things:  
+         –  Business objective (what question were they asked to answer?)  
+         –  Data sources (SQL warehouse?  Google Analytics?  PDFs?)  
+         –  Stakeholder translation (how did they turn numbers into a decision?)  
+    •  If they finish and the room is quiet, I pivot:  
+         “How did you decide when the model was ‘good enough’ to ship?”  
+         That usually surfaces their validation or A/B-test story.
+
+2.  Volume & Mess: “Walk me through how you tackle a brand-new, messy, million-row dataset.”  
+    •  I’m not looking for the ‘right’ pipeline; I’m mapping their tolerance for ambiguity.  
+    •  Follow-up probes I keep in my pocket:  
+         –  “Do you script your cleaning steps or use point-and-click tools?”  
+         –  “What’s one cleaning task you still hate doing manually?”  
+         –  “Ever inherit someone else’s undocumented pipeline?  How did you stabilize it?”  
+    •  My secret goal: discover whether they mentor juniors on documentation—evidence of team culture.
+
+3.  Tooling: “Which three tools do you touch every single day, and which one would you replace tomorrow if you could?”  
+    •  The first half is résumé-talk; the second half is gold.  
+    •  If they pick Excel as the tool to replace, I’ll tease out:  
+         –  Is it a licensing cost, a scale issue, or a collaboration pain?  
+         –  What have they already prototyped as a replacement (Python?  dbt?  R Markdown)?  
+    •  I jot down their wish-list; it tells me where the team might be heading.
+
+4.  Day-in-the-Life: “Imagine tomorrow is a perfectly average Wednesday—what does the clock look like?”  
+    •  I ask for 15-minute granularity only until 11 a.m.; after that, they’ll summarize.  
+    •  I listen for “meeting tax” versus “maker time.”  
+    •  If it’s 70 % Jira tickets and 30 % deep work, I’ll ask:  
+         “How do you protect focus time when requests pile up?”  
+         That reveals process maturity (and whether you’ll be stuck in Slack all day).
+
+5.  Pain & Growth: “What keeps you up at night about the data, and what new skill are you forcing yourself to learn right now?”  
+    •  Combines vulnerability with ambition; people usually relax when they admit imperfection.  
+    •  If they say, “I still worry about data lineage gaps,” I’ll ask for their favorite governance hack.  
+    •  If they’re learning Bayesian AB testing, I’ll follow with, “What resource finally made it click for you?”—instant book or course recommendation.
+
+Emergency parachute question  
+If the conversation is dying and you’ve covered the above, drop:  
+“Imagine you could hire your own clone—what skill or trait would you insist the clone has that’s undervalued today?”  
+The answer is nearly always a hidden job requirement that never makes it into the posting.
+
+Body-language add-on  
+After each answer, count to two in your head before speaking.  It feels eternal, but 90 % of interviewees will keep talking and hand you a second, richer layer of information.
+
+Close with reciprocity  
+End with: “I’ve asked a lot—anything you wish candidates would ask that they never do?”  
+You’ll either get a direct critique of prior applicants (useful intel) or a relaxed laugh that ends the meeting on warmth.
+
+Take these raw ingredients and riff.  You now have lines, pivots, and recovery moves—ready for tomorrow.

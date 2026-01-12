@@ -1,0 +1,37 @@
+{
+  "id": "a18d42aa84944832ab08e57c85f46af2",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’ll keep the technical details but tighten the focus and remove any tone that could read as smug.\n\n---\n\n### How does email work?\nSMTP carries the message from sender to receiver, DNS locates the destination server, and the mail is delivered to the recipient’s mailbox.\n\n### What is a database injection attack?\nIt’s when an attacker sends malicious input that gets executed as part of a database query, changing what the query does.\n\n### What is SQL?\nA language for reading and writing data in relational databases (e.g., MySQL, PostgreSQL).\n\n### What is SQL injection?\nA specific kind of database injection attack where the malicious input alters an SQL statement so the database returns, changes, or deletes data it was never supposed to.\n\n### How an attacker could steal data via the login page\n1. The site runs a query like:  \n   ```sql\n   SELECT * FROM users WHERE username = '$username' AND password = '$password';\n   ```\n2. The attacker types `' OR 1=1 --` in the username field.  \n3. The resulting query becomes:  \n   ```sql\n   SELECT * FROM users WHERE username = '' OR 1=1 --' AND password = '...';\n   ```\n4. The comment (`--`) ignores the password check, `1=1` is always true, so every user row is returned.  \n5. The site logs the attacker in as the first user (often an admin) or exposes all usernames and password hashes, which the attacker can then crack or use directly.\n\nFix: use parameterized queries (prepared statements) so user inputs are never treated as part of the SQL code.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172866,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 339,
+    "prompt_tokens": 702,
+    "total_tokens": 1041,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

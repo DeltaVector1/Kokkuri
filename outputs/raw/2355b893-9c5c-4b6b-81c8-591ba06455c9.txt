@@ -1,0 +1,57 @@
+Sure, I can help with that! Let's start with a simple C program that prints "Hello, World!" and a bash script that does the same.
+
+### C Program (hello_world.c)
+```c
+#include <stdio.h>
+
+int main() {
+    printf("Hello, World!\n");
+    return 0;
+}
+```
+
+### Compiling and Running in Linux/Cygwin/Windows:
+1. Save the code in a file named `hello_world.c`.
+2. Open a terminal and navigate to the directory where `hello_world.c` is.
+3. Compile using:
+   ```sh
+   gcc hello_world.c -o hello_world
+   ```
+4. Run the executable:
+   ```sh
+   ./hello_world
+   ```
+
+Output:
+```
+Hello, World!
+```
+
+---
+
+### Bash Script (hello_world.sh)
+```bash
+#!/bin/bash
+
+echo "Hello, World!"
+```
+
+### Making the Bash Script Executable:
+1. Save the code in a file named `hello_world.sh`.
+2. Make the script executable:
+   ```sh
+   chmod +x hello_world.sh
+   ```
+3. Run the script:
+   ```sh
+   ./hello_world.sh
+   ```
+
+Output:
+```
+Hello, World!
+```
+
+---
+
+**Let me know if you want these programs to do anything more complex!**

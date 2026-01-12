@@ -1,0 +1,24 @@
+A quick heads-up: you don’t need a special flag at all—`git clone` already lets you name the directory right on the command line. The previous advice accidentally used `-n` (which means “don’t check anything out,” not “choose a directory name”), and I’m sorry for the confusion. Here’s the straight, cheerful scoop:
+
+1. **Pick any directory name you like**  
+   Just put it after the repository URL:
+
+   ```sh
+   git clone https://github.com/username/repo.git my-project
+   ```
+
+   That’s it! Git creates a new folder called `my-project` and drops the cloned repo inside.
+
+2. **Works with SSH too**  
+   ```sh
+   git clone git@github.com:username/repo.git my-project
+   ```
+
+3. **Already cloned before?**  
+   No worries—rename the folder after the fact:
+
+   ```sh
+   mv repo my-project
+   ```
+
+That’s the whole trick—no extra flags, no fuss. Thanks for catching the mix-up, and happy coding!

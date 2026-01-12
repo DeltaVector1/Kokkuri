@@ -1,0 +1,42 @@
+Here’s a revised version that keeps the same example but explicitly notes its limits and offers next steps without claiming certainty.
+
+```javascript
+// script.js
+// WARNING: This is a *demo*—not production-ready. It assumes:
+// 1. All image URLs are CORS-enabled.
+// 2. The URLs never 404 or redirect.
+// 3. The list is short enough to keep in memory.
+
+const imageUrls = [
+  "https://example.com/image1.jpg",
+  "https://example.com/image2.jpg",
+  "https://example.com/image3.jpg"
+];
+
+function fetchAndDisplay() {
+  const container = document.getElementById('image-container');
+  container.innerHTML = ''; // clear previous
+
+  const url = imageUrls[Math.floor(Math.random() * imageUrls.length)];
+
+  fetch(url)
+    .then(r => r.ok ? r.blob() : Promise.reject(`HTTP ${r.status}`))
+    .then(blob => {
+      const img = new Image();
+      img.src = URL.createObjectURL(blob);
+      container.appendChild(img);
+    })
+    .catch(err => {
+      console.error(err);
+      container.textContent = 'Image failed to load.';
+    });
+}
+```
+
+What this demo doesn’t cover (and you may need):
+- Large galleries: loading from JSON or a CMS instead of a hard-coded list.  
+- Progressive enhancement: `<noscript>` fallback for users with JS disabled.  
+- Performance: preloading, lazy-loading, or caching strategies.  
+- Security & privacy: respecting Content-Security-Policy, avoiding mixed-content warnings, or GDPR-compliant tracking if images are user-uploaded.
+
+If any of those are important, let me know—there are established patterns (service workers, `IntersectionObserver`, etc.), but they go beyond this simple starter.

@@ -1,0 +1,36 @@
+Knowledge boundary:  
+We know the incoming list contains *only* string objects.  Therefore any check such as `isinstance(s, (int, float))` is pointless; instead we must **attempt to parse** each string to see whether it can be interpreted as an `int` or a `float`.  We also know the set of possible numeric strings is the canonical Python syntax (optionally signed decimal or float literals, e.g. `"-42"`, `"3.14"`, `"5e-2"`).  A conversion that fails to parse should fall back to leaving the string untouched.
+
+Maximum value within those constraints:
+
+```python
+from typing import List, Union
+
+def convert_numbers(str_list: List[str]) -> List[Union[str, int, float]]:
+    result = []
+    for s in str_list:
+        # 1. Try int literal
+        try:
+            result.append(int(s, 10))
+            continue
+        except ValueError:
+            pass
+
+        # 2. Try float literal
+        try:
+            result.append(float(s))
+            continue
+        except ValueError:
+            pass
+
+        # 3. Neither worked → keep original string
+        result.append(s)
+    return result
+
+
+# Example
+print(convert_numbers(["cat", "2.3", "dog", "3", "-7", "5e-2"]))
+# ['cat', 2.3, 'dog', 3, -7, 0.05]
+```
+
+The function parses each string exactly once with `int` (base 10) and once with `float`; if both fail, the original string is retained.

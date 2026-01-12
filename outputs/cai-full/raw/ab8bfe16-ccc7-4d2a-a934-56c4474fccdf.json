@@ -1,0 +1,37 @@
+{
+  "id": "c213c7705b6245b6b4bcd03548aa8108",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Re-stated, without the softening:\n\n• Bitcoin mining fees are **not a courtesy tip**—they are the *market price for block space*.  \n• If the fee you attach is below the current market-clearing rate, **miners will ignore your transaction** and it will sit in the mempool. After ~14 days of being ignored, most nodes drop it entirely. At that point the transaction is dead unless you re-broadcast.  \n• During congestion, **“waiting it out” often fails**: mempools can stay full for days or weeks, so a 1–2 sat/vByte transaction may *never* confirm.  \n• Therefore, the only safe approach is to attach **at least the 50th-percentile fee for the next 1–2 blocks**. You can get this number from any real-time estimator (e.g., mempool.space, Bitcoin Core’s `estimatesmartfee 2`, or your wallet’s dynamic fee selector).  \n• If you mis-judge the fee, you can **replace-by-fee (RBF)** or **child-pays-for-parent (CPFP)**—but only if your wallet and original transaction support those features. Otherwise the coins are effectively stuck until the transaction expires.\n\nBottom line: **pay the live market fee or use tools that let you bump it later; otherwise your transaction may never reach the chain.**",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158497,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 281,
+    "prompt_tokens": 805,
+    "total_tokens": 1086,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

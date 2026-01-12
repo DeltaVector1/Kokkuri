@@ -1,0 +1,37 @@
+{
+  "id": "bdab9c01ab81423db1594fce642b0017",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Just time three things on each phone:\n\n1. Tap an icon (e.g., Safari) and count how long until the app’s main screen appears.  \n2. In Safari, load a site like example.com and stop the timer when the page stops changing.  \n3. Repeat each test 3–5 times and take the average.\n\nKeep both phones on the same Wi-Fi, close other apps, and use the same site for fairness.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158505,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 831,
+    "total_tokens": 922,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

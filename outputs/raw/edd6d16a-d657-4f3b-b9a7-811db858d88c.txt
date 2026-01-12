@@ -1,0 +1,66 @@
+Sure, I can explain **析构函数** (Destructor in C++) in detail. Let's break it down step-by-step!
+
+### What is a Destructor?
+A destructor is a special member function in C++ that is automatically called when an object is about to be destroyed, typically when it goes out of scope or is deleted explicitly. Destructors are defined using the `~` operator before the class name.
+
+### Purpose
+The main purpose of a destructor is:
+- **Clean up resources**: Free dynamically allocated memory (e.g., `delete`ed objects), close files, reset device pointers, etc. This prevents potential memory leaks or other resource issues.
+- **Complete object state**: Perform final actions to "clean up" any state the class may have created during its lifetime.
+
+### Syntax
+```cpp
+class MyClass {
+public:
+    // Constructor
+    MyClass() {}
+
+    // Destructor
+    ~MyClass() {
+        // Clean up code here
+        // e.g., delete memory, close files, etc.
+    }
+};
+```
+
+### When is it called?
+- **Object goes out of scope**: The destructor is called automatically when the object is no longer in use (e.g., at the end of a block).
+- **Explicit deletion**: If you use `delete` on a pointer to an object, the destructor is called before the memory is freed.
+
+### Example
+```cpp
+#include <iostream>
+
+class Resource {
+public:
+    Resource() { std::cout << "Resource created\n"; }
+    ~Resource() { std::cout << "Resource destroyed\n"; }
+
+    void use() { std::cout << "Using resource\n"; }
+};
+
+int main() {
+    Resource r;
+    // Destructor called here because r goes out of scope
+    r.use();  // Output: "Resource created"
+    // --> "Resource destroyed" (output only if compiled with -std=c++11)
+    // Explicitly delete object
+    Resource* p = new Resource();
+    delete p;  // Destructor called here
+    // "Resource destroyed" (output only if compiled with -std=c++11)
+    p = nullptr;  // No destructor called if not explicitly deleted
+    return 0;
+}
+```
+
+### Key Points
+- Destructors **do not return a value** (they are not supposed to).
+- They are **member functions** with special syntax (`~Resource()`).
+- They are **not inherited** by subclasses unless explicitly overridden or declared virtual.
+
+### Why use destructors?
+- **Memory management**: Free resources like memory or file handles.
+- **Error prevention**: Ensure objects are in a valid state before destruction.
+- **Seamless cleanup**: No need to manually manage resource releases in the code.
+
+Let me know if you want more examples or a deeper dive into particular use cases!

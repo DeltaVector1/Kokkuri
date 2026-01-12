@@ -1,0 +1,37 @@
+{
+  "id": "b9dd2fdfb7e8474d8175a26dc911a676",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Judge Anderson (leaning forward, steepling fingers):\n\nCounsel, let me distill what we have so far so we both know where we stand.\n\n• Timeline conflict: defendant claims he was at O’Malley’s from ~10:00 p.m. onward; no swipe-card or digital receipt to corroborate.  \n• Text trail: the prosecution’s “love-triangle” thread—those messages to Jane Thompson—could be real, could be spoofed. Phone forensics are still pending.  \n• Autopsy puzzle: multiple stab wounds, no defensive injuries. Could speak to surprise, restraint…or something else.  \n• Ear-witnesses: two neighbors heard shouting and saw “blood on the porch,” yet neither can place John Smith at the scene.  \n• Motive fog: marital discord is documented, but the leap from rocky marriage to premeditated murder is still a canyon.\n\nThose are the pressure points. I want to know which one you believe is the weakest link in the State’s chain—and why. Walk me through the next piece of evidence you intend to present, and tell me exactly how it chips away at their narrative.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164521,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 236,
+    "prompt_tokens": 808,
+    "total_tokens": 1044,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

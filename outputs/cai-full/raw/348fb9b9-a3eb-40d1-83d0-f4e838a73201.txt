@@ -1,0 +1,11 @@
+Plot y = sin(x) in Excel – concise instructions
+
+1. Open a blank sheet.  
+2. In A1 type x, in B1 type y.  
+3. Fill A2:A21 with numbers from 0 to 6.28 in steps of 0.314 (=2π/20).  
+   • Quick way: A2 = 0, A3 = A2 + 0.314, then drag the fill handle down.  
+4. In B2 enter =SIN(A2) and copy down to B21.  
+5. Select A1:B21 → Insert → Scatter → “Smooth Lines and Markers” (or just “Smooth Line”).  
+6. Add axis titles and gridlines if you like.
+
+That’s it—your sine wave appears.

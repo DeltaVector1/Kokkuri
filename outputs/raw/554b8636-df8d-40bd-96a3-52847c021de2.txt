@@ -1,0 +1,94 @@
+Absolutely, let's enhance your ETL script to fetch **all tables and columns** that start with "customer" from any specified database and schema in SQL Server.
+
+**Key changes:**
+- The `LIKE` condition in the WHERE clause will be modified to use a parameter (`schema_name`) passed at runtime.
+- We'll define a function to handle schema selection.
+
+Here's the updated code:
+
+```python
+import pyodbc
+import os
+
+def fetch_customer_tables(conn, schema_name):
+    """
+    Fetch tables and columns that start with "customer" in a given schema.
+    """
+    sql_query = f"""
+        SELECT 
+            t.name AS table_name, 
+            c.name AS column_name, 
+            t.name AS data_type, 
+            c.max_length,
+            c.precision,
+            c.scale,
+            c.is_nullable
+        FROM 
+            sys.tables t 
+            JOIN sys.columns c ON t.object_id = c.object_id
+        WHERE 
+            t.name LIKE '{schema_name}%'
+            AND (t.name LIKE 'customer%')
+        ORDER BY 
+            t.name,
+            c.name,
+            c.column_id;
+    """
+
+    cursor = conn.cursor()
+    cursor.execute(sql_query)
+    results = cursor.fetchall()
+    return results
+
+def main():
+    # Database connection string
+    cnxn_str = (
+        'DRIVER={SQL Server};'
+        'SERVER=<server_name>;'
+        'DATABASE=<database_name>;'
+        'UID=<username>;'
+        'PWD=<password>'
+    )
+
+    # Connect to SQL Server
+    conn = pyodbc.connect(cnxn_str)
+    schema = input("Enter schema name (e.g. 'dbo', 'my_schema'): ").strip()
+
+    results = fetch_customer_tables(conn, schema)
+
+    # Write results to CSV
+    os.makedirs('output', exist_ok=True)
+    filename = f'output/customer_{schema}_tables.csv'
+    with open(filename, 'w', newline='') as file:
+        writer = csv.writer(file)
+        writer.writerow([i[0] for i in cursor.description])  # write headers
+        writer.writerows(results)
+
+    print(f"Data exported to '{filename}' successfully!")
+
+if __name__ == '__main__':
+    main()
+```
+
+### How it works:
+1. **Input Schema:**  
+   Prompts the user to enter a schema name (e.g., `"dbo"`, `"my_schema"`).
+
+2. **SQL Query:**  
+   The main `fetch_customer_tables` function uses parameterized SQL to select tables and columns that start with "customer" in the specified schema.
+
+3. **CSV Output:**  
+   Saves the results to a file named `customer_{schema}_tables.csv` in a `output` directory.
+
+### Usage:
+- Run the script (preferable in a **SQL Server environment**).
+- Enter the schema you want (e.g., `'dbo'` or `'my_schema'`).
+- All tables and columns in that schema that start with "customer" will be exported.
+
+**Example:**
+```
+Enter schema name (e.g. 'dbo', 'my_schema'): my_schema
+Data exported to 'output/customer_my_schema_tables.csv' successfully!
+```
+
+Let me know if you want to add more features or handle multiple schemas at once!

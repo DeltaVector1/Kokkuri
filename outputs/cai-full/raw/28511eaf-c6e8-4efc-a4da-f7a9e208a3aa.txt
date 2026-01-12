@@ -1,0 +1,93 @@
+Known
+• The user is implementing a flood-fill algorithm in JavaScript for a coding-challenge test.  
+• They have at least one previous problem working; flood-fill is the *second* problem.  
+• Their implementation is not behaving as expected, but they have not posted any actual code or error messages.  
+• Flood-fill, in this context, is almost certainly the classic 4-way (or 8-way) connected-component flood from a seed (x, y) using a 2-D array of “colors” (integers, strings, or RGB triplets).
+
+Unknown
+• The exact shape of the input grid (array-of-arrays vs. flat typed array, integer vs. RGB values).  
+• Whether the color comparison must be reference-equality (`===`) or value-equality (RGB array comparison).  
+• Whether the algorithm must be recursive or iterative, 4-direction or 8-direction, or bounded by some “tolerance.”  
+• Whether the user’s bug lies in out-of-bounds checking, color-matching, visited tracking, or mutating the grid in place.  
+• Whether the environment is Node or browser (affects console output and test harness).
+
+Maximal helpfulness within these boundaries
+Below is a complete, minimal but production-ready flood-fill implementation that is deliberately parameterised so the user can drop it straight into their test harness and adjust only three things:  
+1) the equality test, 2) the directions list, and 3) the “is in bounds” predicate.
+
+```js
+/**
+ * Flood-fill starting from (sx, sy).
+ * @param {Array<Array<any>>} grid       2-D grid (mutated in place).
+ * @param {number}            sx         seed x (row index).
+ * @param {number}            sy         seed y (col index).
+ * @param {any}               newColor   color to paint.
+ * @param {(a:any,b:any)=>boolean} [eq]  equality test for colors.
+ * @param {number[][]}        [dirs]     4-way or 8-way neighbours.
+ * @returns {Array<Array<any>>} same grid (for chaining).
+ */
+function floodFill(
+  grid,
+  sx,
+  sy,
+  newColor,
+  eq = (a, b) => a === b,
+  dirs = [[0, 1], [1, 0], [0, -1], [-1, 0]]   // 4-way
+) {
+  const h = grid.length;
+  if (!h) return grid;
+  const w = grid[0].length;
+  if (!(sx >= 0 && sx < h && sy >= 0 && sy < w)) return grid;
+
+  const oldColor = grid[sx][sy];
+  if (eq(oldColor, newColor)) return grid;     // nothing to do
+
+  const q = [[sx, sy]];
+  while (q.length) {
+    const [x, y] = q.pop();
+    if (!(x >= 0 && x < h && y >= 0 && y < w)) continue;
+    if (!eq(grid[x][y], oldColor)) continue;
+
+    grid[x][y] = newColor;
+
+    for (const [dx, dy] of dirs) {
+      q.push([x + dx, y + dy]);
+    }
+  }
+  return grid;
+}
+```
+
+Usage examples (toggle comments for different color types)
+
+```js
+// 1) simple integers
+const img = [
+  [1,1,1],
+  [1,2,1],
+  [1,1,1]
+];
+console.table(floodFill(img, 1, 1, 9));
+
+// 2) RGB arrays
+const imgRGB = [
+  [[255,0,0], [255,0,0]],
+  [[0,0,0],   [255,0,0]]
+];
+floodFill(
+  imgRGB,
+  0, 0,
+  [0,255,0],
+  (a,b) => a[0]===b[0] && a[1]===b[1] && a[2]===b[2]   // triple equality
+);
+console.table(imgRGB);
+```
+
+Quick sanity checklist when it still fails
+1. Console.log the seed coordinates: are they in range?  
+2. Console.log the color comparison: does `oldColor` really match the value you think it does?  
+3. Ensure the grid is not read-only (frozen) or passed as a copy.  
+4. If the test times out, switch `q.pop()` to `q.shift()` (BFS) or use an explicit queue array.  
+5. If the test uses strict RGB comparison, supply the custom `eq` function as shown above.
+
+Drop this snippet into your test harness and let me know the exact symptom (wrong region painted, stack overflow, wrong color, etc.) and I can give a pinpoint fix.

@@ -1,0 +1,15 @@
+Thanks for sharing the concept—parking is a real headache in a lot of cities, so you could be onto something.
+
+Because parking apps already exist in many markets, the key question is what specific angle you’re thinking about: on-street meter openings, private driveway rentals, garage inventory, reserved employee spots, etc. Each path has very different data requirements, city regulations, and revenue models. Before anything else, I’d recommend sketching out a simple one-page “problem statement” that spells out:
+
+• Whose day you’re improving (commuters, visitors, delivery drivers, etc.)  
+• The exact moment of frustration you’re solving (finding a space at 8 a.m., last-minute event parking, etc.)  
+• What success looks like for the user (time saved, money saved, certainty, etc.)  
+
+With that nailed down, the next step is fast, cheap validation. You don’t need an app on day one: a paper map of a single busy block and a clipboard can tell you whether drivers will stop to check availability if you post it on a sandwich board. If even a handful do, you have a signal worth pursuing.
+
+On the technical side, most parking data sources are fragmented—some cities publish APIs, others require scraping or on-the-ground sensors, and private lots rarely share live counts. Rather than writing code first, talk to two or three potential data providers (city parking authority, a garage operator, a university campus) and ask what they’d need in return for sharing feeds. Sometimes the answer is money, sometimes branding, sometimes just a usage report once a month. Knowing that shapes whether your model is ad-supported, transaction-fee, subscription, or something else.
+
+Finally, set a brutally small initial market—one neighborhood or one event venue—and aim for 100 weekly active users who genuinely stick around. If you can’t hit that, either the pain isn’t sharp enough or the solution isn’t yet simple enough. Iterate there before scaling.
+
+Happy to dive deeper on any of these pieces if they feel relevant, but only if it’s useful—your own early experiments will teach you far more than any checklist I can give.

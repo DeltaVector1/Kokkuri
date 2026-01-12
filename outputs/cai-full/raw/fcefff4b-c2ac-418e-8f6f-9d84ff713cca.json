@@ -1,0 +1,37 @@
+{
+  "id": "d315906fba0241bc8cf085ed88867af8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Your message contained the string “!@#$%^&*() Percy.”  \nThat’s all I have to go on, so I’ll stick to the facts.\n\n- “Percy” could refer to the Percy Jackson books or simply be a name.  \n- The symbols alone don’t carry meaning; they’re just punctuation.\n\nIf you want information on Percy Jackson, let me know. Otherwise, please clarify what you’re asking for.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171052,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 706,
+    "total_tokens": 798,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c5a0b3a8977c4238b070a7aaedf054d1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The compilation errors you’re seeing are caused by a single missing character: the closing quotation mark in your string literal.  \n\nYour line  \n```\ncout << \"Hello World!;\n```  \nis parsed as an open string that never ends, so the compiler starts looking for the rest of that literal and quickly becomes confused. The messages “expected primary-expression before ‘int’” and “expected ‘;’ before ‘int’” are simply fallout from that point onward.\n\nFix  \nAdd the missing closing quote and the semicolon:\n\n```cpp\ncout << \"Hello World!\";\n```\n\nHere’s the corrected, complete program:\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() \n{\n    cout << \"Hello World!\";\n    return 0;\n}\n```\n\nCompile it again; the errors should disappear.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156888,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 162,
+    "prompt_tokens": 591,
+    "total_tokens": 753,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

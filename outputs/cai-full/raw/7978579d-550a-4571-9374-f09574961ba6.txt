@@ -1,0 +1,20 @@
+Your script is already perfectly valid Python—well done!
+
+```python
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+for n in numbers:
+    print(n)
+```
+
+A couple of small, optional tweaks:
+
+1. **Shorter way to make the list**  
+   If you ever want to avoid typing each number:
+   ```python
+   numbers = list(range(1, 11))
+   ```
+
+2. **Loop variable name**  
+   Some people prefer a more descriptive name than `n`, e.g. `number`, but that’s purely style—either works.
+
+That’s it. The `for` loop you wrote neither changes nor harms the list; it simply steps through the elements one by one.

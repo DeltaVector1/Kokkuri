@@ -1,0 +1,37 @@
+{
+  "id": "6e84d7265f404b2bad952dd4c88ca8fc",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I made a mistake in my previous answer. The real reason you’re seeing colored boxes is that the interface you’re using (for example, the ChatGPT web app) automatically wraps every assistant message in a light-gray bubble and every user message in a white one. The colors aren’t something I deliberately pick, and they don’t carry any deeper meaning about the content inside—they’re just a visual convention provided by the platform so it’s easy to tell who said what.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161569,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 95,
+    "prompt_tokens": 412,
+    "total_tokens": 507,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

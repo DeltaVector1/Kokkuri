@@ -1,0 +1,13 @@
+You’ve already told me you’re curious about “Oliver messages,” but I don’t yet know why.  
+Before I throw another wall of lore at you, let me surface three different ways this detail might matter—then I’ll tailor the next layer of information to whichever one resonates.
+
+1. Game-master / narrative design  
+   You might be writing a one-shot campaign set inside a derelict SCOPE station where the PCs recover fragments of these packets. In that case, what you need is a quick “forensic” mechanic: how to let players reconstruct the timeline from half-corrupted packets, what clues hide in the checksum fields, and how to escalate tension each time they decrypt a new fragment.
+
+2. Security research mindset  
+   If you’re coming at this from real-world protocol analysis, the interesting part is the tension between compression and encryption. Oliver messages compress first, then encrypt—an architecture that leaks length information and makes them vulnerable to traffic-shape analysis. I could walk through a toy replay attack against the fictional header format and show how a defender would harden it.
+
+3. Fanfic / trans-media ARG seed  
+   Maybe you’re seeding a breadcrumb trail that starts in a Halo mod forum and ends in an audio drama. In that case, the useful artifact is a “field log” written in the terse, numbered style of actual military comms, complete with authentic-looking timestamps, checksum errors, and a half-redacted payload that points to co-ordinates no canon map has ever shown.
+
+Tell me which of these (or something else entirely) is closest to your itch, and I’ll drill straight to it—no more generic “let me know.”

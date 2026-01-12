@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-4bde24bbe0c44e2a9d481ad205b31832",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "To find the square root of 2, let's break it down step by step.\n\nFirst, let's recall what a square root is. It's the number that, when multiplied by itself, gives the original number. In this case, we're looking for a number x such that x^2 = 2.\n\nSo, the question becomes: what number squared equals 2?\n\nLet's try some possible values:\n\n- 1^2 = 1 (too small)\n- 2^2 = 4 (too large)\n- 1.5^2 = 2.25 (too large)\n- 1.4^2 = 1.96 (too small)\n- 1.41^2 = 2.0081 (too small)\n\nAfter some trial and error, we get closer to 2.0081, but let's be more precise.\n\nUsing a calculator or a mathematical tool, we find that the square root of 2 is approximately 1.4142.\n\nThis result makes sense because if we multiply 1.4142 by itself, we get:\n\n1.4142 * 1.4142 ≈ 2.000019...\n\nWhich is very close to the exact value of 2.\n\nSo, the square root of 2 is approximately 1.4142.\n\nJust like that, we've found a value that, when squared, gives us a close approximation to 2.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109178,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 315,
+    "prompt_tokens": 31,
+    "total_tokens": 346,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

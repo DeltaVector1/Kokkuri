@@ -1,0 +1,18 @@
+Here’s a clearer, more cautious take.
+
+1. What the snippet **actually** does  
+   It splits each phrase on whitespace, looks for the *single* token that is all digits, turns it into an `int`, and adds it to a running total. For the three phrases you supplied, that yields  
+   77 + 85 + 91 = 253.
+
+2. Where it **falls short**  
+   • Any variant that doesn’t isolate the score as one standalone token—“77-point game”, “averaged 77.5”, “scored 77, 12 of them in overtime”—will silently miss or mis-read numbers.  
+   • It ignores decimals, commas, negative signs, or multiple scores per line.  
+   • The “remove ‘points’ if present” line is decorative; `word` is already “77”, so the split on “points” never applies.
+
+3. If you need something **more robust**  
+   • Use a regex, e.g. `re.findall(r'-?\d+(?:\.\d+)?', phrase)` to capture ints and floats, positive or negative.  
+   • Decide how to handle multiple matches per phrase (sum them? take the first? average?).  
+   • Sanitize input: strip commas, handle “77,000” or “77k”, etc.  
+   • Consider `locale` or `babel` for international number formats.
+
+In short, the quick loop above is fine for *exactly* the three lines you gave, but it is not a general-purpose scorer. Let me know which edge-cases matter to you and we can tighten the pattern.

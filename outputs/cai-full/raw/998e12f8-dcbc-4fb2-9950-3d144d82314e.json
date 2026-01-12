@@ -1,0 +1,37 @@
+{
+  "id": "5e4c12445c884f208fc13655cbb98c08",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The core issue is that the email is not **succinct**. At 1,990 characters it is already at the limit before HubSpot adds any tracking code or formatting overhead. The copy is padded with playful filler—“Imagine…”, “But also: lunch with coworkers…”, “No generic template here”—that dilutes the value prop and lengthens the scroll on mobile. The repeated “5.4%” gimmick feels forced after the first mention, and the “Hiring 5.4% openers only” line is confusing (it sounds like we’re excluding 94.6 % of candidates). The call-to-action is split into two competing paths (“Click the link now” vs. “Or reply”), which usually suppresses both clicks and replies. Finally, the subject line is 59 characters including emoji—long enough to get truncated on most phones—so the key hook (“NYC Bank”) risks being cut off.\n\nBelow is a stripped-down rewrite that stays well under the 2,000-character cap (≈ 1,350 characters) and front-loads the hook, role, pay range, and single next step in the first three lines.\n\n---\n\n**Subject: 30-min coffee? NYC bank x $220k Java role**\n\nHi [First Name],\n\nIf you open only 1 in 20 recruiting emails, this is the one.  \nA $2.3 T AUM bank in midtown Manhattan is replacing legacy monoliths with cloud-native Java micro-services. I need one lead engineer—$220-250 k + 30 % bonus, 3 days WFH, and budget to speak at QCon.\n\nOne bullet of what you’d own:  \n- Design + ship a low-latency payments API that clears $8 B daily, start-to-prod in 90 days.\n\nNo forms—just reply with the best 15-minute slot this week for a quick coffee chat (virtual or near Penn Station).  \nIf the role isn’t a fit, I’ll owe you a résumé critique instead.\n\nSound fair?\n\nBest,  \n[Your Name]  \nSenior Tech Recruiter, [Bank]  \n\n---\n\nThis version gets straight to the money, scope, and ultra-easy next step; removes all filler; and uses a single, unambiguous CTA (“reply with a time”).",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172167,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 478,
+    "prompt_tokens": 753,
+    "total_tokens": 1231,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,81 @@
+Here's a simple example of how to implement an LSTM model in Pytorch to predict sine waves. We'll use a sequence of values (e.g., time steps) to predict future values of a sine wave.
+
+First, let's import the necessary libraries:
+
+```python
+import torch
+import torch.nn as nn
+import numpy as np
+```
+
+Next, we'll define the input and output shapes:
+
+```python
+# Input shape: batch_size x sequence_length x features
+seq_length = 20  # number of time steps
+batch_size = 1  # for simplicity, but can be more
+num_features = 1  # we're using a single channel (sine wave)
+
+X = torch.randn(batch_size, seq_length, num_features)  # input tensor
+y = X[:, -1] + torch.sin(X[:, -1])  # target: next value + current sine value
+```
+
+Now, we define the LSTM layer. We'll use a single hidden layer with `num_features` neurons and `num_features` output neurons (for next value prediction):
+
+```python
+class SimpleLSTM(nn.Module):
+    def __init__(self, num_features, hidden_size=10):
+        super(SimpleLSTM, self).__init__()
+        self.hidden_size = hidden_size
+        self.lstm = nn.LSTM(num_features, hidden_size, batch_first=True)
+        self.fc = nn.Linear(hidden_size, num_features)
+
+    def forward(self, x):
+        out, _ = self.lstm(x)
+        out = self.fc(out[:, -1])
+        return out
+
+lstm = SimpleLSTM(num_features)
+```
+
+Let's define the loss function and optimizer:
+
+```python
+loss_fn = nn.MSELoss()
+optimizer = torch.optim.Adam(lstm.parameters(), lr=0.01)
+```
+
+To train the model, we iterate over the sequence, predicting each next value:
+
+```python
+device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+
+# Move tensors to device
+lstm.to(device)
+X = X.to(device)
+y = y.to(device)
+
+for t in range(seq_length):
+    # Predict next value
+    y_pred = lstm(X[:, t: t+1, :])
+    
+    # Calculate loss
+    loss = loss_fn(y_pred, y[:, t])
+    
+    # Backprop and optimize
+    optimizer.zero_grad()
+    loss.backward()
+    optimizer.step()
+    
+    # Update targets for next iteration
+    X[:, t + 1, :] = y_pred.item().cpu().numpy()[None]
+    y[:, t + 1] = (y_pred.item().cpu().numpy() + torch.sin(y_pred.item().cpu().numpy()))[None]
+```
+
+This simple example shows how to:
+1. Define an LSTM model with a single hidden layer.
+2. Use batch processing to predict each next value in the sequence.
+3. Calculate and minimize the MSE loss.
+4. Visualize the sine wave prediction by plotting the real and predicted values.
+
+You can modify the `SimpleLSTM` class to experiment with different hidden sizes, number of layers, or activation functions (e.g., using `nn.ReLU()` for the hidden layer).

@@ -1,0 +1,37 @@
+{
+  "id": "d36464d0768b48159d5bc14752e1de68",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Actionable re-write\n\nWhat’s the size of the Earth?  \nGive one straightforward figure first, then add the nuance.\n\n1. One clear number  \n   The Earth’s **mean (volumetric) diameter** is exactly **12,742 kilometres**.  \n   That is the single number planetary scientists use when they want “the size of Earth”.\n\n2. Add the nuance only after the listener has the headline figure  \n   Because Earth spins, it bulges at the equator.  \n   • Equatorial diameter: 12,756 km  \n   • Polar diameter: 12,714 km  \n   Difference = 42 km.  \n   Therefore the equator is 21 km farther from the centre than the poles.\n\n3. Drop the “menu of possibilities” and the hedging  \n   No need to say “often defined by” or scatter multiple rounded values.  \n   State the mean, then the context.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171028,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 680,
+    "total_tokens": 871,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

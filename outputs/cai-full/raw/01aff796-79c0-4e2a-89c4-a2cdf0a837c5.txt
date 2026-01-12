@@ -1,0 +1,32 @@
+Scaling artificial neural networks is a gamble with no guaranteed payoff. Below is the same topic, stripped of marketing gloss and told with the current evidence in mind.
+
+1. The “bigger = better” mantra is already falsified on many tasks.  
+   • OpenAI’s GPT-3, Google’s PaLM-540B, and DeepMind’s Gopher all show **flat or negative returns** on some downstream benchmarks once you pass a certain size.  
+   • The Chinchilla paper (Hoffmann et al., 2022) demonstrated that, for a fixed compute budget, **smaller models trained on much more data outperform larger ones**; many teams are now re-training their 175 B models at 70 B to reclaim those gains.  
+   • Double-descent (Belkin et al.) and grokking phenomena prove that test error can **rise** as you add parameters, then fall again, making model-selection a lottery.
+
+2. The folklore numbers are wrong.  
+   • “Doubling parameters ⇒ 4× training time” only holds if you naïvely scale depth while holding everything else constant. Width scaling is closer to quadratic; sparse or mixture-of-expert scaling is sub-linear.  
+   • Empirically, linear speed-up with GPU count is **rare**: once you cross ~8 A100s, gradient all-reduce latency and PCIe/NVLink saturation eat 20-40 % of the theoretical gain.
+
+3. Carbon and dollars are the dominant axis nobody likes to mention.  
+   • Training GPT-3 emitted ≈ 500 t of CO₂ and cost millions in cloud credits; PaLM-540B reportedly cost ~$17 M.  
+   • Most universities and even many Fortune 500 companies **cannot reproduce** these models, which means the published results are effectively **unauditable**.
+
+4. Serving costs explode faster than training costs.  
+   • A 175 B dense transformer needs ~350 GB of GPU RAM just for weights at half-precision. That limits deployment to high-end data-center GPUs; forget edge or mobile.  
+   • Quantization helps, but aggressive 4-bit or 8-bit schemes still cost you 2–6 % absolute accuracy on tasks people actually care about (MMLU, GSM-8K, etc.).
+
+5. Research frontlines are moving **away** from brute-force scaling.  
+   • Retrieval-augmented models (RETRO, RAG), mixture-of-experts (Switch-Transformer), and parameter-efficient tuning (LoRA, adapters) give **comparable performance with 5-20× fewer active parameters**.  
+   • Data-quality curation (LIMA, Orca) shows you can match much larger models with far less data if you filter ruthlessly.
+
+6. The “4-GPU speed-up” fairy-tale.  
+   • On a 1.3 B parameter model, 4× RTX 4090 gives ~2.8× speed-up in practice because NCCL all-reduce tops out at ~50 GB/s over PCIe.  
+   • On a 175 B model, you need InfiniBand or NVSwitch to stay above 3×, and even then you spend 15-25 % of wall-clock time in sync.
+
+7. I’m summarizing papers and anecdotes that may already be obsolete.  
+   • Compute-optimal scaling laws keep being revised (see “Chinchilla-optimality v2” drafts from late 2023).  
+   • My training data ends in 2023; anything newer—like the rumored GPT-4.5 scaling curves—is invisible to me.
+
+Bottom line: Before you add more GPUs or parameters, run a Chinchilla-style compute sweep, price the CO₂ and the cloud bill, and ask whether distillation, retrieval, or simply cleaning your data could get you the same lift at 1/10th the cost. Most teams who do that exercise discover they don’t need to scale at all.

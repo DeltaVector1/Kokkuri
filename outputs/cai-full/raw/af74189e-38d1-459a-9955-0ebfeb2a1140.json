@@ -1,0 +1,37 @@
+{
+  "id": "8869870200864318b43bf635112cf51c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Clarifying what we can and cannot know\n\nKnown (evidence-based, solid ground)\n•  Jaw pain is a symptom, not a disease; every cause leaves typical “fingerprints” in timing, location, triggers, and associated signs.  \n•  The eight major causal buckets I listed (TMJ disorders, bruxism, tooth-related, sinus-related, muscle strain, trigeminal neuralgia, salivary gland, and osteoarthritis) account for >90 % of jaw-pain presentations in primary-care and dental settings.  \n•  Red-flag features that reliably indicate urgent evaluation are: fever, rapidly worsening swelling, dysphagia, trismus (inability to open mouth >2 finger-breadths), unilateral facial numbness/weakness, or sudden electric-shock–like pain triggered by light touch (possible trigeminal neuralgia).  \n•  Simple bedside maneuvers (palpation of the TMJ while opening/closing, percussion of teeth, checking for nasal congestion, feeling for tender masseter muscles) have moderate sensitivity and specificity and can be done without instruments.  \n•  First-line empiric measures—soft diet, warm or cold compresses, NSAIDs—carry low risk and often give partial relief within 48–72 h for mechanical or inflammatory causes.\n\nUnknown (where certainty ends)\n•  Without a physical exam, imaging, or dental radiographs, no one can rule in/out tooth abscess, TMJ disc displacement, salivary stone, or early osteoarthritis.  \n•  Subtle ear pathology, cardiac angina equivalents (yes, jaw pain can be referred cardiac pain), or early shingles may masquerade as jaw pain and are impossible to detect via text alone.  \n•  Individual anatomy, medication allergies, pregnancy status, and prior surgical history all modify risk/benefit of any suggested intervention; I do not have that data.\n\nMaximal helpfulness inside these boundaries\nRight now you can run a 3-minute self-audit that will meaningfully narrow the field:\n\n1.  Location and laterality  \n   –  Point with one finger to the single most painful spot.  \n   –  Is it in front of the ear (TMJ), on the cheek overlying teeth, under the jawline (submandibular gland), or diffuse along the side of the face?\n\n2.  Timing triggers  \n   –  Does it hurt only while chewing tough food (muscle/TMJ) vs. spontaneously at night (bruxism) vs. when you press on a specific tooth (odontogenic)?\n\n3.  Qualities and associated features  \n   –  Sharp, electric, <1 s bursts → think trigeminal neuralgia.  \n   –  Dull ache + morning stiffness → think bruxism or TMJ arthritis.  \n   –  Throbbing + visible swelling or fever → think abscess or salivary infection.\n\n4.  30-second bedside tests  \n   –  Open and close while palpating immediately in front of your ear; painful click or deviation?  \n   –  Tap each tooth on that side with a spoon handle (or clean finger); any that make you wince?  \n   –  Bend forward as if tying shoes; does facial pressure worsen (possible sinus)?\n\nImmediate low-risk steps\n•  Soft diet, no gum, no wide yawns for 48 h.  \n•  20 min warm compress over the painful joint or 10 min cold pack if swelling is visible—whichever feels better.  \n•  If no contraindications (no ulcers, no kidney disease, not pregnant), ibuprofen 400 mg with food TID × 2–3 days.  \n•  Gentle jaw-opening stretches: place two tongue depressors (or clean chopsticks) between front teeth for 30 s, 3–4×/day—stop if sharp pain.\n\nWhen to escalate same day\n•  Fever ≥38 °C (100.4 °F).  \n•  Rapidly enlarging swelling or inability to fully open mouth.  \n•  Pain that awakens you from sleep or is >7/10 despite OTC analgesics.\n\nWhat to tell the clinician you eventually see\nBring the above self-audit results plus photos of your mouth wide open and any swollen areas; clinicians love concise data like “pain over right TMJ, started after dental cleaning, increases with chewing, no fever, ibuprofen helps 50 %.”\n\nIf you provide the answers to the four self-audit questions above, I can map your findings to the most probable 2–3 causes and suggest targeted next steps without overstepping diagnostic boundaries.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158713,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 963,
+    "prompt_tokens": 708,
+    "total_tokens": 1671,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

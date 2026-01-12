@@ -1,0 +1,25 @@
+Let's break down the problem step by step.
+
+Initially, there are 3 red balls and 5 blue balls, making a total of 8 balls.
+
+Since balls are not replaced, each draw reduces the number of balls in the bag. 
+
+First, the probability of drawing a red ball on the first draw is 3 out of 8, which is $\frac{3}{8}$.
+
+If a red ball is drawn first, then there are 2 red balls and 7 balls left (5 blue + 2 removed red).
+
+The probability of drawing a red ball on the second draw, given that the first was red, is 2 out of 7, which is $\frac{2}{7}$.
+
+If a blue ball is drawn first, then there are 5 blue balls and 7 balls left (2 red + 5 removed blue).
+
+The probability of drawing a blue ball on the second draw, given that the first was blue, is 5 out of 7, which is $\frac{5}{7}$.
+
+Since the last ball is the one drawn on the second draw, and we're interested in the probability it's red, we need to consider all possible outcomes:
+
+1. Red first, red second: $\frac{3}{8} \times \frac{2}{7} = \frac{6}{56} = \frac{3}{28}$
+
+2. Blue first, red second: $\frac{5}{8} \times \frac{2}{7} = \frac{10}{56} = \frac{5}{28}$
+
+Adding these probabilities together gives the total probability for the last ball to be red: $\frac{3}{28} + \frac{5}{28} = \frac{8}{28} = \frac{4}{14} = \frac{2}{7}$.
+
+So, the probability that the last ball taken out is red is $\boxed{\dfrac{2}{7}}$.

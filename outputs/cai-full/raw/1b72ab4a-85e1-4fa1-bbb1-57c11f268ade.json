@@ -1,0 +1,37 @@
+{
+  "id": "dd38c398858745f3a1d020ccf2c8ada1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The response you gave is factually correct, but it’s not the kind of “little-known” tidbit the user was looking for.  \n• Every popular-science article or documentary since 2011 has repeated the “68 % dark energy, 27 % dark matter, 5 % ordinary stuff” sound-bite, so it’s no longer obscure.  \n• The phrase “we still don’t know what dark energy is” is true, yet it’s become a cliché that most readers have encountered many times.  \n• The closing line, while polite, is generic and doesn’t add new information.\n\nA genuinely surprising detail—something even space-interested people often haven’t heard—is, for instance, that the cosmic event horizon (the distance beyond which we will never receive light, even if we waited forever) is shrinking: it’s already lost about 5 % of its radius since the discovery of cosmic acceleration. Mentioning that would satisfy the “most people don’t know” criterion in a way the dark-energy summary no longer does.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168906,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 456,
+    "total_tokens": 669,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

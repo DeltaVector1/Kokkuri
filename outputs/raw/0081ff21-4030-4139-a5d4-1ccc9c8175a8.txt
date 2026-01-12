@@ -1,0 +1,32 @@
+To find the side length of the inscribed cube in a tetrahedron with edge length 1 unit, we start by noting that the cube is inscribed such that its vertices coincide with the vertices of the tetrahedron. This means the cube's edges are parallel to the tetrahedron's edges, and each cube face touches one of the tetrahedron's faces.
+
+Let's denote the side length of the cube as \( s \). Since the cube fits inside the tetrahedron, its diagonal \( d \) must be equal to one of the tetrahedron's edge lengths (since the cube's edges are parallel to the tetrahedron's edges).
+
+The diagonal of a face of the cube, say the bottom face, is along one of the tetrahedron's edges. This diagonal can be split into two right-angled triangles. One leg of this triangle is the edge of the cube \( s \) (which is also the height of the tetrahedron's face), and the other leg is half the edge length of the tetrahedron, which is \( \frac{1}{2} \).
+
+Using the Pythagorean theorem for the diagonal of the cube:
+\[ d = \sqrt{s^2 + (\frac{1}{2})^2} \]
+
+Let \( x = \frac{1}{2} \), then:
+\[ d = \sqrt{s^2 + \left(\frac{x}{2}\right)^2} \]
+\[ d = \sqrt{s^2 + \frac{x^2}{4}} \]
+\[ d = \sqrt{s^2 + \frac{x^2}{4}} \]
+
+Since \( d = 1 \) (as the cube's diagonal must be equal to the tetrahedron's edge length):
+\[ 1 = \sqrt{s^2 + \frac{x^2}{4}} \]
+\[ \left(\sqrt{s^2 + \frac{x^2}{4}}\right)^2 = 1 \]
+\[ s^2 + \frac{x^2}{4} = 1 \]
+\[ s^2 = 1 - \frac{x^2}{4} \]
+\[ s^2 = \frac{4 - x^2}{4} \]
+\[ s^2 = \frac{4}{4} - \frac{x^2}{4} \]
+\[ s^2 = 1 - \frac{x^2}{4} \]
+
+But we need \( s \) to be the side length of the cube, so we use the relationship between the cube's diagonal and its side length:
+\[ d = s\sqrt{2} \]
+
+Since \( d = 1 \):
+\[ 1 = s\sqrt{2} \]
+\[ s = \frac{1}{\sqrt{2}} \]
+\[ s = \frac{\sqrt{2}}{2} \]
+
+Thus, the side length of the inscribed cube is \( \frac{\sqrt{2}}{2} \) units.

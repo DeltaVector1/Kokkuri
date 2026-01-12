@@ -1,0 +1,37 @@
+{
+  "id": "267f02146f76479889884cdc365054bd",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "A few canned soups that are reliably tasty and easy to find:\n\n• Amy’s Chunky Vegetable – tastes like vegetables, not salt.  \n• Progresso Light Chicken Noodle – big pieces of chicken and half the sodium of classic brands.  \n• Trader Joe’s Organic Minestrone – inexpensive, vegetarian, and filling thanks to beans and pasta.\n\nIf you’re watching sodium, flip the can over and look for ≤140 mg per serving.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169208,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 698,
+    "total_tokens": 788,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

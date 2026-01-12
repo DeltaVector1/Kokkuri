@@ -1,0 +1,48 @@
+Let's solve the coding challenge step-by-step.
+
+Given: The sum of a two-digit number \( N \) and the number obtained by interchanging its digits is 110. Let the ten's digit be \( x \) and the unit's digit be \( y \).
+
+1. The two-digit number \( N = 10x + y \).
+2. The number obtained by interchanging digits is \( 10y + x \).
+
+According to the problem, \( N + (10y + x) = 110 \).
+
+Expanding the equation:
+\[
+10x + y + 10y + x = 110
+\]
+Combine like terms:
+\[
+11x + 11y = 110
+\]
+
+Since both \( x \) and \( y \) are single digits (0 to 9), the only way this equation holds is when:
+\[
+11(x + y) = 110
+\]
+\[
+x + y = 10
+\]
+
+Now, let's check possible pairs of \( x \) and \( y \) that satisfy \( x + y = 10 \):
+- \( (1,9) \): \( 1 + 9 = 10 \)
+- \( (9,1) \): \( 9 + 1 = 10 \)
+
+Both pairs work. However, the problem asks for the original two-digit number.
+
+For \( (1,9) \):
+- Original number \( N = 10 \cdot 1 + 9 = 19 \)
+- Interchanged number \( = 10 \cdot 9 + 1 = 91 \)
+
+For \( (9,1) \):
+- Original number \( N = 10 \cdot 9 + 1 = 91 \)
+- Interchanged number \( = 10 \cdot 1 + 9 = 19 \)
+
+Both \( 19 \) and \( 91 \) satisfy \( N + (10y + x) = 110 \). However, the problem is asking for the "original" number. Since the problem doesn't specify which version is the original, both are correct.
+
+**Final Answer**
+\[
+\boxed{19} \text{ and } \boxed{91}
+\] 
+
+Both \( 19 \) and \( 91 \) work, but the problem's wording might suggest \( 19 \) is the "original" two-digit number. However, without additional context, both are valid answers.

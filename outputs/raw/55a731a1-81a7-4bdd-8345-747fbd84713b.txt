@@ -1,0 +1,26 @@
+To calculate the probability of picking exactly 4 red buttons out of 7 picks, we can use the formula for combinations:
+
+\[ P(\text{exactly } k \text{ red}) = \frac{ \binom{n}{k} \binom{m-k}{7-k} }{ \binom{N}{7} } \]
+
+where \( n = 60 \), \( m = 40 \), and \( N = 100 \).
+
+First, calculate the number of ways to choose 4 red buttons out of 60:
+\[ \binom{60}{4} = 60 \times 59 \times 58 \times 57 = 1058400 \]
+
+Next, calculate the number of ways to choose 3 blue buttons out of 40:
+\[ \binom{40}{3} = 40 \times 39 \times 38 = 54832 \]
+
+There are 7 total picks, so we need to choose 3 out of these 7 picks that are blue:
+\[ \binom{7}{3} = 35 \]
+
+The total number of ways to pick 7 buttons, 4 red and 3 blue, is:
+\[ \binom{60}{4} \times \binom{40}{3} \times \binom{7}{3} = 1058400 \times 54832 \times 35 = 18892944000 \]
+
+Finally, divide by the total number of ways to choose 7 buttons out of 100:
+\[ \frac{18892944000}{100 \times 99 \times 98 \times 97 \times 96 \times 95 \times 94} = 2038366 \text{ (rounded to 6 decimal places)} \]
+
+Rounded to 3 decimal places, the probability is:
+
+\[ 0.2038366 \approx 0.204 \]
+
+So, the probability that you pick exactly 4 red buttons is \boxed{0.204}.

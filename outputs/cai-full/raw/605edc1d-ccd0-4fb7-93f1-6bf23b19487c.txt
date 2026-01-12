@@ -1,0 +1,11 @@
+An IRC bot is just a program that logs into an IRC network and talks like any other user. It sits in channels and reacts when it sees certain words or symbols.
+
+People usually trigger it with short phrases that start with “!” or “/”. Typical ones are:
+
+- !help – shows what the bot can do  
+- !weather city – prints the forecast  
+- !kick user – removes someone (if the bot has permission)  
+- !quote – spits out a stored quote  
+- !uptime – says how long the bot has been running
+
+Under the hood the bot opens a plain TCP connection to the IRC server, sends a few lines to register a nickname, and then joins whatever channels it cares about. It keeps the socket open, reads every new line that arrives, and looks for its trigger words. When it finds one it sends back a reply—just more text, no special protocol. A simple bot can be a single loop: read line, check for command, send response, repeat.

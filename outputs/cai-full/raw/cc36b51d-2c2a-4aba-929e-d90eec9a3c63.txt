@@ -1,0 +1,42 @@
+For a quick one-off HTTP GET, the *shortest* path is often the language you already know best. Here’s a concise decision map with the pros and caveats spelled out:
+
+1. **Python + Requests** (if your team is comfortable with Python)
+   ```python
+   import requests
+   r = requests.get('https://example.com')
+   print(r.status_code, r.text)
+   ```
+   - **Pros**: one-liner install (`pip install requests`), interactive REPL, great docs.  
+   - **Caveat**: if your CI runs on a bare Alpine image without Python, you’ll still need to pull it in; it’s not “universally” easier everywhere.
+
+2. **JavaScript / Node** (if you already have Node on the machine)
+   ```js
+   const https = require('https');
+   https.get('https://example.com', res => {
+     let body = '';
+     res.on('data', c => body += c);
+     res.on('end', () => console.log(res.statusCode, body));
+   });
+   ```
+   - **Pros**: no extra package needed (built-in `https`).  
+   - **Caveat**: callback style isn’t everyone’s taste; you can switch to `axios` or `node-fetch` if you want promises.
+
+3. **C#** (if .NET is already installed)
+   ```csharp
+   #r "nuget: System.Net.Http"
+   var client = new System.Net.Http.HttpClient();
+   Console.WriteLine(await client.GetStringAsync("https://example.com"));
+   ```
+   - **Pros**: works with `dotnet script`; no explicit compile step.  
+   - **Caveat**: first run pulls the NuGet package; not zero-overhead.
+
+4. **curl** (if you only need a shell one-liner)
+   ```sh
+   curl -s -w '%{http_code}\n' https://example.com
+   ```
+   - **Pros**: ubiquitous on *nix, no install.  
+   - **Caveat**: parsing JSON in bash is painful; switch to a scripting language if you need structured checks.
+
+Guideline, not gospel:  
+- **Use what’s already on the machine and in your team’s muscle memory.**  
+- **Measure “simplicity” in context**: the language with the fewest new dependencies and the fastest debugging loop *for you* is the “best” one.

@@ -1,0 +1,68 @@
+Knowns
+- You want to build a personal website once you learn to code (language, framework, and hosting platform are still TBD).  
+- You are stuck on “what to put on it” and are looking for conceptual content ideas rather than implementation detail.  
+- You have not revealed your profession, hobbies, or aesthetic preferences, so any suggestions must remain broad enough to fit “some future version of you.”  
+
+Unknowns
+- Which technologies you’ll eventually use (plain HTML/CSS, React, static-site generator, CMS, etc.).  
+- Your target audience (potential employers, friends, open-source collaborators, or just yourself).  
+- Your bandwidth for upkeep (a single weekend project vs. an evolving, frequently updated site).  
+- Any constraints on design, tone, or privacy (e.g., whether you want to expose your résumé or keep it minimal).  
+
+Maximal helpfulness within these boundaries
+Below are “plug-and-play” sections and micro-features you can adopt, combine, or discard once you know more about your tech stack and goals. Each idea is framed so it remains valid no matter how you build the site.
+
+1. Core Identity Block  
+   - One-sentence tagline (“Hi, I’m ___, and I <verb> <thing>.”).  
+   - 100-word “evergreen” bio that won’t need constant updates.  
+   - Avatar or ASCII portrait—easy to swap later.
+
+2. Living Portfolio Grid  
+   - Card layout: screenshot thumbnail + 2-line description + “Learn more” link.  
+   - Optional tags: {language, year, solo|collab}.  
+   - Works even if you only have one toy project—fill the rest with placeholders labeled “Coming Soon.”
+
+3. Timeline / Now Page  
+   - Reverse-chronological list of what you’re learning, reading, or building.  
+   - Static HTML is enough; you can graduate to dynamic content later.  
+   - Serves dual purpose as mini-blog without committing to long-form posts.
+
+4. Digital Garden (micro-notes)  
+   - Short markdown snippets on whatever fascinates you (error-fixes, cheat-sheets, doodles).  
+   - No date pressure; update organically.  
+   - Can start as a single `.md` file and later migrate to a lightweight CMS.
+
+5. “Use My Code” Corner  
+   - Gist / GitHub embed of reusable snippets or dotfiles.  
+   - One-liner install instructions reduce support load.
+
+6. Contact & Gated Content  
+   - Simple mailto link + optional PGP key.  
+   - If you later want a contact form, embed a free service (e.g., Formspree) without backend work.
+
+7. Progressive Personalization  
+   - Start with a single CSS file (dark/light toggle via one media query).  
+   - Layer in color themes or interactive easter eggs once you’re comfortable with JS.
+
+8. Versioned Résumé  
+   - Plain HTML résumé that prints nicely to PDF.  
+   - Host the source on GitHub so it doubles as version control practice.
+
+Starter folder structure to copy-paste later  
+```
+/ (root)
+ ├─ index.html          → identity block + nav  
+ ├─ /portfolio/         → one .html per project (or a single template)  
+ ├─ /notes/             → timestamped markdown files  
+ ├─ /assets/            → images, css, js subfolders  
+ ├─ README.md           → future you will thank you  
+ └─ now.html            → what you’re doing this month
+```
+
+Next concrete actions (zero code required today)  
+1. Open a text file and write the 100-word bio and tagline.  
+2. List 3 projects you might showcase—even if they’re unfinished.  
+3. Pick one accent color and one typeface; lock them in for MVP consistency.  
+4. Sketch the nav on paper: Home | Portfolio | Notes | Now | Contact.
+
+When you do start coding, you’ll have both structure and content ready; the only remaining variables are tooling choices that won’t affect these ideas.

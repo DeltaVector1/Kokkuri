@@ -1,0 +1,76 @@
+Solving differential equations involves several methods, depending on the type of equation and the desired solution. Here are some common approaches:
+
+### 1. **Separation of Variables**
+This method is used for first-order linear differential equations:
+\[
+\frac{dy}{dx} = f(x)g(y)
+\]
+- Separate \( y \) and \( x \) terms:
+\[
+\frac{dy}{g(y)} = f(x) dx
+\]
+- Integrate both sides:
+\[
+\int \frac{dy}{g(y)} = \int f(x) dx
+\]
+- Solve each integral to find \( y \) as a function of \( x \).
+
+### 2. **Homogeneous Equations**
+For equations like:
+\[
+\frac{dy}{dx} + P(x)y = Q(x)
+\]
+- Substitute \( y = ux \) (assuming \( u \) is homogeneous, i.e., \( u=uy \)):
+\[
+\frac{du}{dx} + P(x)u = Q(x)
+\]
+- Solve the resulting equation using methods like separation of variables or substitution.
+
+### 3. **Linear Differential Equations**
+For equations like:
+\[
+\frac{d^2y}{dx^2} + P(x)\frac{dy}{dx} + Q(x)y = R(x)
+\]
+- Find the integrating factor \( e^{\int P(x)dx} \):
+\[
+y(t) = e^{\int P(x)dx} \int R(x)e^{\int P(x)dx}dx
+\]
+- Integrate both sides to find \( y \).
+
+### 4. **Exact Equations**
+If \( M(x, y)dx + N(x, y)dy = 0 \) is exact:
+\[
+\frac{\partial M}{\partial y} = \frac{\partial N}{\partial x}
+\]
+- Integrate \( M \) with respect to \( x \) and \( N \) with respect to \( y \):
+\[
+M(x, y) = \int N(x, y) dy + \phi(x)
+\]
+- Solve for \( \phi \) and \( y \).
+
+### 5. **Variation of Parameters**
+For solving non-homogeneous equations:
+\[
+\frac{d^2y}{dx^2} + P(x)\frac{dy}{dx} + Q(x)y = g(x)
+\]
+After finding a particular solution, use:
+\[
+y_p(t) = u(t)y + v(t)y_p
+\]
+to find the general solution.
+
+### Important Steps:
+- **Determine Type:** Identify if the equation is separable, exact, linear, etc.
+- **Substitution:** Use \( u = \sqrt{y} \) for separable equations or \( u = \frac{1}{y} \) for polynomial terms.
+- **Integral:** Integrate both sides to find \( y \) or \( t \) as functions of \( x \).
+
+### Example:
+**Separable Equation:**
+\[
+\frac{dy}{dx} = \frac{y}{x}
+\]
+- Separate: \( \frac{1}{y} \, dy = \frac{1}{x} \, dx \)
+- Integrate: \( \ln|y| = \ln|x| + C \)
+- Exponentiate: \( y = Cx \)
+
+This covers basic methods. For more complex equations, numerical methods (like Runge-Kutta) or series solutions may be needed. Let me know if you have a specific equation to work through!

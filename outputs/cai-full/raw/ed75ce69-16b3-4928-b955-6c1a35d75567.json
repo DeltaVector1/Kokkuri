@@ -1,0 +1,37 @@
+{
+  "id": "862fd6b4b75c41ab8d0b5d5a9eee824e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I see the problem now. Instead of actually asking you an ethical question, I simply listed categories and told you to choose one. That wasn’t helpful—it just handed the work back to you. Let me fix that.\n\nHere’s a concrete ethical issue I’d like to put to you:\n\nImagine you’re the head of an urban planning department. You can either approve a high-rise development that would create hundreds of jobs and much-needed housing but displace a low-income community that has lived there for decades, or you can block the project and preserve the neighborhood as-is, leaving the city’s housing crisis unaddressed. What do you decide, and why?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169107,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 133,
+    "prompt_tokens": 455,
+    "total_tokens": 588,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

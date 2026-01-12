@@ -1,0 +1,37 @@
+{
+  "id": "384f1394447042f8a7c55bce2ea60ad7",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here is a redraft that keeps the structure and tone friendly, but explicitly flags where rules vary by jurisdiction, company size, or industry, and where items are simply best-practice rather than legal mandates.\n\n---\n\nAn employee handbook is a practical tool, not a legal textbook, so treat the following as a “menu” to adapt rather than a universal checklist. Always confirm the specifics with (a) your employment attorney and (b) your state labor department website—rules change quickly and can differ even between neighboring cities.\n\n1. Legal compliance (Federal floor, not ceiling)  \n   • Equal Employment Opportunity (EEO) policy – federal law applies to most employers with ≥15 employees, but a dozen states and many cities set lower thresholds or add protected classes.  \n   • Wage & hour – Start with the FLSA, then layer on any higher state/local minimum wage, overtime, meal-break, or salary-basis rules.  \n   • Anti-harassment – Title VII covers employers with ≥15 employees; some states cover any employer. Spell out where and how to report.  \n   • Safety – If OSHA applies (most private employers), check the “small employer” partial exemptions and industry-specific standards (construction, healthcare, etc.).\n\n2. Company basics & culture (voluntary but useful)  \n   • Mission, vision, and values: optional; include only if they genuinely guide day-to-day decisions.  \n   • Attendance, remote-work, dress code, etc. – Write what you plan to enforce consistently.\n\n3. Benefits (only promise what you actually offer)  \n   • Health insurance: not required for <50 FTEs under the ACA. If you do offer it, describe eligibility, waiting period, and any employer contribution.  \n   • PTO / vacation / holidays – State rules on payout at termination vary widely.  \n   • Disability or parental leave – FMLA (50+ employees within 75 miles) likely does not apply to a true start-up. You can still adopt a voluntary policy and specify whether it’s paid or unpaid.\n\n4. Conduct & property (tailor to your risk profile)  \n   • Code of conduct, social-media, confidentiality, use of company devices.  \n   • Progressive discipline: optional; some states let you reserve the right to terminate at-will at any time.\n\n5. Termination & off-boarding  \n   • Final paycheck timing – ranges from “same day” to “next regular payday” depending on state.  \n   • COBRA: only required if you offer a group health plan and have ≥20 employees.\n\n6. Administrative housekeeping  \n   • Expense reimbursement: federal rule is “don’t let it take the employee below minimum wage.” Many employers reimburse more—spell out what you will and won’t cover.  \n   • Emergency contacts, handbook acknowledgment (not a “privilege” clause—just a signature page that confirms they received and read it).\n\nLength & format: aim for “as short as legally sufficient.” A 6-page handbook that is followed is better than a 30-page one that is ignored. Review annually and after any new statute or company milestone (e.g., hitting 5, 15, or 50 employees).\n\nIn short, start with a minimal, legally vetted skeleton. Expand sections only when (1) a statute requires it, or (2) you have a real operational need to set expectations.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167638,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 699,
+    "prompt_tokens": 1076,
+    "total_tokens": 1775,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

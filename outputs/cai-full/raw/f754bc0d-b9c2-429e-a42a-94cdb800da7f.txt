@@ -1,0 +1,13 @@
+Use the same 3-digit prefix followed by any 7 digits:
+
+```
+^717\d{7}$
+```
+
+If you insist on the alternation syntax (|), you can redundantly repeat the same pattern:
+
+```
+^(717\d{7}|717\d{7})$
+```
+
+Replace 717 with the actual Harrisburg area code.

@@ -1,0 +1,38 @@
+Sure, let's break down the code step by step.
+
+```c
+int main()
+{
+int a, b, c, largest;
+```
+This defines four integer variables: `a`, `b`, `c`, and `largest`. `largest` will store the largest of the three numbers entered by the user.
+
+```c
+printf("Enter three numbers:\n");
+scanf("%d%d%d", &a, &b, &c);
+```
+The program prompts the user to enter three numbers. The `scanf` function reads three integers separated by spaces and stores them in `a`, `b`, and `c`.
+
+```c
+if (a > b)
+{
+    largest = (a >c) ? a : c;
+}
+else
+{
+    largest = (b > c) ? b : c;
+}
+```
+Next, we check if `a` is greater than `b`. If true:
+
+- The expression `(a >c) ? a : c` evaluates to `a` if `a > c`, otherwise it evaluates to `c`. This assigns the greater value between `a` and `c` to `largest`.
+- If `a` is not greater than `b`, we check `b > c` instead, and similarly assign the greater value between `b` and `c` to `largest`.
+
+```c
+printf("Largest number is: %d", largest);
+```
+Finally, the program prints `Largest number is: %d` where `%d` is replaced by the value of `largest`.
+
+So, the code compares `a` and `b` to find the largest, then compares that largest with `c` to find the absolute maximum among all three numbers.
+
+Let me know if you have any more questions!

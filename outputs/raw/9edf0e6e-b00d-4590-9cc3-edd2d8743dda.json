@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-32c1e00696934a1193655f79f0e325d8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Humans have not yet landed on Mars, but several missions have been sent there by unmanned spacecraft. The first successful soft landing on Mars was achieved in 1976 by the Soviet spacecraft *Viking 1* and *Viking 2*, which both landed on Mars separately but within a few weeks of each other.\n\nSince then, several other countries have sent probes to Mars. The United States has been the most active, with missions such as:\n\n- **Mars Pathfinder** (1997): Landed on Mars and deployed the Sojourner rover.\n- **Mars Exploration Rovers**: **Opportunity** (2004–2018) and **Spirit** (2004–2010). These rovers were part of NASA's Mars Exploration program.\n- **Mars Science Laboratory/Perseverance** (2011–): Launched the Curiosity rover, which landed in 2012. Later, in 2020, the Perseverance rover landed on Mars.\n\nOther countries that have sent missions to Mars include:\n- **European Space Agency (ESA)**: The **Beagle 2** lander (2003; unsuccessful), and later in 2021 with the **ExoMars** Trace Gas Orbiter (TGO).\n- **China**: The **Zhurong** rover (part of the Tianwen-1 mission) landed in 2021.\n- **United Arab Emirates**: The **Hope Mars Mission** orbiter arrived in 2021.\n\nIn total, including all orbiters, landers, and rovers, there have been over 50 missions to Mars since 1976. Many of these have failed, but those that have succeeded have greatly expanded our knowledge of the Martian surface, atmosphere, and potential for past (and future) life. However, no human has yet set foot on Mars. Plan for a crewed mission is still in development, but it's expected to happen in the coming decades.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108980,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 436,
+    "prompt_tokens": 30,
+    "total_tokens": 466,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

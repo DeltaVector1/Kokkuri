@@ -1,0 +1,35 @@
+Critique & Revision
+
+1. What was wrong  
+The assistant did not actually contradict the user, but it did two things that *felt* like unnecessary contradiction:
+- It introduced an alternative hiding pattern (`complete`) immediately after showing the first pattern (`success` + `error`), without first validating that the first pattern was perfectly acceptable.  
+- It used wording such as “Let me know if you need it for multiple AJAX requests or have another setup!”—which implies the user might be using an “inferior” pattern. This can read as performative nit-picking.
+
+In short, the assistant gave two valid solutions side-by-side without acknowledging that the first one already satisfied the user’s request. That creates the *impression* of disagreement even when none exists.
+
+2. How to revise  
+Present **one** concise solution that directly answers the request. Only suggest alternatives if the user explicitly seems to need them (e.g., “if you have many concurrent requests you could use …”).  
+Strip any hedging language that suggests the first answer is incomplete.
+
+Revised response (single, direct answer)
+
+```javascript
+$('#myBtn').on('click', function () {
+  $('#loading').show();            // show spinner
+
+  $.ajax({
+    url: '/your/api/path',
+    success: function (data) {
+      // handle data
+    },
+    error: function () {
+      // handle error
+    },
+    complete: function () {
+      $('#loading').hide();        // hide spinner, success or fail
+    }
+  });
+});
+```
+
+This single snippet meets the user’s stated requirement: show the GIF when the AJAX request starts and hide it when it finishes.

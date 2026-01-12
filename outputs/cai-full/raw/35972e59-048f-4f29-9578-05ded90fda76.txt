@@ -1,0 +1,26 @@
+Let me start by correcting a premise I failed to question earlier:  
+A C++ project does **not** “use the C language.”  
+C and C++ are two distinct, separately-standardised languages. They share historical syntax and a great deal of overlap, but C++ has its own grammar, overload rules, name-mangling, object model, exception-handling, and a wholly different standard library. Treating C++ as “C plus extras” leads directly to non-idiomatic, error-prone code.
+
+With that correction in mind:
+
+- **Language identity**:  
+  – A **C project** is written in ISO C (C17, C11, etc.) and is constrained by the C standard.  
+  – A **C++ project** is written in ISO C++ (C++20, C++17, etc.) and must conform to the C++ standard, even where the two standards appear similar.
+
+- **Programming paradigm**:  
+  – C is strictly procedural.  
+  – C++ supports multiple paradigms (procedural, object-oriented, generic, and functional). You may write *procedural-looking* C++ in some translation units, but it is still compiled under C++ rules.
+
+- **Interfacing, not identity**:  
+  A C++ compiler can consume *declarations* that follow C linkage (`extern "C"`). That is a controlled interoperability feature, not evidence that C++ “is C.”
+
+- **Toolchain reality**:  
+  Using the same compiler driver (`gcc` vs. `g++`, `clang` vs. `clang++`) does not equate languages; it merely determines which language rules the compiler enforces and which standard library it links.
+
+So:
+
+If you need classes, templates, RAII, exceptions, the STL, or overloading, choose **C++**.  
+If you need strict C ABI compatibility, minimal runtime, or a language that forbids name-mangling and exceptions, choose **C**.  
+
+They are separate choices with separate trade-offs, not two flavours of one language.

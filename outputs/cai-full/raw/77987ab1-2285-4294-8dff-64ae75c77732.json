@@ -1,0 +1,37 @@
+{
+  "id": "c2621ff35ec34cf1a4cc345d07ef217b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Uncertainty statement  \nThe combustion of methane proceeds through a complex, pressure- and temperature-dependent set of elementary radical reactions that are still being refined by combustion chemists. No single set of “all” reactions is universally valid; details change with flame temperature, pressure, equivalence ratio, and presence of catalysts or diluents.\n\nProvisional, widely-accepted framework  \nFor most engineering or classroom purposes the oxidation network can be summarized in three tiers:\n\n1. Net global reaction  \n   CH₄ + 2 O₂ → CO₂ + 2 H₂O      (ΔH ≈ –890 kJ mol⁻¹)\n\n2. Main radical chain (shortened skeletal set)  \n   • Initiation:     CH₄ + OH → CH₃ + H₂O  \n   • Branching:      CH₃ + O → CH₂O + H  \n                     H + O₂ ⇌ OH + O  \n   • Propagation:    CH₂O + OH → HCO + H₂O  \n                     HCO + O₂ → CO + HO₂  \n                     CO + OH → CO₂ + H  \n   • Termination:    H + OH → H₂O, etc.\n\n3. Secondary routes (oxygen-limited or catalytic cases)  \n   • Incomplete combustion channel: CH₄ → CH₃ → CH₂O → CO → C(s) or CO₂  \n   • Catalytic partial oxidation: CH₄ + ½O₂ → CO + 2 H₂ (syngas) on Pt or Ni surfaces  \n   • Prompt-NO formation: CH + N₂ → HCN + N (air-fed flames)\n\nNext steps if deeper accuracy is required  \n• Use a detailed chemical mechanism (e.g., GRI-Mech 3.0, USC Mech II, or AramcoMech) for 0-D or 1-D flame calculations.  \n• Specify temperature, pressure, and equivalence ratio to narrow the relevant subset of reactions.  \n• Employ CHEMKIN, Cantera, or Ansys Chemkin-Pro to solve the full set numerically.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171886,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 428,
+    "prompt_tokens": 962,
+    "total_tokens": 1390,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

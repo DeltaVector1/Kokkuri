@@ -1,0 +1,21 @@
+Here’s a minimal way to total the CostPerUnit values:
+
+```python
+import json
+
+payload = '''
+{
+  "Costs": [
+    {"Selection": "Miles Traveled", "CostPerUnit": 186.0},
+    {"Selection": "Airline Tickets",  "CostPerUnit": 200.0},
+    {"Selection": "Hotel Charges",    "CostPerUnit": 560.0}
+  ]
+}
+'''
+
+data = json.loads(payload)
+total = sum(c["CostPerUnit"] for c in data["Costs"])
+print(total)        # 946.0
+```
+
+(The values in your sample add to 946, not 1346.)

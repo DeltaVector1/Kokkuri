@@ -1,0 +1,17 @@
+I love that you’re tackling usability from the engineering side—too many teams treat it as an afterthought. A few questions to make sure my next suggestions are laser-focused for you:
+
+• **What kind of catalog size** are we talking about (hundreds, thousands, or millions of SKUs)?  
+• **Are you building native (Swift/Kotlin) or cross-platform (Flutter/React-Native)?** It influences how we handle things like list virtualization or image caching.  
+• **Any specific user cohort in mind?** Teens scrolling at 2 a.m. behave very differently than busy parents grabbing diapers in 30-second bursts.
+
+Understanding these details helps us prioritize, e.g., ultra-fast search indexing for huge catalogs, or one-handed checkout flows for parents juggling a toddler.
+
+That said, let me expand on two points from my earlier list that usually have the biggest pay-off for engineers:
+
+1. **Performance budgets**  
+   Treat every screen like a mini web page: set a 200 ms “first paint” budget on a mid-tier Android from 2019, then build tooling (Lighthouse-style) into CI so PRs fail if an image or JSON payload pushes you over.
+
+2. **Checkout friction audit**  
+   Screen-record three real users checking out. Count taps, scrolls, and keyboard switches. If it’s >7 taps or >3 keyboard switches, simplify the forms or add Apple/Google Pay. Engineers often overlook how painful numeric keyboards are for address entry.
+
+Happy to share sample Fastlane scripts or Flutter widgets for either piece once I know more about your stack and constraints.

@@ -1,0 +1,37 @@
+{
+  "id": "b64acc426a894a519c6ce2126eadc7a2",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here are a few quick jokes:\n\n- Why don’t scientists trust atoms? Because they make up everything.  \n- Why don’t skeletons fight each other? They don’t have the guts.  \n- What do you call a bear with no teeth? A gummy bear.\n\nLet me know if you want more.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170950,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 499,
+    "total_tokens": 564,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

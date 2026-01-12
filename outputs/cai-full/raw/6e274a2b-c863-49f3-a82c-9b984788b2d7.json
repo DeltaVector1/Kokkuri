@@ -1,0 +1,37 @@
+{
+  "id": "49999a9a1dba46dbb9bfd7456ad908c3",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Think of the **Automatic Call Distributor (ACD)** as the smart receptionist that never takes a break.\n\nWhat it does  \n- When someone dials your company’s main number, the ACD answers immediately.  \n- It looks at who is free and what the caller needs, then connects the call to the best available person.  \n- If everyone’s busy, it parks the caller in a queue, plays music or a message, and keeps track of who’s next.  \n- It can also send VIP callers or urgent issues to the front of the line.\n\nBottom line: callers reach the right person faster, and your team isn’t overwhelmed by random calls.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173994,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 136,
+    "prompt_tokens": 491,
+    "total_tokens": 627,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

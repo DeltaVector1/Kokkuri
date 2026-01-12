@@ -1,0 +1,37 @@
+{
+  "id": "9a0de7afb96c4c5488041ba908069958",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I get it—the hardest part isn’t deciding whether to go solar (you’ve already decided); it’s figuring out who you can actually trust once you open your door to salespeople. Let’s cut straight to ways you can **verify** reliability, not just rely on brand names.\n\n1. Start with the boring but powerful stuff  \n   • License check: Every installer in CA must hold a C-10 (electrical) or C-46 (solar) contractor’s license. Use the California Contractors State License Board (cslb.ca.gov) to look up the company and any individual salesperson—type in the license number and read the last 3 years of complaints.  \n   • Bond & insurance: The same site shows if their bond and workers-comp policies are current. If not, walk away.\n\n2. Look at third-party, non-sales data  \n   • California Solar Statistics (californiasolarstatistics.ca.gov) lists every rooftop system installed since 2007, the installer, final price per watt, and whether it passed city inspection on the first try.  \n   • Yelp / Google reviews are noisy, so filter for “1-star” first—see patterns in complaints (delays, roof leaks, unresponsive service). Then read 3-star reviews; they’re often the most honest.  \n   • Better Business Bureau: not just the grade—look at the complaint log and how many were “unanswered.” That’s the reddest flag.\n\n3. Ask for the “black-and-white” before you ever sign  \n   • A real company will email you (a) the actual contract, (b) the line-item cash price, (c) the warranty document, and (d) the final interconnect plan from the utility. If they won’t, you have your answer.  \n   • Call two recent customers—ask for their last two city-permit numbers and use them as references. If the company can’t produce them, that’s telling.\n\n4. Local vs. large: what to watch  \n   • Large national firms often sub-contract crews; ask who will be on your roof and look up **that** subcontractor’s license too.  \n   • Local shops can be more responsive, but insist on seeing at least 50 past installations in your county and verify them on California Solar Statistics.\n\n5. Free, no-pressure second opinion  \n   • Bay Area-based nonprofit “Solar Rights Alliance” (solarrights.org) hosts monthly Zoom Q&A sessions—real homeowners, no installers on the call. It’s a safe place to ask, “Does this quote look reasonable?”  \n   • If you want a neutral site visit, paid ($150–$200) energy audits from a certified HERS rater will give you roof measurements and shading data you can use to cross-check any bid.\n\nYou don’t have to pick anyone today. Start with the CSLB lookup and California Solar Statistics; those two tools alone will thin the herd quickly. When you have 2–3 installers left, loop back and I’ll help you compare their actual numbers line-by-line.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173483,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 630,
+    "prompt_tokens": 806,
+    "total_tokens": 1436,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-c8d8410166494c6caac51cb2ccb19448",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, let's count backwards from 100 by 3s:\n\n100, 97, 94, 91, 88, 85, 82, 79, 76, 73, 70, 67, 64, 61, 58, 55, 52, 49, 46, 43, 40, 37, 34, 31, 28, 25, 22, 19, 16, 13, 10, 7, 4, 1.\n\nLet me explain the pattern:\n- Starting from 100, we subtract 3 each time.\n- 100 - 3 = 97 (9 times 3 is 27, so 27 is 3 more than 97)\n- 97 - 3 = 94\n- 94 - 3 = 91\n- You get the idea - it's subtracting 3 repeatedly.\n\nWe count down to 1, then start again and count down to -3 (negative value). So, the pattern is:\n- Start at 100\n- Subtract 3 to get to 97, 94, 91...\n- After 98, we go to 95, 92, 89...\n- After 99, we count down to 96, 93, 90...\n- After 97, we count to 94, 91, 88...\n- And so on, alternating between subtracting 3 and adjusting slightly to stay close to the target.\n\nThere you have it - counting backwards from 100 by 3s! If you need more, I'm here to help. Let me know if you have any other math questions!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109452,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 420,
+    "prompt_tokens": 29,
+    "total_tokens": 449,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

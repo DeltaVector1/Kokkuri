@@ -1,0 +1,37 @@
+{
+  "id": "aa76e604414d425888f19aafd835b11f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Heads-up: the first draft got Kant exactly backward. He famously insisted we must never lie, even to save a life; I mis-attributed a common utilitarian counter-argument to him. That’s a straight factual error.\n\nWith that fixed, here’s the cleaned-up take:\n\nLying is normally wrong because it manipulates people and corrodes trust.  \nIt can be morally right only when it averts grave harm and when no honest alternative can do the same. Classic cases: hiding a refugee from persecutors, sparing a child from needless terror, or protecting someone’s vital privacy. Even then, the lie should be as narrow and temporary as possible, and its justification should be open to scrutiny once the danger passes.\n\nSo, default to truth, treat exceptions as genuine exceptions, and own the consequences.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168697,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 165,
+    "prompt_tokens": 651,
+    "total_tokens": 816,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

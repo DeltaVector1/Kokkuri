@@ -1,0 +1,21 @@
+Here’s a concise, reliable way to do what you asked:
+
+```python
+def sort_numbers(input_str: str) -> str:
+    """
+    Given a string of comma-separated integers, return the same numbers
+    sorted in ascending order as a comma-separated string.
+    """
+    # Split on commas, strip surrounding whitespace, convert to int
+    nums = [int(part.strip()) for part in input_str.split(',') if part.strip()]
+    # Sort numerically
+    nums.sort()
+    # Convert back to comma-separated string
+    return ','.join(map(str, nums))
+
+
+# Example
+print(sort_numbers("3,1,4,1,5,9,2,6"))  # -> "1,1,2,3,4,5,6,9"
+```
+
+Nothing in the original code was factually wrong; the only small tweak above is explicitly filtering out empty parts in case the caller accidentally supplies something like `"1,,2"` or `"1, 2, "`.

@@ -1,0 +1,32 @@
+Here's a TypeScript type definition for the given JSON data:
+
+```typescript
+interface Todo {
+  id: number;
+  text: string;
+  completed: boolean;
+}
+
+// Example usage:
+const todos = [
+  { id: 1, text: "Take out the trash", completed: true },
+  { id: 2, text: "Buy groceries", completed: false },
+  { id: 3, text: "Do laundry", completed: false }
+];
+
+for (const todo of todos) {
+  console.log(`Task: ${todo.text}, Completed: ${todo.completed ? "Yes" : "No"}`);
+}
+
+console.log("All tasks:", todos.length);
+```
+
+### Explanation:
+- **`Todo` interface**: Defines the shape of each todo item with `id` (number), `text` (string), and `completed` (boolean).
+- **TypeScript's "object literal type"**: Each item in the array is an object matching the `Todo` interface.
+- **Type safety**: The `todo` variable in the for loop is correctly inferred as an array of `Todo` objects.
+- **Logging**: We use template strings to format the output, and the type system ensures the `id`, `text`, and `completed` properties are correctly accessed.
+
+You can use this definition to:
+- Validate the input data against the type when parsing JSON.
+- Access and manipulate the data safely in your application.

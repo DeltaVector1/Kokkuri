@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-8a71157ccb2446b99e63c6ac318c7876",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Animals can reproduce in two main ways: laying eggs (oviparity) or giving birth to live young (viviparity). Let's break it down:\n\n**Animals that lay eggs:**\n- Birds: All birds lay eggs. They are endothermic (warm-blooded) and have feathers, which helps keep eggs warm.\n- Reptiles: Most reptiles, like snakes, lizards, and turtles, lay eggs. They are also endothermic and have scales.\n- Amphibians: Frogs, toads, and salamanders lay eggs in water or moist areas. Amphibians are usually oviparous.\n- Fish: Many fish species, like salmon and trout, lay eggs. They are aquatic and have gills.\n- Invertebrates: Some insects (like butterflies and dragonflies), arachnids (spiders), and mollusks (octopuses) also lay eggs.\n\n**Animals that give birth to live young:**\n- Mammals: All mammals (except for the platypus and echidna, which lay eggs) give birth to live young. They are endothermic and have hair/fur.\n- Some reptiles: A few reptiles, like the Komodo dragon and some species of sharks, are viviparous. They develop embryos inside the body.\n- Some fish: A few fish species, such as sharks, skates, and some tropical fish, give birth to live young. They are ovoviviparous, meaning eggs develop inside the body.\n\n**Exceptions and hybrids:**\n- The platypus and echidna (egg-laying mammals) are an exception to the rule.\n- Some species can switch between laying eggs and giving birth, depending on environmental conditions (like temperature).\n\nIn summary, most animals that lay eggs are cold-blooded and often have external structures like shells or protective membranes. Animals that give birth to live young are usually warm-blooded and have internal development of offspring.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107976,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 409,
+    "prompt_tokens": 38,
+    "total_tokens": 447,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,10 @@
+I see a few issues in the derivation that need correcting:
+
+1. The standard formula is indeed V = (4/3) π r³.  
+2. The integral set-up should be over the variable distance x from –r to r, integrating the area of circular slices:  
+   V = ∫₋ᵣʳ π (r² – x²) dx.  
+3. The step “r² dr = 2r dr” is algebraically invalid; the differential dr can’t be absorbed into the integrand like that.  
+4. The final boxed answer omits the factor 1/3 that comes from evaluating the proper integral.
+
+A concise, correct statement is:  
+V = (4/3) π r³.

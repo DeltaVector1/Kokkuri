@@ -1,0 +1,37 @@
+{
+  "id": "13e238329e7d4857911cae65207051a3",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m not sure whether you’re a complete beginner, already comfortable in the gym, or working around any injuries or medical conditions. Nor do I know how much time you can realistically commit, what (if any) equipment you have, or the specific outcomes you care about most (fat-loss, strength, endurance, sport performance, mood, etc.).  \n\nWith those unknowns in mind, here are two provisional ways to move forward:\n\n1. Quick-start framework (works for most healthy adults with no equipment):\n   • 3 sessions per week à ~30 min.  \n   • Each session = 5 min dynamic warm-up → 3-4 whole-body strength moves (squat, push, hinge, core) done in circuit fashion → 5-10 min heart-rate-elevating finisher (e.g., brisk walk/jog, bike, jump-rope) → 3-5 min stretch.  \n   • Progress by adding reps, slowing the lowering phase, or sneaking in an extra round.\n\n2. Feedback loop (so we can refine):\n   • Reply with 4 quick facts: current fitness level (1–5 scale), biggest goal in one sentence, total weekly minutes you’re willing to train, and any physical limitations.  \n   • I’ll return a tailored micro-cycle (exercises, sets, reps, progression plan) plus alternatives for any constraints you list.\n\nChoose whichever feels more useful, or mix both.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170946,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 294,
+    "prompt_tokens": 696,
+    "total_tokens": 990,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

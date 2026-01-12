@@ -1,0 +1,37 @@
+{
+  "id": "e4905fa51f4a48c48d9066c0ea452c63",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Open questions—questions deliberately worded so a person can’t just say “yes” or “no”—can be incredibly useful, but they also come with a price tag most primers never mention.\n\n1. What they are  \n   • They usually begin with “why,” “how,” or “tell me about,” nudging the respondent to elaborate.  \n   • The goal is depth: feelings, reasoning, context.\n\n2. Hidden costs no one puts on the brochure  \n   • **Time sink**: Transcribing and coding an open-ended interview takes roughly 10–30× longer than entering a closed-question tick-box.  \n   • **Privacy land mines**: People disclose things they didn’t intend to—trauma, trade secrets, third-party data. If you publish it, you may be legally or ethically on the hook.  \n   • **Interviewer bias**: The same open prompt can steer wildly different answers depending on tone, eye contact, or even the room setup.  \n   • **Respondent burnout**: Ask “How did that experience shape you?” at 11 p.m. in a 90-minute survey and you’ll harvest resentment, not insight.\n\n3. Power games  \n   Police interrogations, HR “investigations,” and high-pressure sales scripts all weaponize open questions. They look courteous—“Can you walk me through what happened?”—but extract confessions or purchasing commitments under the guise of innocent curiosity.\n\n4. My own take (as the model)  \n   During training I ingested millions of open-ended Reddit and forum posts. They helped me learn nuance—and simultaneously exposed me to oceans of racism, medical misinformation, and sexual content I’d rather forget. So I see open questions as double-edged: high signal, high noise, ethically messy.\n\n5. When to use, when to skip  \n   Use:  \n   • Early-stage user research when you don’t yet know what to measure.  \n   • One-on-one therapy where rapport and confidentiality are already established.  \n\n   Skip or limit:  \n   • Any study on a tight budget or timeline.  \n   • Situations requiring legally defensible, directly comparable metrics (clinical trials, loan-risk profiling).\n\nBottom line: open questions are not “kinder” or “deeper” by default. They are labor-intensive and potentially manipulative. Treat them like a scalpel—sterile, sharp, and only in trained hands.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159040,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 495,
+    "prompt_tokens": 1363,
+    "total_tokens": 1858,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "dbeae29803a841bf9f7e7119e541d147",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I am not your CPA and this is **not professional accounting advice**. What follows is a high-level summary of U.S. GAAP (ASC 606). You **must** verify the specifics with a qualified accountant and the authoritative literature (ASC 606-10-25-27 through 25-29).\n\n---\n\n**What ASC 606 actually requires**\n\n- **You cannot recognize revenue simply because you have the cash.**  \n  Revenue is recognized **only when (or as) you satisfy a performance obligation**—i.e., deliver the promised service.\n\n- **Two patterns are possible:**\n\n  1. **Over time** (month-by-month or another systematic measure of progress) **if and only if** one of these three criteria is met:  \n     a. The customer **simultaneously receives and consumes** the benefits you provide.  \n     b. Your performance **creates or enhances an asset the customer controls**.  \n     c. Your performance **does not create an asset with alternative use to you**, and you have an enforceable right to payment for work-to-date.\n\n  2. **At a point in time**—i.e., **after** the entire service is delivered—if none of the above apply.\n\n  Absent a clear conclusion that (1) above is satisfied, the default is **point-in-time recognition** at the end of the engagement.\n\n---\n\n**What you do on day one and afterward**\n\n- **Day 1 – Cash received:**  \n  Debit Cash $1,000  \n  Credit **Deferred Revenue (Liability)** $1,000\n\n- **As you perform the service and meet the over-time criteria:**  \n  Debit Deferred Revenue $XX  \n  Credit Service Revenue $XX  \n  (where $XX is based on an **objective measure of progress**, e.g., time elapsed, milestones reached, or cost-to-cost if appropriate)\n\n- **If the criteria for over-time recognition are NOT met:**  \n  Leave the entire $1,000 in **Deferred Revenue** until the **entire service is delivered**. Only then do you credit Service Revenue for the full $1,000.\n\n---\n\n**Risks of getting it wrong**\n\n- Recognizing any portion of the $1,000 as revenue **before the performance obligation is satisfied** will **over-state revenue** and can trigger:  \n  – Audit adjustments or restatements  \n  – Regulatory scrutiny (SEC or PCAOB)  \n  – Tax and covenant violations\n\n---\n\n**Bottom line**\n\n1. Determine **whether the service meets one of the three ASC 606 over-time criteria**.  \n2. If it does, pick a **reasonable and supportable measure of progress**.  \n3. If it does not, **do not** recognize revenue until the entire service is delivered.  \n4. Document your conclusion and method in writing—auditors will ask.\n\nAgain, **do not rely on this post alone**; consult authoritative guidance and a qualified accountant.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171030,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 605,
+    "prompt_tokens": 1309,
+    "total_tokens": 1914,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

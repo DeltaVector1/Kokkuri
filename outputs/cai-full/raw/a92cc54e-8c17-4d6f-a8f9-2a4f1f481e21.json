@@ -1,0 +1,37 @@
+{
+  "id": "b808e4ab0254470eb4265e0663dd92f8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right—my previous response was accurate, but it wasn’t as warm as it could have been. I also missed one small point: the “nested structure” line under RESTful principles may read as a blanket rule, when in practice `/users/1/orders` is perfectly acceptable for sub-resources. I’ll keep the clarity but add a friendlier tone in the next draft.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170970,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 876,
+    "total_tokens": 956,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

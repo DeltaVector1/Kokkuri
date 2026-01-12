@@ -1,0 +1,37 @@
+{
+  "id": "2bed5c537e5a455584ea4e4a56c13d5b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right. When the topic is open-ended, I should pause and invite you to steer the discussion rather than guess what you might want next.\n\nLet me re-do that closing line:\n\n“Would you like me to explore this topic from a specific tradition or philosophical perspective?”\n\nRevised:\n\n“Would you like to pursue any particular angle—perhaps a specific tradition, a philosophical argument, or something else entirely? Or are you all set for now?”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163070,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 498,
+    "total_tokens": 590,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

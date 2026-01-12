@@ -1,0 +1,37 @@
+{
+  "id": "5f8d5041076c4695a2a27fbc9c214498",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a concise, friendly list of next-step courses you might enjoy, given you’ve already completed an intro ML class. Each option is a little more advanced and hands-on than the typical beginner track.\n\n• Coursera – “Applied Data Science with Python” (U. Michigan)  \n  Focuses on pandas, scikit-learn, advanced visualization, and capstone projects.\n\n• edX – MITx “Data: Privacy & Ethics in ML”  \n  Explores privacy techniques, fairness metrics, and responsible deployment.\n\n• Udacity – Data Scientist Nanodegree  \n  Project-heavy program with deep dives into deep learning, Spark, and cloud pipelines.\n\n• Fast.ai – “Practical Deep Learning for Coders”  \n  Top-down approach to neural networks, transfer learning, and production tips.\n\n• Kaggle Micro-courses & Competitions  \n  Short, topic-specific lessons (e.g., feature engineering, time series) plus real projects.\n\nFeel free to let me know if you’d like pointers on any of these or suggestions for specific domains (NLP, time series, etc.).",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158102,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 222,
+    "prompt_tokens": 625,
+    "total_tokens": 847,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

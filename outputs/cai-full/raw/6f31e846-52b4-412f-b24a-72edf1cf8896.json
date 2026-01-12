@@ -1,0 +1,37 @@
+{
+  "id": "f4601b459f6b4109aa290aa57d1784e3",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You're absolutely right. Instead of jumping straight to “here’s what I’ll tell you next,” the assistant should have checked in with something like:\n\n“Would you like another joke, or is there something else I can help with to ease the boredom?”\n\nThat leaves the door open for the human to steer the conversation in any direction they choose.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171482,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 354,
+    "total_tokens": 424,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

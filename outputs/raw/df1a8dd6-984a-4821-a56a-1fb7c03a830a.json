@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-7202c207a50248bc8ff977505bab5f61",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "```python\ndef group_dictionaries_by_key(dictionary_list, key):\n    \"\"\"\n    Groups a list of dictionaries by a specified key.\n    \n    Args:\n        dictionary_list (list): List of dictionaries.\n        key (str): The key to group by.\n    \n    Returns:\n        dict: Dictionary with keys as group values and lists of dictionaries as values.\n    \"\"\"\n    groups = {}\n    for dic in dictionary_list:\n        value = dic[key]\n        groups.setdefault(value, []).append(dic)\n    \n    return groups\n\n# Example usage:\ninput_data = [\n    {\"name\": \"John\", \"age\": 25, \"city\": \"New York\"},\n    {\"name\": \"Emma\", \"age\": 28, \"city\": \"London\"},\n    {\"name\": \"Alex\", \"age\": 25, \"city\": \"Paris\"},\n    {\"name\": \"Sarah\", \"age\": 30, \"city\": \"New York\"}\n]\n\nresult = group_dictionaries_by_key(input_data, \"age\")\nprint(result)\n```\n\n### Explanation:\n1. **Initializing the Dictionary**: We start with an empty dictionary `groups`.\n2. **Iterating Through the List**: For each dictionary in the input list, we extract the value of the specified key (`key`) using `dic[key]`.\n3. **Creating Groups**: If the group key already exists in `groups`, we append the current dictionary to the existing list. If not, we create a new key-value pair with an empty list.\n4. **Returning the Result**: The final `groups` dictionary contains the grouped dictionaries, with the keys being the values from the specified key.\n\nThis function handles cases where multiple dictionaries share the same key value by appending them to the corresponding list. If you need to handle keys that may not exist in all dictionaries, you can modify the function to use a default value for missing keys.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107928,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 398,
+    "prompt_tokens": 294,
+    "total_tokens": 692,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

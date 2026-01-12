@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-e878823f09324722b13444978b4ec339",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "To highlight numbers greater than or equal to 10 in red in an Excel spreadsheet, you can use a simple conditional formatting rule. Here's the easiest way to do it:\n\n1. **Select the Cell Range:**\n   - Highlight the column or range of cells containing the numbers you want to format.\n\n2. **Apply Conditional Formatting:**\n   - Go to the **Home** tab in Excel.\n   - Click on **Conditional Formatting** (the down arrow next to the \"Fill Color\" button).\n   - Choose **New Rule** > **Use a formula to determine which cells to format**.\n\n3. **Enter the Formula:**\n   - In the formula field, type: `=A1>=10` (assuming your data starts in column A).\n   - **Change the letter \"A\" to the column letter where your numbers are.**\n   - This formula checks if the value in the current cell is greater than or equal to 10.\n\n4. **Format Cells:**\n   - Click the **Format** button.\n   - Choose **Fill** and select a red color.\n   - Click **OK** to apply the formatting.\n\n5. **Optional: Apply to All Rows**\n   - If your data spans multiple rows, select the entire range again while creating the rule. Excel will automatically extend it.\n\n**Tip:** If you want to highlight in yellow instead of red, just change the color in step 4.\n\nThis method is quick and lets you format any range automatically. The formula checks each cell individually!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107923,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 315,
+    "prompt_tokens": 54,
+    "total_tokens": 369,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

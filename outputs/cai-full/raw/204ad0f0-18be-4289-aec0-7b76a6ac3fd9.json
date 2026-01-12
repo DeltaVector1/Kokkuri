@@ -1,0 +1,37 @@
+{
+  "id": "ad4450ec5c6c44e09d3bc2d434b732c5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s what reliably happens when diesel goes into a gasoline car, based on documented cases and manufacturer guidance:\n\nImmediate Symptoms  \n- No-start or rough idle: Gasoline engines depend on spark ignition; diesel won’t vaporize or burn cleanly in that environment.  \n- White smoke from the tailpipe, misfires, or loud knocking if the engine does catch.\n\nDamage Path  \n- Diesel’s lubricity is different; it can swell seals in the fuel pump and injectors designed for gasoline.  \n- Diesel is thicker, so the high-pressure gasoline pump cavitates and the injectors clog—repairs often start at $500 and climb quickly if metal shavings reach the tank.\n\nSafety Notes  \n- Driving even a block can circulate contaminated fuel and raise the bill sharply.  \n- If you realize the mistake before turning the key, the fix is usually a tow and a full drain-and-flush; costs stay under $300 at most independent shops.\n\nWhat I can’t tell you  \n- The exact repair cost or component lifespan after contamination; that depends on how much was added and how long the engine ran.  \n- Whether your insurer will cover the tow—some do, some don’t.\n\nBottom line: Diesel in a gasoline tank is a problem you can still contain if you act immediately and have the car towed for a professional flush.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171779,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 581,
+    "total_tokens": 853,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

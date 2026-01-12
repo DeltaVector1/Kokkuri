@@ -1,0 +1,37 @@
+{
+  "id": "c9d513e205d2472a99e9ffc6339907e5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I want to be straight with you: the last response didn’t give you the thing you actually asked for. You asked for a first-person, Forrest Gump-style monologue that spans 1860-1970, and instead I served up a tongue-in-cheek sportscaster’s summary—fun, maybe, but miles away from the innocent, stumbling voice that makes a Gump story feel like Gump is talking. I skipped the “I was just sittin’ on the bench when…” cadence entirely, and that was my mistake. I’ll redo it properly now, or feel free to decline—no hard feelings.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168452,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 131,
+    "prompt_tokens": 828,
+    "total_tokens": 959,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

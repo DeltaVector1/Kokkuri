@@ -1,0 +1,50 @@
+Certainly! A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself. Here’s a simple Python script to check if a number is prime:
+
+```python
+def is_prime(n):
+    """
+    Checks if a number is prime.
+
+    Args:
+        n (int): The number to check.
+
+    Returns:
+        bool: True if n is prime, False otherwise.
+    """
+    if n <= 1:
+        return False  # 0 and 1 are not prime
+
+    if n == 2:
+        return True  # 2 is the only even prime number
+
+    if n % 2 == 0:
+        return False  # even numbers except 2 are not prime
+
+    for i in range(3, int(n**0.5) + 1, 2):  # check up to sqrt(n) for efficiency
+        if n % i == 0:
+            return False
+
+    return True  # no divisors found, n is prime
+
+# Example usage:
+num = int(input("Enter a number to check: "))
+print(f"{num} is prime: {is_prime(num)}")
+```
+
+**How it works:**
+1. **Base cases**: Checks 0, 1, and 2 (only even prime is 2).
+2. **Even numbers**: Skips even numbers (divisible by 2) since they can’t be prime.
+3. **Composite numbers**: For odd numbers, checks divisibility by prime numbers up to the square root of `n` (efficient, as a larger factor would be a multiple of a smaller factor already checked).
+
+**Input:**
+Enter a number: 13
+
+Output:
+13 is prime: True
+
+Enter a number: 42
+
+Output:
+42 is prime: False
+
+Let me know if you want this in a more concise or advanced form!

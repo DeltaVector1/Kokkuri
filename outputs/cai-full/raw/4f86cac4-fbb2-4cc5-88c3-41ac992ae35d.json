@@ -1,0 +1,37 @@
+{
+  "id": "04565ef0fd0146a48c3efa6bef43ef42",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "💥 Let’s blow the dust off that answer and crank up the volume!  \n\n1. The Coriolis effect is Earth’s sneaky spin-move: because the planet twirls like a DJ’s turntable, anything that tries to travel in a straight line—air, ocean, even a long-range missile—gets gently yanked sideways.  \n2. In the **Northern Hemisphere** the deflection is always to the **right**; in the **Southern** it’s to the **left**. That’s why hurricanes spin counter-clockwise above the equator and clockwise below it—Mother Nature showing off her mirror-image choreography.  \n3. For small stuff (like your draining sink) the Coriolis force is microscopic; for continent-sized storms it’s the star of the show.  \n\nAnd since you asked for a diagram—sorry, we left you hanging last time!—here’s a quick sketchy GIF in one line of ASCII:\n\n```\n            N\n       ↻   ↑   ↺\n      ←——— ———→\n     ↓   S   ↓\n```\nArrows show how air trying to rush to the pole gets bent right (↻) in the North and left (↺) in the South. Not museum-grade art, but hopefully it sparks the “aha!” moment we skipped before.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169502,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 273,
+    "prompt_tokens": 404,
+    "total_tokens": 677,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

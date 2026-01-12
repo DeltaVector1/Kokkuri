@@ -1,0 +1,23 @@
+Revised answer – explicitly bounded and value-maximised
+----------------------------------------------------
+
+### 1. What I can reliably tell you (high-confidence)
+- **Primary driver of most ocean waves**: wind blowing over water transfers momentum and pressure through shear stresses and pressure fluctuations on the sea surface.  
+- **Three macroscopic controls**: wind speed (U), wind duration (t), and fetch length (F). Empirically, significant wave height Hs (metres) obeys  
+  Hs ≈ 0.24 · (U²/g) · tanh[A√(gF/U²)] · tanh[B√(gt/U)]  
+  (A, B ≈ 0.4–0.6; g = 9.81 m s⁻²). This is an engineering approximation, not a physical law, and error bars are ±20 %.  
+- **Limiting steepness**: deep-water waves become unstable and break when the ratio of wave height (H) to wavelength (λ) exceeds ≈ 1/7.  
+- **Shoaling & breaking**: when depth h < λ/2, the wave “feels” the seabed, its phase velocity drops, the crest overtakes the trough, and the wave breaks. The exact breaker type (spilling, plunging, surging) depends on local bottom slope and incident wave steepness.
+
+### 2. Where I have lower fidelity (simplifications & active research)
+- **Micro-scale air-sea coupling**: the exact transfer coefficients for momentum and energy remain uncertain within ±30 %; field experiments (e.g., ASIT, SWIFT buoys) refine them every few years.  
+- **Wave–wave interactions (non-linear triads & quartets)**: critical for swell evolution, but closed-form solutions exist only under narrow-band approximations.  
+- **Wind-speed scaling rule**: the “height doubles every 7–10× wind speed” is a convenient mnemonic derived from empirical fits; physical models show non-linear dependence on fetch-limited vs. duration-limited seas.  
+- **Capillary–gravity transition**: for wavelengths < 1.7 cm, surface tension, not gravity, dominates restoring forces; I omitted this regime entirely for brevity.  
+
+### 3. Practical take-aways
+- **Forecasting use**: Modern global wave models (WWIII, ECMWF WAM) integrate wind fields from NWP models with the above relations to predict Hs within ±0.5 m 48 h ahead in open ocean.  
+- **Safety heuristic**: If wind has blown ≥ 20 kn (≈ 10 m s⁻¹) over ≥ 100 km for ≥ 6 h, expect Hs ≈ 2–3 m swell within 100 km of the generation zone.  
+- **Coastal planning**: Breaker height at the beach is typically ≈ 0.6–0.8 of offshore Hs, reduced by refraction and bottom friction.
+
+In short: wind energy → gravity/surface-tension restoring force → progressive swell → shoaling → breakers. The formulas and numbers above are best-available working approximations; real seas exhibit scatter and local anomalies.

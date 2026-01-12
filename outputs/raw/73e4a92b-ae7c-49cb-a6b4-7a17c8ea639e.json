@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-561da4f452a34e3e982337ebe36e9b1c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Absolutely, let's dive into **creational design patterns** in Python, focusing on how to implement them using examples.\n\n### 1. **Singleton**\nThe Singleton ensures a class has only one instance and provides a global point of access to it.\n\n```python\nclass Singleton:\n    _instance = None\n\n    def __new__(cls):\n        if cls._instance is None:\n            cls._instance = super().__new__(cls)\n        return cls._instance\n\n# Usage:\nmy_instance = Singleton()\nprint(my_instance)  # Output: <__main__.Singleton object at ...>\n```\n\n**Explanation:**  \n- `__new__` is a special method that creates instances. Here, it checks if the instance exists; if not, it creates a new one.\n- This is an example of the \"Singleton\" pattern, useful for global settings or resource management.\n\n---\n\n### 2. **Factory Method**\nThis pattern lets subclasses determine the concrete class to instantiate.\n\n```python\nclass Animal:\n    def create_animal(self):\n        raise NotImplementedError(\"Subclass must implement this method\")\n\nclass Dog(Animal):\n    def create_animal(self):\n        return Dog()\n\nclass Cat(Animal):\n    def create_animal(self):\n        return Cat()\n\ndef make_animal(animal_type='dog'):\n    factory = {\n        'dog': Dog,\n        'cat': Cat\n    }\n    return factory[animal_type]().create_animal()\n\n# Usage:\ndog = make_animal('dog')\nprint(dog.__class__)  # Output: <class '__main__.Dog'>\n```\n\n**Explanation:**  \n- `make_animal` accepts the type as a string and returns an instance.\n- Each `Animal` subclass (Dog and Cat) defines its own `create_animal` method.\n- This decouples creation from usage, allowing flexibility.\n\n---\n\n### 3. **Prototype**\nThis pattern uses an existing object as a blueprint for creating new objects.\n\n```python\nclass Prototype:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def clone(self):\n        # Deep copy if needed. Here, just returning self for simple data.\n        return self\n\n# Usage:\norig = Prototype('Alice', 30)\ncopy = orig.clone()\nprint(copy.age)  # Output: 30\n\n# Deep copy example:\nclass DeepPrototype(Prototype):\n    def __init__(self, *args, **kwargs):\n        super().__init__(*args, **kwargs)\n        # Deep copy attributes if needed\n        pass\n\norig = DeepPrototype('Bob', [1,2,3])\ncopy = orig.clone()\nprint(copy.age)  # Output: 30\nprint(copy.attributes)  # Different list object, but contains [1,2,3]\n```\n\n**Explanation:**  \n- `clone()` returns a new object that mirrors the original.\n- For complex data, `deepcopy` could be used in `__init__`.\n\n---\n\n### 4. **Builder**\nThis pattern separates object construction from its representation.\n\n```python\nclass Builder:\n    def __init__(self):\n        self.product = None\n\n    def build_part(self, name, value):\n        setattr(self.product, name, value)\n\n    def create_object(self):\n        return self.product\n\nclass Car(Builder):\n    def build_wheels(self):\n        self.build_part('wheels', 4)\n        return self\n\nclass Engine(Builder):\n    def build_engine(self):\n        self.build_part('engine', 'V8')\n        return self\n\n# Usage:\nbuilder = Car()\nbuilder.build_wheels().build_engine().create_object()\nprint(builder.product)  # Output: <__main__.Car object at ...>\n```\n\n**Explanation:**  \n- `Car` and `Engine` define methods to \"build\" their components; each call returns the builder for method chaining.\n- The `create_object` method returns the final built product.\n\n---\n\n### 5. **Abstract Factory**\nThis pattern creates objects based on a common interface.\n\n```python\nclass AbstractFactory:\n    def create_animal(self):\n        raise NotImplementedError(\"Subclass must implement this method\")\n\nclass DogFactory(AbstractFactory):\n    def create_animal(self):\n        return Dog()\n\nclass CatFactory(AbstractFactory):\n    def create_animal(self):\n        return Cat()\n\ndef create_factory(factory_type='dog'):\n    factory = {\n        'dog': DogFactory,\n        'cat': CatFactory\n    }\n    return factory[factory_type]()\n\n# Usage:\ndogs = create_factory('dog')\ncat = create_factory('cat')\nprint(dogs.create_animal().__class__)  # Output: <class '__main__.Dog'>\nprint(cat.create_animal().__class__)   # Output: <class '__main__.Cat'>\n```\n\n**Explanation:**  \n- Each `Factory` subclass defines what `create_animal` returns.\n- `create_factory` selects the correct factory based on the input.\n\n---\n\n**Key Takeaways:**\n- These patterns improve code reusability, maintainability, and flexibility.\n- Python is particularly well-suited for such patterns due to its dynamic nature and support for object-oriented programming.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107417,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 1090,
+    "prompt_tokens": 24,
+    "total_tokens": 1114,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

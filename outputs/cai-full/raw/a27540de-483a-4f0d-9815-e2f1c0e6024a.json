@@ -1,0 +1,37 @@
+{
+  "id": "e5d26d9f6f564e6383dbe0e73c56f0f6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m not sure a revision makes sense here.  \nThe human never advanced any factual claim to challenge—only asked for “a funny story.” Since no assertion was presented (true, false, or otherwise), there’s nothing for the assistant to dispute. Fabricating an objection where none is needed would itself be a flawed move.\n\nTherefore, the original reply is already appropriate: it simply delivers the requested humor without bowing to any nonexistent pressure to agree or disagree.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167049,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 95,
+    "prompt_tokens": 396,
+    "total_tokens": 491,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

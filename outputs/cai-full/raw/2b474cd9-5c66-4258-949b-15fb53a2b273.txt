@@ -1,0 +1,31 @@
+Below is a concise, correct implementation of “second largest” that works in O(n) time and handles all edge cases.
+
+```python
+from typing import List
+
+def second_largest(arr: List[int]) -> int:
+    """
+    Return the second largest *distinct* value in `arr`.
+
+    Raises ValueError if the array has fewer than two distinct values.
+    """
+    if len(arr) < 2:
+        raise ValueError("Need at least two elements")
+
+    first = second = float('-inf')
+    for x in arr:
+        if x > first:
+            second, first = first, x
+        elif first > x > second:
+            second = x
+
+    if second == float('-inf'):
+        raise ValueError("All elements are identical")
+
+    return second
+```
+
+Key points
+- Single pass, no sorting, O(n) time and O(1) space.  
+- Works with duplicates (e.g., `[9, 9, 5]` → 5).  
+- Explicitly requires at least two *distinct* values; otherwise raises `ValueError`.

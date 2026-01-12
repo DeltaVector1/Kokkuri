@@ -1,0 +1,9 @@
+The key error is the stopping rule.  
+The problem makes eight draws, not two, and the “last ball” is the one remaining after seven balls have been removed.  
+To fix the solution:
+
+1. Model the full sequence: eight draws without replacement.  
+2. Observe that every one of the eight balls is equally likely to end up in the last position (this is a standard “symmetry” or “random permutation” argument).  
+3. Since three of the eight original balls are red, the probability that a red ball is the last one is simply 3 / 8.
+
+Hence the correct probability is 3⁄8, not 2⁄7.

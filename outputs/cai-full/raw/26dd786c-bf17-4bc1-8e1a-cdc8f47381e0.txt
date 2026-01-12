@@ -1,0 +1,58 @@
+What we know with high confidence  
+• Google publishes clear technical guidelines (Core Web Vitals, mobile-first indexing).  
+• Proven on-page factors—title tags, header hierarchy, internal linking, schema markup—still correlate strongly with rankings.  
+• High-quality backlinks remain a top off-page signal; we know how to pursue them ethically (guest posts, digital PR, resource link building).  
+• Search intent classification (informational, commercial, transactional, navigational) is measurable via SERP feature analysis.  
+• Free tools (Search Console, PageSpeed Insights, Ahrefs’ & Moz’s free tiers) give reliable diagnostics.  
+
+What we do NOT know and therefore cannot guarantee  
+• The exact weight of each ranking factor in the opaque algorithm.  
+• When the next core update will roll out or which verticals it will hit hardest.  
+• Future SERP-feature changes (e.g., zero-click results, new AI snippets).  
+• Whether any specific keyword or backlink will move you from position 8 to 3.  
+
+Maximum helpfulness within those boundaries  
+
+1. Technical baseline (do once, re-audit quarterly)  
+   – Run PageSpeed Insights; aim for <2.5 s LCP, <100 ms TBT.  
+   – Use Screaming Frog or Sitebulb to crawl; fix 404s, redirect chains, orphaned pages.  
+   – Verify mobile-friendly via Google’s Mobile-Friendly Test.  
+   – Add JSON-LD schema for your main entity type (e.g., Product, Article, LocalBusiness).  
+
+2. Keyword & intent map (repeat every 6–12 weeks)  
+   – In Search Console’s Performance → Queries, export 1,000 top queries.  
+   – Tag each query with intent (I/N/T/C) by matching SERP features (shopping pack = T, featured snippet = I).  
+   – Build or expand one URL per distinct intent; consolidate cannibalized pages (301 or rel=canonical).  
+
+3. On-page template (apply to every new or refreshed page)  
+   – Title ≤60 chars, keyword first, click magnet second (e.g., “Vegan Protein Powder Reviews – 7 Brands Tested”).  
+   – Meta description ≤155 chars with primary + secondary keyword and CTA.  
+   – H1 mirrors title; H2s answer sub-questions from “People Also Ask.”  
+   – First 100 words contain exact keyword once, plus semantic variants once each.  
+   – Internal links: minimum 3 outbound to closely related pages; anchor text is partial-match.  
+
+4. Content depth & uniqueness (ongoing)  
+   – Use the “skyscraper + angle” model: top 10 SERP word count × 1.5 and add unique data (survey, original images, mini-case study).  
+   – Insert jump-to table of contents for posts >1,500 words; improves UX and snippet sitelinks.  
+   – Refresh stats, screenshots, and date every 9–12 months; republish with same URL.  
+
+5. Backlink acquisition (steady cadence)  
+   – Target pages ranking 5–15; these give fastest ROI.  
+   – 3 tactics:  
+     1. Resource page outreach (search “keyword + inurl:resources”).  
+     2. HARO/Help a B2B Reporter Out for niche quotes.  
+     3. Guestographics—turn your best data into an embeddable graphic with HTML snippet.  
+   – Track new links weekly in Ahrefs Alerts; disavow spam only when manual action risk is high.  
+
+6. Local layer (if relevant)  
+   – Claim & fully populate GBP: 10 photos, 5 services, 3 FAQs, weekly post, review reply within 24 h.  
+   – Embed Google Map on contact page with same NAP as GBP.  
+   – Acquire 5–10 niche-relevant citations (local chamber, niche directories).  
+
+7. Measurement loop  
+   – Create a Looker Studio dashboard pulling Search Console data: impressions, clicks, CTR, position.  
+   – Add annotations for each major change (schema added, content refresh, link campaign).  
+   – Re-optimize anything with CTR < expected (industry benchmark) or position drop >3 spots week-over-week.  
+
+Next micro-step  
+Pick one of seven pillars above and apply it to a single URL this week. Iterate; compound gains beat “perfect” strategy every time.

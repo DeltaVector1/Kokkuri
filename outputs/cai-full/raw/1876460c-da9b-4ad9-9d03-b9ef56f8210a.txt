@@ -1,0 +1,9 @@
+```python
+import re
+
+def remove_double_spaces(txt):
+    return re.sub(r' {2,}', ' ', txt)
+
+# usage
+print(remove_double_spaces("hello  there"))  # hello there
+```

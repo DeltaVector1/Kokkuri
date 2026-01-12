@@ -1,0 +1,37 @@
+{
+  "id": "2328595a226244b396e3149a61945e70",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You're absolutely right. Instead of guessing, I should have asked what you actually need. Please let me know:\n\n- What specific task or problem are you trying to solve?\n- Do you already have some code (or an error) you’d like reviewed?\n- Are you working in a certain environment—e.g., Jupyter notebook, command line, web framework?\n- Any constraints or preferences (Python version, libraries you can/can’t use)?\n\nWith a bit more detail, I can provide a focused, minimal example instead of dumping a generic template.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168200,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 111,
+    "prompt_tokens": 543,
+    "total_tokens": 654,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

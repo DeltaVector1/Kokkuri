@@ -1,0 +1,37 @@
+{
+  "id": "ec058a90dfcb4265bef6800f1c47e3ad",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Good start, but the draft still needs work.\n\n1. You say Hamlet’s language becomes “concrete,” yet you only skim the surface. Quote the line “twenty thousand … fight for a plot / Whereon the numbers cannot try the cause” and point out the hard numbers (“twenty thousand”), the diminutive noun (“plot”), and the military jargon (“fight for”). That’s how you prove the shift from dreamy vagueness to tactical precision.\n\n2. You mention an “exclamatory” line, but you don’t show it. Quote and punctuate correctly: “O, from this time forth, / My thoughts be bloody, or be nothing worth!” Then call the device—note the abrupt imperative and the oxymoron “nothing worth,” which yokes value to violence. Don’t just label it “determination”; unpack the rhetoric.\n\n3. You call the soliloquy Hamlet’s “last,” but it’s not; Act 5 still awaits. Fix the inaccuracy.\n\n4. You say he “directly names those who have wronged him,” but the line lists the crimes, not the culprits. State it straight: he cites “a father killed, a mother stained,” not Claudius or Gertrude by name. Precision matters.\n\n5. Finally, stop repeating “Hamlet shows determination” without showing the contrast. One sentence: in “To be,” verbs like “suffer,” “grunt,” and “sweat” depict stasis; here verbs like “take,” “stake,” and “be bloody” propel action. That contrast, not the adjective “determined,” proves the shift.\n\nFix those details and your argument will actually land.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168984,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 352,
+    "prompt_tokens": 1230,
+    "total_tokens": 1582,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

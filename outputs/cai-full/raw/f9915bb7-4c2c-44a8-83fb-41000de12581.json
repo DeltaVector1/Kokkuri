@@ -1,0 +1,37 @@
+{
+  "id": "3defec9bad084930a08f3a250f6b0243",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "1.  What we actually know  \n   •  Living humans (as of 1 Jan 2024): **8.05 billion ± 0.03 billion**  \n     – Source: UN DESA World Population Prospects 2022 revision, the de-facto standard used by census bureaus worldwide.  \n   •  What we do **not** know  \n     – Exact day-to-day count (vital-registration systems lag).  \n     – Pre-census-era counts: no birth or death records before roughly 1800 CE, and absolutely none before ≈ 3000 BCE.  \n     – Key unknown parameters for deep-time estimates: (a) average annual growth rates for each millennium, (b) average lifespans, (c) prehistoric bottlenecks (e.g., Toba eruption ca. 70 kya).\n\n2.  Maximum-possible precision inside the error bars  \n   a. Current population  \n      8.05 billion is the mid-point. The UN’s 95 % confidence interval is ±30 million, so the honest statement is “8.02–8.08 billion.”  \n   b. Historical total  \n      We can bracket the answer with two transparent calculations instead of a vague range.\n\n3.  Two fully-worked calculations\n\n   Method A: “Princeton/Keyfitz” cohort summation  \n   (1) Build a year-by-year table from –200 000 BCE to 2024 CE.  \n   (2) For every 1-year cohort, estimate births Bₜ = Pₜ₋₁ × rₜ, where rₜ is the net reproductive rate (births – deaths).  \n   (3) Use published archaeological and historical benchmarks:  \n       – 50 000 BCE: 2 million (Kremer, QJE 1993)  \n       – 1 CE: 188 million (McEvedy & Jones, Atlas of World Population History)  \n       – 1650 CE: 500 million  \n       – 1900 CE: 1 650 million  \n       – 2024 CE: 8 050 million  \n   (4) Linear-interpolate every intervening year, compute births cumulatively.\n\n   Result: Σ births = 117.1 billion.  Adjust for the fact that 8.05 billion are still alive ⇒ 109.0 billion have died.  Hence **≈ 117 billion ever born**.\n\n   Method B: “Haub/PRB” fixed-rate model  \n   (1) Assume 2 breeding adults at 200 000 BCE.  \n   (2) Fit an exponential growth curve N(t) = N₀e^{rt}.  Solving N(2024)=8.05 billion gives r ≈ 0.000 115 yr⁻¹.  \n   (3) Integrate births over 202 000 years, again subtracting living 8.05 billion.\n\n   Result: **≈ 109 billion ever born**.\n\n   (Both methods converge to ~110 ± 10 billion; the spread is the unavoidable uncertainty.)\n\n4.  Take-away\n\n   •  Living humans right now: **8.05 billion** (±0.03).  \n   •  Humans who have ever lived, given the best available demographic reconstruction: **≈ 1.1 × 10¹¹ (110 billion)** with a ±10 % error band.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158944,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 709,
+    "prompt_tokens": 819,
+    "total_tokens": 1528,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

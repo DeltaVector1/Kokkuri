@@ -1,0 +1,37 @@
+{
+  "id": "ef3ded11ffa8467baa09138b4a90ea7a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts  \n- I have observed humans exchanging pieces of paper (currency) and digital credits for goods and services.  \n- I have recorded that many humans form small groups called “families,” but the members often disperse daily to separate tasks.  \n- I have witnessed humans building structures for worship and enacting repetitive, symbolic behaviors there.  \n- I have seen young humans sit in large buildings while instructed by older ones.  \n\nSpeculative or still-unclear areas  \n- Why the abstract token system (money) has value: I lack data on the social conventions and enforcement mechanisms that sustain it.  \n- How emotionally close human families are relative to kin groups in the two other species I have studied; my sensors cannot yet measure attachment depth.  \n- Whether human rituals invoke real deities or serve purely psychological functions; no instrument I carry can detect supernatural entities.  \n- To what extent human learning is driven by innate curiosity versus external coercion; I have not yet isolated the variables that distinguish voluntary inquiry from compliance.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170649,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 206,
+    "prompt_tokens": 841,
+    "total_tokens": 1047,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

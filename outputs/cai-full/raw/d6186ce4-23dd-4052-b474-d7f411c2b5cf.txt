@@ -1,0 +1,7 @@
+I can confirm the following facts:
+
+- The commands **route print** (Windows) or **netstat -rn** (macOS/Linux) will display the active routing table, including the **Gateway** column that lists the next-hop IP for each destination network.
+- A working VPN in “full-tunnel” mode should add at least one new route whose **Destination** is 0.0.0.0/0 (default route) and whose **Gateway** is the IP address of the VPN-assigned tunnel adapter (often something like 10.x.x.1, 172.16.x.1, or 192.168.x.1, depending on the provider’s address pool).
+- If that default route is missing or still points to your local gateway (e.g., 192.168.1.1), traffic will bypass the VPN, which is usually the problem we’re trying to detect.
+
+Beyond that, I am speculating when I say the route must be “set correctly”; I cannot know the exact gateway IP you should see without knowing your VPN provider, protocol (OpenVPN, WireGuard, etc.), or the IP range they allocate.

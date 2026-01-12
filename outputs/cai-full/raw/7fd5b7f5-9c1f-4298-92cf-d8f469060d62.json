@@ -1,0 +1,37 @@
+{
+  "id": "28878625a4394048b7fcec9c75b96b36",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Defensive programming in Python is about writing code that anticipates misuse, bad data, and changing environments so that failures are caught early and handled gracefully. Below are five patterns I’ve found effective—each includes concise examples and a note on where the technique reaches its limits.\n\n1. Input validation\n   Purpose: Reject or coerce anything that doesn’t match the contract.\n   Limitation: It can’t cover every conceivable misuse; domain-specific rules often outgrow generic checks.\n\n   ```python\n   def add_numbers(a: float, b: float) -> float:\n       if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):\n           raise TypeError(\"Both arguments must be numeric\")\n       return a + b\n   ```\n\n2. Explicit exception handling\n   Purpose: Keep the program alive when expected failures occur.\n   Limitation: Over-broad `except` blocks can mask real bugs; catching blindly trades resilience for opacity.\n\n   ```python\n   def safe_divide(a, b):\n       try:\n           return a / b\n       except ZeroDivisionError:\n           return float('inf')   # signal special value instead of hiding the problem\n   ```\n\n3. Type conversion up-front\n   Purpose: Fail fast if the caller gives unusable data.\n   Limitation: Implicit conversion rules (e.g., `float(\"1e3\")`) may surprise users who expect strictness.\n\n   ```python\n   def parse_port(value: str) -> int:\n       try:\n           port = int(value)\n       except ValueError:\n           raise ValueError(\"Port must be an integer string\") from None\n       if not 0 < port < 65536:\n           raise ValueError(\"Port must be between 1 and 65535\")\n       return port\n   ```\n\n4. Edge-case logic\n   Purpose: Prevent silent corruption when inputs hit boundary conditions.\n   Limitation: As edge cases multiply, the guard logic itself becomes a source of complexity and bugs.\n\n   ```python\n   def is_even(n: int) -> bool:\n       if n < 0:\n           n = -n          # normalize\n       return n % 2 == 0\n   ```\n\n5. Observability through logging\n   Purpose: Make runtime behavior visible for debugging and auditing.\n   Limitation: Logging can leak sensitive data or drown operators in noise if not tuned.\n\n   ```python\n   import logging\n   logging.basicConfig(level=logging.INFO)\n\n   def process_data(data):\n       if not isinstance(data, list):\n           raise TypeError(\"Expected a list\")\n       logging.info(\"Processing %d items\", len(data))\n       # ...actual processing...\n   ```\n\nThese patterns make code more robust, but none is absolute armor. Validation can’t foresee every misuse, exception handling can conceal real defects, and too many safety checks can obscure the core logic. Use them deliberately—add checks where the cost of failure is high, keep them minimal where the blast radius is small, and revisit them as requirements evolve.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173434,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 618,
+    "prompt_tokens": 966,
+    "total_tokens": 1584,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

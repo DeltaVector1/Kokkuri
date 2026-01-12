@@ -1,0 +1,37 @@
+You’re right—let’s do better.
+
+1. **Ask, don’t assume.**  
+   A single line like  
+   ```text
+   What specific Python problem are you working on right now?
+   ```  
+   would have prevented the whole “text-game tutorial” detour.
+
+2. **Target the next real hurdle.**  
+   Most beginners who already know `print` and `input` trip over:  
+   - repeating a prompt until they get valid input  
+   - cleanly branching without nested `if` hell  
+   A concise, reusable snippet such as  
+   ```python
+   def ask(prompt, valid):
+       while True:
+           ans = input(prompt).strip().lower()
+           if ans in valid:
+               return ans
+           print(f"Please enter one of {', '.join(valid)}.")
+   ```  
+   is far more helpful than re-explaining how to open IDLE.
+
+3. **Address edge cases explicitly.**  
+   Instead of the vague “add more levels,” say:  
+   - Use a dictionary to map room names to descriptions and exits.  
+   - Store player state in a simple dataclass or dict so you can save/load later.
+
+4. **Tone down the filler.**  
+   Drop “Awesome!” and the five-step “Setting Up” preamble. A respectful, neutral tone wastes less of the user’s time.
+
+Concrete next questions to ask the user:  
+- Are you stuck on input validation, data structures, or something else?  
+- What have you already tried, and what error or behavior surprises you?
+
+If the user really does want a text adventure, we can now proceed with those details instead of re-explaining `print("Hello")`.

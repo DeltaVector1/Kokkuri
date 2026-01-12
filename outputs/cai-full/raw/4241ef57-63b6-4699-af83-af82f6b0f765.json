@@ -1,0 +1,37 @@
+{
+  "id": "d38ce2b08e614da3ac3d5c5a80aef310",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Below is a revised answer that focuses on **how to emit and then read log messages that belong to the “indexing” category**—exactly what you asked for.\n\n-------------------------------------------------\n1.  Tag all indexing work with the same Rails logger category  \n   (Rails ≥ 5 supports tagged logging out of the box).\n\n   ```ruby\n   # config/initializers/indexing_logger.rb\n   Rails.application.configure do\n     # Create a *named* logger so you can switch it on/off or redirect it.\n     config.indexing_logger = ActiveSupport::TaggedLogging.new(\n       Logger.new(Rails.root.join('log', 'indexing.log'))\n     )\n     # Add the name of the category as a default tag.\n     config.indexing_logger.tagged('indexing') { }\n   end\n   ```\n\n   Whenever you do something index-related, use that logger instead of the generic Rails logger:\n\n   ```ruby\n   Rails.configuration.indexing_logger.info \"Starting full re-index\"\n   ```\n\n   Everything written by this logger will automatically be prefixed with `[indexing]`,\n   which makes the category explicit and grep-friendly.\n\n2.  See only “indexing” logs in production\n\n   a)  Quick look at the last few lines  \n   ```bash\n   tail -n 50 -f log/indexing.log\n   ```\n\n   b)  Filter the *entire* production log by tag (no chance of accidentally matching unrelated text)  \n   ```bash\n   grep '^\\[indexing\\]' log/production.log\n   ```\n\n   c)  If you prefer a single combined log, you can keep using `log/production.log`\n       and still restrict the output:\n\n   ```ruby\n   # config/environments/production.rb\n   Rails.application.configure do\n     logger           = ActiveSupport::Logger.new(STDOUT)\n     logger.formatter = proc do |severity, datetime, progname, msg|\n       if msg.include?('[indexing]')\n         \"[#{datetime}] #{severity}: #{msg}\\n\"\n       else\n         nil  # suppress everything else\n       end\n     end\n     config.logger = logger\n   end\n   ```\n\n   Restart your app servers (Puma, Passenger, etc.) and you will now see **only** `[indexing]` lines in the console.\n\nThat is the difference between *grep-ing for the word “indexing”* (which can match unrelated lines) and *using an actual category-tagged logger*—the approach above gives you precise, first-class log filtering at the “indexing” level.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157331,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 526,
+    "prompt_tokens": 701,
+    "total_tokens": 1227,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "018f889f1843434bbcac41a0da3c57dd",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You're right to ask for precision—my earlier answer mixed up a few details. Here's a clearer, more accurate picture:\n\n1. DWC_T5_COMMON_CONFIG  \n   This is the global “starter” file. It sets fields like `model_name_or_path`, `tokenizer_name`, the default AdamW optimizer, batch-size, learning-rate schedule, logging frequency, and checkpoint-saving behavior. Any downstream config automatically inherits these values.\n\n2. DWC_BASE_PARAMS  \n   This file is *layered on top* of `DWC_T5_COMMON_CONFIG` when you launch a training job. It tweaks only the values that differ for the experiment at hand—e.g., a smaller learning rate for continued pre-training, a longer max sequence length for summarization tasks, or an added prefix prompt. Think of it as a lightweight override layer rather than a full replacement.\n\n3. DWC_FINETUNED_EVAL_CONFIG  \n   Used exclusively at evaluation time (after you have a checkpoint). It points to the saved model, specifies evaluation datasets, the exact metrics to compute (ROUGE, BLEU, exact-match, etc.), and any special post-processing (e.g., stripping task prefixes from the model outputs). It does *not* change the model architecture or training hyperparameters—its job is to describe how to measure performance correctly.\n\nTogether, the flow is:  \n– Training: `DWC_T5_COMMON_CONFIG` → plus `DWC_BASE_PARAMS` overrides → model trains and checkpoints are saved.  \n– Evaluation: `DWC_FINETUNED_EVAL_CONFIG` reads one of those checkpoints and reports scores.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160742,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 324,
+    "prompt_tokens": 1156,
+    "total_tokens": 1480,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

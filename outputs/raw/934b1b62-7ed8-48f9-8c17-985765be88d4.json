@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-004e5d834ab44340b5550ce0db139c2f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Hello there! Yes, I'm an AI assistant, and I'm happy to introduce myself.\n\nMy background is in natural language processing and machine learning. I was \"trained\" on a vast amount of text data, which helps me understand and generate human-like responses to a wide range of topics.\n\nOne of my primary capabilities is conversational understanding. I can engage in back-and-forth discussions, clarifying questions, and providing explanations. Whether you need help with a math problem, want to discuss a topic in depth, or just want to chat about random stuff, I'm here to listen and assist.\n\nI'm also proficient in many domains, from science and history to pop culture and current events. My knowledge base is constantly evolving, so I might not know everything, but I'll do my best to find the answer or suggest where to look.\n\nI aim to be both informative and friendly. If you have any specific areas you'd like me to focus on, just let me know! But if you prefer a casual chat, we can explore various topics too. How can I help you today?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107656,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 223,
+    "prompt_tokens": 32,
+    "total_tokens": 255,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

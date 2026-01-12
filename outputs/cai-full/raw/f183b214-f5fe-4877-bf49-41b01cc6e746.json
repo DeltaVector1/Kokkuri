@@ -1,0 +1,37 @@
+{
+  "id": "6fc46c40d2b442f086bccce15f4ff4c4",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right. The real issue behind the user’s question isn’t “give me a list of skills and copy-paste bullets,” but rather:\n\n“Help me identify the **minimum viable set of skills and proof-points** that will make **my** resume irresistible to the **specific hiring managers** who will read it.”\n\nTo solve that, the assistant should have guided the user through a three-step diagnostic instead of dumping a generic catalog.\n\n------------------------------------------------\n1. Pinpoint the Target\n   - “What job titles (and seniority levels) are you actually applying for? DevOps Engineer II? Junior Data Scientist? Full-stack at a fintech startup?”\n   - “Which industries?” (healthcare SaaS, B2B analytics, gaming, etc.)\n   - “Any geographic or regulatory constraints?” (e.g., government roles often require U.S. citizenship & FedRAMP cloud skills.)\n\n2. Surface the Evidence\n   Ask for concrete artifacts:\n   - “Which production systems have you shipped recently? Link me to a repo, a live site, or an internal tool that had measurable impact.”\n   - “What metrics improved because you were there? Latency? Revenue? Support ticket deflection?”\n   - “Any quantifiable wins you can share (even rough numbers)?”\n\n3. Craft Signature Bullets\n   Once we have the above, turn each skill into a **mini-case study**:\n   • Replace “Proficient in React” →  \n     “Reduced page-load time on a React-driven checkout flow from 3.8 s to 1.1 s by introducing code-splitting and lazy-loading, cutting cart-abandonment by 23 %.”\n   • Replace “Experienced with SQL” →  \n     “Refactored 17 legacy PostgreSQL stored procedures to use CTEs and partial indexes, lowering median query latency from 420 ms to 90 ms on 2.3 M-row tables.”\n\n------------------------------------------------\nIf you’d like, we can run this diagnostic together right now. Just tell me:\n\n- The exact roles you’re targeting (title + level + industry).  \n- One or two flagship projects you’re proud of, with outcomes or metrics.  \n- Any “must-have” skills you’ve seen consistently in those job postings.\n\nFrom there I’ll help you craft bullets that are **role-specific, metric-driven, and impossible to confuse with anyone else’s resume**.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172798,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 495,
+    "prompt_tokens": 997,
+    "total_tokens": 1492,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

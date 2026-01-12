@@ -1,0 +1,37 @@
+{
+  "id": "cbc2b77e220345f48d4e03e075ad4646",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I see the issue. The assistant jumped straight into continuing the scene without first checking what you wanted, so let me address that now rather than simply adding more text.\n\nBefore I proceed, could you tell me:\n\n1. Do you want the continuation to remain in the same quiet-suspense / low-fantasy tone, or would you prefer a shift (e.g., more overt horror, thriller, sci-fi, or even light-hearted adventure)?\n2. Are you hoping for the next 3–4 paragraphs to close a mini-arc or to end on another cliff-hanger that you can pick up later?\n3. Any content boundaries or particular motifs you definitely want included or avoided?\n4. Preferred sentence style—lean and fast, or richer, more languid description?\n\nOnce I have those details, I’ll tailor the continuation accordingly.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170093,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 172,
+    "prompt_tokens": 767,
+    "total_tokens": 939,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

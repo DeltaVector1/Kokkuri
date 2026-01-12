@@ -1,0 +1,37 @@
+{
+  "id": "4aff53040951407f8eee6e625efe35e6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Wikipedia is generally classified as a **secondary source**.\n\n- **Primary sources** present original material—research data, court transcripts, interview transcripts, raw statistics, or firsthand diary entries.  \n- **Secondary sources** pull together, analyze, or summarize such material. Wikipedia does exactly that: editors distill facts from books, journal articles, statutes, and other documents, then weave them into a concise, neutral overview.\n\nThus, Wikipedia’s own article about Wikipedia is a tertiary-level summary (a “secondary” of secondaries). If you need the underlying evidence, the footnotes can sometimes help, but they may lead to pay-walled journals, broken links, or additional secondary works rather than true primaries. Always verify before relying on any citation chain.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165012,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 480,
+    "total_tokens": 632,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

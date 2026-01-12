@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-eecb96c21bcb48a796a71343ffeee190",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Older adults are working longer, with participation rates for 65-74 year olds doubling for men and tripling for women since the 1970s. This trend is driven by factors like better health, changes in Social Security and retirement plans, and evolving attitudes toward work versus retirement (BLS 2008, Costa 1998, Czaja 2006, Shultz & Wang 2011). The aging workforce requires organizations to accommodate older workers' needs, yet it offers opportunities to leverage their skills, experience, and institutional knowledge (Carstensen 1992, James et al. 2011, Valcour 2013).",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107965,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 272,
+    "total_tokens": 424,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

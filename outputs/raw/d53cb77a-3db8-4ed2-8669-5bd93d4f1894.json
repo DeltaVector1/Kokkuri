@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-ba6358f9d2344f82952193b422ab1dcb",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Você está enfrentando um problema de formatação ao tentar usar o comando `mark` para destacar palavras em vermelho como \"muito tupperware\" em Discord ou em outro lugar? Aqui está o que pode estar acontecendo:\n\n1. **Formatação incorreta do texto**: Quando você digita `\"<mark>texto em vermelho</mark>\"` no Discord, normalmente o texto **aparece como **texto em vermelho**, não exatamente como \"muito tupperware\". Isso ocorre porque o Discord não suporta **formatação de texto com tamanhos ou cores específicas** dentro do comando `<mark>`.\n\n2. **Interpretação como texto estático**: O Discord pode interpretar o texto dentro do `<mark>` como apenas texto a ser destacado, mas não como uma palavra específica.\n\n   Por exemplo, se você digitar:  \n   ```markdown\n   Eu **comprei** um **muito tupperware**.\n   ```\n   Sairá algo como:  \n   ```discord\n   Eu **comprei** um **muito tupperware**.\n   ```\n   Mas \"muito tupperware\" não será alterado, apenas a palavra \"comprei\" será em **negrito**.\n\n3. **Problemas com código auto-formatação**: Se você está usando um bot que formata texto automaticamente, ele pode **não aplicar cores específicas** às palavras dentro do `<mark>`. Alguns bots usam apenas **negrito** para destacar.\n\n4. **Limitações do Discord**: O Discord **não permite formatação avançada** dentro de mensagens simples. Somente em embeds ou usando comandos de formato simples (como **negrito, itálico**).\n\n**Como resolver?**  \n- Use **linguagem simples** para destacar: `\"Eu comprei um <em>muito tupperware</em>\"` (embora ainda não altere a cor).  \n- Se precisa de cor, tente usar **embeds** ou um bot que suporte **texto colorido** (alguns bots como `Dark` ou extensões como `TextFormatter` permitem isso).  \n- Para efeitos de **texto exagerado**, use emojis como `🚫tupperware🚫` ou adicione letras maiúsculas: `MUITO TUPPERWARE`.\n\nDessa forma, você consegue o **efeito pretendido** sem depender apenas de formatação de texto básica. Se quiser ajuda específica para um bot ou plataforma, avise!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108200,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 546,
+    "prompt_tokens": 56,
+    "total_tokens": 602,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

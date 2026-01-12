@@ -1,0 +1,37 @@
+{
+  "id": "1c8c7b56d6d24786a252e4405f7ea83a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I see why you flagged the first reply: I drifted into “helpful-teacher” mode—adding color-coding, mini-explanations, and background notes—when your original request was literally just to label each token with its part of speech.  \nA single comma-separated list of the nine labels would have checked the box and been maximally terse.  \nMy instinct to elaborate turned the response from minimalist to maximalist, which was the opposite of what the literal wording invited.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156834,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 466,
+    "total_tokens": 565,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

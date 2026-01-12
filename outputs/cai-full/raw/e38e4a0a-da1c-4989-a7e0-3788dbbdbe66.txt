@@ -1,0 +1,14 @@
+Neat little problem—counting the 1-bits is like peeking at the soul of a number.  
+Here’s what you need and why it matters:
+
+```python
+def count_ones(n: int) -> int:
+    """Return the Hamming weight (number of 1 bits) of an integer."""
+    return n.bit_count()          # Python 3.8+ shortcut
+    # For older versions: return bin(n).count('1')
+    # Classic bit-hack: return sum(int(d) for d in bin(n)[2:])
+```
+
+The built-in `bit_count()` (or `__builtin_popcount` in C) is the fastest, but the loop-and-shift method you saw earlier works everywhere and teaches how the bits themselves behave.
+
+Are you profiling performance, studying bit-twiddling tricks, or solving a larger algorithmic puzzle? Happy to dig deeper if that helps your next move.

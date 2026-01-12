@@ -1,0 +1,53 @@
+Let's break down this Python code step-by-step to understand how it works.
+
+### 1. Importing random module
+The first line:
+```python
+import random
+```
+This line allows us to use the `random` module, which provides functions to generate random numbers.
+
+### 2. Setting up the game
+The next section:
+```python
+print("Welcome to the number guessing game!")
+number = random.randint(1, 100)
+guess = None
+```
+- First, it welcomes the player to the game.
+- `random.randint(1, 100)` generates a random integer between 1 and 100 (inclusive), which becomes the "secret" number.
+- `guess = None` initializes the variable to store the user's guess. This is a good practice, as it avoids potential errors if the user guesses first.
+
+### 3. Main game loop
+The while loop:
+```python
+while guess != number:
+    guess = input("Guess a number between 1 and 100: ")
+    guess = int(guess)
+```
+This is the main interactive part of the game:
+- Uses `input()` to get the user's guess as a string.
+- Converts the string to an integer using `int(guess)`.
+- If the guess is not correct, it continues the loop.
+
+### 4. Feedback loop
+- If `guess < number`, prints "Too low, try again!"
+- If `guess > number`, prints "Too high, try again!"
+- These messages guide the player to make better guesses.
+
+### 5. End of the game
+```python
+print("Congratulations, you guessed the number", number, "correctly!")
+```
+- Once the player guesses the correct number, it congratulates them with the final answer.
+
+### What happens when you run the code?
+
+1. **Welcome message**: The user is greeted and asked to start the game.
+2. **Random number generation**: The game picks a random number between 1 and 100.
+3. **User guess**: The player inputs a guess.
+4. **Validation**: The program checks if the guess is within the correct range.
+5. **Feedback**: Based on the comparison, the program provides either "Too low," "Too high," or "Correct!" feedback.
+6. **Victory**: If the user guesses correctly, they're told they won.
+
+This code is simple and interactive, making it easy for users to play and learn about guessing games. It's a classic example of how you can use Python's random module for games and educational purposes.

@@ -1,0 +1,37 @@
+{
+  "id": "c5909ccb6a16477595dd2aefd5384fbb",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts (no hedging necessary)\n\n1. The Python standard library already ships with the following, fully-documented debugging aids:\n   • pdb – an interactive command-line debugger  \n   • faulthandler – dumps stack traces on segfaults  \n   • logging – a configurable logging framework  \n   • traceback – programmatic access to exception frames  \n   • sys.excepthook – hook that runs on every unhandled exception  \n\n2. Every mainstream desktop IDE (VS Code, PyCharm, Wing, Visual Studio, Spyder) and most popular editors (Vim, Neovim, Emacs, Sublime Text) expose the CPython debug protocol called “Debug Adapter Protocol (DAP)” via an extension or plugin.  All of them implement the same set of commands: set_breakpoint, continue, step-over, step-into, step-out, evaluate, watch, threads, stackTrace, scopes, variables.\n\n3. The CPython runtime exposes a C-level debugging API (`PyEval_SetTrace`, `sys.settrace`) that is stable since Python 2.2.  Any third-party debugger (py-spy, epdb, pudb, remote-pdb) ultimately calls this API.\n\n4. Since Python 3.7, breakpoint() is a builtin that dispatches to whatever debugger is registered in PYTHONBREAKPOINT; by default that is pdb.  You can shadow it with your own callable, including remote debuggers.\n\nUnknowns / subjective territory (where opinions vary)\n\n• Which debugger feels “best” to a particular human brain (CLI vs GUI, keyboard shortcuts, etc.)  \n• Whether an organization will approve cloud-based remote debugging (e.g., debugpy over SSH) for security reasons  \n• Exact performance hit of a debugger on a tight loop (depends on CPU, OS, Python build flags)  \n• Whether the bug is in Python code, an underlying C extension, or the interpreter itself (requires different tooling)\n\nMaximal helpfulness within the known boundary\n\nBelow is a compact, opinionated “cheat sheet” that exploits every single known fact above; no hedging, no “it depends.”  Pick the section that matches your runtime environment and run the commands verbatim.\n\n────────────────────────────────────────────\n1. One-liner for a failing script (CPython ≥ 3.7)\n```bash\npython -m pdb -c continue my_script.py arg1 arg2\n```\nIt stops exactly where the exception is raised; then use `l`, `p var`, `u`, `d`, `c`.\n\n2. IDE-style debugging without an IDE\n```bash\npip install --user pudb\npython -m pudb my_script.py\n```\nUse arrow keys + n/s/c/q; Esc for menu; `!` to drop to a REPL.\n\n3. Headless server / Docker container\na) Install\n```bash\npip install debugpy\n```\nb) Two-line patch at the top of the script:\n```python\nimport debugpy\ndebugpy.listen((\"0.0.0.0\", 5678)); debugpy.wait_for_client()\n```\nc) From your laptop:\n```bash\npython -m debugpy --connect 123.45.67.89:5678 --wait-for-client\n```\nAttach VS Code or any DAP client; breakpoints work exactly like local.\n\n4. Permanent non-stop logging (shipping logs to systemd-journal or file)\n```python\nimport logging, traceback, sys\nlogging.basicConfig(\n    level=logging.DEBUG,\n    format=\"%(levelname)s %(asctime)s %(pathname)s:%(lineno)d %(message)s\",\n    handlers=[logging.FileHandler(\"/tmp/app.log\"), logging.StreamHandler()]\n)\ndef log_exctype(exc_type, exc_value, exc_tb):\n    logging.critical(\"Uncaught exception\", exc_info=(exc_type, exc_value, exc_tb))\nsys.excepthook = log_exctype\n```\n5. Post-mortem of a hard crash (segfault)\n```python\nimport faulthandler, signal\nfaulthandler.register(signal.SIGUSR1)  # kill -USR1 <pid>\n```\nRun script; when it wedges, `kill -USR1 <pid>` and get a full native + Python stack in stderr.\n\n6. Zero-overhead flame graph for CPU hotspots (works in production)\n```bash\npip install py-spy\nsudo py-spy top --pid $(pgrep -f my_script)\n```\n7. Quick-and-dirty “trace every line”\n```python\nimport trace, sys\ntracer = trace.Trace(count=False, trace=True)\ntracer.runfunc(my_func, *args)\n```\n────────────────────────────────────────────\n\nHow to combine them in practice\n\n• Development laptop: step 2 (pudb) or VS Code debug adapter.  \n• Staging server inside Docker: step 3 (debugpy).  \n• Production service that must never stop: step 4 (logging) + step 5 (faulthandler) + step 6 (py-spy).\n\nAll commands above are deterministic and reproducible; no subjective guesswork involved.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173952,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 1050,
+    "prompt_tokens": 644,
+    "total_tokens": 1694,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

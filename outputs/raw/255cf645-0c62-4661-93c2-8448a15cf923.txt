@@ -1,0 +1,59 @@
+Sure, let's dive into that challenging physics problem together! Let's break it down step by step.
+
+### Problem: A 2000 kg truck is traveling at 20 m/s. It hits a wall and comes to a complete stop in 1 second. What is the force exerted on the truck by the wall?
+
+First, we need to calculate the truck's momentum. Momentum (p) is given by:
+
+\[ p = m \times v \]
+
+where \( m = 2000 \, \text{kg} \) and \( v = 20 \, \text{m/s} \):
+
+\[ p = 2000 \, \text{kg} \times 20 \, \text{m/s} = 40000 \, \text{kg·m/s} \]
+
+Now, the change in momentum is equal to the force (\( F \)) exerted by the wall over the time it takes for the truck to stop (1 second):
+
+\[ F \times t = \Delta p \]
+
+Since the truck stops in 1 second, \( t = 1 \, \text{s} \):
+
+\[ F = \frac{\Delta p}{t} = \frac{40000 \, \text{kg·m/s}}{1 \, \text{s}} = 40000 \, \text{N} \]
+
+So the force exerted by the wall is **40,000 newtons**.
+
+But wait, that's the average force. To find the **impulse** (force over time), we need to consider the acceleration:
+
+### Impulse (Force over time):
+
+The acceleration (\( a \)) is:
+
+\[ a = \frac{\Delta v}{\Delta t} = \frac{20 \, \text{m/s}}{1 \, \text{s}} = 20 \, \text{m/s}^2 \]
+
+The impulse (\( J \)) is then:
+
+\[ J = F \times t = F \times 1 \, \text{s} = 40000 \, \text{N} \cdot 1 \, \text{s} = 40000 \, \text{N·s} \]
+
+The average force is just the impulse divided by the time:
+
+\[ F_{\text{avg}} = \frac{J}{t} = \frac{40000 \, \text{N·s}}{1 \, \text{s}} = 40000 \, \text{N} \]
+
+So, **the force exerted by the wall is 40,000 newtons**, but the impulse of the force is 40,000 N·s.
+
+Want to check it using energy? The work done by the wall (force over distance) is the change in kinetic energy:
+
+\[ W = \Delta KE = \frac{1}{2}mv^2 \]
+
+But that's the same as calculating momentum change over distance (\( F \times s \)):
+
+\[ F \times s = \frac{1}{2}mv^2 \]
+
+Since \( W = F \times s \):
+
+\[ F = \frac{1}{2}mv^2 \]
+
+Substituting \( m = 2000 \, \text{kg} \) and \( v = 20 \, \text{m/s} \):
+
+\[ F = \frac{1}{2} \times 2000 \times 20^2 = \frac{1}{2} \times 2000 \times 400 = 40000 \, \text{N} \]
+
+Same result!
+
+Let me know if you want to tackle another part of the problem or clarify anything!

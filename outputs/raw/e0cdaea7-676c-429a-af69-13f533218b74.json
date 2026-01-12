@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-27b694fd72b74098973fbbbf3a270e58",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Let's break down the ratio you mentioned:\n\nFlour:   4 parts  \nSugar:   2 parts  \nEggs:    1 part  \nButter:  1.5 parts  \n\nFirst, convert the amounts to grams:\nFlour:   400g  \nSugar:   200g  \nEggs:    3 eggs (each ≈ 50g → 150g)  \n\nNow, let's calculate the butter amount:\n- Butter ratio to flour: 1.5:4 = 0.375:1  \n- Butter amount = 400g flour × 0.375 = **150g butter**  \n\nSo, based on your flour (400g), sugar (200g), and eggs (150g), you should use 150g of butter.\n\nLet me know if you want to verify this with another ingredient's weight!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109095,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 215,
+    "prompt_tokens": 83,
+    "total_tokens": 298,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

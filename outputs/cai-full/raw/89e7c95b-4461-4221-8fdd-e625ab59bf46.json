@@ -1,0 +1,37 @@
+{
+  "id": "f247714a96a144c0b2ace8e7af6e0708",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right to object. The preceding reply was too informal; it began with a conversational “No,” offered an apology that was unnecessary, and read like casual chat rather than a concise correction. A more fitting revision would simply acknowledge the critique and present the revised answer without filler or exaggerated courtesy.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168221,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 609,
+    "total_tokens": 669,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

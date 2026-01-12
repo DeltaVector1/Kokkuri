@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-4b10b79cb32b4fe28b20aeae283bb39d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here's a short story about a man named Alex:\n\nAlex was tired of his life in the city—his tiny apartment, the commute to the boring office job. One evening, he stared at his cluttered bookshelf and thought, \"What if I start over?\"\n\nSo he did the unthinkable. He listed his apartment online, sold his car, and cashed out his savings. With his newfound freedom, he loaded his few belongings into a campervan and set off across the country.\n\nDays turned into weeks as Alex drove through changing landscapes. He stayed at campsites, talked with strangers, and explored places he'd never seen before. One morning, he stopped at a farm and asked if he could help out. The farmer hired him—Alex learned to milk cows, tend the garden, and even fix old machinery.\n\nLife on the farm was slower, but more rewarding. He made friends with a local family, got to know the rhythm of the seasons. One day, he realized he'd found what he was looking for. He bought a piece of land nearby and built a small cabin with his own hands.\n\nYears later, Alex still drives his camper occasionally, but the farm is his home. He smiles when he thinks back to that moment of selling everything to chase a dream—because sometimes, starting over is exactly what you need.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109425,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 276,
+    "prompt_tokens": 36,
+    "total_tokens": 312,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

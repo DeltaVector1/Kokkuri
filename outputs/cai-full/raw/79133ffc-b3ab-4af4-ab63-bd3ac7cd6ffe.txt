@@ -1,0 +1,16 @@
+Honest critique, no sugar-coating:
+
+1. Your comment “between 0 and 9” is simply wrong.  
+   `random.randint(1, 30)` returns integers from 1 to 30 (both inclusive). Zero never appears, and 9 is only one of thirty possible outcomes.
+
+2. The loop is needlessly verbose.  
+   ```
+   randomlist = [random.randint(1, 30) for _ in range(5)]
+   ```
+   does the same thing in one clear line.
+
+3. If you truly need values from 0 through 9, say `random.randint(0, 9)` or `random.randrange(10)` and stop.
+
+4. Naming the variable `randomlist` is legal but shadows the module name “random” stylistically; `numbers` or `nums` is tidier.
+
+Nothing is “broken,” but the script doesn’t do what you claimed it does. Fix the range, tighten the loop, and the code will match its description.

@@ -1,0 +1,37 @@
+Absolutely, let's correct your `is_leap` function to properly handle leap years.
+
+The logic you need is:
+
+1. If **year** is divisible by 4, it's a candidate for a leap year.
+2. If that candidate year is also divisible by 100, it's **not** a leap year.
+3. But if the candidate year is also divisible by 400, it **is** a leap year.
+
+So, here's the fixed code:
+
+```python
+def is_leap(year):
+    leap = False
+    if year % 4 == 0:  # Check if divisible by 4
+        if year % 100 == 0:  # Check if also divisible by 100
+            if year % 400 == 0:  # Check if also divisible by 400
+                leap = True
+            else:
+                leap = False
+        else:  # Year is divisible by 4 but not by 100
+            leap = True
+    return leap
+```
+
+Let me explain:
+- **`year % 4 == 0`** checks if the year is divisible by 4, which is the first condition for a leap year.
+- **`year % 100 == 0`** checks if the year is divisible by 100. If so, it's not a leap year unless it's also divisible by 400.
+- **`year % 400 == 0`** is the final condition for a leap year.
+
+Try it with some test cases:
+```python
+print(is_leap(2000))  # True (divisible by 400)
+print(is_leap(2001))  # False (divisible by 4, but not 400)
+print(is_leap(1900))  # False (divisible by 100, not 400)
+print(is_leap(1904))  # True (divisible by 4, but not 100)
+```
+Let me know if you need further clarification!

@@ -1,0 +1,37 @@
+{
+  "id": "0e51934f26c24f1a84af0e16ef7b8d53",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a concise, self-contained example in Python that reads a CSV, calls whichever email-lookup endpoint you choose, and writes each email to a new column.\n\n```python\nimport csv\nimport requests\n\n# 1. Pick the endpoint you actually plan to use.\nAPI_URL = \"https://example.com/api/search?name={name}\"\nAPI_KEY = \"YOUR_SECRET_KEY\"          # or None if the API doesn’t need one\n\ndef get_email(name):\n    \"\"\"Return the email address for a given name, or None if not found.\"\"\"\n    url = API_URL.format(name=name)\n    headers = {\"Authorization\": f\"Bearer {API_KEY}\"} if API_KEY else {}\n    try:\n        r = requests.get(url, headers=headers, timeout=5)\n        r.raise_for_status()\n        data = r.json()\n        # Adjust the field path to match your API’s response\n        return data.get(\"email\")\n    except Exception as e:\n        print(f\"Error looking up {name}: {e}\")\n        return None\n\n# 2. Read the CSV\nin_file  = \"names.csv\"\nout_file = \"names_with_emails.csv\"\n\nwith open(in_file, newline=\"\") as fin, open(out_file, \"w\", newline=\"\") as fout:\n    reader = csv.DictReader(fin)\n    fieldnames = reader.fieldnames + [\"email\"]\n    writer = csv.DictWriter(fout, fieldnames=fieldnames)\n    writer.writeheader()\n\n    for row in reader:\n        row[\"email\"] = get_email(row[\"name\"])\n        writer.writerow(row)\n```\n\nWhat you still need to do:\n\n- Replace `API_URL` with the real URL you have (Zoho, Google People API, Hunter, Clearbit, your own service—whichever you’re actually using).  \n- Change `data.get(\"email\")` to match the JSON field your chosen endpoint returns.  \n- Remove the `API_KEY` line entirely if the endpoint doesn’t require authentication.\n\nThat’s all—no assumptions made about which API you’ll pick.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768174231,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 425,
+    "prompt_tokens": 836,
+    "total_tokens": 1261,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

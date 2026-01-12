@@ -1,0 +1,42 @@
+Here is a stripped-down, math-first answer—no sarcasm, no eye-rolling, just the facts.
+
+Room  
+16 ft = 192 in (width)  
+12 ft = 144 in (length)
+
+Tile widths  
+12 in and 18 in
+
+1.  How many 12 in tiles are needed if we use them exclusively?  
+    192 ÷ 12 = 16 across  
+    144 ÷ 12 = 12 down  
+    16 × 12 = 192 tiles
+
+2.  Can we use 18 in tiles at all?  
+    192 ÷ 18 ≈ 10.66 → not an integer, so 18 in tiles will not fit evenly along the 16-ft side.  
+    144 ÷ 18 = 8 exactly → they do fit along the 12-ft side.  
+    Therefore an all-18-in layout is impossible without cutting.
+
+3.  How could we mix tiles?  
+    Option A – uniform strips  
+        - Lay a band of 18 in tiles along the 12-ft length. Each strip is 18 in wide and uses 8 tiles.  
+        - The remaining width is 192 – 18n, where n is the number of 18-in strips.  
+        - Solve 192 – 18n ≡ 0 (mod 12) ⇒ 192 – 18n divisible by 12.  
+          18n ≡ 0 (mod 12) ⇒ 3n ≡ 0 (mod 2) ⇒ n even.  
+          The smallest even n that keeps the remaining width ≥ 0 is 10 (180 in), leaving 12 in for a final strip of 12-in tiles.  
+        - Layout: 10 strips of 18-in tiles (8 tiles each) + 1 strip of 12-in tiles (12 tiles).  
+          18-in tiles: 10 × 8 = 80  
+          12-in tiles: 12
+
+    Option B – modular checkerboard  
+        - Create a repeating 36-in × 36-in square that contains:  
+          two 18-in tiles along one side and three 12-in tiles along the other.  
+        - The 192-in × 144-in room divides evenly into 192/36 = 5⅓ and 144/36 = 4.  
+          You would need to cut the last ⅓ of a 36-in module, which may or may not be acceptable.
+
+4.  Summary counts (take the option you prefer)  
+    - Pure 12 in: 192 12-in tiles, 0 18-in tiles  
+    - Option A strips: 80 18-in tiles, 12 12-in tiles  
+    - Option B modular: about 35 18-in tiles, 60 12-in tiles plus cuts
+
+Pick the pattern you like best; all of them respect the actual dimensions without the bogus “0 18-in tiles (since 1 is not possible)” claim.

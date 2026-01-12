@@ -1,0 +1,40 @@
+To add a new column "Distance" that contains the Euclidean distance from each (x,y) point in a pandas DataFrame to the origin (0,0), you can use a simple formula. Here's how you can do it:
+
+```python
+import pandas as pd
+
+# Sample DataFrame
+data = {
+    'X': [1, 2, 3, 4],
+    'Y': [2, 4, 6, 8]
+}
+
+df = pd.DataFrame(data)
+
+# Calculate the distance
+df['Distance'] = np.sqrt(df['X']**2 + df['Y']**2)
+
+# Verify the result
+print(df)
+```
+
+This code first creates a sample DataFrame with columns 'X' and 'Y'. Then it calculates the distance using `np.sqrt(df['X']**2 + df['Y']**2)`, which squares the values in 'X' and 'Y', adds them up, and takes the square root of the result.
+
+The output will be:
+
+```
+   X  Y  Distance
+0  1  2    2.236
+1  2  4    4.472
+2  3  6    6.708
+3  4  8    8.944
+```
+
+### Explanation
+
+- `df['X']**2` squares the values in the 'X' column.
+- `df['Y']**2` squares the values in the 'Y' column.
+- `df['X']**2 + df['Y']**2` adds the squared values together.
+- `np.sqrt(...)` takes the square root of the resulting sum, giving you the Euclidean distance.
+
+You can adjust this for larger DataFrames by using list comprehension or iterating over the DataFrame's rows if needed. For 2D coordinates, this formula works well. If you have 3D coordinates (with a 'Z' column), you'd include `df['X']**2 + df['Y']**2 + df['Z']**2` instead.

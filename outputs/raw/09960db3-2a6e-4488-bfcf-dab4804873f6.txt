@@ -1,0 +1,55 @@
+To batch resize JPG files under 1MB, you can use a combination of image editing software or command-line tools. Here are a few efficient methods:
+
+### 1. **Using Adobe Lightroom**
+Lightroom is great for batch editing, including resizing.  
+  
+   - Open all your images in Lightroom.
+   - Select them all (ctrl+click on Windows, cmd+click on Mac).
+   - Go to **Library > Export Photos**.
+   - In the **Settings** tab, set **Image Format** to **JPEG**, and **Pixel Dimensions** to **1200 x 1200 pixels (or less)**. You can adjust as needed.
+   - Click **Export** and choose a **Destination**.
+   - The resized images will be saved, and you can batch upload them.
+
+### 2. **Using GIMP (free)**
+GIMP is another powerful option:
+  
+   - Open all images.
+   - Go to **File > Batch Process**.
+   - In the **Batch Process** dialog, set **Source** to **Selected Images**.
+   - Under **Output Settings**, set **Image Format** to **JPEG**.
+   - For **Resize**, use **Width (pixels)** and set a limit (like 1200 pixels).
+   - Click **Export**.
+
+### 3. **Using `convert` (command line, Linux/Mac)**
+For a quick, terminal-based solution:
+  
+   - Open terminal and navigate to your JPG folder.
+   - Use `convert` from ImageMagick:  
+     ```bash
+     for file in *.jpg; do
+       convert "$file" -resize 1200x1200\! "$file.webp"  
+       mv "$file.webp" "$file"  
+     done
+     ```
+     (Replace `1200x1200\!` with your preferred size.)
+   - This resizes and renames to JPEG.
+
+### 4. **Using `sips` (Mac only)**
+For MacOS users:
+  
+   - Open terminal in the folder.
+   - Use `sips -Z 1200` (replace "1200" with your desired size):
+     ```bash
+     for file in *.jpg; do
+       sips -z 1200 $file --out "$file.webp"
+       mv "$file.webp" "$file"
+     done
+     ```
+   - This resizes in place.
+
+### Recommendations:
+- **Quality:** Keep **Quality (JPEG)** around 80-90% to balance size and image quality.
+- **Format:** If the website accepts it, you can **convert to WEBP** for even smaller files (but not all sites support this).
+- **Backup:** Before resizing, consider making a copy of the originals.
+
+Let me know if you need a step-by-step for one specific software!

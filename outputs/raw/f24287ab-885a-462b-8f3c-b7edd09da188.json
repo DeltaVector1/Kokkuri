@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-298c20543b3543ae8a1eeca3d8762db6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Let's add 333, 333, and 334 step by step.\n\nFirst, add 333 + 333:\n\n333\n+ 333\n-------\n666\n\nNow, add the result to 334:\n\n666\n+ 334\n-------\nIt's easier to add one more digit at a time:\n\n666\n   (add 334: 666 + 4 = 700; carry 3)\n+  334\n-------\n  700\n   (carry + 3)\n   (add 300 + 3) = 303; carry 3\n  700\n   (9 + 3) = 12; carry 1\n  700\n   (1 + 3) = 4; carry 1\n  700\n   (0 + 1) = 1\n\nSo, the total is 1000 + 4 = **1004**.\n\nLet me break it down even more simply:\n\n- 333 + 333 = 666\n- 666 + 334 = 1000\n- Then add the 3, 4, and 1 (carries) to get 1004\n\nThere you have it—333 + 333 + 334 equals **1004**. I hope that helps!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108038,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 337,
+    "prompt_tokens": 30,
+    "total_tokens": 367,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

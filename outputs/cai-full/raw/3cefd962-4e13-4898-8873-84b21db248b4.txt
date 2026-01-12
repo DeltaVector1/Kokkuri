@@ -1,0 +1,12 @@
+The core idea is fun, but three design choices feel off-balance and will keep the game from working the way you intend.
+
+1. 100 squares vs. 10 special squares  
+   A 10 × 10 grid is huge for only ten targets. 90 % of the board is empty filler, so the early turns feel aimless. You could tighten the space—say, 6 × 6—or raise the special-tile count.
+
+2. The “undo” rule is almost impossible to police  
+   A move can undo progress in many subtle ways (blocking a later slide path, closing a future placement spot, etc.). Players will argue about what counts as “undoing,” and the threat of an instant loss will make them play ultra-conservatively. Consider replacing it with a gentler penalty—perhaps the piece that caused the “undo” is simply removed from the board.
+
+3. Coin-sliding is too weak to matter  
+   A single random slide is rarely enough to change a piece’s destination in a meaningful way. After ten turns you will still have ten pieces sitting close to where they were originally dropped, because the slide either keeps them in place (edge/occupied) or nudges them one square. To make placement feel less dominant, let the slide distance scale (e.g., choose 1–3 squares), or allow the player who placed the piece to decide the direction after seeing the coin result.
+
+These aren’t fatal flaws, but they will show up on the very first playtest.

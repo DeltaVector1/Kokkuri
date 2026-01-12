@@ -1,0 +1,22 @@
+Here’s a consistent revision. I’ll stick to **plain facts** and explicitly note where environment or personal preference can change the answer.
+
+---
+
+If you’re looking for a **first Python project**, pick something that (1) runs locally with minimal setup and (2) excites you enough to finish it. Below are three concrete, factually accurate options—choose any one, then iterate.
+
+1. Web development  
+   • Build a tiny **Flask** (not GitHub Pages) web app—e.g., a “to-do list” that stores tasks in memory.  
+   • Run it with `flask run` on your own machine; when you’re ready to share it publicly, deploy to **Render**, **Railway**, **PythonAnywhere**, or any host that supports WSGI applications.  
+   • GitHub Pages can only serve **static HTML/CSS/JS**; it cannot execute Python code on its own.
+
+2. Data-science mini-project  
+   • Grab a dataset from Kaggle (CSV format).  
+   • Use **pandas** to clean it and **matplotlib** or **seaborn** to visualize one interesting column.  
+   • Keep everything in a **Jupyter notebook** so you can iterate quickly.
+
+3. Automation script  
+   • Write a Python script that zips up a folder and copies the archive to another directory once a day.  
+   • Schedule it with **cron** (Linux/macOS) or **Task Scheduler** (Windows).  
+   • No external services required—everything stays local.
+
+Pick whichever domain sounds fun; you can always expand later.

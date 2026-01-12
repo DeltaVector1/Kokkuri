@@ -1,0 +1,89 @@
+I hear you: when you said “autonomous vehicle,” you weren’t looking for a remote-controlled toy car that simply drives forward and back on a timer. You want **the first tiny taste of what makes a car “self-driving”**—something that can:
+
+- look at the road or its surroundings,  
+- decide what to do next, and  
+- keep itself safe without you touching the keyboard.
+
+Below is a **minimal true-autonomy starter project** that fits in one short Python file. It assumes you already have a two-wheeled robot (Pi + motor hat), and it adds **one** inexpensive ultrasonic sensor so the robot can do closed-loop obstacle avoidance—**the simplest real autonomous behavior** (cruise forward, brake and turn when something is in the way).
+
+You’ll still be on a tabletop or hallway, not on the highway, but the *structure* (sense → decide → act → repeat) is **exactly** what full-size self-driving stacks use.
+
+1. Wire the ultrasonic module  
+   VCC → 5 V, GND → GND, Trig → GPIO 19, Echo → GPIO 18.
+
+2. Install the same libraries you already have (`RPi.GPIO`, `time`). No extra ML frameworks yet.
+
+3. Save this single script as `mini_autonomy.py` and run it with `python3 mini_autonomy.py`.
+
+```python
+# mini_autonomy.py
+import RPi.GPIO as GPIO
+import time
+
+# ---------- pin definitions ----------
+TRIG = 19
+ECHO = 18
+LEFT_MOTOR  = 20   # or your HAT’s pin names
+RIGHT_MOTOR = 21
+
+# ---------- GPIO setup ----------
+GPIO.setmode(GPIO.BCM)
+for pin in (LEFT_MOTOR, RIGHT_MOTOR, TRIG):
+    GPIO.setup(pin, GPIO.OUT)
+GPIO.setup(ECHO, GPIO.IN)
+GPIO.output(TRIG, False)
+time.sleep(0.5)   # let sensor settle
+
+# ---------- helper functions ----------
+def read_distance_cm():
+    GPIO.output(TRIG, True)
+    time.sleep(0.00001)
+    GPIO.output(TRIG, False)
+    start = stop = time.time()
+    while GPIO.input(ECHO) == 0:
+        start = time.time()
+    while GPIO.input(ECHO) == 1:
+        stop = time.time()
+    return (stop - start) * 17150  # cm
+
+def drive_forward():
+    GPIO.output(LEFT_MOTOR,  GPIO.HIGH)
+    GPIO.output(RIGHT_MOTOR, GPIO.HIGH)
+
+def turn_right():
+    # spin right motor faster or left backwards briefly
+    GPIO.output(LEFT_MOTOR,  GPIO.HIGH)
+    GPIO.output(RIGHT_MOTOR, GPIO.LOW)
+    time.sleep(0.3)
+
+def stop():
+    GPIO.output(LEFT_MOTOR,  GPIO.LOW)
+    GPIO.output(RIGHT_MOTOR, GPIO.LOW)
+
+# ---------- main autonomy loop ----------
+SAFE_DISTANCE = 20  # cm
+try:
+    while True:
+        dist = read_distance_cm()
+        if dist > SAFE_DISTANCE:
+            drive_forward()
+        else:
+            stop()
+            turn_right()
+        time.sleep(0.1)
+except KeyboardInterrupt:
+    stop()
+    GPIO.cleanup()
+```
+
+What this teaches you:
+- **Closed-loop autonomy**: sensor reading directly drives motor commands.  
+- **Finite-state logic**: forward → obstacle detected → turn → resume.  
+- **Scaffolding**: you can swap the ultrasonic sensor for a camera and a simple lane-finding OpenCV script later without changing the loop structure.
+
+From here you can graduate to:
+- PID speed control instead of on/off.  
+- Line-following with a camera.  
+- SLAM and path-planning once you add wheel encoders or LiDAR.
+
+But this 40-line file is **the smallest working “it sees, thinks, and drives” example**—exactly the “first baby step toward autonomous driving” you were after.

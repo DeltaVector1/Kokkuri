@@ -1,0 +1,34 @@
+Certainly! The recursive function for calculating the factorial of a number can be rewritten using a loop to avoid recursion. Here's the re-implementation:
+
+```python
+def factorial(n):
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    return result
+```
+
+### Explanation:
+1. **Initialization**: We start with `result` set to `1`, which is the factorial of `1`.
+2. **Loop through numbers**:
+   - The loop runs from `2` to `n` (inclusive, since we want to calculate `factorial(n)`).
+   - In each iteration, `result` is multiplied by the current number `i` (i.e., `result *= i`).
+3. **Result return**: After the loop completes, `result` holds the factorial of `n`.
+
+### Comparison with Recursive Version:
+- **Time complexity**:
+  - Recursive version: \(O(n)\)
+  - Loop version: \(O(n)\)
+- **Space complexity**:
+  - Recursive version: \(O(n)\) (stack space)
+  - Loop version: \(O(1)\) (constant space)
+
+Since the loop version avoids recursive calls, it doesn't consume stack space as the recursive version does. This can be beneficial for large inputs where deep recursion might cause a `RecursionError`.
+
+### Example Usage:
+```python
+print(factorial(5))  # Output: 120
+print(factorial(0))  # Output: 1
+```
+
+This loop-based version is more efficient in terms of space usage, especially for large `n`.

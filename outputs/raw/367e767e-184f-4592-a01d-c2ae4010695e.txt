@@ -1,0 +1,50 @@
+Let's go through each line step by step:
+
+### 1) print("A" < "d")
+- This checks if `"A"` comes before `"d"` in alphabetical order.
+- `"A"` is smaller than `"d"` (ASCII values: A=65, d=68), so the result is `True`.
+
+**Result:** `True`
+
+---
+
+### 2) print("Apple" < "Zebra")
+- Comparing strings, it checks if "Apple" comes before "Zebra" in alphabetical order.
+- "Apple" comes before "Zebra" (ASCII values: A=65, Z=90; e=101, z=122), so the result is `True`.
+
+**Result:** `True`
+
+---
+
+### 3) print("Apple" < "Apricot")
+- Now the strings are alphabetically adjacent.
+- "Apple" < "Apricot": `False`
+
+**Result:** `False`
+
+---
+
+### 4) print("Hello " * 3)
+- `"*"` is the string multiplication operator.
+- `"Hello " * 3` becomes `"Hello Hello Hello"`.
+
+**Result:** `"Hello Hello Hello"`
+
+---
+
+### 5) print("1"+""+"2")
+- Treats `"1"` and `"2"` as strings, so concatenation results in `"12"`.
+
+**Result:** `"12"`
+
+---
+
+### Summary Table
+
+| Line        | Output (Python)                       | Result (Explanation)                                                                |
+|-------------|----------------------------------------|--------------------------------------------------------------------------------------|
+| 1           | print("A" < "d")                       | True (A < d alphabetically)                                                          |
+| 2           | print("Apple" < "Zebra")               | True (Apple < Zebra alphabetically)                                                  |
+| 3           | print("Apple" < "Apricot")             | False (Apple at end)                                                                |
+| 4           | print("Hello " * 3)                    | Hello Hello Hello                                                                |
+| 5           | print("1"+""+"2")                      | 12 (concatenates strings)                                                           |

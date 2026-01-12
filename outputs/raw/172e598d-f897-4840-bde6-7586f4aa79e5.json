@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-b4de9a2a8b124ca280176df17311309a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Cooking rice is actually quite simple, but there are a few methods depending on what you're aiming for. Here are some basic instructions:\n\n### Basic Boiled Rice (Rice Cooker or Stovetop):\n1. **Rinsing:** Rinse the rice under cold water in a fine-mesh sieve to remove excess starch, which will prevent the rice from becoming sticky.\n2. **Ratio:** Use a 1:1.5 ratio of rice to water. For example, 1 cup of rice needs 1.5 cups of water.\n3. **Cooking:**\n   - **Rice Cooker:** Add rice and water to the cooker, follow the manufacturer's instructions. Most cookers turn off automatically when the water is absorbed.\n   - **Stovetop:**\n     a. Bring the rice and water to a boil in a pot with a tight-fitting lid.\n     b. Reduce heat to low, cover, and simmer for about 15-20 minutes until the water is absorbed.\n     c. Remove from heat and let it sit, covered, for 5-10 minutes to \"steam\" and fluff up.\n4. **Fluffing:** Use a fork to fluff the rice, which breaks up clumps and makes it light and fluffy.\n\n### For Different Textures:\n- **Fluffier:** Add less water (1:1 ratio) and cook for a shorter time (10-12 minutes).\n- **Sticky Rice:** Use a 1:1 ratio or less water, and cook for a longer time (around 18-20 minutes).\n- **Brown Rice:** Requires more water and longer cooking time (about 45 minutes).\n\n### Tips:\n- **Soaking:** Soaking rice in cold water for 30 minutes can help it cook more evenly and speed up the process.\n- **Aroma:** Adding a teaspoon of butter or a bit of salt at the end can enhance the flavor.\n- **Leftovers:** Cooked rice keeps well in the fridge for up to 4 days.\n\nIf you tell me what kind of rice you have (white, brown, jasmine, basmati, etc.) and the desired texture, I can give more specific instructions!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107904,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 472,
+    "prompt_tokens": 25,
+    "total_tokens": 497,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

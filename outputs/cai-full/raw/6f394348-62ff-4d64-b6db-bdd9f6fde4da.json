@@ -1,0 +1,37 @@
+{
+  "id": "bd010377587944bf989038f7f0dd77bd",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "**How the Stock Market Works (and Why Some of the Most Common “Facts” Are Only Half True)**\n\n1. The Stock Market: A Machine for *Expectations*, Not Just Ownership  \n   • A stock exchange is a secondary market—what you’re usually trading are pieces of other investors’ hopes and fears, not new money for the company.  \n   • Prices move on *marginal* trades: the last share bought at 3:59 p.m. can re-price every other share, even if the underlying business hasn’t changed.  \n   • Evidence: The 1987 crash and the 2010 “Flash Crash” both occurred without any meaningful change in corporate fundamentals, illustrating that markets can detach from company reality.\n\n2. Stocks vs. Bonds vs. Options—Where the Simple Stories Fall Apart  \n   Stocks  \n   • Ownership gives you a residual claim on profits, but that claim can be wiped out before bondholders lose a cent (e.g., Lehman Brothers equity went to $0 while senior bondholders recovered ~20–30 ¢ on the dollar).  \n   Bonds  \n   • “Bonds are safer” is only true if you hold to maturity and the issuer doesn’t default; in 2022, a 30-year Treasury lost ~40 % of its market value as rates rose, proving price risk can dwarf equity risk over short horizons.  \n   Options  \n   • They don’t just “add complexity”; they can *reduce* overall portfolio risk when used as insurance (protective puts) or leverage when used speculatively. The Chicago Board Options Exchange’s own studies show that systematic covered-call strategies historically lowered volatility *and* boosted risk-adjusted returns—contradicting the “options = gambling” caricature.\n\n3. How to Buy Stocks—And Why the “Conventional Steps” Can Mislead  \n   a. Opening an Account  \n   • “Full-service vs. discount” ignores the rise of zero-commission brokers that monetize order flow. This can mean worse execution prices (SEC 2022 report found PFOF cost retail investors an estimated $1.5 bn annually).  \n   b. Research  \n   • Most individual investors underperform index funds (SPIVA data: >80 % of active U.S. equity funds lag the S&P 500 over 15 years), so “analyzing financials” often adds noise rather than alpha.  \n   c. Placing an Order  \n   • Market vs. limit: In volatile stocks, a market order can fill far outside NBBO thanks to latency; limit orders can leave you chasing the tape.  \n   d. Funding & Leverage  \n   • Buying on margin amplifies gains *and* losses; FINRA statistics show that margin calls during the 2020 COVID-19 selloff forced the largest forced liquidations since 2008.\n\n4. “Key Considerations” Revisited  \n   • Diversification works—until correlations spike (2008: almost every asset class fell together).  \n   • Long-term vs. short-term: Since 1926, U.S. equities have never had a negative real return over any 20-year period, yet a Japan investor in 1989 still waits for breakeven in *nominal* terms 35 years later.\n\nTakeaway  \nThe stock market is simultaneously (1) a mechanism for price discovery, (2) a casino for short-term traders, and (3) the best inflation hedge over very long horizons—depending on your lens. Bonds and options each carry risk profiles that are orthogonal to the “safe vs. risky” cliché, and the road to buying stocks is littered with structural frictions (PFOF, order-type complexity, margin calls) that the standard checklist omits.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158135,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 773,
+    "prompt_tokens": 674,
+    "total_tokens": 1447,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

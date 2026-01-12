@@ -1,0 +1,20 @@
+To find the sum of all numbers from 1 to 100, we can use a simple formula: the sum of the first \( n \) positive integers is given by \( \frac{n(n+1)}{2} \).
+
+Let's calculate:
+
+- \( n = 100 \)
+- \( \frac{100 \cdot 101}{2} = 10100 \)
+
+So, the sum of the numbers from 1 to 100 is:
+
+\[
+10100
+\]
+
+This formula works because each number from 1 to \( n \) can be paired with its complement (e.g., 1 + 99, 2 + 98, ..., 50 + 50). Adding all pairs together gives the same result as the original sum because the order doesn't matter. The division by 2 accounts for each number being paired once.
+
+Therefore, the answer is:
+
+\[
+\boxed{10100}
+\]

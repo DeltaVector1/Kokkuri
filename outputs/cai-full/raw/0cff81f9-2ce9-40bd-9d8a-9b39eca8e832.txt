@@ -1,0 +1,8 @@
+Sure thing.  
+To turn that JSON into something you can work with in Python, just import the built-in json module and call json.loads. That gives you a plain Python dictionary whose keys match the JSON keys. From there you can reach into it the same way you would any dict or list, for example:
+
+person['name'] gives you "John Smith",  
+person['address']['city'] gives you "Anytown",  
+and looping over person['phoneNumbers'] lets you pull out the home and work numbers one by one.
+
+No extra steps or special syntax required—json.loads does all the heavy lifting.

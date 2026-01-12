@@ -1,0 +1,37 @@
+{
+  "id": "0eff3683ac7f4ce68b1206f2ccb067f1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a revised answer that offers guidance while openly stating its limits.\n\n---\n\nI can give you a quick, high-level tour of a few common patterns, but I’m not a patterns encyclopaedia—my experience is mainly from day-to-day coding rather than academic study. If you need authoritative depth, the *Gang of Four* book and Martin Fowler’s *Patterns of Enterprise Application Architecture* are still the gold standards.\n\nWith that caveat, here are four patterns I bump into regularly, plus pointers for digging deeper:\n\n1. Singleton (creational)  \n   Goal: exactly one instance, globally reachable.  \n   Pythonic sketch (not thread-safe):\n\n   ```python\n   class Logger:\n       _instance = None\n\n       def __new__(cls):\n           if cls._instance is None:\n               cls._instance = super().__new__(cls)\n           return cls._instance\n   ```\n\n   Caveat: Singletons often turn into hidden globals; many teams now favour dependency injection instead. For pros/cons, see “Singleton Considered Harmful” talks.\n\n2. Observer (behavioural)  \n   Goal: notify many listeners when state changes.  \n   Python’s built-in `weakref.WeakSet` keeps listeners from accidentally living forever.\n\n   ```python\n   class Subject:\n       def __init__(self):\n           self._observers = weakref.WeakSet()\n       def attach(self, obs): self._observers.add(obs)\n       def notify(self, data):\n           for obs in self._observers:\n               obs.update(data)\n   ```\n\n   RxPY or asyncio Streams can give you higher-level, back-pressure-aware versions.\n\n3. Decorator (structural)  \n   Goal: add behaviour at runtime without subclassing.  \n   Python’s `@` syntax is a decorator *mechanism*, but you can also hand-roll:\n\n   ```python\n   class Logged:\n       def __init__(self, func):\n           self._func = func\n       def __call__(self, *a, **kw):\n           print(f\"→ {self._func.__name__}\")\n           return self._func(*a, **kw)\n   ```\n\n   Compare with functools.wraps to preserve metadata.\n\n4. Factory (creational)  \n   Goal: encapsulate object creation so callers stay decoupled from concrete classes.  \n   A tiny static factory:\n\n   ```python\n   class ShapeFactory:\n       @staticmethod\n       def create(name):\n           return {\"circle\": Circle(), \"square\": Square()}[name]\n   ```\n\n   For more flexibility, look up the Abstract Factory + Registry pattern combo.\n\nWhere to go next  \n- Read: *Design Patterns: Elements of Reusable Object-Oriented Software* (Gamma et al.) and Refactoring.Guru’s interactive examples.  \n- Practice: Grab a kata (e.g., refactor a switch-statement monster) and try introducing a strategy or command pattern.  \n- Discuss: Post your draft on Code Review or Stack Overflow to get feedback from folks who’ve lived with these patterns in production.\n\nLet me know which of these you’d like to poke at further, and I’ll share whatever I’ve learned—while keeping the “I might be wrong” disclaimer firmly in place.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168787,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 661,
+    "prompt_tokens": 821,
+    "total_tokens": 1482,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

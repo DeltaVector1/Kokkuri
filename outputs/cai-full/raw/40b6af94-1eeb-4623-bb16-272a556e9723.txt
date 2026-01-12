@@ -1,0 +1,8 @@
+```python
+import random
+a=sorted(random.choices(range(1,101),k=50))
+print(a)
+print(a[24]+a[25]>>1 if len(a)%2==0 else a[25])
+a=set(a)
+print(a)
+```

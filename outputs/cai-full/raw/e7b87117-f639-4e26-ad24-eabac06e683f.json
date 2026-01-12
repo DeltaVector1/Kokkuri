@@ -1,0 +1,37 @@
+{
+  "id": "47da1b564d584f43beea72a047977f3f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Amazon Transcribe does NOT expose an acoustic-model fine-tuning API.  \nThe only levers you have are:\n\n1. Custom Vocabulary (≤ 200 k terms, 2 GB text).  \n2. Custom Language Model (CLM) training (≤ 40 hrs of customer-supplied audio + matching transcripts).  \n3. Vocabulary filtering and post-processing rules.\n\nSo, “fine-tuning” in this context means “improve the language model and vocabulary,” not touching the acoustic neural network.\n\nWith that boundary in mind, here is the most you can do:\n\n────────────────────────────────────────\n1. Data you CAN use (and the limits)\n   • Audio: up to 40 hrs of 16 kHz mono PCM WAV or FLAC.  \n   • Transcripts: must be verbatim, UTF-8, one segment per audio file, ≤ 125 k characters per file.  \n   • Text only: if you only need a Custom Vocabulary, you may supply ≤ 2 GB of domain-relevant text (e.g., product manuals, chat logs).\n\n2. Sourcing & quantity\n   • Prioritize audio that contains the rare or high-value domain phrases you care about.  \n   • One hour of audio can cover ~6–9 k words; 40 hrs ≈ 250–350 k word tokens—usually enough to push WER down 5–15 % on in-domain data.  \n   • If you do not have 40 hrs, you can still train a CLM; just expect diminishing returns below ~10 hrs.\n\n3. Cleaning & formatting\n   Audio\n   • Down-sample to 16 kHz mono; normalize to -16 dBFS; remove silence > 2 s at the start/end.  \n   Transcripts\n   • Must match the audio word-for-word (do not add punctuation the speaker did not say).  \n   • Lower-case except for true-cased entities (“iPhone”, “NASA”).  \n   • Remove non-verbal tags (“[laugh]”, “{inaudible}”).  \n   • Break long recordings into ≤ 2 min chunks to stay under the 125 k-character segment limit.\n\n4. Data augmentation tricks—within the service rules\n   • You can’t inject noise, but you can record in real environments and include them.  \n   • If you need robustness to accents, collect speakers from different regions—still counted toward the 40-hr cap.  \n   • Speed/pitch perturbation on your own side is pointless; Transcribe will ignore it.\n\n5. Workflow checklist\n   1. Curate 10–40 hrs of domain audio + verbatim transcripts.  \n   2. Run the CLM training job (`CreateLanguageModel`).  \n   3. Evaluate on a held-out 10 % set using the CLM vs. the base model.  \n   4. Add any remaining out-of-vocabulary terms as Custom Vocabulary entries.  \n   5. Iterate: add more audio or text until WER plateaus or you hit the 40-hr/2 GB limits.\n\n6. What you cannot do (and should not waste time on)\n   • Hyper-parameter tuning (learning rate, batch size).  \n   • Acoustic model re-training or timestamp-level supervision.  \n   • Weight transfer from another ASR toolkit.\n\nIn short: collect clean, domain-matched audio up to 40 hrs, create verbatim transcripts, feed them to a CLM, and top up with Custom Vocabulary entries. Anything else falls outside the managed service capability.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173633,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 732,
+    "prompt_tokens": 913,
+    "total_tokens": 1645,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

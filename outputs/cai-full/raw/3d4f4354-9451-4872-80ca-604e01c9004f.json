@@ -1,0 +1,37 @@
+{
+  "id": "07eb8919152a4f6faf9c7f441354f79b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Radical-honesty revision\n\n0. Brutal disclaimer  \nI am an AI language model. I have never written a single test in anger, never stared at a pager at 3 a.m., and never had to explain to a CFO why the six-month slip just became twelve. Everything below is synthesized from post-mortems, academic papers, and Hacker News horror stories—filter accordingly.\n\n1. Expect to fail in some dimension  \nThe Standish Group’s CHAOS report (2020) says only about 35 % of software projects finish on time, on budget, and with the originally promised scope. Large projects skew worse; the bigger the budget, the higher the odds you will ship late, over budget, or not at all. If your organisation is not the 1 % with a track record of disciplined delivery, mentally price in a 40–60 % schedule overrun and prepare to defend why that is still worth doing.\n\n2. You will probably burn people out  \nLong projects accumulate death-march sprints, tech-debt avalanches, and “just one more feature” scope creep. Burnout isn’t a risk; it’s the default state unless leadership actively prevents it. No checklist fixes incentives that reward heroics over sustainability.\n\n3. Version control won’t save you from politics  \nGit can roll back code, not the fact that Sales promised a non-existent feature to a Fortune-50 client. When requirements churn because a VP changes their mind, Git blame becomes a blame *game*, not a safety net.\n\n4. “Agile” can make things worse  \nDaily stand-ups in a culture without psychological safety turn into status shaming. MoSCoW works only if executives respect the “W” list; most override it. Scrum often becomes “Waterfall with sprints.” If your org isn’t willing to *empower* teams, the methodology is theatre.\n\n5. Refactoring is a political act  \nTechnically you *should* refactor. Politically you need air-cover: a sponsor willing to defend why velocity looks low on Jira this quarter. Without that sponsor, you’ll ship garbage and hope the next team can untangle it—usually under the same political constraints.\n\n6. Documentation is a bet against turnover  \nWriting docs is great—until the only person who understood subsystem X rage-quits and the wiki becomes a graveyard of half-truths. Docs rot faster than code; expect to spend time curating them or accept that new hires will curse your name.\n\n7. Communication != alignment  \nMore Slack channels can amplify noise. You’ll still hit surprises because Product, Legal, and Security operate on different calendars and incentives. Assume any critical conversation needs to be revisited at least three times before it actually sticks.\n\n8. Buffers get raided  \nBuild a 20 % schedule buffer and watch it evaporate in week three when an executive “just needs” one small thing. The buffer survives only if *someone powerful* guards it with a stick.\n\n9. Emotional toll is real  \nImposter syndrome spikes around month four, when the codebase is a hairball and the original architect is on parental leave. Therapy, peer groups, or at minimum honest 1:1s are not “nice to haves”; they’re survival gear.\n\n10. Celebrate, but cynically  \nCelebrating milestones is healthy, yet recognize that the feature you just shipped may be deprecated in six months when strategy pivots. Do the retrospective anyway—just don’t confuse celebration with job security.\n\nWhat to do anyway (with eyes open)\n\n- Spend the first sprint identifying who actually *owns* budget, scope, and headcount; cultivate relationships with them.  \n- Track *leading* indicators (requirements volatility, defect arrival rate) instead of just lagging ones (velocity).  \n- Budget explicit “failure rehearsal” time: run a pre-mortem, write a fake press release for the worst-case outcome, and see what scares you most.  \n- If you have power, protect at least one 20 % time slot per engineer for refactoring and learning; if you don’t have power, start lobbying or job-hunting.  \n- When the inevitable crisis hits, escalate early. Waiting for the “perfect fix” usually multiplies political damage.\n\nWant to go deeper? Tell me your domain (firmware, data pipeline, mobile app, etc.) and I’ll dump the most common failure modes I’ve scraped from public post-mortems.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157063,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 907,
+    "prompt_tokens": 1393,
+    "total_tokens": 2300,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

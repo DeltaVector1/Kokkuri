@@ -1,0 +1,37 @@
+{
+  "id": "3c611ed51e7447babe481cbfa4fbd545",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The map I carry shows only that both forks rejoin the main road, but it gives no mileages.  \nFrom what I can see:\n\n• Left (mountain) fork – The ground rises gently, so the trail is firm; yet it bends behind a ridge, hiding its length. In clear weather, the ridge blocks the worst wind, but if the sky opens the ascent could slow us by half a day.\n\n• Right (water glint) fork – The grass there is darker, a sign of softer soil near the river; horses will move faster on the flat, but if the ford is flooded we lose more time than any mountain detour would cost.\n\nFramework for the choice  \n1. Speed in daylight: firm ground > soft riverbank.  \n2. Risk after dusk: the river’s reeds make fine cover for ambush; the ridge offers stone outcrops where we can camp with our backs protected.\n\nProvisional step  \nI’ll ride fifty paces down the left fork; if the trail stays dry and the ridge path is clear, we push on. If hoofprints show recent churned mud or the wind smells of coming rain, we pivot immediately to the river route while we still have light.\n\nYour call: ride with me for that first check, or would you rather secure the river ford now?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172688,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 271,
+    "prompt_tokens": 645,
+    "total_tokens": 916,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

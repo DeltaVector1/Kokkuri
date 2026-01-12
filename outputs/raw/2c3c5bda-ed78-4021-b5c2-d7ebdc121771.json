@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-a336cfc2ec6e437a892da116114ce0e6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "*Operation is similar to basic addition: place result in carry bit*  \n*Carry bit propagates through last digit*  \n*Digits add columnwise: units, tens, hundreds*  \n*If ones digit > 9, set carry to 1*  \n*Carry propagates left to next column*  \n*Addition stops when all bits are processed*  \n*Result is final carry plus last digit number*  \n*No substractions needed—only carries propagate*  \n*Each column result goes to next, ending in result.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108132,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 25,
+    "total_tokens": 145,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

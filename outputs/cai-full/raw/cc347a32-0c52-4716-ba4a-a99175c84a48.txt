@@ -1,0 +1,79 @@
+## What is a Transformer?
+
+A **transformer** is a neural-network architecture designed to process sequences (text, audio, time series).  
+Its hallmark is **parallelized, attention-based processing**, which lets it model long-range dependencies far more effectively than earlier sequence models.
+
+---
+
+### 1. Core Idea in One Sentence
+Instead of moving through a sequence step-by-step like an RNN, a transformer looks at **all positions at once** and learns how much each position should “attend” to every other position via **self-attention**.
+
+---
+
+### 2. Transformer vs. Earlier Models
+
+| Aspect | RNN / LSTM | Transformer |
+|--------|------------|-------------|
+| **Processing style** | Sequential (token-by-token) | Parallel across entire sequence |
+| **Path length** between tokens | Grows linearly with distance | Constant (O(1)) via attention |
+| **Vanishing gradients** | Common problem | Largely avoided |
+| **Training speed** | Hard to parallelize | Highly parallel on GPUs/TPUs |
+| **Representative equation** | `h_t = f(h_{t-1}, x_t)` | `y = softmax(QK^T / √d_k) V` |
+
+---
+
+### 3. Key Components
+
+- **Self-Attention (Scaled Dot-Product)**
+  ```
+  Attention(Q, K, V) = softmax( (QK^T) / √d_k ) V
+  ```
+  where  
+  - `Q`, `K`, `V` are linear projections of the input embeddings  
+  - `d_k` is the dimension of the keys.
+
+- **Multi-Head Attention**  
+  Run the above `h` times in parallel → concatenate → linear projection.
+
+- **Positional Encoding**  
+  Sine/cosine functions or learned embeddings added to each token so the model knows **order**.
+
+- **Encoder / Decoder Stacks**
+  ```
+  ┌─────────────┐    ┌─────────────┐
+  │  Encoder    │ -> │  Decoder    │
+  │ (N layers)  │    │ (N layers)  │
+  └─────────────┘    └─────────────┘
+  ```
+  Each layer = multi-head attention → feed-forward → residual + layer-norm.
+
+---
+
+### 4. Benefits at a Glance
+
+- **Long-range modeling**: Attention spans any distance.  
+- **Training efficiency**: Embarrassingly parallel.  
+- **Scalability**: Underlies LLMs like GPT, BERT, T5.
+
+---
+
+### 5. Quick Mental Diagram
+
+```
+   Token 1  Token 2  Token 3  Token 4
+      ↕        ↕        ↕        ↕
+┌────────────────────────────────────┐
+│        Self-Attention Matrix       │
+│  [0.1,0.3,0.5,0.1]               │
+│  [0.2,0.1,0.2,0.5]               │
+│  [ ... each row sums to 1 ... ]   │
+└────────────────────────────────────┘
+```
+Each row shows how much one token attends to every other.
+
+---
+
+### 6. Summary (TL;DR)
+
+- **RNNs** → memory updated step-by-step.  
+- **Transformers** → “look at everything at once” using attention; faster, stronger on long sequences.

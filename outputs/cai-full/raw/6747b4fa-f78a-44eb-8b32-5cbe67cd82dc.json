@@ -1,0 +1,37 @@
+{
+  "id": "456b7507716449fe90cba201c837ee87",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Honest, no-nonsense review\n\n1. Correctness  \n   The code does exactly what you describe: it draws one “success probability” per feature, then for every sample it flips an independent coin for that feature with that probability.  \n   The resulting matrix has Bernoulli entries with fixed column probabilities; that is a valid and sometimes useful design.\n\n2. Efficiency  \n   - Building `features` with a loop instead of a list-comprehension is slower and longer.  \n   - The inner double loop can be replaced by a comprehension or NumPy without loss of clarity.\n\n3. Reproducibility  \n   No random-seed handling. Add `random.seed(some_value)` or expose a seed argument if you want deterministic results.\n\n4. API surface  \n   The function returns only the data matrix. If you ever need the underlying probabilities (`features`) or want to attach labels, you would have to recompute or change the interface.\n\n5. Vectorisation (optional)  \n   A pure-Python double loop is fine for 100 × 5. For larger sizes you’ll get ~50× speed-up with NumPy:  \n   ```python\n   import numpy as np\n   def generate_random_data(n_samples, n_features, *, seed=None):\n       rng = np.random.default_rng(seed)\n       probs = rng.random(n_features)\n       return (rng.random((n_samples, n_features)) < probs).astype(int)\n   ```\n\n6. Naming  \n   `features` is really `feature_probs`; `samples` is already clear.\n\n7. Docstring & typing  \n   Add a one-liner docstring and type hints so future users know what to expect.\n\nNo judgment—just facts.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172816,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 350,
+    "prompt_tokens": 957,
+    "total_tokens": 1307,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

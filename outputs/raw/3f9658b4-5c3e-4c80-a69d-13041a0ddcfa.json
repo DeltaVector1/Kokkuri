@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-8469678892994c03acb46e30b3453c91",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, let's generate a C++ example for initializing a `VkInstance` on Android with Vulkan. We'll focus on the key steps and structs.\n\nFirst, you need to include the necessary Vulkan headers and handle the Android-specific extensions:\n\n```cpp\n#include <vulkan/vulkan.h>\n#include <android_native_app_glue.h>\n\n// VkInstanceCreateInfo struct setup\nVkInstanceCreateInfo instanceCreateInfo = {};\ninstanceCreateInfo.sType = VK_STRUCTURE_TYPE_INSTANCE_CREATE_INFO;\n```\n\nNext, you define the `VkApplicationInfo` struct, which holds basic application info:\n\n```cpp\nVkApplicationInfo appInfo = {};\nappInfo.sType = VK_STRUCTURE_TYPE_APPLICATION_INFO;\nappInfo.pApplicationName = \"My Vulkan App\";\nappInfo.applicationVersion = VK_MAKE_VERSION(1, 0, 0);\nappInfo.pEngineName = \"My Engine\";\nappInfo.engineVersion = VK_MAKE_VERSION(1, 0, 0);\n```\n\nFor the API version, you align with the `VkInstanceCreateInfo` type:\n\n```cpp\ninstanceCreateInfo.pApplicationInfo = &appInfo;\n```\n\nIf you're targeting Android, you'll want to enable the `ANDROID_VULKAN_DEVICE_EXTENSIONS` and `ANDROID_VULKAN_INSTANCE_EXTENSIONS` extensions:\n\n```cpp\nVkExtensionProperties extProps[3];\n// Get the current device extension properties\nuint32_t numExtProps = 0;\nvkEnumerateInstanceExtensionProperties(NULL, &numExtProps, NULL);\n\nextProps = (VkExtensionProperties*)malloc(numExtProps * sizeof(VkExtensionProperties));\nvkEnumerateInstanceExtensionProperties(NULL, &numExtProps, extProps);\n\n// Filter for the Android extensions\nbool hasAndroidExt = false;\nfor (uint32_t i = 0; i < numExtProps; ++i) {\n    if (strcmp(extProps[i].extensionName, \"VK_KHR_portability_subset\") == 0) {\n        hasAndroidExt = true;\n        break;\n    }\n}\n\nif (!hasAndroidExt) {\n    // Error handling: Android extensions not available\n}\n\ninstanceCreateInfo.enabledExtensionCount = numExtProps;\ninstanceCreateInfo.ppEnabledExtensionNames = extProps;\n```\n\nThen you specify the validation layers if you want them (e.g., `VK_LAYER_LUNARG_core_validation`):\n\n```cpp\nVkDebugReportCallbackEXT callback;\nVkDebugReportCallbackCreateInfoEXT callbackInfo = {};\ncallbackInfo.sType = VK_STRUCTURE_TYPE_DEBUG_REPORT_CALLBACK_CREATE_INFO_EXT;\ncallbackInfo.pNext = NULL;\ncallbackInfo.flags = VK_DEBUG_REPORT_ERROR_BIT_EXT | VK_DEBUG_REPORT_WARNING_BIT_EXT;\ncallbackInfo.pfnCallback = debugCallbackExt;\n\n// Create the callback if supported\nvkCreateDebugReportCallbackEXT(instance, &callbackInfo, NULL, &callback);\n```\n\nPutting it all together:\n\n```cpp\nVkInstanceCreateInfo instanceCreateInfo = {};\ninstanceCreateInfo.sType = VK_STRUCTURE_TYPE_INSTANCE_CREATE_INFO;\ninstanceCreateInfo.pApplicationInfo = &appInfo;\ninstanceCreateInfo.enabledExtensionCount = numExtProps;\ninstanceCreateInfo.ppEnabledExtensionNames = extProps;\n\nVkDebugReportCallbackEXT callback;\nvkCreateDebugReportCallbackEXT(instance, &callbackInfo, NULL, &callback);\n```\n\nAfter creating the `instanceCreateInfo`, you call `vkCreateInstance(&instanceCreateInfo, nullptr, &instance)` to create the VkInstance.\n\nRemember to destroy the Vulkan objects (e.g., `vkDestroyDebugReportCallbackEXT`) when done.\n\nThis should cover the core struct setup and Android extension handling. Let me know if you need further details!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107462,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 791,
+    "prompt_tokens": 302,
+    "total_tokens": 1093,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

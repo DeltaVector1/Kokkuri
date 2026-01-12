@@ -1,0 +1,37 @@
+{
+  "id": "0be0f3d1ce9346f7a45fe6148f5bbbb6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m not an expert in every corner of the math-problem-book world, and I see now that I included at least one title that simply isn’t a problem book (Hardy’s *A Mathematician’s Apology*) and another whose existence I cannot confirm (“Mathematical Puzzles for A.M. U.” by “Deku Deku”). I should have flagged those uncertainties rather than presenting them as settled recommendations.\n\nHere is a revised list that sticks to resources I can verify and clearly labels any caveats:\n\n1. *Challenge and Thrill of Pre-College Mathematics* – V. Krishnamurthy et al.  \n   Reliable source of olympiad-level algebra, number theory, and geometry problems with worked solutions.\n\n2. *The Art and Craft of Problem Solving* – Paul Zeitz  \n   Widely used text; every chapter ends with a graded problem set ranging from solid challenges to very hard.\n\n3. *Problem-Solving Strategies* – Arthur Engel  \n   Classic compendium of contest problems organized by technique. Difficulty ramps up quickly.\n\n4. *Putnam and Beyond* – Gelca & Andreescu  \n   College-level problems (analysis, algebra, combinatorics) drawn from the Putnam competition. Comes with full solutions.\n\n5. *Problems in Mathematical Analysis* – Demidovich  \n   If you enjoy pure calculus/analysis drill, this Soviet classic offers hundreds of demanding integrals, series, and limit problems.\n\nIf you prefer online sources:  \n- Art of Problem Solving (AoPS) community problem archives  \n- Project Euler (math-flavored programming challenges)  \n- Brilliant.org’s “Challenge” sections (interactive, hints provided)\n\nI’ve left out anything I can’t confirm or that I know isn’t primarily a problem book. If you tell me which branch of math you find most fun—algebra, combinatorics, analysis, etc.—I can point you to still more targeted collections.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168044,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 399,
+    "prompt_tokens": 636,
+    "total_tokens": 1035,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

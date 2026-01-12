@@ -1,0 +1,36 @@
+Here’s a respectful but candid revision of the earlier answer.
+
+---
+
+### Key Differences (Maya vs. Blender for Game Art)
+
+1. **Interface & Shortcuts**  
+   Maya’s UI is menu-heavy and predictable; Blender is hotkey-centric and modal. You’ll re-learn muscle memory—Tab, G/R/S, 1/2/3 for component switching, etc.—but once mapped, you’ll find many common operations (loop cut, inset, merge) are just faster in Blender.
+
+2. **Core Modeling Toolset**  
+   Both have the same primitives and tools (extrude, bevel, loop cut, knife). Maya’s **Multi-Cut** and **Quad-Draw** are excellent for retopology; Blender’s **Face Builder** add-ons and built-in **Poly Build** mode can do the same job with a bit of practice. Strengths are comparable, but Blender’s modifiers (Mirror, Solidify, Array, Weighted Normal) are non-destructive—very handy for game assets where you iterate a lot.
+
+3. **UV & Baking**  
+   Maya’s UV Toolkit is more polished; Blender’s **UV Sync Selection** and **UV Packmaster** plug-in get you parity quickly. For baking, Marmoset or Substance Painter is still common for both packages, but Blender’s **Cycles/Eevee** bakes normal, AO, and curvature maps in one click.
+
+4. **Rigging & Animation**  
+   Maya remains the film/VFX standard; its joint orient and weight-painting UX is smoother. Blender’s **Rigify** auto-rig is good for humans and quadrupeds, and **Pose Brush** in Weight Paint mode is surprisingly fast. If you’re building simple game rigs (weapon, prop, or low-poly character), Blender is entirely adequate. For complex facial setups or mocap pipelines, Maya still has the edge.
+
+5. **Export to Game Engines**  
+   Both export FBX and glTF. Blender’s default FBX exporter now handles multiple UV sets and custom normals correctly; Maya’s exporter is still more forgiving with joint hierarchies. Unity/Unreal both import the formats identically—no clear winner here.
+
+6. **Cost & Ecosystem**  
+   Blender is free; Maya is subscription. For hobbyists or indies, that’s a decisive factor. Blender also has a thriving asset-store equivalent (BlenderKit, Gumroad, Sketchfab) that’s inexpensive and game-ready.
+
+---
+
+### Honest Assessment
+
+**Should you switch?**  
+If your pipeline is already mature in Maya—custom scripts, game-ready templates, established naming conventions—there’s no technical reason to leave. Maya still wins on rig complexity and studio interoperability.
+
+However, if you’re starting fresh or your studio doesn’t mandate Maya, Blender is more than capable for modeling, UV, baking, and simple rigging. You’ll spend a weekend re-mapping shortcuts and another weekend learning modifier stacks, but after that the speed gain is noticeable—especially on asset-heavy projects where non-destructive modifiers save hours.
+
+In short: **try Blender on a small prop or character first**. If the modifier workflow clicks, you’ll likely stick with it. If the rigging pain points outweigh the savings, keep Maya as your main DCC and use Blender as a side tool—many artists already do.
+
+No condescension, just what I wish someone had told me when I made the same jump.

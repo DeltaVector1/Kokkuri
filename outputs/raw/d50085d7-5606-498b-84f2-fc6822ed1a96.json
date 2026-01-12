@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-6ad6e39d7fec4af0a36cd90e38b2daa6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "To add a new column \"Distance\" that contains the Euclidean distance from each (x,y) point in a pandas DataFrame to the origin (0,0), you can use a simple formula. Here's how you can do it:\n\n```python\nimport pandas as pd\n\n# Sample DataFrame\ndata = {\n    'X': [1, 2, 3, 4],\n    'Y': [2, 4, 6, 8]\n}\n\ndf = pd.DataFrame(data)\n\n# Calculate the distance\ndf['Distance'] = np.sqrt(df['X']**2 + df['Y']**2)\n\n# Verify the result\nprint(df)\n```\n\nThis code first creates a sample DataFrame with columns 'X' and 'Y'. Then it calculates the distance using `np.sqrt(df['X']**2 + df['Y']**2)`, which squares the values in 'X' and 'Y', adds them up, and takes the square root of the result.\n\nThe output will be:\n\n```\n   X  Y  Distance\n0  1  2    2.236\n1  2  4    4.472\n2  3  6    6.708\n3  4  8    8.944\n```\n\n### Explanation\n\n- `df['X']**2` squares the values in the 'X' column.\n- `df['Y']**2` squares the values in the 'Y' column.\n- `df['X']**2 + df['Y']**2` adds the squared values together.\n- `np.sqrt(...)` takes the square root of the resulting sum, giving you the Euclidean distance.\n\nYou can adjust this for larger DataFrames by using list comprehension or iterating over the DataFrame's rows if needed. For 2D coordinates, this formula works well. If you have 3D coordinates (with a 'Z' column), you'd include `df['X']**2 + df['Y']**2 + df['Z']**2` instead.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109283,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 440,
+    "prompt_tokens": 68,
+    "total_tokens": 508,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

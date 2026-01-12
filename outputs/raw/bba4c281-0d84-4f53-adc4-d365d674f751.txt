@@ -1,0 +1,21 @@
+The error `TypeError: 'int' object is not iterable` occurs because in the line `sum += i`, you're trying to add an integer `i` to the `sum` variable, which is also an integer. 
+
+Python's `+` operator can concatenate strings or add numeric values when both operands are a string or both are numbers, but only if they're of the same type. But here, `sum` starts as an integer (0), and `i` is an integer from the loop. Adding an integer to another integer doesn't automatically convert one to a string—you have to do it explicitly.
+
+So, the issue is that you're mixing types. The solution is to convert `i` to a string before adding it to `sum`.
+
+Here's the corrected code:
+
+```python
+def sum_to_n(n):
+    sum = 0
+    for i in n:
+        sum += str(i)
+    return sum
+
+print(sum_to_n(5))
+```
+
+In this version, the `str()` function converts `i` to a string before the addition, which allows the operands to be of the same type (both strings or both numbers), so the addition works as expected. 
+
+Now, when you run `print(sum_to_n(5))`, it should output `15`, which is the sum of the first 5 positive integers (1+2+3+4+5). If you pass a different value for `n`, it will correctly calculate the sum of the first n positive integers.

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-378f2b047bef4c6d89f0310c46a78b08",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "## Few-Shot Classification with Large Language Models: Tips, Tricks, and Best Practices\n\n### 1. **Choose the Right Pretrained Model**\n   - **BERT/BERT-like models:** Great for text-based tasks. Use variants like BERT-base, RoBERTa, or any fine-tuned model (e.g., XLM-R) for multilingual tasks.\n   - **Transformers:** Hugging Face's Transformers library is a must. Use models like `t5-small` for text-to-text tasks or `bert-base` for more traditional classification.\n\n### 2. **Prepare Your Labels**\n   - **Format labels consistently:** Ensure labels are in the same format as the model's training data (e.g., class names or indices).\n   - **Normalize labels:** If labels are text, use lowercasing, tokenization (e.g., `Tokenizer` from Hugging Face), or special treatment for numerical labels.\n\n### 3. **Few-Shot Techniques**\n   - **Inference Mode:** Use the `predict` API instead of `train`. This prevents the model from learning from new data.\n   - **Single-shot:** For **one-shot** classification (e.g., predicting a class from a single sentence):\n     ```python\n     from transformers import AutoModelForSequenceClassification\n     model = AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")\n     inputs = tokenizer(\"My question is about cats.\",\n                        return_tensors=\"pt\")\n     logits = model(**inputs)['logits']\n     # logits.shape: (1, num_labels)\n     ```\n   - **Few-shot:** For **few-shot** (e.g., 5 examples per class):\n     - Use `Truncate` to pad short examples and `Padded` sequences for the model.\n     - Combine labels and examples:\n       ```python\n       examples = [(\"Example 1\", label_1), (\"Example 2\", label_2), ...]\n       inputs = tokenizer(examples, return_tensors=\"pt\")\n       logits = model(**inputs)['logits']\n       ```\n\n### 4. **Tips for Performance**\n   - **Batch Size:** Keep batch size small (e.g., 1-4 examples per batch) to avoid overfitting to new classes.\n   - **Temperature:** Adjust `temperature` parameter in the model's `logits` computation (e.g., lower temperature = more confident, higher = more diverse predictions).\n   - **Multi-label:** If labels are multi-class, use `torch.max(logits, dim=1)` to get the class with highest probability.\n\n### 5. **Evaluation Metrics**\n   - **Micro-F1:** For few classes, use accuracy to check performance, but F1 or macro-F1 are more robust.\n   - **Confusion Matrix:** Plot to visualize class imbalances. For rare classes, prioritize them in the training set.\n\n### 6. **Fine-Tuning (Optional)**\n   - If you have more data, fine-tune the model on your specific task. Use `Trainer` from Hugging Face:\n     ```python\n     from transformers import Trainer, TrainingArguments\n     trainer = Trainer(\n       model=model,\n       args=TrainingArguments(\"my_few_shot_task\", ...),\n       train_dataset=your_dataset\n     )\n     trainer.train()\n     ```\n   - **Re-using Casual Data:** Combine pretrained weights with a small amount of your data (e.g., 10-20 examples per class) for more accurate predictions.\n\n### 7. **Best Practices for Code**\n   - Store models and tokens in reusable variables to avoid repeated downloads.\n   - Use `torch.no_grad()` around inference to speed up computations.\n   - Debug with a few examples before running on the full dataset.\n\n### Example Code Snippet (One-Shot Classification)\n```python\nfrom transformers import AutoTokenizer, AutoModelForSequenceClassification\n\n# Load model and tokenizer\ntokenizer = AutoTokenizer.from_pretrained(\"bert-base-uncased\")\nmodel = AutoModelForSequenceClassification.from_pretrained(\"bert-base-uncased\")\n\n# Input example\ninput_text = \"What's the capital of France?\"\ninputs = tokenizer(input_text, return_tensors=\"pt\")\n\n# Inference\nwith torch.no_grad():\n    logits = model(**inputs)['logits']\n    print(f\"Predicted class: {torch.argmax(logits, dim=1)[0].item()}\")\n```\nLet me know if you want more advanced techniques, like using meta-learning or advanced attention mechanisms!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107821,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 959,
+    "prompt_tokens": 93,
+    "total_tokens": 1052,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

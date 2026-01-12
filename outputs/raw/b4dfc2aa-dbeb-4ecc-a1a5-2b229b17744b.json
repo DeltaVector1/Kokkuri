@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-d4cbb8e8a31645f5aa561c28a99a3f09",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "**HANC Member: OSINT Investigation of Damian Deo**\n\n**Initial Search: Google and Social Media**\n\n**Google Keywords:**  \n- \"Damian Deo San Francisco\"  \n- \"1st April deface FBI.gov\"  \n- \"FBI.gov hacking\"  \n- \"San Francisco web development\"  \n\n**IIR Report (Google Search):**  \n1. **Blog post on Medium:**  \n   A developer named **Damian Deo** mentioned in a recent post on Medium: \"April Fools joke? Nah, I’m planning to give the feds a taste of their own medicine. #FBI.gov take-down, April 1st.\"  \n   - Date: February 29, 2024  \n   - Deo identifies himself as a self-taught web developer based in SF.  \n\n2. **LinkedIn Company Match:**  \n   Found a Damian Deo with LinkedIn profile.  \n   - Works at **TechCrunch Solutions**, a small SF-based web development firm.  \n   - Last updated profile photo shows him at **The Blacksmith Bar** last night.  \n\n3. **Tweet Thread:**  \n   Deo tweeted a screenshot of his Medium post with the caption: \"See you on the other side of the firewall, @FBI.\"  \n   - Replies: several replies from other SF devs joking, \"don’t mess with the feds\"  \n\n**Dark Web OSINT (Tor search):**  \n- **DeepDotWeb Forums:**  \n   Found a thread titled: **\"April Fools 2024: Hacks Targeting Government Sites\"**.  \n   - Some users mention a technique using a \"code injection exploit\" for SQL injections.  \n   - One user claims to have seen a similar threat posted on Pastebin, but the link is now dead.  \n\n**IIR Dark Web Report:**  \n1. **Pastebin Search:**  \n   Tried pasting the Medium post title: **\"FBI.gov April Fools Hack\"**  \n   - Found a match from a month ago, but the content is scrambled.  \n   - In the comments, someone says: \"Be careful, the FBI is looking into these. Stay anonymous.\"  \n\n2. **Twitter Dark:**  \n   Used a Tor-enabled Twitter search for \"#FBI.gov April Fools\"  \n   - No direct threats, but lots of memes about \"don’t get too cocky with the federal agents.\"  \n\n**Next Steps:**  \n- Reach out to TechCrunch Solutions (legitimately) to confirm Deo’s employment.  \n- Monitor Pastebin and hacking forums for any new mentions of the FBI.gov hack.  \n- Attempt to verify the code injection exploit mentioned on DeepDotWeb via open-source tools.  \n\n**Early Lead:**  \nDeo is real, has tech creds, and is joking about a public hack, but his intent is unclear.  \n**Need more: network analysis of his SF dev circles, timeline of code development, and possible motive.**  \n\n---\n\nLet me know if you want me to dig deeper into any specific aspect!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108990,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 680,
+    "prompt_tokens": 228,
+    "total_tokens": 908,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

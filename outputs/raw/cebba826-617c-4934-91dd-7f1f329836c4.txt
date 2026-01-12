@@ -1,0 +1,79 @@
+Great question! The Java program you provided **won't complete** because of a subtle bug. Let's break it down step by step.
+
+### 1. The problem
+The program **ends immediately after reading a single line** from `System.in`:
+
+```java
+line = in.readLine();
+System.out.println(line);
+```
+
+But the `main` method is defined like this:
+```java
+public static void main(String[] args) throws IOException {
+    // ...
+}
+```
+
+So, the program effectively just prints the first line, and then... it's done!
+
+### 2. Why?
+The `BufferedReader` **does not automatically read subsequent lines** after the first one. Once `in.readLine()` is called, the input stream is exhausted—there's no more data to read.
+
+### 3. What should it do?
+To read **multiple lines**, you need to loop:
+```java
+while (true) {
+    line = in.readLine();
+    if (line == null) {
+        break; // reached end of input
+    }
+    System.out.println(line);
+}
+```
+
+Or, with proper error handling:
+```java
+while (true) {
+    line = in.readLine();
+    if (line == null) {
+        break; // no more input
+    }
+    System.out.println(line);
+}
+```
+
+### 4. Alternative solution
+You can also use a `for` loop with a condition:
+```java
+while ((line = in.readLine()) != null) {
+    System.out.println(line);
+}
+```
+
+### 5. Why does it work for some cases?
+- If `System.in` contains just a single line, it'll work as is.
+- But for more input (like multiple lines), it won't read further.
+
+### 6. Example: Fixing the bug
+Replace:
+```java
+line = in.readLine();
+System.out.println(line);
+```
+with:
+```java
+while (true) {
+    line = in.readLine();
+    if (line == null) {
+        break; // end of input
+    }
+    System.out.println(line);
+}
+```
+---
+
+**Bottom line:**  
+The program **stops reading input after the first line** because `in.readLine()` exhausts the input stream. You need to loop to read multiple lines.
+
+**Let me know if you want a full, working example!**

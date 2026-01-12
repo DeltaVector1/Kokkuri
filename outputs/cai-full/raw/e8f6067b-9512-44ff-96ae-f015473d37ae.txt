@@ -1,0 +1,21 @@
+I don’t have inside access to proprietary source code or RNG test reports, so I’ll phrase this as a high-level, public-domain summary and point you to the next places to look if you want certainty.
+
+What I *do* know (based on widely published white-papers, regulatory filings, and interviews with testing labs):
+
+• The outcome of each spin is determined by an algorithmic RNG—typically a cryptographically secure pseudo-random number generator (CSPRNG).  
+• Regulators in major jurisdictions (e.g., UKGC, MGA, Nevada) require that the RNG pass statistical-diehard and Chi-square tests, and that the game logic be submitted as compiled object code so inspectors can verify that the displayed symbols match the RNG output.  
+• After certification, the game cannot be altered without re-submitting to the regulator and re-signing the binary. Any tampering would break the digital signature and trigger an alert.
+
+What I *don’t* know (and can’t verify from public sources):
+
+• Exactly how often the RNG reseeds or “runs free.” Suppliers treat this as confidential; some seed only when a game round starts, others continuously cycle in the background.  
+• The exact weighting tables for any individual title. The pay-table shows the *prize* for each combination, but not the *probability* of each symbol landing on each reel. Only the developer and the regulator have that spreadsheet.  
+• Whether “243 ways” or “1,024 ways” is the norm or an edge case; that’s a marketing detail that varies by studio.
+
+Where to look next if you want evidence instead of assurances:
+
+1. Regulator websites (UKGC, MGA, NJ DGE) publish the Return-to-Player (RTP) and variance statistics for every licensed game.  
+2. eCOGRA, GLI, and iTech Labs publish high-level certification summaries you can read online. They don’t release the raw RNG outputs, but they do list the test suites used.  
+3. The game rules file (usually a PDF link in the game’s “info” tab) discloses the RTP range and whether the slot has adjustable RTP profiles for different markets.
+
+In short: online slots are governed by certified algorithms and audited code, but many of the specific implementation details remain trade secrets. If a claim can’t be verified in a public filing or test certificate, treat it as a marketing statement rather than a fact.

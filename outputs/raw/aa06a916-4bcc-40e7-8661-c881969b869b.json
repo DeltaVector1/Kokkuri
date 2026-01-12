@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-dc59ba6c3aa1473a85bea38179cb27e7",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Food poisoning typically involves exposure to harmful bacteria, viruses, or parasites from contaminated food or water. Let's break down the main culprits:\n\n### 1. Bacteria\nThe most common food poisoning bacteria are:\n- **Salmonella**: Found in undercooked poultry, eggs, and contaminated produce. Causes gastroenteritis (nausea, diarrhea, vomiting).\n- **E. coli (Escherichia coli)**: Often spread through raw or undercooked beef and unwashed produce. Some strains (like O157:H7) can cause severe kidney damage.\n- **Campylobacter**: Common in raw or undercooked poultry and unpasteurized dairy products. Can lead to arthritis or Guillain-Barré syndrome.\n- **Shigella**: Spread through contaminated water or food, especially leafy greens. Causes diarrhea with blood.\n- **Listeria**: Found in unpasteurized cheeses, deli meats, and ready-to-eat foods. Particularly dangerous for pregnant women and the elderly.\n\n### 2. Viruses\nViral food poisoning often comes from:\n- **Norovirus**: Highly contagious, spread through contaminated food or person-to-person contact. Causes vomiting and diarrhea.\n- **Hepatitis A**: Transmitted via raw shellfish or contaminated produce. Can lead to liver damage.\n- **Rotavirus**: Mostly affects children, spread through contaminated food or surfaces. Causes severe diarrhea.\n\n### 3. Parasites\nLess common but notable:\n- **Giardia**: Present in contaminated water or produce, causes watery diarrhea.\n- **Cryptosporidium**: Also in contaminated water, leads to severe, prolonged diarrhea.\n\n### Common Foods Carrying These Pathogens\n- **Shellfish**: Can harbor viruses (e.g., norovirus) and bacteria (e.g., Vibrio).\n- **Leafy greens**: Often contaminated with E. coli or Salmonella from soil or poor washing.\n- **Raw dairy**: Unpasteurized milk or cheese can carry Listeria or Salmonella.\n- **Undercooked meat**: Beef, pork, or poultry may contain Salmonella, E. coli, or Campylobacter.\n\n### Prevention Tips\n- **Cook meat thoroughly** (especially poultry and ground beef).\n- **Wash produce** well, especially leafy greens.\n- **Avoid raw or undercooked eggs** and shellfish.\n- **Store food at safe temperatures** to prevent bacterial growth.\n\nIf you have symptoms (nausea, vomiting, diarrhea, fever), stay hydrated and consider seeing a doctor, especially if symptoms are severe or prolonged.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108974,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 537,
+    "prompt_tokens": 34,
+    "total_tokens": 571,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

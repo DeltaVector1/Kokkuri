@@ -1,0 +1,19 @@
+**Quantum tunneling** is a purely quantum-mechanical phenomenon in which a particle has a non-zero probability to appear on the far side of a potential barrier even when its energy is lower than the barrier height. It is not a case of the particle “sneaking” past an energy limit; energy is conserved at every step.
+
+How it works—without shortcuts:
+
+1. **Wave-function description**: In quantum mechanics, a particle is represented by its wave function, ψ(x), whose squared magnitude |ψ(x)|² gives the probability density of finding the particle at position x.
+
+2. **Barrier penetration**: When the particle meets a potential barrier, the time-independent Schrödinger equation is solved in three regions (before, inside, and after the barrier). Inside the barrier the solution is exponential decay rather than oscillatory, indicating an exponentially small but non-zero amplitude for the wave function.
+
+3. **Transmission probability**: The ratio of the transmitted to incident probability current is the transmission coefficient T. For a simple rectangular barrier of height V₀ and width a,  
+   T ≈ e^(-2κa), where κ = √[2m(V₀ – E)]/ħ.  
+   This formula shows that T decreases exponentially as the barrier becomes higher or wider.
+
+4. **Energy conservation**: The energy eigenvalue E remains the same on both sides of the barrier. The particle is never observed inside the barrier with more energy than it had initially; instead, the wave-function amplitude simply extends through the classically forbidden region.
+
+5. **Observable consequences**  
+   - **Alpha decay**: The Geiger–Nuttall law for half-lives arises from this exponential dependence.  
+   - **Scanning tunneling microscopy (STM)**: Electrons tunnel from tip to surface (or vice versa) when a small bias voltage is applied; the tunneling current is exponentially sensitive to the tip–sample separation, giving atomic-scale resolution.
+
+Thus, quantum tunneling is not a violation of classical energy limits but a straightforward consequence of the Schrödinger equation and the probabilistic nature of quantum mechanics.

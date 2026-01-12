@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-abad53247fd045e9935140308ea09199",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, let's break it down simply:\n\nQuantum computing is like having a super-fast calculator for big problems. Instead of using 0s and 1s like regular computers, it uses qubits—a bit of quantum magic. These qubits can be 0, 1, or both at the same time (a \"superposition\"), which lets the computer try many solutions at once.\n\nImagine trying to solve a maze quickly—traditional computers do it step by step, like a person walking each path. Quantum computers can explore all paths at once, making them super fast for tasks like cracking codes or simulating complex systems.\n\nIt's a bit like a magic trick: quantum bits \"entangle,\" so changing one affects the other, no matter how far apart they are. This is what makes quantum computers so powerful—but also tricky to build and control.\n\nIn 3 sentences: Quantum computers use qubits to solve problems faster by trying many solutions at once. It's like having a super-powered calculator that thinks in many ways at once. The quirky quantum rules make it very promising for future tech, but it's still developing.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108880,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 68,
+    "total_tokens": 300,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

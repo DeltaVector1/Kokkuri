@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-58cfe2b909394ed6b909af583070e77a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "George Washington died on December 14, 1799, at the age of 67. He died at his estate, Mount Vernon, in Virginia, which was his home for most of his life.\n\nThe cause of his death was relatively straightforward: **septic shock** from a severe throat infection. Washington had been out riding on cold, snowy weather, which exposed him to the elements. The wet and chilly conditions led to a severe case of laryngitis and possibly bronchitis.\n\nHowever, the manner of his death itself was quite unusual for the time. He received treatment from his personal physician, Dr. James Craik, who performed a tracheotomy (cutting into the windpipe) in an attempt to drain fluid. This was a relatively new and risky procedure, but it didn't help. Washington also took calomel (a mercury-based medicine) and blistered his throat with cantharides, which were standard treatments but didn't address the underlying infection.\n\nWashington's symptoms worsened over the course of the day on December 14, with difficulty breathing, high fever, and fluid in his throat. He died in the early morning hours of December 15, 1799, just 18 hours after the onset of his final illness.\n\nIt's worth noting that Washington's death was mourned throughout the United States, as he was the first president and widely revered. He had been in poor health for some time, having suffered from periodic illnesses in his later years, but this was the final cause of his death.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108618,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 323,
+    "prompt_tokens": 40,
+    "total_tokens": 363,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

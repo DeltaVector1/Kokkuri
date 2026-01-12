@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-d92dba604e2f46ada6bca5067f4f7272",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, let's make it easy with **jQuery**. Here's how you can show a loading GIF (say, `<div class=\"loading\">Loading...</div>`) after an AJAX request starts, and hide it once the request is done.\n\nLet's assume you have a button that triggers the AJAX call:\n\n```html\n<button id=\"myBtn\">Submit</button>\n<div id=\"loading\" class=\"loading\">Loading...</div>\n```\n\n**Show the loading GIF when the AJAX starts:**\n\n```javascript\n$('#myBtn').on('click', function() {\n  // Show the loading GIF\n  $('#loading').show();\n  \n  // Begin AJAX request\n  $.ajax({\n    url: '/your/api/path',\n    beforeSend: function() {\n      // Optionally check for 'loading' class (you can use this if your GIF is a div)\n      if ($('#loading').css('display') !== 'none') {\n        console.log('AJAX loading shown');\n      }\n    },\n    success: function() {\n      // AJAX completed successfully\n      $('#loading').hide();\n      console.log('AJAX done');\n    },\n    error: function() {\n      // AJAX failed\n      $('#loading').hide();\n      alert('AJAX failed');\n    }\n  });\n});\n```\n\n**Explanation:**\n- `$('#loading').show()`: Shows the loading GIF (assuming it's always hidden by default).\n- `beforeSend`: Optionally checks if the loading GIF is already showing (e.g., if you use a different element for loading).\n- Success/error handlers both hide the loading GIF after the AJAX completes or fails.\n\n**If you have different loading elements:**\nIf your `loading.gif` is separate, you can use:\n\n```html\n<img id=\"loading-img\" src=\"loading.gif\">\n```\n\nThen in your AJAX code:\n\n```javascript\n$('#myBtn').on('click', function() {\n  $('#loading-img').show();\n  $.ajax({\n    // ...\n    beforeSend: function() {\n      if ($('#loading-img').css('display') !== 'none') {\n        console.log('AJAX loading shown');\n      }\n    },\n    // ...\n  });\n  \n  $.ajax({\n    // ...\n    complete: function() {\n      $('#loading-img').hide();\n      console.log('AJAX done');\n    },\n    // ...\n  });\n});\n```\n\n**Summary:**\n- **Show loading GIF:** `$('#loading').show()` or `$('#loading-img').show()` (depending on your element).\n- **Hide after AJAX:** `$('#loading').hide()` or using `.css('display', 'none')`.\n\nLet me know if you need it for multiple AJAX requests or have another setup!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108152,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 564,
+    "prompt_tokens": 46,
+    "total_tokens": 610,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

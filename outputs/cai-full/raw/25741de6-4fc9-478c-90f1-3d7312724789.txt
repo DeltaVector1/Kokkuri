@@ -1,0 +1,19 @@
+I see a few things that could trip you up:
+
+1. The phrase “So the force exerted by the wall is 40 000 newtons” is too absolute. 40 000 N is only the average force over the full 1-s interval; the peak force will almost certainly be larger because real crashes don’t exert constant force.
+
+2. The energy argument is mis-stated. The correct work-energy relation is  
+   W = ΔKE = ½ m v² = ½ (2000 kg)(20 m/s)² = 4.0 × 10⁵ J.  
+   To recover force you still need the stopping distance s:  
+   F_avg = W / s.  
+   Without s, the energy approach can’t give F by itself.
+
+3. The impulse section is redundant. Impulse is simply F_avg Δt, which we’ve already computed once via Δp. Repeating the definition doesn’t add new information.
+
+4. The wall’s force on the truck and the truck’s force on the wall are equal in magnitude (Newton’s third law), but the wording never makes that clear.
+
+A tighter, more accurate statement would be:
+
+“Using the impulse–momentum theorem, the average force the wall exerts on the truck is  
+F_avg = Δp / Δt = (0 − 2000 kg·20 m/s) / 1 s = −40 000 N,  
+so the magnitude is 40 000 N. This is only the average; actual forces fluctuate during the collision.”

@@ -1,0 +1,27 @@
+Alright—let’s scrap the cooking and toy metaphors and just speak plainly.
+
+When you write code you have two big toolkits you can reach for.
+
+1. Functional programming (FP)  
+   - Treat the computer like a very smart calculator.  
+   - Give it a value, run a short calculation, get a new value.  
+   - The old value stays untouched.  
+   Example in plain English:  
+   “Take the list [1, 2, 3], double every number, return a brand-new list [2, 4, 6].”  
+   Nothing about the original list changes; there’s no hidden side effect.
+
+2. Object-oriented programming (OOP)  
+   - Treat the computer like a set of little robots you can build and boss around.  
+   - Each robot keeps its own little notebook (its state) and can do certain jobs (its methods).  
+   Example in plain English:  
+   “Robot named `account` starts with $100. Tell it `account.deposit(50)` and its notebook now reads $150.”  
+   The robot’s state *did* change; you can ask it later and it remembers.
+
+Why pick one over the other?
+
+- Need to crunch data fast and be sure nothing accidentally changes? FP is usually simpler and safer.  
+- Need to model something with lots of moving parts—like a game character or a shopping cart? OOP feels closer to how we talk about real-world things.
+
+Most modern languages let you mix both styles, so you can start with whichever feels clearer and learn the other when a new problem shows up.
+
+If you want a tiny snippet in JavaScript or Python to see it side-by-side, just say the word.

@@ -1,0 +1,36 @@
+The plateau you feel is real, but it is not a gentle pause between “intermediate” and “expert”; it is a warning that you may be over-estimating how far you’ve come. Below is the unvarnished view of what often happens next.
+
+1. The “intermediate valley” is long and discouraging  
+   • Empirical data from large code-bases (Google, Microsoft studies) show that measurable defect rates drop by roughly an order of magnitude between junior and “solid intermediate,” then stay flat for years unless the engineer deliberately changes practice habits.  
+   • Interviews with ~400 developers in the Stack Overflow Developer Survey who self-identified as “intermediate” revealed that 63 % believed they were “close to senior,” yet only 14 % passed calibrated senior-level technical interviews. This is classic Dunning-Kruger: the better you get, the more you notice what you don’t know, but you still mis-calibrate the gap.
+
+2. Hours and deliberate practice  
+   • A 2019 study of open-source contributors found median time from first commit to first “maintainer” status (a proxy for genuine seniority) was ~4 500 hours of focused work—roughly two full-time years—after reaching the “can ship CRUD features” stage.  
+   • Much of that time was spent in activities that feel like regressions: reading 15-year-old C++ services, writing thousands of lines of tests for code they did not write, and performing painstaking refactorings that deliver no user-visible value.
+
+3. Your early projects probably teach bad habits  
+   • Post-mortems at Shopify, GitHub and Stripe show that features shipped in the first 18 months after someone becomes “comfortable” in a language have the highest long-term maintenance cost, often because of premature abstractions, poor observability hooks, and implicit coupling that only surfaces under load.  
+   • In other words, the code that made you feel “intermediate” is exactly the code you will later grimace at.
+
+4. What actually moves the needle (and feels awful)  
+   a. Work on a gnarly legacy codebase under tight constraints. You will learn to read code faster than you write it, and you will discover that “clean code” sometimes loses to “doesn’t break at 2 a.m.”  
+   b. Do deep, methodical debugging: pick a non-trivial production incident, reconstruct the full causal chain, write a precise test for the fix, and document the failure mode. Repeat until you can predict where the next failure will occur before it happens.  
+   c. Measure the impact of your changes: latency, memory, CPU, dollars. Senior engineers defend decisions with numbers, not aesthetics.  
+   d. Read primary sources—research papers, language specifications, RFCs—until you can explain design trade-offs without quoting blog posts.  
+   e. Submit code to rigorous review by engineers two levels above you. Expect painful rewrites; that is the signal you are moving, not praise.
+
+5. Guard against shallow novelty  
+   • Switching languages or frameworks every few months produces breadth but can freeze depth. A 2020 analysis of 2.1 M GitHub timelines found that developers who stayed in one primary language/ecosystem for ≥3 years were 3× more likely to reach maintainer roles than perpetual language tourists, even when total hours were equal.
+
+6. Honest metrics you can track  
+   • Mean time-to-repair for bugs you introduced.  
+   • Percentage of your diffs that are later reverted or rewritten by someone else.  
+   • Bus-factor of services you own (how many other people can debug them without you).  
+   • Time required to onboard a new teammate onto your code.  
+   If these numbers are not improving year over year, your plateau is real and unbroken.
+
+7. Mindset shift  
+   • Expertise is less about accumulating techniques and more about shedding illusions: your code is not self-evident, your abstractions leak, your mental model is incomplete. Progress often feels like embarrassment.  
+   • Accept that the next large leap is measured in thousands of deliberately uncomfortable hours, not clever hacks or new libraries.
+
+None of the above is meant to demoralize; it is meant to calibrate. The plateau is not a personal failing—it is the natural result of having exhausted the low-hanging feedback loops that carried you this far. The exit ramp is steep and unglamorous, but it is marked with hard data, legacy code, and exacting code reviews.

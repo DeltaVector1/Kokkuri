@@ -1,0 +1,37 @@
+{
+  "id": "75cb198d46d14bab85f771e49c5edc1a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Replace the vague last sentence with one that actually summarizes the concrete facts you just gave:\n\nOriginal  \n“In summary, the Statue of Liberty is set on a small island in the New York Harbor …”\n\nRevision  \n“In short, the statue stands on Liberty Island—12 acres at 41.69° N, 74.04° W—1½ miles southwest of Manhattan and a quarter-mile north of Ellis Island, reached only by ferry from Battery Park (NY) or Liberty State Park (NJ).”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170021,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 597,
+    "total_tokens": 701,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

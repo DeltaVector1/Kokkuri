@@ -1,0 +1,37 @@
+{
+  "id": "bf35ce97ddc946a49778c56867f4d77f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a revised, more cautious guide for building a paper airplane that can fly a long distance. I’ve removed the over-confident claims and clarified the points that were misleading.\n\n### 1. Start with the right paper\n- **Standard 8.5\" × 11\" (A4) printer paper** is a good starting point because it’s easy to fold and balances stiffness vs. weight well.  \n- **Cardstock can work too**, especially if the plane is large and you plan to throw it hard; its extra stiffness can resist bending. Conversely, very light origami paper sometimes warps in flight. Pick whichever holds a crisp crease without fluttering for your particular design.\n\n### 2. Basic long-distance fold sequence (classic “dart” style)\n1. Fold the sheet in half lengthwise, crease sharply, then unfold.  \n2. Fold the top two corners down so their edges meet at the center line, forming a point.  \n3. Fold the new angled edges down to the center again—this sharpens the nose and moves the center of gravity forward, which most distance designs like.  \n4. Fold the paper along the original center crease so all previous folds are on the outside.  \n5. Create the wings: fold each side down from the top edge so the wing’s **trailing edge sits roughly 1–1.5 cm above the bottom of the fuselage**. The exact width isn’t critical; aim for symmetrical wings first, then adjust later.\n\n### 3. Balance the center of gravity (CG)\n- A good rule of thumb: the CG should sit **about a finger-width behind the nose** (≈ 25–30 % of the plane’s length).  \n- If the plane stalls and falls backward, add a small paper clip or a piece of tape **on the nose** to shift the CG forward.  \n- If it dives sharply, **trim a sliver off the tail** or add a tiny up-elevator (see step 4).\n\n### 4. Add slight up-elevator\n- Gently bend the **trailing edge of each wing up** 1–2 mm. This “up-elevator” gives the plane gentle lift and prevents a steep dive. Start small; too much bend causes stall.\n\n### 5. Launch technique\n- Grip the plane just behind the CG.  \n- Throw level or with a *very slight* downward angle (≈ 5°) at moderate speed. A smooth, consistent release usually outperforms a brute-force pitch.\n\n### 6. Iterate\n- **Test → observe → tweak**: change one variable at a time (wing width, CG, elevator angle).  \n- Keep a log of small changes and their effect; there’s no single “perfect” setting because paper, humidity, and throw style all matter.\n\nWith these adjustments, you’ll get repeatable distance flights without relying on absolute “rules” that don’t always hold true.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161747,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 612,
+    "prompt_tokens": 1005,
+    "total_tokens": 1617,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

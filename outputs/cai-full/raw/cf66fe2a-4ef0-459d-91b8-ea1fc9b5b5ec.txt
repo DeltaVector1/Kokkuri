@@ -1,0 +1,5 @@
+A simple pattern that accepts only valid 24-hour times in HH:MM:SS format:
+
+^([01]\d|2[0-3]):[0-5]\d:[0-5]\d$
+
+Use it anywhere that supports standard regex syntax.

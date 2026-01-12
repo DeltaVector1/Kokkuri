@@ -1,0 +1,35 @@
+As a new Linux sysadmin, you've got a great start with your interest! Here are some key resources and tips to help you grow:
+
+1. **Foundational Books**
+   - **"Linux in a Nutshell"** by Ellen Fried or "Linux System Administration Handbook" by Evi Nemeth, et al. These are classic reference books covering everything from system setup to troubleshooting.
+   - **"The Linux Command Line"** by Willian Shotts - A great intro to CLI commands and scripting.
+
+2. **Online Courses**
+   - **edX:** "Introduction to Linux" - Free, with practical labs.
+   - **Linux Academy:** Has beginner-friendly courses on system administration.
+   - **Udemy:** Search for "Linux system administration" - some are free, others paid.
+
+3. **Learning by Doing**
+   - **Set up your own server** (virtual or cloud-hosted) to practice. Use CentOS/RHEL for enterprise-like experience.
+   - **Read error logs** (e.g., `/var/log/messages`) to see common issues.
+   - **Automate tasks** with Bash scripts - `crons` for monitoring, scripts for backups.
+
+4. **Tools & Best Practices**
+   - **SSH:** Secure communication. Always use keys over passwords.
+   - **Puppet, Ansible, or Chef:** Learning config management tools boosts efficiency.
+   - **Monitoring:** Use `sar`, `top`, or `htop` for real-time system stats.
+
+5. **Server Architecture**
+   - Master file systems (e.g., `/etc`, `/var`, `/home`, `/opt`).
+   - Understand `iptables` or `firewalld` for network security.
+   - Learn `systemd` for process management if your distro uses it.
+
+6. **Troubleshooting**
+   - **Log files** (e.g., `/var/log/syslog`) are your friends. Learn regex to parse them efficiently.
+   - **Google** effectively: use full error messages, exact commands, and your Linux version (e.g., "CentOS 8 kernel panic" vs "kernel panic").
+
+7. **Community and Mentorship**
+   - **Slack/IRC** channels for your distro (e.g., `#centos`, `#ubuntu`) or general sysadmin groups.
+   - **StackOverflow** and forums like ServerFault are great for specific questions.
+
+Lastly, **practice hands-on** regularly. Even simple tasks like setting up a web server or configuring a mailbox will deepen your skills. Happy learning! Let me know if you'd like more specific resources for a particular area.

@@ -1,0 +1,5 @@
+The bug is that the list has an empty spot where there's just a comma and no value. Fix it by putting a string or removing the extra comma. For example:
+
+```python
+suffixes = ['_1', '_2', '_3', '#', '!']
+```

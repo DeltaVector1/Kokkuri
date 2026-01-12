@@ -1,0 +1,37 @@
+{
+  "id": "0db8374b85d9493dbac0a36cfc85e126",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Nuclear energy comes from splitting atoms. The heat boils water into steam, which spins a turbine and drives a generator. Plants yield large amounts of power from small amounts of fuel and emit almost no greenhouse gases, but they produce long-lived radioactive waste, carry a small but severe accident risk, and are expensive to build and dismantle.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156874,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 703,
+    "total_tokens": 771,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

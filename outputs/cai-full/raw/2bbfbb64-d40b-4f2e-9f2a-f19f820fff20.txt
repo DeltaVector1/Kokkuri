@@ -1,0 +1,28 @@
+Here’s the same explanation, but with a warm tone and a couple of useful clarifications:
+
+```python
+counter = 0
+for i in range(10):
+    counter += 1
+print(counter)
+```
+
+What really happens:
+
+1. **Initialize**  
+   `counter = 0` gives the variable its first value—nothing fancy here.
+
+2. **Loop ten times**  
+   `for i in range(10)` walks `i` through the integers 0 → 9, exactly ten iterations.  
+   On every pass, `counter += 1` bumps the current value up by one.
+
+3. **Finish and print**  
+   After the loop exits, `counter` has been incremented ten separate times, so it equals 10.  
+   `print(counter)` simply shows the final total.
+
+Quick clarifications you may find helpful:
+
+- `range(10)` produces 0 through 9; the upper bound is **exclusive**.  
+- `counter += 1` is just shorthand for `counter = counter + 1`.
+
+That’s all there is—clean, concise, and correct.

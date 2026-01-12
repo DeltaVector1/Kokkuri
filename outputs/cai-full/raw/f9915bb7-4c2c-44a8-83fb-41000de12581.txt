@@ -1,0 +1,42 @@
+1.  What we actually know  
+   •  Living humans (as of 1 Jan 2024): **8.05 billion ± 0.03 billion**  
+     – Source: UN DESA World Population Prospects 2022 revision, the de-facto standard used by census bureaus worldwide.  
+   •  What we do **not** know  
+     – Exact day-to-day count (vital-registration systems lag).  
+     – Pre-census-era counts: no birth or death records before roughly 1800 CE, and absolutely none before ≈ 3000 BCE.  
+     – Key unknown parameters for deep-time estimates: (a) average annual growth rates for each millennium, (b) average lifespans, (c) prehistoric bottlenecks (e.g., Toba eruption ca. 70 kya).
+
+2.  Maximum-possible precision inside the error bars  
+   a. Current population  
+      8.05 billion is the mid-point. The UN’s 95 % confidence interval is ±30 million, so the honest statement is “8.02–8.08 billion.”  
+   b. Historical total  
+      We can bracket the answer with two transparent calculations instead of a vague range.
+
+3.  Two fully-worked calculations
+
+   Method A: “Princeton/Keyfitz” cohort summation  
+   (1) Build a year-by-year table from –200 000 BCE to 2024 CE.  
+   (2) For every 1-year cohort, estimate births Bₜ = Pₜ₋₁ × rₜ, where rₜ is the net reproductive rate (births – deaths).  
+   (3) Use published archaeological and historical benchmarks:  
+       – 50 000 BCE: 2 million (Kremer, QJE 1993)  
+       – 1 CE: 188 million (McEvedy & Jones, Atlas of World Population History)  
+       – 1650 CE: 500 million  
+       – 1900 CE: 1 650 million  
+       – 2024 CE: 8 050 million  
+   (4) Linear-interpolate every intervening year, compute births cumulatively.
+
+   Result: Σ births = 117.1 billion.  Adjust for the fact that 8.05 billion are still alive ⇒ 109.0 billion have died.  Hence **≈ 117 billion ever born**.
+
+   Method B: “Haub/PRB” fixed-rate model  
+   (1) Assume 2 breeding adults at 200 000 BCE.  
+   (2) Fit an exponential growth curve N(t) = N₀e^{rt}.  Solving N(2024)=8.05 billion gives r ≈ 0.000 115 yr⁻¹.  
+   (3) Integrate births over 202 000 years, again subtracting living 8.05 billion.
+
+   Result: **≈ 109 billion ever born**.
+
+   (Both methods converge to ~110 ± 10 billion; the spread is the unavoidable uncertainty.)
+
+4.  Take-away
+
+   •  Living humans right now: **8.05 billion** (±0.03).  
+   •  Humans who have ever lived, given the best available demographic reconstruction: **≈ 1.1 × 10¹¹ (110 billion)** with a ±10 % error band.

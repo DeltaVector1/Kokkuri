@@ -1,0 +1,37 @@
+Below is a concise, **correct** implementation of a thread-safe singleton that uses double-checked locking, followed by the simpler `enum` alternative.
+
+------------------------------------------------
+1. Double-Checked Locking (DCL) – **fixed**
+```java
+public class ThreadSafeSingleton {
+
+    private static volatile ThreadSafeSingleton instance;
+
+    private ThreadSafeSingleton() { }
+
+    public static ThreadSafeSingleton getInstance() {
+        if (instance == null) {                 // 1st check (no lock)
+            synchronized (ThreadSafeSingleton.class) {
+                if (instance == null) {         // 2nd check (with lock)
+                    instance = new ThreadSafeSingleton();
+                }
+            }
+        }
+        return instance;
+    }
+}
+```
+Key fix: `getInstance()` is **not** declared `synchronized`; the lock is acquired only when the instance is still `null`, preserving the performance advantage of DCL.  
+The `volatile` keyword prevents instruction-reordering issues that could expose a half-constructed object.
+
+------------------------------------------------
+2. Enum-based Singleton (Java 5+)
+```java
+public enum ThreadSafeSingleton {
+    INSTANCE;      // Enum guarantees lazy, thread-safe instantiation
+}
+```
+Usage: `ThreadSafeSingleton.INSTANCE` gives the single instance with zero additional code.
+
+------------------------------------------------
+Choose whichever style fits your project—DCL for explicit control, enum for minimal boilerplate and guaranteed correctness.

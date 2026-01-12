@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-c1e78c1d293e469187f058b25cf13529",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "To ensure chicken is cooked through and no longer pink inside, the **internal temperature** is key. The USDA recommends cooking **whole chickens** to **165°F (74°C)** for safety.\n\nFor **whole chicken (with or without stuffing)**:\n\n1. **Preheat oven to 350°F (175°C)**.\n2. **Oven roasting times:**  \n   - **3–3.5 lbs (1.4–1.6 kg):** about **30–40 minutes.**  \n   - **4–5 lbs (1.8–2.3 kg):** 1 hour.  \n   - **Higher weight (6–8 lbs):** 1.5–2 hours.\n\n   These are **estimates**, as actual time depends on oven and chicken size/thickness.  \n3. Use a **food thermometer** to check the **thickest part of the thigh, near the bone** (avoid touching the bone). The temperature should read 165°F (74°C).\n\nFor **chicken breast (boneless/skinless):**\n\n- Same oven temp, but:  \n  - **Thin:** 20–30 minutes, depending on thickness.  \n  - **Thicker:** 30–40 minutes.\n\n**Tips for doneness:**\n- Chicken will continue to cook slightly even after removing from the oven.  \n- The meat should be opaque (not translucent pink), and juices run clear.  \n- If you’re unsure, you can always cut into a leg or thigh—no pink means it’s done.\n\nSo, **in general:**  \n- Whole chickens: 30–40 minutes at 350°F (175°C), checking with thermometer.  \n- Chicken breasts: about 20–40 minutes, depending on thickness.  \n\nIf you provide the **weight** of your chicken, I can give more precise times!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107609,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 427,
+    "prompt_tokens": 34,
+    "total_tokens": 461,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

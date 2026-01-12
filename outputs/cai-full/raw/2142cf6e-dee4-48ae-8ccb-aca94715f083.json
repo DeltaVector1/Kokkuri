@@ -1,0 +1,37 @@
+{
+  "id": "57d14f5459e648b3b97d0cdd5533066c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Bubble sort is a simple sorting algorithm that repeatedly steps through a list, compares adjacent elements, and swaps them if they are in the wrong order. This process is repeated until the entire list is sorted.\n\nThe time complexity of bubble sort depends on whether the list is already sorted or not:\n\n1. **Best Case (List is already sorted):**  \n   With an optimization that stops as soon as no swaps occur, bubble sort makes just one full pass. That’s n – 1 comparisons and no swaps, so the time complexity is Θ(n).\n\n2. **Worst Case (List is reverse sorted):**  \n   No early-exit optimization helps here; the algorithm must perform all n passes. Each pass makes n – k comparisons and swaps (k is the pass number), leading to  \n   (n – 1) + (n – 2) + … + 1 = n(n – 1)/2 ≈ n²/2 operations.  \n   Therefore, the worst-case time complexity is Θ(n²).\n\n3. **Average Case:**  \n   When the input is in random order, the expected number of inversions is n(n – 1)/4, and each inversion typically needs a swap. Empirically and analytically, the number of comparisons and swaps still grows quadratically, so the average-case complexity is Θ(n²).\n\nSpace complexity: Θ(1) because the algorithm sorts in place.\n\nCaveat: I’m summarizing what’s standard in algorithm-analysis texts; if you need exact constants for a specific implementation or environment, measure it.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169064,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 326,
+    "prompt_tokens": 587,
+    "total_tokens": 913,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

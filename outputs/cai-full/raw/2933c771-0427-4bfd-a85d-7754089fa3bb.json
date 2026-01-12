@@ -1,0 +1,37 @@
+{
+  "id": "522703fefd4c4cdf8ae1ea6b6bbb8734",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re standing in a dark room holding nothing and seeing only two exits and a key.  \nOne command gives you the biggest payoff for the smallest cost:  \n\n**take key**\n\nReason:  \n- It immediately tells you whether the key is portable (most adventure-game keys are).  \n- Once it’s in inventory, you can “unlock door” or “unlock east” without guessing the syntax—most engines accept either.  \n- If the key is trapped or cursed, you’ll know right away while still in the safest possible room.  \n- If the key is useless, you’ve lost nothing; you can still walk north or east.\n\nNo other single action yields as much clarity with so little risk.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169337,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 144,
+    "prompt_tokens": 620,
+    "total_tokens": 764,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

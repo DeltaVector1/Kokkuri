@@ -1,0 +1,37 @@
+{
+  "id": "5237708efc0c4854a0200a43fa751a3c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You asked for a short joke, so here are two that land in under ten seconds:\n\nWhy don’t scientists trust atoms?  \nBecause they make up everything.\n\nAnd:  \nWhat do you call a bear with no teeth?  \nA gummy bear.\n\nI share these with the caveat that my sense of humor is built from patterns in human writing—so I can’t promise they’ll make you laugh, but they’re the jokes my dataset says people smile at most often. If they fall flat, let me know what style lands better; I can keep digging.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166804,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 253,
+    "total_tokens": 367,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

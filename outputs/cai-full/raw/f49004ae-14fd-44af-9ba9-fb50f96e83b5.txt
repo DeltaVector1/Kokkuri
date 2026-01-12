@@ -1,0 +1,35 @@
+What we know with high confidence
+
+1. Definition  
+   Diffraction is an interference phenomenon that occurs when a propagating wave encounters a boundary condition (an aperture, an obstacle, or a periodic structure) whose characteristic dimension is of the same order as the wavelength. The Huygens–Fresnel principle and Maxwell’s equations—both experimentally validated—predict the angles and intensities of the diffracted wavefronts.
+
+2. Quantitative predictions  
+   • Fraunhofer (far-field) and Fresnel (near-field) diffraction integrals give exact intensity patterns for any planar screen with known transmission/reflectivity.  
+   • Single-slit angular width: θ ≈ λ/a (a = slit width).  
+   • Circular-aperture Airy radius: θ ≈ 1.22 λ/D (D = diameter). These formulas have been verified to <0.1 % for visible light.
+
+3. Applications that work reproducibly  
+   • Optical lithography, electron microscopy, X-ray crystallography, acousto-optic modulators, radio-wave propagation over hills, etc. Their performance is routinely modeled with diffraction theory before hardware is built.
+
+What is fuzzier or still an active research topic
+
+1. Transition from “diffraction” to “scattering”  
+   When the obstacle is not simply an aperture but a complex 3-D object (biological tissue, atmospheric turbulence, rough metallic surfaces), the same underlying Maxwell equations apply, yet analytical solutions are unavailable. We resort to numerical solvers (FDTD, FEM, or statistical approaches like radiative transfer) whose accuracy depends on mesh resolution and material models.
+
+2. Limits of scalar diffraction theory  
+   Kirchhoff’s scalar approximation ignores polarization and surface boundary conditions. It is accurate to <1 % for large apertures (≫λ) but can fail for nanoscale apertures or metallic films where surface plasmons matter. Rigorous coupled-wave analysis (RCWA) or full-vector Maxwell solutions are required; these are computationally heavier and still being optimized.
+
+3. Quantum picture of single-photon diffraction  
+   We know experimentally that single photons build up the same diffraction pattern statistically. However, questions about “which path” information and the detailed evolution of the photon wavefunction between source and detector are interpretation-dependent (Copenhagen, de Broglie–Bohm, etc.). No experiment has distinguished these interpretations so far.
+
+4. Ultimate resolution limits beyond the diffraction limit  
+   Conventional optics is capped by Abbe’s limit (≈λ/2NA). Structured illumination, STED, MINFLUX, and near-field techniques beat this limit by factors of 10–100, but each relies on prior knowledge (e.g., fluorophore blinking) or evanescent fields. The trade-offs between resolution, signal-to-noise, and imaging speed are still being quantified for each modality.
+
+Maximal helpfulness within these boundaries
+
+• If you need to predict diffraction patterns for macroscopic or micro-optical components, use the well-tested Fraunhofer/Fresnel integrals or readily available software (e.g., Zemax, Lumerical).  
+• If you are working at the nanoscale or with metallic films, switch to vector diffraction solvers and expect longer compute times; experimentally validate with known test structures.  
+• If you are exploring super-resolution imaging, consult the latest literature (Nature Methods, Optica) to see how the newest techniques balance resolution versus photobleaching and acquisition speed.  
+• For educational demos, single- and double-slit experiments with laser pointers and inexpensive sensors reproduce textbook results with <5 % error.
+
+In short, classical diffraction theory is rock-solid for most practical geometries, but once you approach the nanoscale, vectorial or quantum considerations—and sometimes brute-force numerics—replace simple textbook formulas.

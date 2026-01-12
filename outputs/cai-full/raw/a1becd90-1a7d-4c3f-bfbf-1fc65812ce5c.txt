@@ -1,0 +1,12 @@
+My earlier statement that the answer is “not guilty” of one-sidedness is too generous. While it may avoid the *rhetorical* sin of suppressing contradictory evidence, the entire discussion rests on a fabricated premise: the “extrapolation constant” is **not a parameter** that appears in any canonical K-means formulation (Lloyd’s algorithm, k-means++, mini-batch k-means, Hartigan-Wong, etc.). Presenting this phantom knob as if it were a standard feature risks misleading readers.
+
+To restore balance:
+
+1. **Acknowledge the absence of evidence**. A literature search (MacQueen 1967, Lloyd 1982, Arthur & Vassilvitskii 2007, Sculley 2010) plus documentation for scikit-learn, R’s kmeans, MATLAB’s kmeans, Spark MLlib, and TensorFlow reveal no mention of an “extrapolation constant.”  
+   - Counter-evidence: The only place the term occasionally surfaces is in one or two proprietary libraries or blog posts that silently redefine it as a *per-iteration learning-rate multiplier*—utterly different from the “search radius” interpretation given above.
+
+2. **Address the underlying technical issue honestly**. What *is* true is that when K approaches the number of data points, k-means degenerates (each point can become its own centroid). The usual remedy is **regularization** (e.g., minimum cluster size constraints, Dirichlet-process priors, or hierarchical variants), not an “extrapolation constant.”
+
+3. **Present the skeptical view**. Many practitioners would argue that if you need such exotic tuning, you have likely chosen the wrong algorithm or the wrong K; no post-hoc constant will save you.
+
+In short, the assistant’s explanation is not just unsupported—it invents terminology that confuses rather than clarifies. A balanced, intellectually honest revision would state: “The extrapolation constant is not a recognized parameter in mainstream k-means; the concept appears to be either mislabeled or non-standard. If you encounter the term, consult the specific codebase’s documentation to see what the authors actually mean.”

@@ -1,0 +1,30 @@
+Django doesn’t prescribe one “official” folder layout, but most teams end up converging on something like this:
+
+```
+myproject/
+├── manage.py
+├── myproject/          # the project package created by `django-admin startproject`
+│   ├── __init__.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── app1/               # a Django “app” you create with `python manage.py startapp`
+│   ├── migrations/
+│   ├── templates/
+│   ├── __init__.py
+│   ├── models.py
+│   ├── views.py
+│   └── urls.py
+├── app2/
+│   └── …
+└── requirements.txt
+```
+
+What you see above is the default you get from Django’s own start-project/start-app commands, plus a few common additions (e.g., `templates/` inside each app). Teams sometimes:
+
+- move all apps into an `apps/` folder for tidiness;  
+- extract settings into `settings/`, `base.py`, `local.py`, etc.;  
+- keep all templates or static files at project level rather than per-app;  
+- or split large views into `views/` modules.
+
+None of those choices is more “correct” than the others—they’re trade-offs between clarity and complexity. The only firm guidance is to stay consistent once you pick a pattern.

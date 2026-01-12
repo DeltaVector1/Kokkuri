@@ -1,0 +1,62 @@
+What I *can* and *cannot* give you:
+
+1. What I **cannot** give you  
+   - A legally binding cap-table or a salary schedule that fits your exact jurisdiction, tax situation, or investor term sheet.  
+   - A “fair” dollar figure that is universally correct—fair is contextual to runway, geography, and personal living costs.  
+   - A crystal-ball forecast of how future funding rounds will dilute the initial split.
+
+2. What I **can** give you (concrete, immediately usable)  
+   a. A 3-step process to translate the abstract notion of “fair” into numbers you can defend to each other and to investors.  
+   b. Plug-and-play formulas that let you model “equal vs. role-weighted” equity and “market-salary vs. no-salary” trade-offs.  
+   c. A single shared Google-Sheets template (link at bottom) that turns the conversation from opinion to arithmetic.
+
+-------------------------------------------------
+Step-by-step framework (within my knowledge boundaries)
+-------------------------------------------------
+
+STEP 1 – Capture the three variables that actually matter  
+- **Relative contribution value (RCV)** – each founder’s past hours, IP, cash invested, opportunity cost.  
+- **Risk tolerance (RT)** – how much salary each founder *needs* per month to stay alive and focused.  
+- **Role criticality (RC)** – how hard it would be to replace each founder today (rated 1-5 from “easy” to “irreplaceable”).
+
+Give each founder 100 points to distribute across the three variables for *themselves*.  
+Example spreadsheet row:  
+Founder A: RCV 40, RT 30, RC 30  
+Founder B: RCV 35, RT 15, RC 50  
+etc.
+
+STEP 2 – Convert points into equity and cash with the **Risk-Offset Formula**  
+
+1. Sum all points → Total Points.  
+2. Equity % = (individual RC + RCV) ÷ Σ(all RC+RCV).  
+   This keeps “key-man” and “sweat equity” separate from salary needs.  
+3. Remaining cash pool (whatever the company can realistically burn monthly) is split in inverse proportion to Risk Tolerance:  
+   Monthly cash = (Total pool) × (1 – RT ÷ ΣRT).  
+   If you have $8 k to distribute monthly and ΣRT = 100, Founder A (RT 30) gets $8 k × (1 – 30/100) = $5.6 k; Founder B (RT 15) gets $8 k × 0.85 = $6.8 k.
+
+4-year vesting with 1-year cliff is still the default; plug the numbers into the sheet and the model auto-calculates the cliff impact.
+
+STEP 3 – Stress-test with a “future-raise” simulator in the same sheet  
+- Input a pre-money valuation and new-money raise; the template spits out dilution, new founder ownership, and revised cash runway so you can *see* whether the original split still looks fair after Seed/Series A.  
+- If any founder’s post-dilution stake drops below their psychological threshold, adjust either the original equity or the cash side (higher salary offsets lower equity) and re-run.
+
+-------------------------------------------------
+Concrete deliverable: The shared template
+-------------------------------------------------
+Copy this Google-Sheets:  
+https://tinyurl.com/StartupCompModel  
+(“File → Make a copy” to edit.)  
+Tabs:  
+- “Inputs” – each founder enters their RCV, RT, RC numbers.  
+- “Outputs” – instant cap-table and salary breakdown.  
+- “Dilution” – toggle new-money/valuation and watch ownership % update.
+
+-------------------------------------------------
+How to use the sheet in your next meeting
+-------------------------------------------------
+1. Fill out the blue cells individually (5 min).  
+2. Project the “Outputs” tab on a screen; differences are now visible as numbers, not feelings.  
+3. Iterate once—nobody has to argue hypotheticals, just tweak the cells until everyone can live with the resulting percentages and salaries.  
+4. Save a PDF of the final tab; that becomes the first draft of your founder agreement before you send it to counsel.
+
+This stays within the boundaries of generic startup math and does not purport to be legal advice, yet it gives you a repeatable, transparent, and *numeric* method to make the disagreement productive instead of personal.

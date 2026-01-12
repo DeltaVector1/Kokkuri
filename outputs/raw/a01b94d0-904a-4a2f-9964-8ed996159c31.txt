@@ -1,0 +1,34 @@
+This is a classic scenario in machine learning, where the validation set accuracy is higher than the test set accuracy. The most likely explanation is **overfitting**, where the model is too closely "tuned" to the training data and struggles to generalize to unseen data.
+
+### Why does this happen?
+1. **Training set vs. Validation set:**
+   - The training set (70%) is the data the model "learns" from.
+   - The validation set (10%) is used to tune hyperparameters (e.g., learning rate, regularization) *during* training. It's less critical for model performance, so the model may be "optimized" for this subset.
+
+2. **Test set vs. Validation set:**
+   - The test set (20%) is used *after* training to estimate the model's true generalizability.
+   - The test set is often "colder" (less similar to training data) and may include more diverse examples. This is why the test set's accuracy is usually lower.
+
+### Specific to this scenario:
+- **Validation Set Accuracy > Test Set Accuracy:** 
+  - Indicates the model overfit *on the validation data*.
+  - The model might have learned "tricks" specific to the validation images, not general patterns.
+
+### Possible causes:
+1. **Overfitting:**
+   - Complex models (e.g., deep neural networks) can memorize training data noise.
+   - High regularization might help, but if it's too low during training, the model will learn spurious patterns.
+
+2. **Data Shift:**
+   - The validation set may be more representative of the test set than the training set.
+   - If the test set has different distributions (e.g., different camera angles, lighting), the model may not adapt.
+
+3. **Training Distribution:**
+   - If the training set is imbalanced or contains rare classes that appear heavily in the validation/test sets, the model might focus on those.
+
+### How to fix this?
+- **Increase Data Diversity:** Use more diverse validation/test sets.
+- **Regularization (e.g., early stopping, dropout):** To prevent memorizing training noise.
+- **Model Simplification:** Reduce model complexity if overfitting is severe.
+
+In summary, the model likely learned specificities of the validation set rather than general patterns, leading to higher validation but lower test performance. Overfitting is the most plausible explanation, especially if the training set is large compared to validation/test sets.

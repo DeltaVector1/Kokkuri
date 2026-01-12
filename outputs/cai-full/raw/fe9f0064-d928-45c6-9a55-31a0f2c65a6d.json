@@ -1,0 +1,37 @@
+{
+  "id": "44517705e0ad44119ea550fcc936308e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known fact: Standard tic-tac-toe is played on a 3×3 grid where each cell may hold one mark (X or O).  \nKnown fact: The user announced they will play X and I will play O; the first move has not yet occurred.  \nSpeculation: Any mention of concrete positions or boards in my prior answer was hypothetical—no actual game state exists yet.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164274,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 298,
+    "total_tokens": 379,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

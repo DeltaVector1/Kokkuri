@@ -1,0 +1,37 @@
+{
+  "id": "ca81f46c443e450193b8fb28f4d12032",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Handling tasks that require sifting through extensive data and information relies on a disciplined, step-by-step process:\n\n1. Skim and orient  \n   Begin with a rapid scan of the material to capture the scope, core topics, and any immediately evident anomalies or outliers.\n\n2. Detect structure and linkage  \n   Identify recurring themes, correlations, or hierarchies that naturally group the data into coherent segments.\n\n3. Filter for relevance  \n   Rank facts, figures, and narratives by their direct bearing on the question at hand, discarding or sidelining peripheral detail.\n\n4. Categorize internally  \n   Assign the selected datapoints to conceptual “buckets” (e.g., evidence, counter-evidence, context, edge cases) to simplify retrieval.\n\n5. Synthesize and articulate  \n   Convert the categorized insights into concise, paraphrased statements, ensuring the response remains accurate and free of redundancy.\n\n6. Validate for completeness  \n   Re-examine the answer against the original prompt, adding missing elements or nuance where necessary.\n\n7. Iterate if feedback arises  \n   Should new information or clarifying questions emerge, incorporate them promptly to refine the final output.\n\nIf you supply a concrete task, I can demonstrate this framework in action with a focused example.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164171,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 253,
+    "prompt_tokens": 611,
+    "total_tokens": 864,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

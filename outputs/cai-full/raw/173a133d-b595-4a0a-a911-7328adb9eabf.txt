@@ -1,0 +1,54 @@
+Here’s a more accurate and useful way to attach the lat/lon to each row in the second array.
+
+1. Read the two pieces of data.
+2. Join them on the common key (id).
+3. Leave the lat and lon as two separate numeric columns (they’re easier to work with later than a single string).
+
+```python
+import pandas as pd
+
+# 1. Geolocated reference table
+geo = pd.read_csv(StringIO("""
+id,lon,lat
+1,-118.41,34.09
+2,-118.40,34.08
+3,-118.39,34.07
+"""))
+
+# 2. Array we want to augment
+arr = pd.read_csv(StringIO("""
+id,value
+1,10
+2,20
+3,30
+"""))
+
+# 3. Merge and keep only the needed columns
+out = arr.merge(geo, on='id', how='left')   # left join keeps every row in `arr`
+
+print(out)
+```
+
+Result:
+
+```
+   id  value     lon   lat
+0   1     10 -118.41 34.09
+1   2     20 -118.40 34.08
+2   3     30 -118.39 34.07
+```
+
+If you truly only have plain Python lists instead of CSVs, the same logic works with dictionaries:
+
+```python
+geo = {1: (-118.41, 34.09), 2: (-118.40, 34.08), 3: (-118.39, 34.07)}
+rows = [{'id': 1, 'value': 10},
+        {'id': 2, 'value': 20},
+        {'id': 3, 'value': 30}]
+
+for r in rows:
+    lon, lat = geo[r['id']]
+    r['lon'], r['lat'] = lon, lat
+```
+
+Either approach guarantees every row in the second array ends up with the correct latitude and longitude.

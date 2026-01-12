@@ -1,0 +1,37 @@
+{
+  "id": "3f1fc1d5ce704115b9abbcc33f4320ae",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "“Um so like any movies you wanna recommend to me?”\n\nWhen I read that, three things jump out:\n\n1. **Signal vs. noise** – “um,” “like,” and “any” all read as hedging. They could mean “I’m just making small talk,” or “I’m bored but not sure I care enough to watch anything,” or even “I secretly want you to read my mind and wow me.” Without knowing which, dumping a generic list feels hollow.\n\n2. **“Any” is too wide** – There are roughly half a million feature-length films on record. If I open the fire-hose without filters, I’ll almost certainly miss what would matter to you.\n\n3. **No context** – I don’t know if you just finished a Marvel binge, hate subtitles, can’t stand violence, or only have 90 minutes before your next Zoom call. Without that, even a perfect film can land flat.\n\nSo let’s tighten this up. A quick triage should only take one or two questions:\n\n- **Mood & commitment level**: Are you looking for something light and under two hours, or are you open to a three-hour subtitles-included epic?  \n- **Recent watches or “never again” list**: Anything you’ve seen lately that you loved—or hated—so I don’t repeat it?  \n- **Vibe check**: Comfort rewatch, “turn my brain off” action, or something that’ll leave you thinking for days?\n\nGive me a hint—any hint—and I’ll swap the scatter-shot list for something that actually fits your night.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156703,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 328,
+    "prompt_tokens": 637,
+    "total_tokens": 965,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

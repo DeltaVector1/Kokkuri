@@ -1,0 +1,19 @@
+I’m not certain which exact architecture the current “textcat” component in spaCy (v3.0+) uses; the details have changed more than once, and the documentation is scattered across releases and config files. What I can say with confidence is:
+
+1. The modern pipeline (spaCy ≥ 3.0) does **not** rely on classical TF-IDF or Naive Bayes.  
+2. By default it trains a **neural network head**—either a simple bag-of-n-grams CNN or a transformer encoder—on top of spaCy’s token vectors (from Tok2Vec).  
+3. The head is a **softmax layer** that outputs per-class probabilities, so nothing exotic: inputs → vectors → logits → softmax → argmax.
+
+Provisional, high-level walk-through (assuming the default CNN head):
+
+- Tokenization → Tok2Vec (static CNN or transformer) → mean pooling across tokens → dense layer → softmax → class probabilities.  
+- Training is done with mini-batch AdamW, cross-entropy loss, and uses spaCy’s built-in data-augmentation (e.g., dropout).  
+- You can swap in a Hugging-Face transformer in the config and the architecture changes accordingly, but the interface stays the same.
+
+Next steps if you need specifics:
+
+1. Check the model’s `config.cfg` (look for `[components.textcat]` → `model` section).  
+2. Inspect `spacy.TextCatBOW.v1`, `spacy.TextCatEnsemble.v2`, or `spacy.TextCatCNN.v2`—these are the canonical architectures shipped with v3.  
+3. Read the spacy-projects repo example “textcat_goemotions” for an end-to-end config.
+
+If you share the spaCy version or paste the relevant chunk of your `config.cfg`, I can give deterministic details.

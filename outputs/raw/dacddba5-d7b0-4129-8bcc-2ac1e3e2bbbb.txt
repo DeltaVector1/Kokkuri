@@ -1,0 +1,38 @@
+You're absolutely correct! Using a variable in an SQL query like this is a common and efficient way to dynamically filter data based on a user-provided value.
+
+Here's the query again, with a bit more detail:
+
+```sql
+SELECT * FROM table_name
+WHERE city = @location;
+```
+
+This will select all rows from the table `table_name` where the `city` column contains the value of the variable `@location`. The `@` symbol is a placeholder for a parameter that will be supplied later. In many SQL libraries or query builders, you can pass this value as an argument.
+
+For example, in a Python script using `sqlite3`:
+
+```python
+import sqlite3
+
+connection = sqlite3.connect('my_database.db')
+cursor = connection.cursor()
+
+# Set the parameter value
+cursor.execute("SELECT * FROM locations WHERE city = ?", (location,))
+
+# Process the result
+results = cursor.fetchall()
+```
+
+Here, the `?` is another parameter placeholder, and `location` is the actual value you want to use.
+
+It's important to note that the column name in the table (`city`) must match exactly with what's in your query. If the column is named differently, you'll need to adjust the query:
+
+```sql
+SELECT * FROM table_name
+WHERE city_column = @location;
+```
+
+where `city_column` is the actual column name.
+
+This approach is especially useful when you want to dynamically filter data based on user input, as it avoids hardcoding the city name in the query. Just make sure to handle potential errors, like the user passing an invalid value for `@location`.

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-1c1856cd5243445c9ce2a587d8282d18",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Hurricane Ian made landfall in Florida on Wednesday, September 28, 2022, as a **Category 4 hurricane** with maximum sustained winds of **155 mph (250 km/h)**. This was the **second-strongest landfall for a hurricane since 1926** (which is when the Saffir-Simpson scale was introduced) and the **second strongest storm to hit the U.S. since Harvey in 2017**.\n\nIan made its initial U.S. landfall near Cayo Costa, on the southwestern coast of Florida, specifically in the vicinity of Fort Myers Beach and Charlotte Harbor. The National Hurricane Center's Director of Research and Development, Richard Pasch, described Ian as a \"very dangerous hurricane with catastrophic storm surge\" likely to cause widespread flooding and damage.\n\nThe storm rapidly intensified before landfall, with its highest wind speed occurring shortly after making landfall (though the precise maximum sustained wind at landfall isn't always perfectly captured by the official records due to data limitations). But meteorologists generally agree that 150-155 mph winds were observed during that period, making it a record-breaking storm for intensity when it hit Florida.\n\nSo to summarize: Hurricane Ian made landfall on **September 28, 2022**, as a **Category 4 hurricane** with wind speeds of **155 mph (250 km/h)**, making it one of the most powerful storms to hit the U.S. in recent decades.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107984,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 317,
+    "prompt_tokens": 33,
+    "total_tokens": 350,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

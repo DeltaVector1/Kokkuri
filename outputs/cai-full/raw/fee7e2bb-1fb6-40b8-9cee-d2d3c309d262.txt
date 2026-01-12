@@ -1,0 +1,31 @@
+Critique (with substantive disagreement)
+
+1. Mis-interpretation of the request  
+   The prompt asked for a “CL pattern,” not CSS. The assistant blithely assumed “CL” meant “CSS-like” and delivered a CSS snippet. That assumption is unsubstantiated and likely wrong. A Minecraft texture-pack “CL pattern” almost certainly refers to a CTM (Connected-Textures-Model) or OptiFine/Resource-Pack “.properties” file that lives under `assets/minecraft/optifine/ctm/`, not a stylesheet. Providing CSS is therefore misleading.
+
+2. Wrong file format, wrong semantics  
+   Even if we play along with “CSS-like,” the snippet’s semantics do not align with Minecraft resource-pack conventions. Minecraft textures are registered in JSON block-model files or in OptiFine property files, never in CSS. A resource-pack author who pastes this CSS into their pack will get zero functional textures.
+
+3. Arbitrary sizing  
+   The assistant locks every block at 32 × 32 px. That ignores Minecraft’s native 16 × 16 resolution and the fact that high-resolution packs can be any power-of-two (32, 64, 128, …). Hard-coding 32 px silently breaks 16× packs and is needlessly restrictive for 64× packs.
+
+4. Sprawling, repetitive rule set  
+   Each texture gets its own class with identical `width`, `height`, and `background-size`. That is unmaintainable DRY-violating boilerplate. In a real resource pack you would reference a single texture atlas and use UV coordinates or CTM weights, not one class per block.
+
+5. Over-claim on “starting point”  
+   The assistant claims the snippet is a “starting point for a simple, visually distinct Minecraft-style texture pack.” That is false advertising—again, no Minecraft loader will consume these rules, so it cannot serve as any kind of starting point.
+
+Revised (correct) “CL pattern”
+
+Below is a minimal OptiFine/CTM pattern file, which is what the user actually needs:
+
+```
+# file: assets/minecraft/optifine/ctm/stone_bricks/00_stone_bricks.properties
+# Matches raw stone_bricks
+matchBlocks=stone_bricks
+method=ctm
+tiles=0-46
+# 0-46 are 47 32×32 tiles laid out in a 7×7 grid inside stone_bricks_ctm.png
+```
+
+This `.properties` file is what the Minecraft community calls a “CTM pattern” (often shortened in chat to “CL pattern” by fast typists).

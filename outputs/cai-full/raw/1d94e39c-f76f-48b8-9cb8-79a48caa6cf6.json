@@ -1,0 +1,37 @@
+{
+  "id": "e7a95354b004422687bf43c6c6d908cc",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Below is a concise, fully-formatted revision of the assistant’s original answer.  \nI kept every substantive point but turned the prose into a structured, skimmable reference that is easy to scan, copy-paste, or extend.\n\n---\n\n# 析构函数 (Destructor) in C++\n\n## 1. What is a Destructor?\nA destructor is a **special member function** that runs **automatically** when an object is about to be destroyed.  \nIts sole job is to **release resources** that the object acquired during its lifetime.\n\n---\n\n## 2. Signature & Syntax\n```cpp\nclass MyClass {\npublic:\n    MyClass() { /* constructor */ }   // optional\n    ~MyClass() { /* clean-up code */ }\n};\n```\n- Name: `~` followed by the class name  \n- **No parameters** and **no return value**  \n- **Cannot be overloaded** (only one destructor per class)\n\n---\n\n## 3. When is it Called?\n| Trigger | Example code snippet |\n|---------|----------------------|\n| Automatic (stack) | `void f() { MyClass obj; } // at closing brace }` |\n| Explicit (heap) | `MyClass* p = new MyClass; delete p;` |\n| Static/global | Program exit (after `main` returns) |\n\n---\n\n## 4. Minimal Working Example\n```cpp\n#include <iostream>\n\nclass Resource {\npublic:\n    Resource()  { std::cout << \"Resource acquired\\n\"; }\n    ~Resource() { std::cout << \"Resource released\\n\"; }\n\n    void use()  { std::cout << \"Using resource\\n\"; }\n};\n\nint main() {\n    Resource r;      // prints: Resource acquired\n    r.use();         // prints: Using resource\n    // r goes out of scope here → destructor runs\n}\n```\n\n---\n\n## 5. Key Take-aways\n- **RAII**: Destructors let you tie resource lifetime to object lifetime.  \n- **Virtual**: Declare the destructor `virtual` in base classes to ensure proper cleanup via base pointers.  \n- **Not inherited** unless explicitly declared virtual.  \n- **Never call** destructors explicitly except via `delete`, `std::destroy_*`, or low-level allocator tricks.\n\n---\n\nThat’s the complete, formatted guide.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161536,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 475,
+    "prompt_tokens": 752,
+    "total_tokens": 1227,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

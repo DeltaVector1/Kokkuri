@@ -1,0 +1,37 @@
+{
+  "id": "6cf1830623bd4e7294b7629284480047",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "**Correction: ranks below the species level**\n\nBelow the **species** rank, biological taxonomy uses (in descending order):\n\n1. **Subspecies** – the most commonly recognised infra-specific rank  \n   - Example: *Homo sapiens sapiens* vs. *Homo sapiens neanderthalensis*  \n   - Denoted with a trinomial (three-part) name.\n\n2. **Variety** (Latin *varietas*), or occasionally **forma** (*forma*)  \n   - Used mainly in botany and mycology for finer subdivisions within a subspecies.  \n   - Example: *Rosa canina* var. *inodora*.\n\nThese are the two principal ranks **below** species.  \nConversely, **genus** is the rank **immediately above** species and is part of the binomial, not an infra-specific rank.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167101,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 572,
+    "total_tokens": 759,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

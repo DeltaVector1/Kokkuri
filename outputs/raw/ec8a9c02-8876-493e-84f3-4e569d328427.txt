@@ -1,0 +1,68 @@
+Let's look at the provided JavaScript code snippet:
+
+```javascript
+function sumOdds(nums) {
+  let sum = 0;
+  for(let i=0; i < nums.length; i++) {
+    if(nums[i] % 2 !== 0) {
+      sum += nums[i];
+    }
+  }
+  
+  return sum;
+}
+```
+
+**Improvement #1: Use the `filter` method to only include odd numbers**
+
+Instead of manually checking for odd numbers in the loop, we can use the `filter` method to quickly create a new array with only odd elements:
+
+```javascript
+function sumOdds(nums) {
+  let sum = 0;
+  sum += nums.filter(n => n % 2 !== 0).reduce((acc, n) => acc + n, 0);
+  
+  return sum;
+}
+```
+
+**Explanation:**  
+- `filter(n => n % 2 !== 0)` creates a new array with only odd elements from `nums`.
+- `reduce()` accumulates the sum by adding each odd number to the current total, starting from 0.
+  
+This is more efficient because:
+- It avoids checking each element in the loop.
+- The `filter` method processes the array in constant time (O(n)), while the original loop is O(n^2) for large arrays.
+
+---
+
+**Improvement #2: Use a `for...of` loop for concise iteration**
+
+Converting the `for` loop to a `for...of` loop makes the code more readable:
+
+```javascript
+function sumOdds(nums) {
+  let sum = 0;
+  for(let num of nums) {
+    if(num % 2 !== 0) {
+      sum += num;
+    }
+  }
+  
+  return sum;
+}
+```
+
+**Explanation:**  
+- `for(let num of nums)` iterates over `nums` in a cleaner, modern syntax.
+- The `if` statement now checks for odd numbers directly, without the variable `i`.
+
+This is concise and easier to read than the original `for` loop, especially if `nums` is an array.
+
+---
+
+**Summary of improvements:**  
+1. **Use `filter` + `reduce`**: More efficient, avoids unnecessary checks.  
+2. **Switch to `for...of`**: More readable and modern.  
+
+Together, these improvements make the code both shorter and faster, with better readability.

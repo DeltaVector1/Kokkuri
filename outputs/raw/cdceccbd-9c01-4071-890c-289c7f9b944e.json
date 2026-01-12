@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-c89dd1b833214b4eb10abe4f93abe0dc",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The US Vice President has several key constitutional duties:\n\n1. **Presidency of the Senate:**  \n   Acts as the Senate’s presiding officer, but votes only to break ties (rarely).\n\n2. **Succession to Presidency:**  \n   Becomes President if the President is removed, resigns, or dies. This makes them the second in line of succession.\n\n3. **Cabinet Appointment:**  \n   Alongside the President, confirms cabinet and judicial nominations, though rarely exercises this power alone.\n\n4. **Other Duties:**  \n   Occasionally takes on administrative tasks, like representing the President at events, but their primary role is to be ready to assume the presidency.\n\nIn summary, the Vice President serves as the backup president, presides over the Senate, and helps with executive branch functions—though their most critical role is to step into the presidency if needed.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109203,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 186,
+    "prompt_tokens": 36,
+    "total_tokens": 222,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

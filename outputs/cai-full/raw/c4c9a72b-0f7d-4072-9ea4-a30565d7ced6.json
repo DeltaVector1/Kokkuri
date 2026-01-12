@@ -1,0 +1,37 @@
+{
+  "id": "c24db464cf3d4cc3aa90ee68b421dfc6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts:  \n• In additive color theory—used in digital displays, lighting, and imaging—the only three primary colors of light are red, green, and blue.  \n• Mixing any two of them in equal intensity yields the secondary lights yellow (R+G), cyan (G+B), and magenta (R+B).  \n• Mixing all three at full intensity yields white light.  \n\nBoundaries of knowledge:  \n• The above relationships are well-established physical and psychophysical facts. No further underlying “why” questions (e.g., why human cone sensitivity peaks at those wavelengths) have been addressed, because such answers would move into speculative biology or physics.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160251,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 516,
+    "total_tokens": 651,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

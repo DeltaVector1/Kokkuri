@@ -1,0 +1,42 @@
+The previous query is wrong: it will return rows that match *any* of the supplied parameters, regardless of which ones were actually filled in by the caller.  
+What you want is a WHERE clause that only tests the parameters that are not NULL (or empty), and tests them with AND logic when more than one is provided.  
+The clean way to do this is to build the SQL text dynamically so each populated field adds its own equality predicate:
+
+1. Start with `SELECT * FROM users WHERE 1 = 1`.
+2. For every non-NULL / non-empty input, append `AND column = :value`.
+
+Example pseudo-code showing the pattern:
+
+```sql
+-- base query
+sql = "SELECT * FROM users WHERE 1 = 1"
+
+-- append predicates only for the fields that are populated
+if (firstName  is not null) sql += " AND first_name  = :firstName"
+if (lastName   is not null) sql += " AND last_name   = :lastName"
+if (country    is not null) sql += " AND country     = :country"
+if (state      is not null) sql += " AND state       = :state"
+if (email      is not null) sql += " AND email       = :email"
+
+-- execute the constructed statement with the corresponding bound parameters
+```
+
+This guarantees that:
+
+- If only first name is supplied, the query becomes `… WHERE 1 = 1 AND first_name = :firstName`.  
+- If first name and country are supplied, it becomes `… WHERE 1 = 1 AND first_name = :firstName AND country = :country`.  
+- Unpopulated fields are simply ignored.
+
+If you must stay within a single static SQL statement (e.g., some ORMs), you can use COALESCE or similar to skip tests for NULL parameters, but it is less readable and can prevent index use:
+
+```sql
+SELECT *
+FROM users
+WHERE (:firstName IS NULL OR first_name = :firstName)
+  AND (:lastName  IS NULL OR last_name  = :lastName)
+  AND (:country   IS NULL OR country    = :country)
+  AND (:state     IS NULL OR state      = :state)
+  AND (:email     IS NULL OR email      = :email);
+```
+
+Either approach meets the requirement: predicates are applied only for the fields provided, combined with AND logic when multiple fields are populated.

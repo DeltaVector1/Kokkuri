@@ -1,0 +1,37 @@
+{
+  "id": "fe22f914f8624c8b8e8c62c623e72c0f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Knowns\n- The friend exists and the two of you were once close; the gap is due to “drifting,” not a clear-cut conflict.\n- You want a single, low-pressure invitation to meet in person.\n- Your tone can be casual and friendly.\n\nUnknowns\n- How long it’s been since you last spoke.\n- Whether the friend still lives in the same city or has the same schedule flexibility.\n- The friend’s current emotional state toward you (neutral, warm, irritated, indifferent).\n- The medium the friend still checks (text, DM, email, etc.).\n- How busy or socially available they are right now.\n- Whether they prefer quick coffee, a meal, a walk, or something else.\n\nMaximal helpfulness within those boundaries\n1. Use a short, no-pressure opener that acknowledges the silence without making it awkward.\n2. Offer a specific but replaceable plan that is easy to decline (“no worries if you’re swamped”).\n3. Let them choose the medium and timing (e.g., “respond however is easiest”).\n4. Keep the emotional bid light but genuine; no heavy apologies or over-explaining.\n\nTemplate you can copy-paste\n“Hey [Name] 👋 Randomly thought of you today—hope you’re doing well. I’m swinging by [easy place near them / a café you both liked] on [day] around [time] and would love to say hi if you’re free. Totally fine if not; just let me know what works or if another time is better. No pressure either way.”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165029,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 320,
+    "prompt_tokens": 448,
+    "total_tokens": 768,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

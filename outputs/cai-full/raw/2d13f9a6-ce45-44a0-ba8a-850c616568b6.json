@@ -1,0 +1,37 @@
+{
+  "id": "0e17a74e6da54efeb7f3613639ab8934",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Microsoft Edge on Windows 11 reports the following user-agent string (Edge 98 and later):\n\nMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.4951.71 Safari/537.36 Edg/101.0.1234.43\n\nKey points:\n- “Edg/” followed by the Edge-specific version number appears at the end of the string.  \n- “Windows NT 10.0” denotes the Windows 11 platform; Microsoft has retained the 10.0 version token for backward compatibility.  \n- “Win64; x64” indicates a 64-bit build on 64-bit Windows.  \n- The Chrome and Safari tokens are inherited from the Chromium engine and are expected; omitting them would break many legacy browser-sniffing routines.\n\nEarlier Edge versions (90–97) use the same structure but may reference older Chromium build numbers.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164624,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 625,
+    "total_tokens": 830,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

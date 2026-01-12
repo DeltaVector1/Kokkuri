@@ -1,0 +1,37 @@
+{
+  "id": "d086abfe29524bcda4be54a691140c3f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts  \n- Musk founded/co-founded Tesla, SpaceX, Neuralink, and The Boring Company.  \n- Tesla has delivered >5 million EVs since 2012, SpaceX has flown >250 orbital missions with reusable Falcon 9 boosters, and both companies are publicly valued in the hundreds of billions of dollars.  \n\nWhere my knowledge ends  \n- I possess no non-public information on Musk’s companies, no advance regulatory filings, and no verified insider schedules.  \n- I cannot predict exact future launch dates, production ramp rates, Mars-mission timelines, or regulatory approvals.  \n- My training data cut off in October 2023; events or statements after that date are outside my current scope.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168204,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 145,
+    "prompt_tokens": 659,
+    "total_tokens": 804,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

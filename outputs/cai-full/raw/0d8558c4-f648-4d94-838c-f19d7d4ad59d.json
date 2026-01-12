@@ -1,0 +1,37 @@
+{
+  "id": "bef2a2698e224a198c337425c6f6c4f6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "What I know (and do not know)\n\nI do know  \n• Google’s engineering culture values: scale impact, user obsession, data-driven decisions, psychological safety, and iterative “launch & iterate” cycles.  \n• Typical Junior SWE job-posting keywords: distributed systems, algorithms, coding in one of {C++, Java, Go, Python}, testing, and collaboration across UX/PM/SRE.  \n• Structure that Google recruiters consistently praise: 1) hook → 2) 2-3 evidence bullets (STAR, quantified) → 3) values alignment → 4) crisp close.\n\nI do NOT know  \n• Your degrees, GPA, or specific courses.  \n• Your internships, hackathons, research, or open-source contributions.  \n• Your preferred product area (Search, Ads, Cloud, YouTube, Android, etc.).  \n• Your contact details.\n\nMaximum value within those constraints\n\nBelow is a reusable “skeleton” that:\n\n1. Keeps Google-specific language so you only swap placeholders (<<<…>>>) instead of rewriting paragraphs.  \n2. Uses high-signal, Google-style metrics (latency, user count, % reduction) so you merely insert your numbers.  \n3. Shows how to map any experience to Google values, even if your project is small-scale.  \n\nCopy, paste, and fill the brackets; no sentence-level rewrites needed.\n\n—————————————————————  \n[Your Name]  \n[Email]  •  [Phone]  •  [LinkedIn / GitHub]  \n[Date]\n\nHiring Committee — Junior Software Engineer  \nGoogle LLC  \n[Office or Remote]\n\nDear Engineers and PMs,\n\nWhile prototyping <<<Project Name>>>—a <<<one-sentence project pitch>>>—I reduced <<<latency|cost|error rate>>> by <<<X %>>> for <<<N>>> daily active users. This experience taught me that scalable software starts with obsessive user empathy and rigorous data, both of which define Google’s engineering culture. I’m eager to bring the same mindset to the Junior Software Engineer role.\n\nEvidence snapshot  \n• Built a <<<technology stack (e.g., Go microservice / Java pipeline / TypeScript extension)>>> that handled <<<peak QPS>>> with <<<p99 latency>>> ms. Trade-offs: sharded <<<data store>>> + eventual consistency.  \n• Automated <<<manual process>>> using Cloud Build & Spinnaker, cutting release time from <<<T1>>> to <<<T2>>> minutes and eliminating 3 classes of deployment bugs.  \n• Ran A/B experiment (<<<sample size>>>) on <<<feature>>>; 95 % CI showed uplift in <<<metric>>> by <<<Δ%>>>. Documented result in design doc modeled after Google’s go/gdd.\n\nGoogle fit  \nI thrive in blameless post-mortems, peer-reviewed design docs, and OKR-driven iterations—principles I practiced while leading <<<team size>>> engineers through weekly sprint retros and bi-weekly tech talks. I am particularly excited about <<<Google product area / team>>> because <<<tie to your past work or user impact>>>.\n\nI’ve attached my résumé and a short design-doc excerpt for <<<Project Name>>>. Thank you for considering my application; I look forward to discussing how my obsession with measurable user impact can contribute to Google’s mission of organizing the world’s information.\n\nRespectfully,  \n[Your Name]",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160008,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 685,
+    "prompt_tokens": 641,
+    "total_tokens": 1326,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

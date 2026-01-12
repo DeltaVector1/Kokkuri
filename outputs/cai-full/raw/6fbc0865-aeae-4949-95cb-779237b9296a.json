@@ -1,0 +1,37 @@
+{
+  "id": "20ddd55876344909b7605d6602f22159",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "What is well-established  \n- Common clinical causes of post-meal nausea include gastroesophageal reflux, peptic disease, food intolerance/ allergy, medication side-effects, pregnancy, and functional dyspepsia.  \n- Evidence-based first-line self-care: smaller frequent meals, avoidance of known dietary triggers, remaining upright after eating, hydration, and ginger (1–1.5 g/day has randomized-trial support for nausea).\n\nWhere certainty drops  \n- I cannot examine you, order labs, imaging, or endoscopy, so any attribution I give (e.g., “this sounds like reflux”) is an educated guess—not a diagnosis.  \n- Remedies beyond the above (herbal teas, timing of meals, etc.) are based on low-level evidence or traditional use; their effectiveness for you is speculative.  \n- Red-flag symptoms (persistent vomiting, weight loss, GI bleeding, severe pain) mandate prompt professional evaluation; failure to mention them would risk harm.\n\nIn short, I can relay common mechanisms and low-risk supportive measures, but definitive diagnosis and treatment require a clinician’s assessment.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160418,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 223,
+    "prompt_tokens": 469,
+    "total_tokens": 692,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

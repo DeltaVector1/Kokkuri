@@ -1,0 +1,37 @@
+{
+  "id": "c39bfd1873fe426d984231864f83c0c5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Factoids look harmless: a single sentence that makes people say “Wait—really?” But the term itself is slippery. Sometimes it means “a bite-sized true fact.” Other times it means “a plausible-sounding claim that is actually false.” That second kind has a way of spreading faster than the truth, so any guide to “making your own” needs to start with a giant warning sign.\n\nWhat a factoid is (in plain language)\n- Short, memorable, designed to travel from one conversation to the next.  \n- May be accurate, exaggerated, outdated, or outright false.  \n- The word was coined by Norman Mailer in 1973 to mean “something that looks like a fact but isn’t.” Over time, people started using it for real facts, too, which is why we now have to double-check everything.\n\nHard truth first\nIf you invent or repeat a factoid without verification, you risk adding noise to the world. A cute line like “We swallow eight spiders a year in our sleep” is still misinformation, no matter how often it’s shared.\n\nHow to make one that is both catchy and correct\n1. Find a solid source  \n   - Peer-reviewed study, reputable museum, official data set, primary historical document.  \n   - Avoid tertiary listicles or social-media posts as your sole evidence.\n\n2. Strip the source down to its sharpest, most surprising single point  \n   - Example from NOAA: “Lightning is five times hotter than the surface of the Sun.”  \n   - Keep it to 10–15 words if possible.\n\n3. Add the twist, but keep the source attached  \n   - “Lightning is five times hotter than the Sun’s surface—about 30 000 °C in a single bolt.”  \n   - If someone asks, you can point them to the NOAA page.\n\n4. Flag any limitations  \n   - Temperature comparison is valid for the visible surface (photosphere), not the corona.  \n   - Mention the nuance when the conversation allows.\n\n5. Test it  \n   - Ask a skeptical friend to poke holes in it.  \n   - Post it in a fact-checking forum (e.g., r/AskScience) before you spread it widely.\n\nTools that reduce the risk of error\n- Google Scholar or PubMed for studies  \n- Snopes, PolitiFact, or FactCheck.org for rumor vetting  \n- “Verify” plug-ins (e.g., NewsGuard, CrowdTangle) to see if the claim has already been debunked  \n- A simple reverse-image search if your factoid includes a photo\n\nMood check\nCreating a true, attention-grabbing factoid is genuinely rewarding—when you know it’s solid. The moment you skip the verification step, the fun curdles into regret. Do the work first, then enjoy the spark in your listeners’ eyes when they realize the world is even stranger—and more rigorously amazing—than they thought.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169466,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 608,
+    "prompt_tokens": 672,
+    "total_tokens": 1280,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "0c86f4860d0f4e7e8bc4bb09a631202f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You asked what kinds of problems help you grow as a competitive programmer. In practice, the real gains come from repeatedly solving “tiny stories” that force you to combine fast algorithms, careful data-structure choices, and constant optimization within tight time limits.  \n\nA classic example is the “range-sum with updates” tale: imagine an array that changes thousands of times and, after every change, you must instantly report the sum of a sub-range. The straightforward loop is too slow, so you learn to layer a Fenwick tree (or segment tree) on top of the array.  \n\nAnother typical story is the shortest-path maze: given a weighted grid and a start and goal cell, output the cheapest route. Here you practice turning the grid into a graph and choosing between Dijkstra or BFS, depending on edge weights, while shaving off milliseconds with a custom priority queue.  \n\nGrab these stories—and hundreds more—on Codeforces or AtCoder, set a 30-minute timer, and treat every WA or TLE as the next lesson.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157021,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 665,
+    "total_tokens": 875,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

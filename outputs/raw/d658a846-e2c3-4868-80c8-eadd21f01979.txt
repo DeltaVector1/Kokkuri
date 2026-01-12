@@ -1,0 +1,43 @@
+Let's analyze the code step by step.
+
+```cpp
+#include <stdio.h>
+#include <limits.h>
+
+int main() {
+    int num = INT_MAX;  // largest integer according to the standard
+    printf("%d\n", num + 1);
+    return 0;
+}
+```
+
+First, `INT_MAX` is a preprocessor macro defined in `<limits.h>`. According to the standard, on my 64-bit machine:
+```cpp
+#define INT_MAX 2147483647
+```
+So `num` is set to this value.
+
+The line:
+```cpp
+printf("%d\n", num + 1);
+```
+Adds 1 to `num`, which is 2147483647. But since `num` is already at its maximum representable value, adding 1 does **not** result in a new, larger number. Instead:
+
+- In a signed 32-bit integer (like `int` on most standard platforms), `INT_MAX` + 1 results in a **negative number**:
+  ```cpp
+  INT_MAX + 1 = 2147483647 + 1 = -2147483648
+  ```
+- And in a 32-bit signed integer, `-2147483648` is a valid value.
+
+So the output will be:
+```
+-2147483648
+```
+
+This behavior is because integer addition "wraps around" the maximum value, creating the next smallest (or largest) number. It's why `INT_MIN + 1` gives `INT_MAX`, for example.
+
+**Final Answer:**  
+The output is:  
+```cpp
+-2147483648
+```

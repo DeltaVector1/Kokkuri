@@ -1,0 +1,56 @@
+### What the code does
+```python
+image = face_recognition.load_image_file("biden.jpg")
+```
+Loads the image as a NumPy array.
+
+```python
+face_locations = face_recognition.face_locations(image, number_of_times_to_upsample=0, model="cnn")
+```
+Returns a list of bounding boxes `(top, right, bottom, left)` for every face found by the CNN model.
+
+```python
+for face_location in face_locations:
+    ...
+```
+Iterates over the boxes, slices the image array, converts the slice to a PIL image, and displays it.
+
+### Detecting eyes, nose, mouth, etc.
+
+`face_recognition` only exposes face bounding boxes.  
+To locate finer facial landmarks you have two straightforward options:
+
+1. Use the same library’s built-in **68-point landmark model**:
+
+```python
+landmarks = face_recognition.face_landmarks(image, face_locations=face_locations)
+for mark in landmarks:
+    # mark['left_eye']  → list of (x, y) tuples
+    # mark['right_eye']
+    # mark['nose_tip']
+    # mark['mouth']
+    ...
+```
+
+2. Swap to a general-purpose detector such as **MediaPipe Face Mesh**, OpenCV DNN, or Ultralytics YOLOv8.  
+   Example with MediaPipe:
+
+```python
+import mediapipe as mp
+from PIL import Image
+import numpy as np
+
+image = Image.open("biden.jpg").convert("RGB")
+rgb = np.array(image)
+
+with mp.solutions.face_mesh.FaceMesh(static_image_mode=True) as mesh:
+    results = mesh.process(rgb)
+    for face in results.multi_face_landmarks or []:
+        for lm in face.landmark:
+            x = int(lm.x * image.width)
+            y = int(lm.y * image.height)
+            # (x, y) is the landmark position
+```
+
+No extra training is required for these methods; the models are pre-trained.  
+If you need custom features (e.g., earrings, mustache), collect annotated images and train a small detector with YOLOv8 or a similar framework.

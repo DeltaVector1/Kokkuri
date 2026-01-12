@@ -1,0 +1,42 @@
+Great, let's solve that recursive file search in Python! You can use the `os` module to work with directories and the `glob` module for finding files with a specific extension.
+
+Here's a function that searches a directory recursively for files with a given extension:
+
+```python
+import os
+import glob
+
+def search_files(directory, extension):
+    files = []
+    for root, dirs, files in os.walk(directory):
+        for file in glob.glob(os.path.join(root, '*' + extension)):
+            files.append(file)
+    return files
+```
+
+### How it works:
+1. **`os.walk(directory)`**: Traverses the directory tree, yielding every subdirectory and its contents.
+2. **`glob.glob(os.path.join(root, '*' + extension))`**: Uses `glob` to find all files in each subdirectory with the specified extension (e.g., `.txt` or `.pdf`). 
+   - `'*'` means "any string" in `glob`, so `'*'`+extension matches any file ending with that.
+3. **`os.path.join(root, ...)`**: Combines the path to the current directory with the file name, ensuring correct file paths.
+
+### Example Usage:
+```python
+# Search for all .txt files in the current directory and subdirectories
+txt_files = search_files('.', '.txt')
+for file in txt_files:
+    print(file)
+
+# Search for all .pdf files in a specific directory
+pdf_dir = '/path/to/pdf/directory'
+pdf_files = search_files(pdf_dir, '.pdf')
+for file in pdf_files:
+    print(file)
+```
+
+### Tips:
+- **Recursion**: `os.walk` is inherently recursive, so you don't need extra code for subdirectories.
+- **Extension Handling**: Use `'*'+extension` to match any file with the specified extension, e.g., `'.txt'`, `'.pdf'`.
+- **Escaping Globs**: If your directory names might contain wildcards (`*`, `?`, `[...]`) in the file name, use `os.path.join` or `os.path.normpath` to avoid issues.
+
+Let me know if you need help with specific extensions or directory structures!

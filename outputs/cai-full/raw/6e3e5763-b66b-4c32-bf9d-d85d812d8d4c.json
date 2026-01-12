@@ -1,0 +1,37 @@
+{
+  "id": "5d20a4d221ec4659acb2eabbd2e67d3a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right. Below is a concise “uncertainty map” followed by concrete, next-step guidance so the user walks away with something useful.\n\n1. What is unavoidably uncertain  \n   • Which state’s law controls the contract (choice-of-law clauses or where a party is located can flip the outcome).  \n   • Whether a court will enforce any specific clause (liquidated-damages, arbitration, non-competes, etc.)—each clause has its own multi-factor test.  \n   • The dollar value of damages or likelihood of specific performance—fact-intensive and judge-specific.  \n\n2. Provisional insights you can rely on almost everywhere  \n   • Put every material term in writing—price, quantity, delivery, scope, duration, termination, governing law, and dispute forum.  \n   • Exchange real consideration (even $1 or mutual promises); “gift” promises are unenforceable.  \n   • Keep a contemporaneous paper trail—emails, change orders, invoices—because courts look to the “objective manifestations” of intent.  \n   • Flag the big Statute-of-Frauds triggers: real estate, >$500 goods, anything that can’t be performed within one year, or lifetime promises.  \n   • Include a severability clause; if one part is struck, the rest survives.  \n   • For B2B sales, know the UCC gap-fillers: if you leave price, quantity, or delivery terms blank, judges will insert “reasonable” ones.  \n\n3. Next-step framework  \n   a. Pre-signing  \n      – Run a two-column checklist (Offer | Acceptance) and a three-column checklist (What I give | What I get | Deadline). If any cell is blank, clarify it.  \n      – Use a red-flag scan: (i) automatic renewal, (ii) unlimited liability, (iii) waiver of jury trial, (iv) IP ownership transfer.  \n   b. During performance  \n      – Keep a “contract diary”: date-stamp every key milestone and note any deviation (late delivery, scope creep).  \n      – Send prompt written objections to changes; silence can be deemed consent under UCC § 2-207.  \n   c. If a breach looks likely  \n      – Send a cure notice before filing suit (required in many states to preserve remedies).  \n      – Gather the paper trail (invoices, emails, minutes) and quantify damages early—courts favor parties who can prove certainty.  \n      – Run a 60-second forum analysis: (i) choice-of-law clause, (ii) arbitration vs. court, (iii) venue clause—each changes cost and speed.  \n\n4. When to escalate  \n   • Dollar value > $10k or anything that could shut down your business → call counsel.  \n   • Statutory claims (consumer protection, employment discrimination, or franchise law) → short statutes of limitation; act fast.  \n\nUse the above as a quick filter and checklist; where any cell or flag is unclear, that’s your cue to drill down or consult a lawyer.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166232,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 631,
+    "prompt_tokens": 748,
+    "total_tokens": 1379,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

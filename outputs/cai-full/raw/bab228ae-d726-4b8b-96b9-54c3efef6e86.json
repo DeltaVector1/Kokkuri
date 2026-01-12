@@ -1,0 +1,37 @@
+{
+  "id": "19dad325a0044088b29bef32a203519a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Key boundary  \nHumans have never walked on Mars. Everything that has ever reached the planet has been robotic.\n\nWithin that constraint, what is actually known\n\nFirst robotic landing  \n- 2 December 1971 – USSR’s Mars 3 lander touched down and transmitted for 14.5 seconds before going silent; first soft landing.  \n- 20 July 1976 – NASA’s Viking 1 lander followed, operating for six years; first successful long-duration surface mission.\n\nMission tally that can be verified from open data (as of 2024)  \n- Launch-to-Mars attempts (flyby, orbiter, lander, rover): 48 since 1960.  \n- Arrivals at Mars (regardless of mission outcome): 27.  \n- Successful surface landings or rover touchdowns: 10.  \n\nChronological list of successful surface missions  \n1971  USSR  Mars 3  (first landing, very brief)  \n1976  USA   Viking 1  \n1976  USA   Viking 2  \n1997  USA   Mars Pathfinder + Sojourner rover  \n2004  USA   Spirit rover (MER-A)  \n2004  USA   Opportunity rover (MER-B)  \n2008  USA   Phoenix lander  \n2012  USA   Curiosity rover (MSL)  \n2018  USA   InSight lander  \n2021  USA   Perseverance rover + Ingenuity helicopter  \n2021  China Tianwen-1 lander + Zhurong rover (Utopia Planitia)\n\nNotable partial successes  \n- 1973  USSR  Mars 6  – landing telemetry only  \n- 2003  ESA/UK  Beagle 2 – reached surface but failed to deploy fully\n\nCurrent crewed-plans (public references)  \nNASA’s Moon-to-Mars Program targets a first crewed landing “in the late 2030s or early 2040s.” SpaceX advertises an aspirational Starship crewed mission “as early as the 2030s,” contingent on sustained funding and technology maturation.\n\nThat is the state of confirmed knowledge.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171344,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 447,
+    "prompt_tokens": 991,
+    "total_tokens": 1438,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

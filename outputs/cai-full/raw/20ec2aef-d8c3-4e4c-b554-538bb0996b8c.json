@@ -1,0 +1,37 @@
+{
+  "id": "06cef04a54e044b2a48abfab8c22e4c5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You flagged two very specific problems—(1) the job feels “overwhelming” and (2) it’s keeping you awake at night. Let’s attack those two pieces directly instead of serving a buffet of generic tips.\n\n1. Overwhelming workload → one 15-minute exercise you can do *today*\n   • Set a timer for 15 minutes, open a blank doc or sheet of paper, and do a brain-dump of every open task or worry about work.  \n   • Next to each item, write A, B, C, or D:  \n     A = must be done by **you** this week,  \n     B = must be done this week but **can be delegated or batched**,  \n     C = can safely wait until next week,  \n     D = is actually noise (e.g., “figure out what Karen meant in that cryptic Slack”).  \n   • Move every A into your calendar as specific 30- or 60-minute blocks (title, day, time). Schedule the B items for a 30-minute slot labeled “delegate/batch.”  \n   • Close the doc knowing the rest is parked, not floating in your head. This single exercise usually cuts perceived load by ~30 % because the brain stops “inventorying” open loops.\n\n2. Trouble sleeping → a 2-part wind-down protocol\n   a) **90-minute cutoff**: set a phone alarm 90 minutes before bed. When it goes off, put the phone in another room or at minimum on airplane mode. The blue-light + doom-scroll combo is the #1 cause of work-rumination insomnia.  \n   b) **5-4-3-2-1 body scan** (takes 3 minutes):  \n      5 – notice 5 things you can see in the room.  \n      4 – notice 4 things you can physically feel (sheet on foot, pillow on cheek, etc.).  \n      3 – three things you can hear.  \n      2 – two things you can smell.  \n      1 – one thing you can taste.  \n   By forcing sequential sensory attention you interrupt the worry spiral that typically hits at lights-out.\n\nTry those two moves for the next three nights. If you still can’t fall or stay asleep, loop in a clinician—persistent insomnia is treatable, and catching it early beats letting it entrench.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159270,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 491,
+    "prompt_tokens": 722,
+    "total_tokens": 1213,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

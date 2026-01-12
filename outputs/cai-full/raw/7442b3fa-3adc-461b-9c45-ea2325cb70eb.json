@@ -1,0 +1,37 @@
+{
+  "id": "d5518657014e4631addd6eb3c9372e32",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known / clearly defined in the prompt  \n• Protagonist: an exhausted mother of two young children  \n• Central plot device: a magical item that grants her wishes  \n• Core action: she finds it and uses it  \n• Length constraint: exactly 100 words total (including title)  \n\nUnknown / left open to invention  \n• The item’s physical form (stone, coin, locket, etc.)  \n• Number and nature of wishes  \n• Tone (whimsical, bittersweet, eerie, etc.)  \n• Final moral or twist  \n• Setting or time period  \n• Presence or absence of other characters beyond the mother and children  \n\nMaximal helpfulness within those boundaries  \nI will now craft a complete, 100-word micro-story that satisfies every known requirement while freely inventing only where the prompt is silent.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157176,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 169,
+    "prompt_tokens": 434,
+    "total_tokens": 603,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

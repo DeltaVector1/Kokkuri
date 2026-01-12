@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-dbb442e117394c7a9c16978c0f8b0c71",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "To subtract 914 from 1343, I'll break it down step by step:\n\nFirst, let's look at the hundreds place: 13 - 9 = 4.\n\nNext, move to the tens place. Since 13 is greater than 14 (which would result from 30 - 14), I'll borrow 1 from the hundreds place. Now 13 becomes 12 (by subtracting 1), and I add the 1 I borrowed to the tens: 22 - 14 = 8.\n\nFinally, subtract the ones: 43 - 4 = 39.\n\nSo, 1343 - 914 = 429.\n\nJust a quick way to check: 13 - 9 = 4 (correct), then 22 - 14 = 8 (correct), and 43 - 4 = 39 (correct).\n\nTherefore, **1343 minus 914 is 429**.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107416,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 28,
+    "total_tokens": 249,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "42fdc4bd403f4433bb2d6c305ec7cf24",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known, well-documented facts\n• Chemistry & process  \n  – Alkali-activated fly-ash or metakaolin + sodium/potassium silicate forms an alumino-silicate polymer gel.  \n  – No limestone calcination → ~0.4–0.6 kg CO₂ per kg binder vs ~0.83 kg for Portland cement.  \n  – Fly-ash is already available in large volumes in regions with coal-fired power.\n\n• Mechanical performance  \n  – 28-day compressive strength: 30–60 MPa is routine; 100 MPa lab mixes reported.  \n  – Lower elastic modulus and higher shrinkage than OPC; must be accounted for in design.  \n  – Durability: equal or better in sulfate, acid and fire resistance; freeze-thaw data still limited.\n\n• Commercial readiness  \n  – 1950s lab origin; first bridges in Australia (1990s); Perth Airport pavement (2008); >100 km of roads in NZ; French Railways ballast; several Chinese highway decks.  \n  – Major suppliers: Zeobond (AU), Wagners (AU), Ecocem (IE), Holcim’s “ECOPact” line (global).\n\n• Regulatory status  \n  – EN 206-1 (Europe) and AS 5100 (Australia) allow alkali-activated binders as “alternative cements” provided performance is demonstrated.  \n  – ACI 318-19 (US) does not yet have dedicated provisions; projects use ACI 318 §26.4.1.4 performance-based path.\n\nUnknowns / variable factors\n• Feedstock variability  \n  – Class F fly-ash chemistry differs by power plant and coal source; some produces flash set or low strength.  \n  – Metakaolin supply is small; price volatility if demand scales.\n\n• Life-cycle gaps  \n  – Alkali activators (NaOH, Na₂SiO₃) have high embodied CO₂ (~1.2–1.8 kg CO₂/kg vs 0.83 kg for cement). Exact abatement depends on activator dosage and transport distance.  \n  – Few peer-reviewed cradle-to-grave LCAs include activator production and end-of-life recycling.\n\n• Standards gaps  \n  – No harmonized test method for alkali-activated concrete carbonation depth or freeze-thaw durability.  \n  – Fire behavior (spalling) is being studied; early results show mixed outcomes.\n\n• Economics  \n  – Current ready-mix premium: 10–40 % in Australia/Europe; 80–100 % in North America due to limited supply chain.  \n  – Long-term cost curve depends on industrial-scale alkali activator plants and carbon pricing.\n\nMaximal helpfulness within these boundaries\n\n1. If you have a project\n   – First, quantify local fly-ash availability and alkali-activator cost. A 30 % CO₂ cut is realistic if activator transport <100 km and fly-ash is abundant.  \n   – Engage a concrete testing lab to trial 3–4 mix designs (fly-ash + NaOH/Na₂SiO₃ ratios 0.30–0.45). Target 35 MPa for pavements, 50 MPa for columns.  \n   – Budget 5–10 % extra for design modifications (shrinkage reinforcement, longer curing).  \n   – Use performance-based specification clauses referencing EN 206-1 or ACI 318 §26.4 to bypass prescriptive code limits.\n\n2. If you are a policymaker or large developer\n   – Lobby for alkali-activated concrete to be explicitly listed in national material standards (copy Australia’s HB 195-2013 guidance).  \n   – Support pilot plants for sodium silicate production from waste glass to drive activator cost below USD 0.40 per kg.\n\n3. If you are a researcher\n   – Priority research needs: (i) freeze-thaw with de-icing salts, (ii) carbonation-induced corrosion of reinforcement, (iii) closed-loop recycling of geopolymer aggregate. Publish open-source mix design databases to reduce duplication.\n\nBottom line  \nWe know geopolymer concrete works, cuts 30–50 % CO₂ today in favorable regions, and is already used in pavements and bridges. What we don’t yet know is how well it will perform in every climate and how fast prices will fall outside coal-rich nations. If you control the supply chain and design for its mechanical quirks, the risk is low and the climate upside is large.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159951,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 938,
+    "prompt_tokens": 752,
+    "total_tokens": 1690,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

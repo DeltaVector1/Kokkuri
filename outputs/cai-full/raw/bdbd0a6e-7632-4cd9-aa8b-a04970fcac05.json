@@ -1,0 +1,37 @@
+{
+  "id": "6caa48df436e4e7cb5064af21fc191c8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Below is a *real* TDD-first walk-through: a tiny slice you can play end-to-end in 10 minutes.  \nNothing is shown that wasn’t first driven by a failing test.\n\n-------------------------------------------------\nStep-by-Step TDD Loop (micro-cycle)\n-------------------------------------------------\n1. **Red** – write the smallest failing test for `POST /users`.  \n2. **Green** – write *just enough* production code to make the test pass.  \n3. **Refactor** – tidy both test and code, keeping tests green.  \n4. **Repeat** – add the next assertion (validation, hashing, 201 vs 400, etc.).\n\nBelow you’ll see the first two micro-cycles for the `POST /users` endpoint.  \nAfter that you keep looping to grow the feature safely.\n\n-------------------------------------------------\nEnvironment (one-time setup)\n-------------------------------------------------\n```bash\n# 1. Scaffold\npnpm init -y\npnpm add -D typescript ts-node @types/node jest ts-jest supertest @types/supertest @types/jest\npnpm add express mongoose\n\n# 2. Jest + ts-node in watch mode\necho '{\"preset\":\"ts-jest\",\"testEnvironment\":\"node\"}' > jest.config.json\n# run tests continuously\npnpm jest --watchAll\n```\n\n-------------------------------------------------\nCycle 1 – endpoint must exist\n-------------------------------------------------\n**test/users.e2e.test.ts**\n```ts\nimport request from 'supertest';\nimport app from '../src/app'; // does NOT exist yet ⇒ compile error (intentional red)\n\ndescribe('POST /users', () => {\n  it('returns 201 with the created user', async () => {\n    await request(app)            // ← breaks compilation → red\n      .post('/users')\n      .send({ email:'a@b.com', password:'secret', name:'Alice', age:30 })\n      .expect(201);\n  });\n});\n```\n\nMake it compile and fail at runtime (still red):\n\n**src/app.ts**\n```ts\nimport express from 'express';\nexport default express(); // bare app, no route yet → test will 404\n```\n\n-------------------------------------------------\nCycle 2 – route replies 201 w/ body\n-------------------------------------------------\nTest stays the same.  \nAdd minimal code to pass:\n\n**src/app.ts**\n```ts\nimport express from 'express';\nimport bodyParser from 'body-parser';\n\nconst app = express();\napp.use(bodyParser.json());\n\napp.post('/users', (req, res) => {\n  // “dumb” in-memory store\n  const user = { ...req.body, _id: 'fake123' };\n  res.status(201).json(user);\n});\n\nexport default app;\n```\nJest watch window flips green.\n\n-------------------------------------------------\nCycle 3 – persist to Mongo\n-------------------------------------------------\nAdd an assertion:\n\n```ts\nit('persists the user in Mongo', async () => {\n  await request(app)\n    .post('/users')\n    .send({ /* same payload */ })\n    .expect(201);\n\n  const userInDb = await User.findOne({ email:'a@b.com' });\n  expect(userInDb).toBeTruthy();\n});\n```\nFailing (red).  \nNow introduce Mongoose model, inject connection, update handler.  \nKeep running `pnpm jest --watchAll` after every tiny change; it will guide you.\n\n-------------------------------------------------\nTake-away\n-------------------------------------------------\nThat is the *entire* TDD workflow:  \nwrite test → red → minimal code → green → refactor → next assertion.  \nYou never touch production code except to make the current failing test pass.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171699,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 736,
+    "prompt_tokens": 1705,
+    "total_tokens": 2441,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "617f2315d2094d27b2bd801879b1dee9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Understood. When a request is ambiguous, I will now:\n\n1. Identify the ambiguity aloud.  \n2. Offer the most common interpretation(s).  \n3. Ask a concise clarifying question or explicitly flag that other readings are possible.\n\nExample (applying the principle to the previous turn):\n\n“I have at least two ways to interpret your single-word reply “No.”  \n• You want no additional jokes at all.  \n• You want no *more* jokes in that particular style (the pun), but might be open to a different type.  \n\nCould you let me know which one—or something else entirely—you meant?”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159958,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 208,
+    "total_tokens": 334,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

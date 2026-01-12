@@ -1,0 +1,11 @@
+The files live in `data/ys`, not `data/ys/text`, so drop the `chdir`:
+
+```python
+import os
+
+root = 'data/ys'
+for file in os.listdir(root):
+    if file.endswith('.txt'):
+        with open(os.path.join(root, file), encoding='cp1252') as f:
+            print(f.read())
+```

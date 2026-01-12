@@ -1,0 +1,24 @@
+Here’s a candid look at what could be improved in the original response so you can build a more solid quiz game.
+
+1. The SQL example is brittle  
+   - `ORDER BY RAND()` is fine for a demo, but on a large question bank it will become slow because the engine sorts the whole table just to pick one row. In production you’d use a better random‐ID scheme or a PHP-side shuffle on a cached result set.
+
+2. The code doesn’t separate concerns  
+   - HTML and SQL are mixed together. Even without a framework, putting queries in small helper functions and keeping presentation in templates makes later changes far less painful.
+
+3. The form-handling flow is incomplete  
+   - The snippet prints one question, then immediately checks `$_POST['answer']`. On first page load that variable doesn’t exist, so you’ll get an “Undefined index” notice. A simple guard (`isset($_POST['answer'])`) or a POST-redirect-GET pattern would fix it.
+
+4. Answer storage is fragile  
+   - Keeping `$row['options']` as a PHP array inside a single DB column works only if you serialize it manually. A more robust design is a separate `question_options` table with each option in its own row plus an `is_correct` flag.
+
+5. Security reminders are vague  
+   - “Sanitize user input” is mentioned, but the example uses `mysqli_query` with no prepared statements. Showing a quick prepared-statement example (even one-liner) would drive the point home.
+
+6. State management is missing  
+   - The demo has no way to remember which questions were already asked, so a player could see repeats or hit refresh to play the same question again. Using PHP sessions or a simple game-round table (user_id, question_id, answered) solves this.
+
+7. Minor detail: radio-button values  
+   - Every radio button currently has `value='$row[correct_answer]'`, which means all four choices submit the same value. You want each radio to carry the option’s actual value so the comparison in PHP is meaningful.
+
+If you tighten those areas—especially state handling, prepared statements, and a cleaner separation of logic—you’ll end up with code that scales past the first afternoon of development.

@@ -1,0 +1,37 @@
+{
+  "id": "b6f564f1215a4d488398eb37acb760d1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I should have been clearer about the pitfalls that trip up most newcomers.  \nThe biggest one is leaping straight into the mathematics of modern primitives—RSA, AES, elliptic curves—before you can tell a block-cipher mode from a hash function. It’s like trying to sight-read Rachmaninoff before you know where middle C is.  \n\nSo here’s a corrected, compact roadmap:\n\n1. Ground yourself in the *why* first. Read Simon Singh’s “The Code Book” cover-to-cover; it teaches the intuition and history without drowning you in algebra.  \n2. Re-implement three toy ciphers—Caesar, Vigenère, and a simple XOR stream cipher—in Python. Measure how fast a frequency-analysis script cracks each. You’ll viscerally see why key length and randomness matter.  \n3. Only then open a serious course. The free “Crypto 101” videos (crypto101.io) are the gentlest on-ramp to modern primitives, and every lecture links to a hands-on exercise.  \n4. Before you touch production code, memorize one iron rule: *never design your own cryptosystem for real data.* Use libsodium or the built-in TLS stack and learn how to call them correctly.  \n\nThat’s it—no sugar-coating, no hype, but still plenty of excitement in watching your first ciphertext crumble under 20 lines of code.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163877,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 285,
+    "prompt_tokens": 684,
+    "total_tokens": 969,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

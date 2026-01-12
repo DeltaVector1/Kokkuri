@@ -1,0 +1,37 @@
+{
+  "id": "9c63468cd90848b9bf1611639edc7919",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Below is the same guidance, now hedged and corrected so it doesn’t exceed what I actually know.\n\n• Team size – I assumed three people, but you said you’re working with one other student (so total = 2).  \n• Tool/schedule assumptions – I’ll flag where my suggestions may or may not fit your class.\n\n1. Split the work for two people  \n   Since it’s just the two of you, divide the project into two major chunks (e.g., one of you handles core implementation while the other handles data processing and testing, or split by feature). Keep the division simple and write it down so you both agree.\n\n2. Choose communication channels that your class allows  \n   If your instructor permits external tools, Slack/Discord, Google Docs, or Trello can help you stay in sync. If the course restricts you to the university’s LMS or GitHub Classroom, use those instead—whatever is permitted is fine.\n\n3. Check the course rubric before inventing your own deadlines  \n   Look at the instructor-provided milestones first. If the syllabus already lists checkpoints, adopt those as-is. Only add internal mini-deadlines if you have extra time and the rubric allows flexibility.\n\n4. Decide how you’ll review and merge code  \n   You could do informal pair programming or simply push to a shared repo and review each other’s pull requests—choose whichever feels comfortable for both skill levels.\n\n5. Keep a shared, lightweight log  \n   A single markdown file in the repo or a shared Google Doc (if allowed) works for meeting notes, data-source links, and bug lists.\n\n6. Resolve disagreements early  \n   If you hit a conflict, first talk it through. If you’re stuck, the rubric or the TA is the tie-breaker—no need to invent extra process.\n\n7. Balance effort  \n   Aim for roughly equal contributions, but don’t obsess over a 50/50 line on every commit. Agree on a fair division and revisit it if either of you feels off track.\n\n8. Integrate and test often  \n   Merge your branches at least once per week (or on whatever cadence the rubric sets) so integration issues don’t pile up.\n\nIf any of these suggestions clash with course rules or your personal preferences, drop or adapt them freely.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157790,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 471,
+    "prompt_tokens": 780,
+    "total_tokens": 1251,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

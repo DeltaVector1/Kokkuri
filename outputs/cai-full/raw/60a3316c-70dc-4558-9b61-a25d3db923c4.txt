@@ -1,0 +1,24 @@
+Before we dive in, let me pause for a moment.  
+“Can you help me learn some SQL?” is completely reasonable, but it’s also so broad that a canned tutorial risks being useless to you. So let’s slow down and get specific.
+
+1. Where are you starting from?  
+   • Have you ever written a single SELECT statement, or are you coming in cold?  
+   • Do you already know another query language (e.g., LINQ, pandas, MongoDB’s aggregation pipeline)?
+
+2. What outcome are you after?  
+   • “I just need to pull some marketing data once a week” calls for a very different depth than “I’m preparing for a data-engineering interview” or “I want to build the back-end of a web app.”
+
+3. What’s your environment?  
+   • MySQL, PostgreSQL, SQL Server, SQLite, BigQuery, Snowflake—they all speak SQL, but with different functions, quoting rules, and performance quirks.  
+   • Do you have a database you can already connect to, or do you need a playground like SQLite Browser, Docker image, or a free-tier cloud instance?
+
+4. How do you learn best?  
+   • Some people learn fastest with an interactive notebook like Jupyter + SQL cell, others with a guided project (e.g., “build an IMDB clone”), others with bite-sized LeetCode-style challenges, and still others with videos. Which mode feels right?
+
+5. Are you ready to think about the sharp edges?  
+   • NULLs that propagate through aggregates.  
+   • Collation rules that make “café” ≠ “cafe” in some locales.  
+   • SQL-injection risks in application code.  
+   • Dialect differences that make a “working” query break when you move from MySQL to PostgreSQL.
+
+If you can give me even a short answer to two or three of these questions, I can steer you toward the smallest next step that actually moves the needle for you rather than a generic 101 lecture.

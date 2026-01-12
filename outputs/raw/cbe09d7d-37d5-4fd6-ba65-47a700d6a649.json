@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-bdaa3d31973d4f40976bde6e992fc3f9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I'd be happy to tell you a joke! Here's one:\n\n**What do you call a bear with no teeth?**  \nA gummy bear!\n\n**Why?**  \nBecause it's yummy without any bite!\n\nLet me know if you'd like me to tell another one. Jokes can be silly, punny, or make you laugh out loud. Do you have a favorite type of humor?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108553,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 19,
+    "total_tokens": 104,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

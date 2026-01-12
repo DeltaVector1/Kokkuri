@@ -1,0 +1,37 @@
+{
+  "id": "4c5d541ccf3f4cd2a0452714954e10c6",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Planning next season’s garden begins with matching plant choices to four primary factors: climate, space, consumption habits, and management level desired. Use the following framework to narrow your selections.\n\n1. Confirm your hardiness zone. Consult the current USDA (or local equivalent) map and note the average first and last frost dates; these define the viable growing window for any candidate crop.\n\n2. List crops by household preference. Rank vegetables, herbs, and fruits according to the quantity your household consumes in a year. High-frequency items (e.g., salad greens, cooking tomatoes) justify prime bed space; occasional crops can be relegated to containers or omitted.\n\n3. Measure available area and light. Track sunlight in the proposed beds for one full day: six or more hours qualifies as full sun; fewer than four limits choices to leafy or root crops. Note bed dimensions and vertical opportunities (trellises, fences) to estimate realistic plant counts.\n\n4. Apply companion and rotation principles. Group plants that benefit one another (e.g., carrots with onions, tomatoes with basil) and plan a three-year rotation to reduce soil-borne disease pressure.\n\n5. Map harvest windows. Stagger plantings so that early (peas, radishes), mid-season (beans, summer squash), and late crops (Brassicas, fall carrots) deliver produce across the entire growing period.\n\n6. Verify pollination and spacing requirements. Fruiting crops such as cucumbers, peppers, or berries need reliable pollinator access; otherwise, hand-pollination or parthenocarpic varieties will be required.\n\n7. Select at least 50 % beginner-tolerant varieties. Lettuce, radish, kale, and most common herbs germinate quickly and tolerate a modest range of conditions, giving a higher probability of success while you refine techniques.\n\nFurther guidance: consult the regional extension service planting calendar, take soil samples for nutrient analysis, and visit a reputable local nursery to confirm variety availability and disease resistance ratings.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171319,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 399,
+    "prompt_tokens": 620,
+    "total_tokens": 1019,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

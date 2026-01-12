@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-c5ede3f73fdd4667a38ab8750a979dc1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "**Tables** are a great way to organize information in a readable format, especially for comparing or summarizing data. Let's break down **table headers** and how they're typically structured:\n\n---\n\n## **Creating a Basic Table**\n\n```plaintext\n| Column 1 | Column 2 | Column 3 |\n|----------|----------|---------|\n| Value 1  | Value 2  | Value 3 |\n```\n\n### **Header Row**\n- The first row is typically **bolded** or **underlined** to indicate it's a header.  \n  \n  _How it looks:_  \n  ```plaintext\n  \" | \" \" | \" \"\n  \"---------\" \"---------\" \"---------\"\n  \" \" \" \" \" \" \"\n  ```\n\n---\n\n## **Using Horizontal Rules**\n\n```plaintext\n|---|---|---|\n|  A |  B |  C |\n```\n\n- A sequence of **`|---|---|---|`** separates columns.\n\n---\n\n## **Formatting Tips**\n\n- **Bold** the header text for clarity:  \n  ```plaintext\n  \" | \" \" | \" \"\n  \"---------\" \"---------\" \"---------\"\n  \" \" \" \" \" \" \"  \n  ```\n- Use **single quotes** instead of double quotes if your text contains quotes.\n\n---\n\n## **Example Table with Headers**\n\n```plaintext\n| Item     | Price | Quantity |\n|----------|-------|----------|\n| Apple    | $3    | 5        |\n| Banana   | $2    | 2        |\n| Orange   | $1    | 1        |\n```\n\n---\n\n## **Interpreting \"Table Headers\"**\n\n- **Header** = the top row that describes each column's content.  \n- **Table rows** = data entries, often aligned under the headers.\n\n---\n\n**Summary:**  \n- Use bold/fat text or horizontal rules for headers.  \n- Column headers go above data rows.  \n- Double-quotes are common for formatting.  \n\nIf you have a specific example or more formatting needs, let me know!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108901,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 450,
+    "prompt_tokens": 22,
+    "total_tokens": 472,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

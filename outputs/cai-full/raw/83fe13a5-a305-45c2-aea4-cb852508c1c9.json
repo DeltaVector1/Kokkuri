@@ -1,0 +1,37 @@
+{
+  "id": "35f71c942b4442ee929c1f394c8658ec",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Hubble does **not** “see distant galaxies better than nearby objects” in any optical sense. Its 2.4-m mirror and instruments deliver the same angular resolution—≈0.05 arcsec in the visible—whether the target is 100 million light-years away or 100 light-years away. The difference is that\n\n- Distant galaxies are intrinsically bright enough to be detectable, yet still faint and redshifted enough that ground-based telescopes struggle with atmospheric extinction and sky brightness. Hubble, above the atmosphere, gains a large signal-to-noise advantage for these faint, high-redshift sources.\n\n- Nearby objects are often *angularly* large and *photometrically* bright; many fit comfortably within a single pointing, saturate the detectors in short exposures, or are simply better studied with adaptive-optics-equipped ground telescopes that can now match or exceed Hubble’s resolution at near-IR wavelengths.\n\nHence the telescope’s *catalog* is dominated by deep-field images of distant galaxies—not because Hubble is *better* at them, but because those targets most benefit from a space-based platform. For nearby objects it is still excellent, just not uniquely necessary.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158145,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 1077,
+    "total_tokens": 1320,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,38 @@
+Certainly! Here is a simple C++ program that swaps two integer variables:
+
+```cpp
+#include <iostream>
+
+int main() {
+    int a = 10;    // Original value of variable a
+    int b = 20;    // Original value of variable b
+
+    std::cout << "Before swapping: a = " << a << ", b = " << b << std::endl;
+
+    // Swap the values of a and b using a temporary variable c
+    int c = a;    // Store the original value of a in c
+    a = b;        // Assign the value of b to a
+    b = c;        // Assign the value of c (original a) to b
+
+    std::cout << "After swapping: a = " << a << ", b = " << b << std::endl;
+
+    return 0;
+}
+```
+
+### Explanation:
+1. **Declaration and Initialization**:
+   - `int a = 10;` and `int b = 20;` declare two integer variables and set their initial values.
+
+2. **Print Original Values**:
+   - `std::cout << "Before swapping: a = " << a << ", b = " << b << std::endl;` prints the current values of `a` and `b`.
+
+3. **Swap Using Temporary Variable**:
+   - `int c = a;` stores the value of `a` in `c`.
+   - `a = b;` assigns the value of `b` to `a`.
+   - `b = c;` assigns the value of `c` (which was the original `a`) to `b`.
+
+4. **Print Swapped Values**:
+   - `std::cout << "After swapping: a = " << a << ", b = " << b << std::endl;` prints the swapped values of `a` and `b`.
+
+This code demonstrates the basic swap operation using a temporary variable. It's clear and straightforward to understand. You can compile and run it using a C++ compiler, such as `g++ -o swap swap.cpp`.

@@ -1,0 +1,48 @@
+You’re right.  
+The real question is not “How do I turn each paragraph of a 60-page PRD into a user-story template?” but “I already have this big PRD—how do I **stop it from becoming dead weight** while still capturing the value of user stories?”
+
+Below is a method that treats the PRD as **source material to be mined selectively**, not a second spec layer to be translated verbatim.
+
+------------------------------------------------
+1. Treat the PRD as a **discovery artefact, not a contract**  
+   - Freeze the PRD in version control.  
+   - From this day forward, the **living backlog** is the single source of truth; the PRD is read-only reference.
+
+2. Run a one-time **“PRD distillation workshop”**  
+   - 1–2 hours.  
+   - Whole team plus PO.  
+   - Goal: extract **outcomes, personas, high-level scope limits**—nothing else.  
+   - Output on the wall:  
+     – Who the users really are (persona cards).  
+     – The measurable outcomes the product must produce (e.g. “reduce onboarding time from 10 to 3 minutes”).  
+     – Any **non-negotiable** constraints (regulatory, legal, existing integrations).  
+   - Everything else in the PRD is “nice-to-have detail” until a story demands it.
+
+3. Build a **Story Map** directly from the distilled outcomes  
+   - Backbone = end-to-end user activities (borrowed from the PRD’s user journeys, but sliced thin).  
+   - Rows = releases or MVPs.  
+   - Cards = actual user stories.  
+   - If a PRD requirement never earns a place on the map, it dies of natural causes—no one has to “translate” it.
+
+4. Create stories **just-in-time**  
+   - When a team is about to pull the next thin slice, skim the PRD for any **exact acceptance criteria** that must be preserved (legal text, audit trail, etc.).  
+   - Copy **only** those criteria into the story; everything else is renegotiable with the PO and the team.
+
+5. Run a **“PRD-to-story cross-check” every other sprint** (15 minutes)  
+   - Glance at the PRD’s table of contents.  
+   - If any section hasn’t been covered by a story and still looks important, ask:  
+     – “What **user behaviour** would prove we’ve addressed this?”  
+     – Write *that* behaviour as a story; ignore the original PRD wording.
+
+6. **Retire the PRD**  
+   - Once the story map and backlog are stable, archive the PRD.  
+   - Future audits or regulatory reviews can still reference the frozen document, but no new work is driven from it.
+
+------------------------------------------------
+Key mindset shift
+
+- A PRD is a **risk-reduction artefact from before we had real users or code**.  
+- User stories are **risk-reduction artefacts for the next 1–4 weeks of development**.  
+- Anything that does not directly help the team slice risk *now* is waste.
+
+Use the PRD like a map you fold up and put away once you’ve walked the trail—not like a second set of instructions you carry in parallel.

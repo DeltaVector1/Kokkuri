@@ -1,0 +1,11 @@
+Encryption and hashing are both ways to secure data, but they work differently.
+
+Imagine you have a secret word, like "PASSWORD". Encryption is like putting that word through a secret code machine. If you use a strong encryption, it turns "PASSWORD" into something like "z32k$#". But if you have the code machine, you can still turn "z32k$#" back into "PASSWORD". Encryption is reversible—you can get the original data back.
+
+Hashing is different. It's like running the word through a special machine that crushes it into a unique code, like turning "PASSWORD" into "a2a034". But this code is one-way—you can't go back and figure out the original word from the hash. No matter how many times you put "PASSWORD" through the hashing machine, it always gives you "a2a034".
+
+Why use hashing? It's great for things like passwords on websites. When you create an account, the website doesn't store your actual password—it stores the hash of your password. So if someone steals the password list, they can't easily figure out your real password. They can only see the hashes.
+
+Encryption is more useful when you need to send data securely between two people, like when you're chatting with someone. They can decrypt the encrypted message to read it. Hashing is better for things that only need to be checked for matches, like when a website checks if your password matches the stored hash.
+
+So, encryption is like turning your message into a secret code that you can turn back into the original, while hashing is like turning your message into a unique ID that you can't reverse but can compare to other IDs. Both are important for keeping data safe in different ways.

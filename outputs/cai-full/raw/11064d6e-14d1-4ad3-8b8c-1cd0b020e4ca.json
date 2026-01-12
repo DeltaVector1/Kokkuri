@@ -1,0 +1,37 @@
+{
+  "id": "59d2084c0cca4f21b0ef11c8189ee19f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Knock knock.  \nWho’s there?  \nBanana.  \nBanana who?  \nBanana split the door!\n\nKnock knock.  \nWho’s there?  \nLittle old lady.  \nLittle old lady who?  \nI didn’t know you could yodel!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158946,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 375,
+    "total_tokens": 431,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

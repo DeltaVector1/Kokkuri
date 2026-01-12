@@ -1,0 +1,81 @@
+Simplifying logarithms involves using the properties of logarithms, which are very similar to those of exponents. Here are the key steps:
+
+### **1. Change of Base Formula**
+If you have a logarithm with an unusual base, you can simplify it by using the change of base formula:
+\[
+\log_b a = \frac{\log_c a}{\log_c b}
+\]
+where \(c\) is any positive number not equal to 1.
+
+### **2. Product Rule**
+\[
+\log_b (M \cdot N) = \log_b M + \log_b N
+\]
+For example, simplify \(2 \log_{10} 5 + 3 \log_{10} 6\):
+\[
+= \log_{10} \left(\frac{5^2 \cdot 6^3}{10}\right) = \log_{10} (60 \cdot 216)
+\]
+\[
+= \log_{10} (216 \cdot 60) = \log_{10} (12,960)
+\]
+
+### **3. Quotient Rule**
+\[
+\log_b \frac{M}{N} = \log_b M - \log_b N
+\]
+For example, simplify \(4 \log_{10} 5 - 2 \log_{10} 3\):
+\[
+= \log_{10} \left(\frac{5^4}{3^2}\right) = \log_{10} (625/9)
+\]
+\[
+= \log_{10} 69.44 = 2 \log_{10} 69.44
+\]
+
+### **4. Power Rule**
+\[
+\log_b (M^r) = r \log_b M
+\]
+For example, simplify \(4 \cdot \log_{10} 2 + \log_{10} 4^3\):
+\[
+= 4 \log_{10} 2 + 3 \log_{10} 4
+\]
+Since \(\log_{10} 4 = \log_{10} (2^2)\), we have:
+\[
+= 4 \log_{10} 2 + 3 (\log_{10} 2^2) = 4 \log_{10} 2 + 3 \cdot 2 \log_{10} 2
+\]
+\[
+= 4 \log_{10} 2 + 6 \log_{10} 2 = 10 \log_{10} 2
+\]
+
+### **5. Combine and Simplify**
+When combining multiple terms with the same base, you can add or subtract their logarithms:
+\[
+\log_b (a \cdot b \cdot c) = \log_b a + \log_b b + \log_b c
+\]
+
+Let's try an example:
+\[
+4 \log_{10} 2 + \log_{10} (2 \cdot 6)^3
+\]
+\[
+= 4 \log_{10} 2 + \log_{10} (12)^3 = 4 \log_{10} 2 + 3 \log_{10} 12
+\]
+Since \(\log_{10} 12 = \log_{10} (2^2 \cdot 3)\), we have:
+\[
+= 4 \log_{10} 2 + 3 (\log_{10} 2^2 \cdot \log_{10} 3) = 4 \log_{10} 2 + 3 (\log_{10} 2 + \log_{10} 3)
+\]
+\[
+= 4 \log_{10} 2 + 3 \log_{10} 3 + 3 \log_{10} 2
+\]
+\[
+= 4 \log_{10} 2 + 3 (2 \log_{10} 2 + \log_{10} 3) = 4 \log_{10} 2 + 6 \log_{10} 2 + 3 \log_{10} 3
+\]
+\[
+= 10 \log_{10} 2 + 3 \log_{10} 3
+\]
+
+### **Key Tips**
+- Use change of base for non-standard bases.
+- Combine terms with the same base using addition or subtraction.
+- Simplify exponents before taking logarithms.
+- Always check if logs can be combined using their properties.

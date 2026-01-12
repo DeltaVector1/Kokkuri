@@ -1,0 +1,37 @@
+{
+  "id": "fb222fbf93f44dfcb8cf4cd4a9d921de",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You can use **two** slices of bread; that’s the maximum number that still results in one ordinary sandwich.  \nWith four slices on hand, the other two simply don’t fit into the same structure—if you try to layer all four together you no longer have “a sandwich,” you’ve built a loaf-tower or a pile of toast. So, enjoy your ham-and-cheese between two slices and save the remaining pair for a second sandwich or another use.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169182,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 96,
+    "prompt_tokens": 580,
+    "total_tokens": 676,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

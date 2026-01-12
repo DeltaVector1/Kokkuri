@@ -1,0 +1,37 @@
+{
+  "id": "eb0a45a10b934b7fbd711b2606989887",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The function below does what you need: it walks through the string once, pushing every non-# letter on to a list, and popping once for every # it meets. When it runs out of letters to pop it just keeps going. At the end it joins the list and returns the cleaned string.\n\ndef backspace_operation(s):\n    stack = []\n    for ch in s:\n        if ch == '#':\n            if stack:\n                stack.pop()\n        else:\n            stack.append(ch)\n    return ''.join(stack)\n\nTest:\n\nstring = \"abc#d##c\"\nprint(backspace_operation(string))   # → \"ac\"",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158072,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 129,
+    "prompt_tokens": 594,
+    "total_tokens": 723,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

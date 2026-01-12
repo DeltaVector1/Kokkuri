@@ -1,0 +1,37 @@
+{
+  "id": "85c064c76eb94d9c9da3325b203f368c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m an AI language model trained to assist with information and tasks, but I do have clear limitations:\n\n- **Knowledge cut-off**: Everything I know comes from data up to ~2023-2024; I can’t fetch live information or browse the web.  \n- **Accuracy isn’t guaranteed**: I can summarize, explain, or brainstorm, but I sometimes make mistakes or “hallucinate.” Always verify important details, especially in medicine, law, finance, or safety-critical areas.  \n- **No personal data access**: I don’t know who you are or anything outside this conversation unless you tell me.  \n- **No physical or interactive capabilities**: I can’t draw, run code, or directly control software. I can only generate text.  \n- **Advice is informational only**: My suggestions aren’t a substitute for professional guidance.\n\nWith those caveats in mind, I can:\n\n- Answer factual questions or give overviews on most topics.  \n- Break down complex ideas into simpler language.  \n- Draft or edit text, outlines, code snippets (for you to run and test).  \n- Brainstorm ideas, plots, or solutions collaboratively.  \n- Explain reasoning behind math or technical concepts.\n\nIf you need certainty—such as up-to-date data, legal opinions, or medical diagnoses—please consult qualified professionals or primary sources. Otherwise, let me know how I can help within the bounds above.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157046,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 285,
+    "prompt_tokens": 675,
+    "total_tokens": 960,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,73 @@
+In React/JSX, you can achieve the same effect with **classes and inline styles** instead of `$('.class').css()`. Here's how you can color a <div> red and give it a black border:
+
+```jsx
+// Assuming you have a <div className="red">...</div>
+<div className="red">
+  Your content
+</div>
+```
+
+**Without a className, you can use inline styles:**
+```jsx
+<div style={{
+  background: 'red',
+  border: '1px solid black'
+}}>
+  Your content
+</div>
+```
+
+**Combining both:**
+```jsx
+<div className="red" style={{
+  background: 'red',
+  border: '1px solid black'
+}}>
+  Your content
+</div>
+```
+
+### Handling Multiple Status Colors
+
+If you have classes like `.red`, `.yellow`, `.green`:
+
+```jsx
+function Status({ color, children }) {
+  switch (color) {
+    case 'red':
+      return <div className="red" style={{ background: 'red', border: '1px solid black' }}>
+        {children}
+      </div>;
+    case 'yellow':
+      return <div className="yellow" style={{ background: 'yellow', border: '1px solid black' }}>
+        {children}
+      </div>;
+    case 'green':
+      return <div className="green" style={{ background: 'green', border: '1px solid black' }}>
+        {children}
+      </div>;
+    default:
+      return <div className="red" style={{ background: 'red', border: '1px solid black' }}>
+        {children}
+      </div>;
+  }
+}
+```
+
+**Usage:**
+```jsx
+<Status color="red">
+  Red status
+</Status>
+```
+
+**Inline Styles Note:**  
+- **Order matters:** `background` has a higher specificity than `border` in CSS, so both properties need to be in the same style object for React.
+
+### Key Differences from jQuery
+
+- No need for `$` or `.css()`.
+- Use classnames (for reusable styles) or inline styles for quick tweaks.
+- React components can conditionally render the color/background.
+
+Let me know if you need to style text or have more advanced requirements!

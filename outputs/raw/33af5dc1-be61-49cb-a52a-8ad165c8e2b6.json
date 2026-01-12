@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-718092681c3e4ffdad5d821033a96eae",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Absolutely! Let's troubleshoot connecting your Vizio soundbar to a Roku TV. \n\nFirst, check if your soundbar and TV are on the same Wi-Fi network. Both should be connected to the same router. \n\nFor pairing, on the soundbar, you typically need to press and hold the \"WPS\" or \"Pairing\" button for a few seconds until the indicator light starts flashing. This puts the soundbar in pairing mode. \n\nOn your Roku TV, go to **Settings > Audio > Pair New Device** (may vary slightly by Roku model), and select \"Bluetooth\" or \"Wireless.\" \n\nYour TV will scan for devices nearby. When it detects the soundbar, select it. \n\nIf your soundbar doesn't have a WPS button, check the manual for pairing instructions. Some use voice commands (\"Pair,\" \"Connect,\" etc.) or specific button sequences (like holding down volume down + power for 3 seconds).\n\nAlso, ensure both devices are close enough—Bluetooth range is usually 30 feet or less. \n\nIf pairing fails, try restarting both devices: unplug the soundbar, wait 30 seconds, then plug it back in while the TV is on and in pairing mode.\n\nOccasionally, Roku TVs need a firmware update to pair properly with new devices. Check for updates in Settings.\n\nIf all else fails, some soundbars come with an HDMI cable you can use to connect them directly to the TV (but this won't allow wireless audio output).\n\nLet me know if you need more specific steps for your Vizio model.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107421,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 332,
+    "prompt_tokens": 77,
+    "total_tokens": 409,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

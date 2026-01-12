@@ -1,0 +1,28 @@
+**TTY** stands for "Teletypewriter", which was a mechanical typewriter used for remote terminal connections before computer screens. In computing, **TTY** is shorthand for a terminal connected to a computer, whether it's a physical console (like an old-style terminal) or a virtual terminal (like a command-line interface in a terminal emulator).
+
+When you see "TTY" in Linux, it often refers to:
+- The **console** (the physical terminal) or
+- A **tty device file** (e.g., `/dev/tty1` for a text console).
+
+If your command-line shows "tty=tty", it means your terminal (e.g., a terminal emulator in a GUI) is itself a TTY device.
+
+### **Pty (Pseudo Tty)**
+A **Pty** (or **pseudo tty**) is a **virtual terminal**. It's a software emulation of a real terminal. Unlike a physical TTY, it's not a hardware device but a program that behaves like one.
+
+The most common example is when you use `ssh` to connect to a remote server. The local terminal (your GUI shell) is a *master pty*, while the remote terminal (on the server) is a *slave pty*. The data flows between them as if they're connected by a cable.
+
+Another example: **Bash sessions** in a terminal emulator (like Gnome Terminal) use pty for input/output. Even **GUIs over SSH** (like X11 forwarding) use pty to send graphics and text.
+
+### **Technical Differences**
+- **TTY:** Interfaces with hardware serial ports or special chips.
+- **Pty:** No hardware; completely software-driven. Can be used for:
+  - Network sessions (SSH, telnet),
+  - Interactive programs (emulating a real terminal),
+  - Emulating multiple user sessions (in virtualization).
+
+### **Why do we care?**
+- **Unix systems** use TTYs/Pty for input/output, process control, and interactive programs.
+- **Debugging:** `tty` can help determine where your terminal is (console vs. GUI emulator).
+- **Security:** Pty-based connections are common for remote access (e.g., `ssh`).
+
+In summary: TTY is the terminal device, physical or virtual; Pty is a virtual terminal emulation that feels like the real thing. They're the "guts" of how command-line interfaces work under the hood. 🖥️📺

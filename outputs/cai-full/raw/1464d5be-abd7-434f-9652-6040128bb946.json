@@ -1,0 +1,37 @@
+{
+  "id": "83c6434176944293a5be04aefe42b5fc",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "A typical Quality Inn bedroom in the Midwest has one queen or two double beds facing a dresser with a TV on top. A nightstand sits on each side of the bed; across from the foot is a small closet. Near the door there’s a desk and chair. The attached bath contains a shower, toilet, and sink. Neutral colors, basic carpet, and one large curtained window complete the room.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173217,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 921,
+    "total_tokens": 1004,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

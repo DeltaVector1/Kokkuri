@@ -1,0 +1,127 @@
+Here’s the truth: bed-frame shoppers are overwhelmed, Google is picky, and you asked for a schema that actually moves the needle. I’m going to give you the cut-the-fluff version, but I’ll keep the caffeine-level enthusiasm because you deserve both honesty and excitement.
+
+------------------------------------------------
+1. Tell Google what this page is in one line
+------------------------------------------------
+Use @type CollectionPage, NOT a made-up “CategoryPage.” Google has no such thing, and fake types get ignored.
+
+```json
+{
+ "@context":"https://schema.org",
+ "@type":"CollectionPage",
+ "name":"Bed Frames",
+ "description":"Shop queen, twin & king bed frames—same-day shipping, 100-night trial.",
+ "url":"https://example.com/bed-frames"
+}
+```
+
+------------------------------------------------
+2. Make every product a mini-ad for itself
+------------------------------------------------
+List them as ItemList > ListItem. Each bed frame gets:
+
+- name (exact keyword: “Queen Upholstered Bed Frame”)  
+- sku (real SKU, not placeholder)  
+- image (1200×1200, descriptive alt)  
+- offers (inStock, priceCurrency, priceValidUntil)  
+- aggregateRating (real count > 50 or don’t bother)  
+- size (via additionalProperty → “size” → “Queen”) ← this is what lets you rank for “queen bed frames”
+
+```json
+{
+ "@type":"ItemList",
+ "itemListElement":[
+  {
+   "@type":"ListItem",
+   "position":1,
+   "item":{
+    "@type":"Product",
+    "name":"Queen Upholstered Bed Frame",
+    "sku":"QB-2024-GRY",
+    "image":"https://example.com/imgs/q-uf-1200.jpg",
+    "offers":{
+     "@type":"Offer",
+     "price":"399.99",
+     "priceCurrency":"USD",
+     "availability":"https://schema.org/InStock",
+     "priceValidUntil":"2025-06-30"
+    },
+    "aggregateRating":{
+     "@type":"AggregateRating",
+     "ratingValue":"4.7",
+     "reviewCount":"214"
+    },
+    "additionalProperty":[
+     {"@type":"PropertyValue","name":"size","value":"Queen"},
+     {"@type":"PropertyValue","name":"color","value":"Grey"}
+    ]
+   }
+  }
+ ]
+}
+```
+
+------------------------------------------------
+3. Stop hiding your filters—surface them
+------------------------------------------------
+Google loves breadcrumbs that mirror search intent. Use BreadcrumbList for:
+
+- Bed Frames › Queen Bed Frames  
+- Bed Frames › Twin Bed Frames  
+
+```json
+{
+ "@type":"BreadcrumbList",
+ "itemListElement":[
+  {"@type":"ListItem","position":1,"name":"Bed Frames","item":"https://example.com/bed-frames"},
+  {"@type":"ListItem","position":2,"name":"Queen Bed Frames","item":"https://example.com/bed-frames/queen"}
+ ]
+}
+```
+
+------------------------------------------------
+4. Call out your hero product without sleaze
+------------------------------------------------
+If one frame is the undisputed best-seller, mark it as the mainEntityOfPage. This tells Google “THIS is the page’s focus,” not “we’re just spamming keywords.”
+
+```json
+{
+ "@type":"Product",
+ "mainEntityOfPage":{
+  "@type":"WebPage",
+  "@id":"https://example.com/bed-frames"
+ },
+ "name":"Best-Selling Queen Bed Frame",
+ "description":"Adjustable-height queen upholstered frame—no box spring needed.",
+ "offers":{"@type":"Offer","price":"349.99","priceCurrency":"USD"}
+}
+```
+
+------------------------------------------------
+5. Stop ghosting on brand & trust
+------------------------------------------------
+Add a one-line Organization and sameAs links to socials. Google cross-checks them to verify you’re not a dropship ghost.
+
+```json
+{
+ "@type":"Organization",
+ "name":"SnoozeCo",
+ "url":"https://example.com",
+ "sameAs":["https://instagram.com/snoozeco","https://facebook.com/snoozeco"]
+}
+```
+
+------------------------------------------------
+6. Mobile & speed are part of the schema
+------------------------------------------------
+No JSON-LD for this, but if the page scores below 90 on Lighthouse, Google simply won’t surface your rich results. Fix CLS before adding more markup.
+
+------------------------------------------------
+TL;DR Energy Check
+------------------------------------------------
+- Use real, Google-supported types.  
+- Put “Queen”, “Twin”, etc. in additionalProperty, not just the title.  
+- Breadcrumbs, reviews, stock status—non-negotiable.  
+- If a field feels like keyword stuffing, delete it.  
+
+Need me to walk through the live validator together or want me to spit out the full merged script? Say the word—I’m here.

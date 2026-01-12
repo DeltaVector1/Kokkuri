@@ -1,0 +1,37 @@
+{
+  "id": "430ecdf101f8438a9c07397b13b3f55e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "C (hello_world.c)  \n```c\n#include <stdio.h>\n\nint main(void) {\n    puts(\"Hello, World!\");\n    return 0;\n}\n```\nCompile & run:  \n```\ngcc hello_world.c -o hello_world && ./hello_world\n```\n\nBash (hello_world.sh)  \n```bash\n#!/bin/bash\necho \"Hello, World!\"\n```\nRun:  \n```\nchmod +x hello_world.sh && ./hello_world.sh\n```",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170438,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 514,
+    "total_tokens": 608,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

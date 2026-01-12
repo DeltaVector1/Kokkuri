@@ -1,0 +1,25 @@
+What the first Unix looked like is only partly documented.  What we can say with confidence comes from the surviving source listings, memos, and the testimony of the people who used the PDP-7 at Bell Labs in 1969–70.  Surviving notes and comments from the original programmers leave many details undocumented; several key utilities were rewritten or discarded within months, and no complete user manual from that exact moment survives.  The picture below is therefore an honest best-effort reconstruction, not a definitive description.
+
+What the system was physically  
+• Hardware: Ken Thompson initially ported his “Unics” kernel to a spare DEC PDP-7 with 8 k words (≈32 kB) of core memory and a single 8-MB fixed-head disk.  Teletype Model 33 ASRs served as the console and user terminals.  
+• Interface: All interaction was line-oriented text.  There was no cursor addressing or full-screen support, let alone graphics.  Users typed commands; the system echoed back results or dropped to the next prompt.  
+
+Core facilities (as of late 1969)  
+• Kernel: A tiny supervisor provided one process at a time (early kernels were non-pre-emptive), basic traps and system calls, and a rudimentary file system that grafted the familiar “inode” structure onto the PDP-7’s block storage.  
+• Shell: Thompson’s original shell (“`sh`” only after the PDP-11 rewrite) accepted simple command lines, I/O redirection with “<” and “>”, and pipelines using the now-famous pipe operator.  
+• Utilities: Surviving listings show about 25 commands, many tiny: `cat`, `cp`, `mv`, `rm`, `ed`, `ls`, `chmod` (only the bare “change mode” call), `od`, and a primitive assembler (`as`) for PDP-7 code.  
+• File system: A single root directory held everything.  File names were limited to 8 characters (later extended to 14 on the PDP-11).  Permission bits (read, write, execute) existed, but only three—owner, group, and other—were supported; earlier systems had experimented with similar controls, so Unix refined rather than invented the idea.  
+
+How it was used  
+• Research tool: Most early users were Thompson, Ritchie, and a handful of Bell Labs colleagues.  They wrote and assembled further pieces of Unix itself, plus small programs in the nascent B language.  
+• Text and code: The primary workload was editing source files with line editor `ed`, assembling or compiling them, and running small test programs.  
+• Single-user, serial access: Only one user was logged in at a time.  If a second person needed the machine, they waited for the first to finish or used another PDP-7 elsewhere.  
+
+What we cannot be certain about  
+• Missing source: Only fragments of the PDP-7 kernel survive; later PDP-11 versions overwrote many design choices.  
+• Early commands: Some utilities—`who`, `mail`, even `date`—may have appeared only after the move to the PDP-11, so any exact list for the first months is provisional.  
+• Influence claims: While Unix quickly influenced later systems (the first BSD was literally the same code base extended), calling it the single “foundation” for today’s Linux, macOS, and *BSD is shorthand.  Each lineage borrowed ideas and code in different proportions; some features (like the hierarchical file system) had antecedents in Multics or earlier DEC systems.
+
+For deeper digging  
+• Visit the Unix Heritage Society archive (tuhs.org) to read scanned memos and PDP-7 source fragments.  
+• Read Dennis Ritchie’s 1979 retrospective “The Evolution of the Unix Time-sharing System” for a first-hand account of what is known and what had already been forgotten.

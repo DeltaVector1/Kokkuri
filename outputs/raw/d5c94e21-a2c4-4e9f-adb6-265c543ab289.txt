@@ -1,0 +1,53 @@
+Your PHP code for summing multiples of 3 or 5 is working correctly, but there are a few ways to improve its efficiency and conciseness.
+
+1. **Use a faster conditional check:**
+   Instead of using `%`, you can use bitwise AND (type-casted to an integer) for faster modulo:
+   ```
+   if (($i & 3) === 3 || ($i & 5) === 5) {
+       $sum += $i;
+   }
+   ```
+   This is slightly faster than using the modulo operator.
+
+2. **Avoid the `$i < $n` check inside the loop:**
+   The condition `$i < $n` is redundant since you're already adding to `$sum`. You can remove it, as the loop will naturally iterate from 0 up to `$n-1`.
+   ```
+   for ($i = 0; $i <= $n; $i++) {
+       if (($i & 3) === 3 || ($i & 5) === 5) {
+           $sum += $i;
+       }
+   }
+   ```
+
+3. **Concise one-liner:**
+   If you want a very concise version, you can combine the checks:
+   ```
+   return array_sum(array_filter(range(0, $n), function($i) use($n) {
+       return (($i & 3) === 3 || ($i & 5) === 5) && $i <= $n;
+   }));
+   ```
+   Here, `array_filter` iterates over the range, and the lambda function checks the conditions. `array_sum` calculates the total sum.
+
+4. **Space efficiency:**
+   Since you're not storing the full range, the memory usage is minimal. However, if performance is critical and you need to avoid generating the range, you could use a *Sliding Window* technique:
+   ```
+   $sum = 0;
+   $i = 0;
+   while ($i <= $n) {
+       if (($i & 3) === 3 || ($i & 5) === 5) {
+           $sum += $i;
+           $i += 1;
+       } else {
+           $i += 1;
+       }
+   }
+   ```
+   This avoids generating a range but has a slightly higher complexity (O(n) vs. O(n^2) for your current code).
+
+**Summary:**  
+- Use bitwise OR for modulo checks for performance.
+- Remove the `$i < $n` condition within the loop.
+- For conciseness, use `array_sum` with `array_filter`.
+- If space is crucial, consider a sliding window approach.
+
+Let me know if you want a more optimized version for specific use cases!

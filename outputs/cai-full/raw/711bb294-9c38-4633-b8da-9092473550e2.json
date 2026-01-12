@@ -1,0 +1,37 @@
+{
+  "id": "84227f0b451d4aa2be0951e501412d87",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Deductive Reasoning – Notes & Straight Talk\n\n1. What it is  \n   • Start with *general* premises, finish with *specific* conclusions the premises **guarantee**.  \n   • If the premises are accurate, the conclusion **must** be true. If not, the argument is simply broken.\n\n2. Core pieces  \n   • Premises: the assumptions you accept.  \n   • Conclusion: what those assumptions force you to accept.  \n   • Validity: Does the conclusion follow **necessarily**?  \n   • Soundness: Valid **and** the premises are actually true.  \n   • Mistake to watch: Calling an argument “true.” Arguments aren’t true/false—only the premises and the conclusion are.\n\n3. Typical patterns  \n   • Categorical syllogism: All A are B; C is A; therefore C is B.  \n   • Modus ponens: If P then Q; P; therefore Q.  \n   • Modus tollens: If P then Q; not Q; therefore not P.  \n   • Common screw-up: Affirming the consequent—If P then Q; Q; therefore P. Invalid every time.\n\n4. Everyday use-cases  \n   • Math proofs (guaranteed conclusions).  \n   • Code debugging: “If the loop condition is false, the loop ends; the loop didn’t end; therefore the condition is still true.”  \n   • Legal reasoning: “All contracts signed under duress are void; this contract was signed under duress; therefore it’s void.”\n\n5. Limitations (no sugar-coating)  \n   • Garbage premises → garbage conclusion, even with perfect logic.  \n   • Doesn’t create new information—just unpacks what’s already in the premises.  \n   • Useless for open-ended or probabilistic questions.\n\n6. Quick self-check  \n   • Write the argument out in standard form.  \n   • Ask: “Can I imagine a world where the premises are true and the conclusion false?” If yes, it’s invalid—fix or scrap it.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168006,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 432,
+    "prompt_tokens": 843,
+    "total_tokens": 1275,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

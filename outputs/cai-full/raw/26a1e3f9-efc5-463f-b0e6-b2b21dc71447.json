@@ -1,0 +1,37 @@
+{
+  "id": "9e97a9c94f8140ea87f9401e44d73d3f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts (no wiggle-room):\n\n• Three mortgage programs are **legally and currently** offered at 0 % down:\n  1. VA loan – only for eligible veterans, active-duty, or qualifying spouses.\n  2. USDA Rural Development 502 Guaranteed – only for properties in USDA-defined rural or suburban areas and for borrowers under income caps.\n  3. USDA Rural Development 502 Direct – same geography limit, even tighter income caps, targeted to very-low and low-income borrowers.\n\n• Lender-paid closing costs: Some lenders will pay or roll your closing costs into the loan in exchange for a slightly higher interest rate. This is **not** a government benefit; it’s a private-market concession that must be negotiated.\n\n• Gift funds: For FHA (3.5 % down), Fannie HomeReady, or Freddie Home Possible, **all** of the down payment and closing costs can come from an acceptable donor. This **is** allowed under agency guidelines and is routinely underwritten.\n\n• State and local DPA (down-payment assistance) grants or silent second loans can cover the down payment on conventional or FHA loans. Eligibility, amounts, and availability change **monthly** and vary by ZIP code.\n\nUnknown or highly variable factors:\n\n• Which ZIP codes are designated “rural” by USDA (maps are updated annually).\n• Exact credit-score and debt-to-income cut-offs for any specific lender today (lenders add “overlays” above the agency minimums).\n• Current DPA program inventory in your city or county.\n• Individual employment and credit profile that would trigger approval or denial.\n\nMaximal helpfulness inside the boundaries:\n\n1. Map check: Go to eligibility.sc.egov.usda.gov, enter any address you like. If the property shows “Eligible,” USDA 0 % down is on the table. If not, it’s off the table for that address.\n\n2. VA eligibility: Pull your Certificate of Eligibility (COE) via the VA portal or have a VA-approved lender pull it in 60 seconds. No COE = no VA loan.\n\n3. Credit triage: Pull your own credit reports (free at annualcreditreport.com). USDA and VA lenders typically want 620+, but some will go to 580. If you’re below that, spend 2–3 months paying down revolving balances or removing erroneous items; those moves reliably add 40–60 points quickly.\n\n4. Gift or DPA path: If USDA and VA are both out, line up a gift letter (template on Fannie Mae Form 1003) or search “[your state] down payment assistance” and open the first .gov or .org link you see. Most programs close each fiscal year when funds run out; apply as soon as you have an accepted offer.\n\n5. Find a zero-cost lender: Interview three lenders and ask: “Will you give me a lender credit that covers all closing costs at par rate?” Compare the resulting interest rates; pick the cheapest all-in deal.\n\n6. Pre-approval sprint: With lender-selected program (VA, USDA, or FHA/gift/DPA), upload 30 days of pay stubs, 2 years of W-2s, and bank statements showing any gift funds seasoned or deposited. Most lenders issue a pre-approval letter within 24 hours.\n\n7. Offer strategy: Include a note in the offer stating “VA/USDA 0 % down with seller credit toward closing” or “FHA 3.5 % down entirely covered by DPA.” Sellers who understand these programs rarely balk at the 0 % figure.\n\nIf any of the three zero-down programs are unavailable to you (property or borrower), the fallback is a 3 %–3.5 % down program plus gift/DPA, which is still functionally “no money from your own pocket today.”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170000,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 786,
+    "prompt_tokens": 759,
+    "total_tokens": 1545,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

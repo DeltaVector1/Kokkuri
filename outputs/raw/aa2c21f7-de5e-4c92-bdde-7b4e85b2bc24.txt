@@ -1,0 +1,53 @@
+To calculate the sum of an array in Python *without* using the `sum()` function, you can use a loop to iteratively add each element to a running total. Here's how you can do it:
+
+```python
+def array_sum(arr):
+    total = 0
+    for num in arr:
+        total += num
+    return total
+```
+
+**Explanation:**
+
+1. **Initialize total**: Start with `total = 0`.
+2. **Iterate through array**: Loop over each element `num` in the array.
+3. **Add to total**: Each time a number is encountered, add it to `total` using the `+=` operator.
+4. **Return result**: After processing all elements, return the final `total`.
+
+### Example Usage:
+```python
+my_array = [1, 2, 3, 4, 5]
+print(array_sum(my_array))  # Output: 15
+```
+
+**Alternative (with list comprehension):**
+```python
+def array_sum(arr):
+    return sum(arr)
+```
+This is equivalent to using `sum()`, but you can still implement it without `sum`:
+
+```python
+def array_sum(arr):
+    total = 0
+    for num in arr:
+        total += num
+    return total
+```
+
+**Faster Option (for large arrays):**
+For very large arrays, the `+=` operator can be slow for some Python versions due to object creation. You can use a more efficient method:
+
+```python
+def array_sum(arr):
+    total = 0
+    n = len(arr)
+    for i in range(n):
+        total += arr[i]
+    return total
+```  
+This avoids intermediate list indexing, improving performance.
+
+**Summary:**  
+The core method is a simple loop, but for practical purposes, using a loop with `+=` is clear and efficient. Prefixing `sum()` with `global`, if necessary, ensures it's calculated locally.

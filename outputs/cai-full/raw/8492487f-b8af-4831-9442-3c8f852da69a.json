@@ -1,0 +1,37 @@
+{
+  "id": "9eb1e3c5ffd54a63a4e677d9426ba558",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "[Today’s Date]\n\n[Teacher’s Name]  \n[Teacher’s Department]  \n[School Name]  \n[School Address]\n\nSubject: Absence Notification – [Student’s Full Name]\n\nDear Mr./Ms./Dr. [Teacher’s Last Name],\n\nI am writing to inform you that my child, [Student’s Full Name], will be absent from school on [date] because of [reason – e.g., a medical appointment, family emergency, or illness].\n\nPlease allow [Student’s First Name] to make up any work missed during this absence. If you need additional information or wish to discuss arrangements for assignments, you may reach me at [phone number] or [email address].\n\nThank you for your understanding.\n\nSincerely,\n\n[Your Full Name]  \n[Your Contact Information, if not already provided]  \n[Student’s ID Number, if required]",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163722,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 177,
+    "prompt_tokens": 394,
+    "total_tokens": 571,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

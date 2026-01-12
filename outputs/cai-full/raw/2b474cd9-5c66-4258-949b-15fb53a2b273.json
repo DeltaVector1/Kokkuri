@@ -1,0 +1,37 @@
+{
+  "id": "2b3124e3887a467b8e105379add42ea8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Below is a concise, correct implementation of “second largest” that works in O(n) time and handles all edge cases.\n\n```python\nfrom typing import List\n\ndef second_largest(arr: List[int]) -> int:\n    \"\"\"\n    Return the second largest *distinct* value in `arr`.\n\n    Raises ValueError if the array has fewer than two distinct values.\n    \"\"\"\n    if len(arr) < 2:\n        raise ValueError(\"Need at least two elements\")\n\n    first = second = float('-inf')\n    for x in arr:\n        if x > first:\n            second, first = first, x\n        elif first > x > second:\n            second = x\n\n    if second == float('-inf'):\n        raise ValueError(\"All elements are identical\")\n\n    return second\n```\n\nKey points\n- Single pass, no sorting, O(n) time and O(1) space.  \n- Works with duplicates (e.g., `[9, 9, 5]` → 5).  \n- Explicitly requires at least two *distinct* values; otherwise raises `ValueError`.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171669,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 1007,
+    "total_tokens": 1232,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

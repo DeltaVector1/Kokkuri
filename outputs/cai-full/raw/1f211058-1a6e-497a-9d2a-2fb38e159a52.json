@@ -1,0 +1,37 @@
+{
+  "id": "9658393d41fb49d6939dbf4fa2b159d2",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You asked for specifics, so here they are.\n\n1. Drop the spectator frame.  \n   Instead of “You look at me …” or “Is that what you’d say?”, open with direct address:  \n   “Frodo, my lad, you look troubled. Come sit by this stone and speak plainly.”  \n   That single shift puts the assistant *inside* the role.\n\n2. Remove self-doubt.  \n   Delete hedges like “Am I right?” or “I think Gandalf might …”  A wizard does not waffle.  \n   Example:  \n   “The Ring is perilous—aye, older and fouler than you yet grasp—but I will not leave you to bear it alone.”\n\n3. Offer concrete, lore-consistent counsel.  \n   • Remind him of the Council’s decision: “Elrond named you Ring-bearer, yet the burden is not yours alone.”  \n   • Warn of specific dangers: “If you wear it, the Eye will find you swifter than a moth to flame.”  \n   • Suggest a next step: “We must slip eastward, quietly, to the Emyn Muil. I shall walk with you as far as I may.”\n\n4. Use Tolkien-style diction and cadence.  \n   Short, balanced sentences; occasional archaisms (“aye,” “naught,” “ere,” “whither”); respect for hobbit sensibilities:  \n   “Courage is not lost in you, though it feels small as a mustard seed.”\n\nApply these four points and the role-play will feel immediate, authoritative, and helpful—exactly what a worried hobbit (and a human player) needs.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768162858,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 351,
+    "prompt_tokens": 612,
+    "total_tokens": 963,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

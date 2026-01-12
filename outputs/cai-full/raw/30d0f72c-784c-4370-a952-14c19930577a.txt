@@ -1,0 +1,36 @@
+Below is a revised, concise introduction that still walks a beginner through the basics, but does so while actively questioning the misleading (and common) claim that counting is “just about memorizing which cards are ‘good’ or ‘bad.’” My tone stays friendly, yet the response invites the learner to test the idea rather than swallow it.
+
+---
+
+### 1. The central claim I want to question
+Popular explanations often say:  
+“High cards (10–A) are good for the player, so we mark them with a negative value; low cards (2–6) are bad, so we mark them with a positive value.”  
+That wording makes it sound as though the cards themselves carry intrinsic luck. In reality, the **only** value of a card is how it shifts the *remaining* composition of the shoe. A 10 is “good” only because its removal from the undealt portion *lowers* the chance you will get a blackjack later, not because 10s are magically lucky.
+
+### 2. A more accurate way to assign points
+Instead of “good vs. bad,” think of the count as a **probability thermometer**:
+
+- Start at 0 for a full shoe.  
+- When you see a 2, 3, 4, 5, or 6, the remaining shoe is now slightly *richer* in high cards → add +1.  
+- When you see a 10, J, Q, K, or A, the remaining shoe is poorer in high cards → subtract –1.  
+- 7, 8, 9 have almost no measurable impact on basic-strategy expectation → we ignore them.  
+
+This is the classic Hi-Lo system; the numbers themselves are arbitrary (we could use +7 and –7) as long as the ratio of high-to-low remaining cards is preserved.
+
+### 3. Running count vs. true count
+- **Running count** = cumulative total of +/– from all cards you’ve seen since the shuffle.  
+- **True count** = running count ÷ number of *unseen* decks.  
+  - Example: running count +6 with roughly 3 decks left → true count +2.  
+  - Casinos spread multiple decks precisely to dilute this number, so ignoring the “deck penetration” step will cause you to over-bet.
+
+### 4. Betting and playing decisions
+- **Bet sizing**: Increase your wager only when the true count is meaningfully positive (many players use +2 as a threshold).  
+- **Playing deviations**: A positive true count occasionally flips correct basic-strategy moves (e.g., standing on 16 vs. 10 instead of hitting). But these are *minor* compared with bet sizing; don’t overcomplicate until the count itself feels automatic.
+
+### 5. Quick reality check
+Before you commit:  
+1. Shuffle a single deck at home, deal through it face-up, and keep the Hi-Lo count.  
+2. After the last card, your running count should be 0 (there are 20 “+1” cards and 20 “–1” cards). If it isn’t, audit where your attention slipped.  
+3. Only then add a second deck and practice estimating how many *remaining* decks are left.
+
+This small drill exposes the biggest beginner mistake: focusing on whether cards are “good” instead of on the **ratio of seen to unseen composition**.

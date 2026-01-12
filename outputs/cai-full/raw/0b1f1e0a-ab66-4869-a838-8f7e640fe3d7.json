@@ -1,0 +1,37 @@
+{
+  "id": "126ff6fe43764ba19b3fea771a0483fd",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "What we do know (well-supported, convergent evidence)\n\n- When and where:  \n  – Genomic studies of 2,000+ modern dogs and 59 ancient dog genomes (up to 11,000 yrs old) converge on a single domestication event ≈ 14,000–20,000 years ago, possibly in Siberia or the northern Eurasian steppe.  \n  – Archeological dog burials (e.g., Bonn-Oberkassel, 14,200 yrs BP) predate agriculture, so domestication happened among hunter-gatherers.\n\n- Genetics:  \n  – All modern dogs form a monophyletic clade within gray-wolf diversity, meaning they descend from one ancestral wolf population that is now extinct, not from living wolves.  \n  – Key “domestication genes” (AMY2B copy-number expansion for starch digestion, WBSCR17, GTF2I/GTF2IRD1 for hypersociability) show strong selective sweeps.\n\n- Functional traits that appeared early:  \n  – Reduced flight distance and increased human-directed gaze/attention (measured in village dogs vs. hand-raised wolves).  \n  – Morphological: shorter muzzle, smaller teeth, floppy ears, variable coat colors—visible in 11,000-yr-old remains from Israel and Colorado.\n\n- Two-way benefits (quantified):  \n  – Human survival: Dog-assisted big-game hunting in the Arctic raises caloric return rates by ~56 % (ethnographic data from Inuit groups).  \n  – Health: Meta-analysis of 3.8 million individuals shows 24 % lower all-cause mortality for dog owners, largest effect for cardiovascular death (RR 0.76, 95 % CI 0.67–0.86).\n\nWhat we do not yet know (major gaps)\n\n1. Precise geographic locale and population structure of the ancestral wolf: ancient DNA from candidate regions (Siberia, Europe, Central Asia) is still sparse.  \n2. Mechanistic “how” of the first taming steps: the scavenging vs. pet-keeping vs. cooperative hunting hypotheses are not mutually exclusive, and the behavioral genetics of early wolves are unknown.  \n3. Timing of key gene sweeps relative to the archeological record: we lack >20,000-yr-old canid genomes to anchor the chronology.  \n4. Extent of later gene flow from local wolf populations into early dogs—ongoing introgression may have blurred signals.\n\nMaximal usefulness given those limits\n\nIf you’re curious to go deeper:\n\n- Interactive map: You can explore 100+ ancient dog genomes on the “Ancient Dog Genomics” page at the Centre for Palaeogenetics (Stockholm).  \n- Citizen-science replication: Measure your own dog’s “social gazing” with the open-source “Dog Gaze Task” protocol (Python scripts on GitHub; 10-min webcam experiment).  \n- Practical takeaway: Even without a precise origin story, the early traits above (hypersociability, gaze-following) are trainable today via positive reinforcement—so you can reenact part of the domestication process with any modern puppy.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170048,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 660,
+    "prompt_tokens": 466,
+    "total_tokens": 1126,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

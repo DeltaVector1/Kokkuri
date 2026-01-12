@@ -1,0 +1,37 @@
+{
+  "id": "c741ee47cb624af5b6f2a603aa20e281",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "What I *know* from the passage:  \n- When **PFCAs are used intentionally** as a processing aid, they are present in fluoropolymers at **very low levels (ppm)**.  \n- When they appear **as unintentional by-products**, the passage says the concentrations are **“generally much lower”** than those intentional uses.  \n\nWhat I **do not** know:  \n- The passage does **not** specify any cases, industries, or products where unintentional levels might equal or exceed the intentional-ppm range, nor does it state the upper limits of those by-product levels.  \n- Any statement about when, how often, or why the levels could be higher is **speculation** on my part.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163802,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 772,
+    "total_tokens": 924,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

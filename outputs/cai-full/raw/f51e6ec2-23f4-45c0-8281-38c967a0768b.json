@@ -1,0 +1,37 @@
+{
+  "id": "dae265391de54c219e38d1986b7fbeec",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "On a weekday I wake at 6:30, snooze once, then head to the kitchen for black coffee. I shower, dress, and leave by 7:30. I walk to the bus, listen to a podcast, and reach work around 8. After the day ends at 5, I head home, make dinner, and watch one light TV episode before bed.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169747,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 532,
+    "total_tokens": 612,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

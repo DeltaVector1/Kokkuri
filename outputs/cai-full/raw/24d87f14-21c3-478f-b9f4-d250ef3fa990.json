@@ -1,0 +1,37 @@
+{
+  "id": "446d9da0deec4874bf95fcae7d944820",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a careful, second-pass proofread. I’ve flagged only changes I believe are genuinely warranted, and I’ve left notes where I’m less than 100 % sure.\n\nRaw copy with tracked changes\n\nThe two traveling companions sat beside the campfire as the light began to fade in the forest. John pulled some dried meat out of his rucksack and offered half to Sarah. She accepted it gratefully.  \n\n\"How much farther to King's Landing?\" John wondered aloud.  \n\n\"Another fortnight, I'd reckon,\" Sarah replied between mouthfuls of jerky. \"If we can keep a steady pace.\"  \n\nJohn nodded, poking at the fire with a stick and sending a cloud of sparks flying upward. Above, a sliver of moon peeked out from behind wisps of cloud. The night would be here soon. John's eyes felt heavy. It would be good to sleep and regain his strength for the long road ahead.\n\nWhat I changed, with caveats\n\n1. acepted → accepted (clear misspelling).  \n2. wander(ed) allowed → wondered aloud (the original used the wrong verb and homophone; I’m assuming “wondered aloud” is the intended wording).  \n3. Kings Landing → King’s Landing (standard spelling per George R. R. Martin).  \n4. noded → nodded (clear misspelling).  \n5. peak → peeked (I’m taking it as the intended past-tense verb, not a noun).  \n6. hear → here (homophone error).  \n7. regane → regain (clear misspelling).\n\nTwo judgment calls I’m less certain of\n\n• farther vs. further: “farther” is often preferred for physical distance, but “further” is acceptable and common. I swapped to “farther,” yet “further” would not be wrong.  \n• Comma placement: I did not add or remove any commas beyond the basic sentence punctuation already present. If you prefer a more relaxed, campfire-cadence rhythm, a few extra commas could be defensible.\n\nThat’s the extent of my confident corrections. Anything beyond these points is stylistic preference rather than clear-cut error, so I’ll leave those choices to you.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768162805,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 457,
+    "prompt_tokens": 986,
+    "total_tokens": 1443,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,60 @@
+Sure, you can use **SQL Server's MERGE INTO** statement for this. The `MERGE` command allows you to **join** two tables with a condition (the common primary key), then **update** or **delete** rows according to the condition.
+
+For your example, the SQL would look like this (assuming `sales_table` is your table with the duplicate rows):
+
+```sql
+MERGE sales_table AS target
+USING sales_table AS source
+ON target.ID = source.ID
+    AND target.Name = source.Name
+    AND target.Location = source.Location
+WHEN MATCHED THEN
+    UPDATE SET target.Sales = target.Sales + source.Sales;
+```
+
+- `source` acts as the "duplicate-removal" reference table.
+- `ON` condition checks for exact matches in the primary key columns (ID, Name, Location).
+- `WHEN MATCHED` tells SQL to **sum** the source row's `Sales` value into the target row's `Sales` (using `+=` arithmetic).
+
+After running this:
+
+- "Bob, NY" will sum the sales to `300`.
+- Rows with identical primary keys (even different names) are **updated once**, preserving all values.
+
+**Alternative (grouping if needed):**
+
+If you want to group by some columns before summing (e.g., sum sales per location):
+
+```sql
+SELECT 
+    target.ID, 
+    target.Name, 
+    target.Location, 
+    SUM(target.Sales) AS TotalSales
+FROM 
+    (SELECT 
+        target.ID, 
+        target.Name, 
+        target.Location, 
+        SUM(source.Sales) AS Sales 
+    FROM sales_table AS target 
+    INNER JOIN 
+        sales_table AS source 
+    ON 
+        target.ID = source.ID AND 
+        target.Name = source.Name AND 
+        target.Location = source.Location
+    GROUP BY 
+        target.ID, target.Name, target.Location) AS grouped
+GROUP BY 
+    ID, Name, Location;
+```
+
+This gives a **grouped summary**, summing sales for each (ID, Name, Location) combination.
+
+**Key points:**
+- Use `SUM(source.Sales)` in the `UPDATE SET` clause for totals.
+- The `GROUP BY` at the end is for aggregation if needed.
+- You can adjust the `GROUP BY` columns for different grouping (e.g., just `ID`, `Name`, or `Location`).
+
+Let me know if you need further customization!

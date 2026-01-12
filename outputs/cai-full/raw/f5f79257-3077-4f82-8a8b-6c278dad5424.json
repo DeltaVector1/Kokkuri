@@ -1,0 +1,37 @@
+{
+  "id": "04e1b9e435de42259608587d3fb47650",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a concise, internally consistent way to see what really happened to the employee’s purchasing power.\n\n1. Nominal salary change  \n   Start: $50,000  \n   After 10 % raise: $50,000 × 1.10 = $55,000  \n\n2. Price-level change  \n   Prices rose 15 %, so the price index is 1.15.\n\n3. Real salary (expressed in “beginning-of-year dollars”)  \n   Real salary = $55,000 ÷ 1.15 ≈ $47,826\n\n4. Real change in purchasing power  \n   Real change = $47,826 – $50,000 ≈ –$2,174  \n   Percentage real change = –$2,174 / $50,000 ≈ –4.3 %\n\nConclusion: the employee’s raise was indeed smaller than inflation, so their purchasing power fell by about 4 %.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173663,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 979,
+    "total_tokens": 1173,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

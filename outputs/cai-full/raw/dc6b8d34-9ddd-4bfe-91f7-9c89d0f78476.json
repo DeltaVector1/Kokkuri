@@ -1,0 +1,37 @@
+{
+  "id": "2e6edf53ff0f40aab25f23e59d65d89f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Je suis une IA ; mes suggestions viennent d’une base de données qui n’est pas infaillible et qui date parfois. Malgré ces limites, voici des ressources que les apprenants et les enseignants jugent régulièrement utiles :\n\nGrammaire  \n- « Grammatica essenziale francese » (livre, Hoepli) : petit format, points clés, niveau A1-B2.  \n- « Bonjour de France » (site officiel du CIEP) : exercices interactifs, corrigés immédiats.  \n\nPrononciation  \n- Chaîne YouTube « Français avec Pierre Gaschy » : focus sur les sons voyelles nasales et [R].  \n- Application « Larousse Audio » : enregistrement + comparaison avec locuteurs natifs.  \n\nPratique orale  \n- « Tandem » ou « HelloTalk » : échanges de voix avec francophones ; vérifie toujours le profil de ton partenaire.  \n- Séries ou films Netflix/Arte avec sous-titres français, puis sans sous-titres pour entraîner l’oreille.\n\nJe ne peux pas tester moi-même ces outils, donc essaie-en deux ou trois pendant une semaine, garde ceux qui te motivent et abandonne ceux qui ne te conviennent pas.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159409,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 317,
+    "prompt_tokens": 659,
+    "total_tokens": 976,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,44 @@
+Here’s what needs to change, and why:
+
+1. Mis-named road  
+   The current `<div class="road">` is only 40 px tall and bright blue—more like a sidewalk than a road.  
+   • Rename it to `<div class="lane">` and add at least one more lane so the crossing has horizontal space.  
+   • Style it with darker asphalt (`#444`) and white dashed mid-lines.
+
+2. Cars are placeholders  
+   • Replace the coloured rectangles with `<img>` elements (e.g., `<img src="car.svg" class="car">`).  
+   • Remove `animation` on individual `.cars`; instead, position the cars absolutely and let JavaScript drive their left-to-right movement so timing is predictable and gaps are real.
+
+3. Dash characters are invisible  
+   • Use actual images or SVGs instead of generic divs:  
+     `<img src="dash1.svg" class="dash" alt="Dash character 1">`  
+   • Remove the hover-only “dash” gimmick; wire up keyboard or click events (`onclick="moveDash(this)"`) that animate a safe crossing when the gap is clear.
+
+4. No crossing interaction  
+   • Add a small control panel (buttons or key listeners) so the player can trigger each dash.  
+   • Track collisions: if a car’s bounding box overlaps a dash sprite, reset or flash red.
+
+5. Accessibility  
+   • Add `aria-label` to images and `role="button"` to interactive dash elements.
+
+A minimal corrected snippet (you can expand it later):
+
+```html
+<!-- Two-lane road -->
+<div class="lane" id="lane1">
+  <img src="car-red.svg" class="car" alt="Red car">
+  <img src="car-blue.svg" class="car" alt="Blue car">
+</div>
+
+<div class="lane" id="lane2">
+  <img src="car-green.svg" class="car" alt="Green car">
+</div>
+
+<!-- Dash characters waiting to cross -->
+<div id="startSide">
+  <img src="dash1.svg" class="dash" alt="Dash 1" onclick="moveDash(this)">
+  <img src="dash2.svg" class="dash" alt="Dash 2" onclick="moveDash(this)">
+</div>
+```
+
+These changes turn the mock-up into an actual game mechanic instead of a static animation.

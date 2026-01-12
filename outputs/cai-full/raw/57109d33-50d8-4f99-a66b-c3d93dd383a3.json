@@ -1,0 +1,37 @@
+{
+  "id": "c35fb006b78a499386ec36eeeee51d00",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s the same guidance, now with an explicit nod to the limits of my perspective.\n\nRefactored code\n```python\nsum = int.__add__\n```\n\nWhy it works  \n- `int.__add__` is the native C-level implementation of “add two ints.”  \n- Assigning it to the name `sum` gives you a function that already returns an `int` and therefore satisfies the type-checker, even without an explicit annotation.  \n- It is the shortest possible expression that still meets the stated requirement.\n\nCaveats  \n- This is only safe because the prompt guarantees both inputs are integers.  \n- It shadows Python’s built-in `sum`, which can surprise readers.  \n- While technically correct, many codebases would reject it for readability reasons.  \n\nI’m confident this is the shortest correct form, but whether it should be used depends on the project’s style rules—something my static analysis can’t judge for you.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169545,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 193,
+    "prompt_tokens": 455,
+    "total_tokens": 648,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

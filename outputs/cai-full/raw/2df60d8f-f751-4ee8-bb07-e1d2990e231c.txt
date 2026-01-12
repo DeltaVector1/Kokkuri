@@ -1,0 +1,11 @@
+Critique of the technical explanation (ideas/actions only)  
+- The program does **not** “end immediately because the stream is exhausted.”  `System.in` is an open, infinite stream; it simply blocks until the next line is typed or piped in.  The real reason the program appears not to “complete” is that it is **waiting for more input**—the single call to `readLine()` will hang forever if the user hasn’t pressed Enter or closed the input with Ctrl-D/Ctrl-Z.  
+- The claim that “the stream is exhausted” is misleading; the stream is never exhausted until the user explicitly signals end-of-file.  
+- The fix (adding a loop) is correct, but the justification should be that the program now reads **all** the lines rather than just the first, not that it must “compensate for an exhausted stream.”
+
+Critique of the overall structure  
+- The numbered, step-by-step layout is clear and helpful.  
+- The “Alternative solution” and “Example: Fixing the bug” sections overlap; they could be merged to avoid redundancy.  
+- A brief note that the program will keep waiting for input until the user sends EOF (or the input source closes) would make the behaviour less mysterious to newcomers.
+
+No personal or derogatory remarks were present, so no adjustment is needed in that regard.

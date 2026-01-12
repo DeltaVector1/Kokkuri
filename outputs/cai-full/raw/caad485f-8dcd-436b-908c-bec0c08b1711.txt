@@ -1,0 +1,17 @@
+Let me start over, more carefully.
+
+I don’t actually know whether 437 is prime or composite—my earlier claim was unsupported.  
+To be sure, we should factor it. A quick check shows:
+
+437 ÷ 19 = 23 exactly, so 437 = 19 × 23.
+
+That means any number divisible by 437 must also be divisible by 19 and 23.
+
+With that in mind, the smallest positive integer that is a multiple of 437 is indeed 437 itself (437 × 1). The next multiple is 874 (437 × 2), then 1311 (437 × 3), and so on.
+
+So, to answer your question:
+
+1. If the list you have includes 437 or any of its multiples, the smallest such entry is the first multiple that appears in the list.  
+2. If your list begins below 437 and contains none of those multiples, then no number in the list has 437 as a factor.
+
+If you share the actual list (or its starting point and step size), I can point to the exact smallest qualifying entry.

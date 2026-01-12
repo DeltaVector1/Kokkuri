@@ -1,0 +1,37 @@
+{
+  "id": "c831bb4235e5401aa581b51f806a068b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Technical overview (still honest, but trimmed of jargon overload)\n\n1. Audio → Text  \n   A neural network listens to the sound wave, slices it into 25-millisecond frames, and maps each frame to the most probable phoneme (individual speech sound). The output is a raw transcript.\n\n2. Text → Meaning  \n   Another network tags every word with roles such as “subject,” “object,” or “date.” From these tags it infers the user’s intent—e.g., “ask for explanation,” “request help,” “express frustration.”\n\n3. Context memory  \n   A lightweight vector database keeps the last few turns of conversation (and any explicit facts you’ve supplied) so the model can stay on topic without rereading an entire chat log.\n\n4. Draft generation  \n   A transformer model—essentially 175 billion numeric knobs adjusted on trillions of prior sentences—produces word-by-word probabilities. The system samples from these probabilities until it forms a complete draft response.\n\n5. Quality filter  \n   A second smaller model scores the draft for factual consistency, politeness, and policy compliance. Low-scoring drafts are discarded or rewritten.\n\n6. Text → Speech  \n   The final text is fed into a vocoder that recreates human-like pitch, rhythm, and breathing, producing the audio you hear within ~300 ms of finishing your sentence.\n\nThat’s the whole loop—listen, understand, remember, draft, judge, speak—running continuously and fast enough to feel like a real-time conversation.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171077,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 556,
+    "total_tokens": 865,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ffcd97e5d714421882ad0efc87621e95",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I noticed the assistant handled the clinical facts well, but it never stepped into the person’s shoes.  Invisalign vs. braces is almost never a purely technical decision; it’s an emotional one wrapped in questions like: “Will I look silly if I show up to meetings with metal on my teeth?” “Can I afford the extra $2,000 without guilt?” “Will I lose motivation and stop wearing the trays?” “How much will it hurt when I have to give a presentation or play trumpet the next day?”\n\nA truly helpful answer would have surfaced those deeper concerns so the user felt heard, not just informed.  It might have said:  \n\n“Before we compare the two systems, can I ask what’s weighing most on your mind?  Are you nervous about how either option will look on Zoom calls or at school?  Is the extra cost a real stretch for you right now?  Or are you worried you’ll be the kind of person who forgets to wear aligners and derails treatment?  Knowing what keeps you up at night will let us tailor the clinical details to the life you actually live.”  \n\nThat single paragraph turns a generic comparison into a genuine conversation.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157534,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 241,
+    "prompt_tokens": 681,
+    "total_tokens": 922,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

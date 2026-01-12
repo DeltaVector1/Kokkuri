@@ -1,0 +1,37 @@
+{
+  "id": "e496d98d75834abc96062177ed504138",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The revised summary is accurate and well-structured, but it is almost as long as the original text. A summary should be significantly shorter—ideally one-third or less of the source length—while still capturing the core message. Key facts (biodiversity, carbon storage, deforestation drivers, Bolsonaro policies, need for global cooperation) are repeated in phrasing that mirrors the original, rather than distilled into fresh, concise language. A tighter version could drop redundant phrases like “affects the entire world” and “vital ecosystem,” since both are already implied by the preceding details.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171718,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 121,
+    "prompt_tokens": 658,
+    "total_tokens": 779,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

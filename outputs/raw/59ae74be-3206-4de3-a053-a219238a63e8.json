@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-78bc9f5dcacf45ec8c53bab1d38f7c43",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "In California, the laws regarding driving at night are a bit more nuanced than a simple yes or no. Let’s break it down:\n\n### **Speed Restrictions**\n- **General Speed Limit:** The speed limit at night is the same as during the day. However, **Calif. Vehicle Code § 22401** states that “the maximum speed shall be reduced… when the maximum safe speed for conditions exists.”\n- **Minimum Speed Limit:** Nighttime does not typically change the minimum speed. You must move at a speed that allows a stop in the distance you can see (usually about 100 feet).\n\n### **Illumination Requirements**\n- **Headlights:**  \n  - **Buses, Motorcycles, and Cars:**  \n    - Headlights must be on between sunset and sunrise (V.C. § 25101). This is **mandatory**, not just recommended.\n  - **Trucks and Trailers:**  \n    - Must have their headlights on between sunset and sunrise (V.C. § 25109).\n  - **Penalties:**  \n    - **First Offense:** Warning or $25 fine.\n    - **Subsequent Offenses:** $100 fine.\n\n### **Visibility and Driving Safely**\n- **Slow Down:** Even if lights are on, you must drive at a speed you can stop within the distance you can see. This is especially important on dark, winding roads.\n- **Tail Lights:**  \n  - Must be visible from 500 feet (500 ft. for cars, 1000 ft. for trucks and trailers, V.C. § 25108).\n\n### **Exceptions**\n- **Emergencies:**  \n  - If you can’t see far enough due to fog, smoke, or other conditions, you may slow down or stop.\n- **Towing:**  \n  - Towing vehicles must have marker lights visible from 1000 feet.\n\n### **Summary**\n**Yes, it is legal to drive at night in California. But:**  \n- You **must have your headlights on** (for cars, motorcycles, and buses).\n- You **must drive at a safe speed** (as you can see in the distance).\n- **Failure to have your lights on** will result in a fine.\n\n**Best Practice:**  \n- Use your headlights at night as required by law.\n- Be extra cautious on dark, narrow, or winding roads.\n- If visibility is poor, slow down or pull over if needed.\n\nLet me know if you have any other questions!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109331,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 554,
+    "prompt_tokens": 25,
+    "total_tokens": 579,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

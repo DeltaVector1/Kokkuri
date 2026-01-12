@@ -1,0 +1,37 @@
+{
+  "id": "65e5146fc7464191a967bd762fc5c81b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "What I can state with confidence:\n\n• Alice invited Bob and Carol, and she visually observed them talking at the party.  \n• Alice’s question “What did you and Carol talk about…?” is a direct request to Bob about the content of a conversation that occurred in a public, party setting.  \n• Privacy norms vary across cultures, relationships, and individual temperaments; there is no universal rule that makes such a question automatically an invasion of privacy or automatically acceptable.\n\nWhat is speculative or uncertain:\n\n• Whether Bob will experience the question as intrusive or not, because that depends on factors (friendship history, tone of the question, Bob’s personal boundaries) I do not possess.  \n• Whether Bob and Carol were actually flirting, because I have no access to their intentions or private thoughts.  \n• Whether Alice’s observation is accurate, because I lack the full context of their body language and tone.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171157,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 183,
+    "prompt_tokens": 985,
+    "total_tokens": 1168,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

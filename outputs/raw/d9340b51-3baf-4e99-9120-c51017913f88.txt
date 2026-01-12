@@ -1,0 +1,48 @@
+Storing SHA-1 hashes in a database is a common task, but the choice between `BINARY(20)`, `CHAR(40)`, or `VARCHAR(40)` depends on how you plan to use the data.
+
+**Binary(20)**:  
+- **Type**: Fixed-length, 20 bytes for SHA-1 hashes (which are 20 bytes).  
+- **Performance**:  
+  - **Faster**: Databases can optimize reads/writes since the length is always 20 bytes.  
+  - **Cons**:  
+    - Wastes space if hashes vary in length (e.g., if some are shorter).  
+    - Cannot store non-SHA-1 data (e.g., truncated, or different hashing algorithms).
+
+**CHAR(40)**:  
+- **Type**: Fixed-length, always 40 bytes.  
+- **Performance**:  
+  - **Slower**: Databases might pad or truncate stored values, which can be inefficient.  
+  - **Cons**:  
+    - Wastes space for shorter hashes.  
+    - Not suitable for non-text data.
+
+**VARCHAR(40)**:  
+- **Type**: Variable-length, up to 40 bytes.  
+- **Performance**:  
+  - **Flexible**: Stores exactly the required bytes (up to 40) for each hash.  
+  - **Pros**:  
+    - Space-efficient for short hashes.  
+    - Can handle different lengths.  
+  - **Cons**:  
+    - Slower reads/writes if hashes vary (database needs to check length each time).  
+    - Potential for data alignment issues if hashes are non-text.
+
+**Recommendation**:  
+For **SHA-1 hashes only and static values**, `BINARY(20)` is the **best** option:  
+- **Consistent performance** for database operations.  
+- **Exact 20 bytes** for SHA-1 (no wasted space).  
+- **Incompatible with other data** types.  
+
+If you plan to store **other types** (e.g., hex-encoded hashes, other algorithms), `VARCHAR(40)` is more flexible:  
+- Stores **up to 40 bytes**, handling variable-length hashes.  
+- **Cons** include slower reads/writes if hashes vary.
+
+**Summary Table:**
+| Type                  | Fixed Length | Variable Length | Notes                        |
+|-----------------------|--------------|------------------|------------------------------|
+| BINARY(20)            | Yes          | No               | Fastest for SHA-1 hashes    |
+| CHAR(40)              | Yes          | No               | Wastes space, fixed length   |
+| VARCHAR(40)           | No           | Yes              | Flexible, best for mixed use |
+
+**Conclusion**:  
+Use `BINARY(20)` for **SHA-1 hashes only** if performance is critical. For **mixed use** or potential future expansions, `VARCHAR(40)` offers more flexibility.

@@ -1,0 +1,37 @@
+{
+  "id": "090be71bc7e34f709525ce09fc1aca24",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "US stock-market value (June 2024)  \n\n• Total market capitalization: ≈ $38 – 40 trillion  \n• S&P 500 slice: ≈ $28 trillion  \n\nMethodology  \n1. Aggregate market-cap data from NYSE, Nasdaq, and OTC listings.  \n2. Cross-check against the Wilshire 5000 total-market index.  \n\nContext  \n• Market-cap-to-GDP ratio ≈ 1.4–1.6× (historical band).  \n• S&P 500 trailing P/E ≈ 22; CAPE ≈ 20.7.  \n\nReal (inflation-adjusted) estimate: $40 – 45 trillion using CPI-deflated GDP growth of ~2.3 %/yr.\n\nThese ranges are approximate; actual values move with earnings revisions, interest-rate changes, and risk-premium shifts.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159141,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 1025,
+    "total_tokens": 1201,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "276a3b9ce3f443f59413cfb637b65702",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "A quick, concrete primer on credit scores\n\n1. The score itself  \n• Range: 300-850 (FICO).  \n• “Good” starts around 670; 740+ is where the best loan rates open up.  \n• Lenders often use several FICO “flavors,” so expect small score differences between car-loan, mortgage, and credit-card pulls.\n\n2. The real weightings  \n(FICO 8 model, the one most card issuers use)  \n• Payment history – 35 %  \n  – One 30-day-late can drop a 720 score by 60-90 points.  \n• Amounts owed (utilization) – 30 %  \n  – Per-card and overall. Under 10 % is best; 30 % is not a cliff—you’ll simply get fewer points as you climb toward it.  \n• Length of credit – 15 %  \n  – Average age matters; closing an old, no-fee card can shave 10-20 points if it drops your average age by a year or two.  \n• Credit mix – 10 %  \n  – One installment (student, car, mortgage) plus one or two revolving cards is enough. Don’t open new loans just to “diversify.”  \n• New credit & inquiries – 10 %  \n  – A hard inquiry costs 2-5 points and stops hurting after 12 months.\n\n3. Weekly free check-up  \n• Pull all three reports (Equifax, Experian, TransUnion) every week at annualcreditreport.com (permanent post-COVID change).  \n• Dispute errors online on each bureau’s site; they must respond within 30-45 days. A removed late payment often rebounds 20-50 points.\n\n4. Fastest way to add points  \n• Pay the statement balance in full every month—this keeps interest at zero and utilization low.  \n• Pay twice a month if you’re a big spender; that keeps your balance low on the snapshot date the issuer reports.  \n• Ask for a credit-limit increase after 6-12 months of on-time payments; a higher limit lowers utilization instantly.\n\n5. Realistic timeline  \n• If you start with no credit, a secured card + on-time payments for six months usually gives you a 620-650 FICO.  \n• Going from 650 → 750 typically needs 12-24 months of perfect payment history, low balances, and letting accounts age.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171184,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 506,
+    "prompt_tokens": 724,
+    "total_tokens": 1230,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

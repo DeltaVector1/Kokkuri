@@ -1,0 +1,37 @@
+{
+  "id": "e03fa8f11dd7439ba649a7fcfb485b74",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The first things that will break in production are **duplicate lines and the inability to choose more than one unit**.\n\n1. Duplicate products  \n   With your current code, if a customer already has product 123 in the order and clicks “Add” again, you will create a second `OrderProduct` row. That means the order shows two identical lines of “1 × Product 123” instead of one line of “2 × Product 123”. Most shoppers will call that a bug and abandon the cart.\n\n   Fix: check whether the product is already in the order and, if so, bump the quantity or merge the rows.\n\n2. No quantity field  \n   The form does not ask “how many units,” so every click adds exactly one. If you sell packs of 10 or 50 kg sacks, that is unusable.\n\n   Fix: keep a `quantity` column (or field in your association table) and expose it in the form.\n\nOnce those two are addressed, the other items (404 vs 400, flash messages, permissions, etc.) can follow.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166605,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 219,
+    "prompt_tokens": 1190,
+    "total_tokens": 1409,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

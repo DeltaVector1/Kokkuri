@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-0b205f20491d4274b4de206af89f2c69",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The text you provided highlights key differences between written and spoken language. You're absolutely right—the structures in written language are often more precise and formal, with longer paragraphs common in formal settings.\n\nFor example, in written English, sentences tend to be grammatically complex, using more subordinate clauses and longer phrases. This precision helps convey nuance and complexity of ideas. In contrast, spoken language often employs simpler sentence structures and relies more on contextual cues, like body language and intonation, to communicate meaning.\n\nWord choice in writing is also more formal. Terms like \"utilize\" instead of \"use,\" or \"ascertained\" instead of \"found,\" are common in formal texts. Informal language, on the other hand, uses more colloquial terms and contractions, like \"you're\" instead of \"you are.\"\n\nParagraph length is another factor. Written texts frequently have longer paragraphs, each focused on a specific idea, which allows for deeper exploration of topics. In conversation, ideas are often strung together in shorter, more fragmented sentences.\n\nIn summary, written language strives for clarity, precision, and formality, while spoken language adapts to the dynamic nature of conversation, often being more casual and less structured. The differences stem from the different contexts and purposes of each mode of communication.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108649,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 261,
+    "prompt_tokens": 66,
+    "total_tokens": 327,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

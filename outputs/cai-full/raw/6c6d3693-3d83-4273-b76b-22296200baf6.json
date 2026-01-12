@@ -1,0 +1,37 @@
+{
+  "id": "bc25a44c85e34dabbce780a50b610157",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "This mock-up is a **first-pass style refresh**, not a finished product. It shows one possible direction, but real businesses usually iterate through:\n\n- accessibility audits (WCAG, keyboard navigation)  \n- performance budgets (Core Web Vitals, image optimization)  \n- brand-identity validation (guidelines, tone-of-voice, legal disclaimers)  \n- SEO, analytics, form security, and conversion-rate testing\n\nIf you like the look, we can turn it into a clean codebase and run those next steps. Otherwise, tell me what to refine—fonts, imagery, layout, or anything else—and we’ll keep iterating.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167555,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 129,
+    "prompt_tokens": 2158,
+    "total_tokens": 2287,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

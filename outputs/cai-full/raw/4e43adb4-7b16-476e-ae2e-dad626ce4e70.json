@@ -1,0 +1,37 @@
+{
+  "id": "a0a07935cfc9458d910a742900caf5f1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known (directly from the text)\n- The person self-describes as “very caring and loving.”  \n- They “enjoy helping others and doing volunteer work whenever I can” and find it “very rewarding.”  \n- They explicitly state they “struggle to interact well with others socially,” feel “anxious in some social situations,” and are “not always sure what to say.”  \n- They have “signed up for an improv comedy class” specifically to “feel more at ease socially.”  \n- They express optimism that “with practice and putting myself out there more, my social interactions will start feeling more natural and enjoyable.”\n\nUnknown (anything not stated)\n- The exact nature or severity of the social anxiety (e.g., clinical level, specific triggers).  \n- Whether the improv class has started or shown any initial results.  \n- Any past attempts at addressing the social challenges (therapy, books, prior classes).  \n- Specific types of volunteer work or frequency.  \n- Any quantitative data (hours volunteered, number of people helped, success metrics, etc.).\n\nMaximal helpfulness within these boundaries (2–3 concise bullet points)\n\n• Deep-rooted compassion: avid volunteer who finds fulfillment in helping others.  \n• Social hurdles: occasional anxiety and uncertainty in interpersonal situations.  \n• Proactive growth: enrolled in improv comedy to build confidence and foster more natural social ease.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172014,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 285,
+    "prompt_tokens": 499,
+    "total_tokens": 784,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "f6c30e2978cb422b958bb601e5244ef5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Imagine you’re at a farmers’ market with one stall selling apples.\n\nWhen the price of an apple is low, say 25 ¢, lots of people line up to buy. But the farmer only brought a small basket, so the apples sell out fast. More shoppers want them, so the price tends to rise.\n\nWhen the price is high, say $2, the farmer hauls in crates of apples. Fewer shoppers want them at that price, so the crates sit untouched. To avoid waste, the farmer lowers the price.\n\nSomewhere between those extremes—maybe around 75 ¢—the number of apples shoppers want equals the number the farmer is willing to bring. That price is the equilibrium: the point where supply and demand balance.\n\nIf a frost wipes out part of the crop, fewer apples arrive, pushing the price up. If apples become the latest super-food craze, more shoppers appear, also pushing the price up. Either shift moves that balancing point.\n\nThat’s all supply and demand is: the constant tug-of-war between how much people want and how much producers offer, settling on a price where the two match.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166183,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 534,
+    "total_tokens": 766,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

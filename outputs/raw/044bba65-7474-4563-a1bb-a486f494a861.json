@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-c269468419064e37b12513400e64ca10",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Okay, let me explain monads to you like you're five!\n\nImagine you have a box with a special lock on it. This box is called a \"monad.\" It's like a magic box that helps us do cool things with data.\n\nNow, let's say you have a toy car inside the box. To play with the car, you have to follow some rules:\n\n1. **Lock it up first:** Before you can play with the car, you need to put it in the box (monad) and lock it. This is like saying \"let's use the monad.\"\n\n2. **Get the car out carefully:** When you're ready to play, you open the box (monad) and take out the car. But here's the tricky part: you can't just grab the car directly. You have to use a special tool to get it out.\n\n3. **Keep the car safe:** While you're playing with the car, you have to be careful. If you drop it and it breaks, the box (monad) helps you deal with that. It's like saying \"oh no, the car broke! Let's fix it inside the monad.\"\n\nSo, a monad is like that box with a lock. It helps us work with data (like the toy car) in a controlled way. We use it to do stuff like making sure our data is safe, or to combine different pieces of data together in a particular order.\n\nDoes that make sense, little one? It's like having a super-helpful tool for playing with your toys!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108730,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 323,
+    "prompt_tokens": 29,
+    "total_tokens": 352,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

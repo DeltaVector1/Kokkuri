@@ -1,0 +1,56 @@
+Sure, let's break down the BFS traversal of this graph step-by-step.
+
+**Initial Setup:**
+- We have vertices: 1, 2, 3, 4, 5.
+- Edges:
+  - 1 → 2, 3
+  - 2 → 4
+  - 3 → 5
+  - 4  
+  - 5
+
+**BFS Traversal:**
+
+### **Step 1: Start at vertex 1**
+- **Queue:** {1}
+- **Expanded:**  
+  - 1
+
+### **Step 2: Process 1**  
+- Neighbors of 1: 2 and 3  
+- **Queue:** {2, 3}  
+- **Expanded:** {1, 2, 3}
+
+### **Step 3: Process 2**
+- Neighbors of 2: 4  
+- **Queue:** {3, 4}  
+- **Expanded:** {1, 2, 3, 4}
+
+### **Step 4: Process 3**
+- Neighbors of 3: 5  
+- **Queue:** {4, 5}  
+- **Expanded:** {1, 2, 3, 4, 5}
+
+### **Step 5: Process 4 (nothing new)**
+- **Queue:** {5}  
+- **Expanded:** {1, 2, 3, 4, 5}
+
+### **Step 6: Process 5 (nothing new)**
+- **Queue:** {}  
+- **Expanded:** {1, 2, 3, 4, 5}
+
+Now, backtrack:
+
+### **Backtrack from 5:**
+- Back to 3, then 2, then 1.  
+- **Queue after 5:** {} (all explored)
+
+### **Final Order:**
+The order of traversal is:
+1 → 2 → 3 → 5 → 4
+
+**Summary:**
+- BFS from 1: 1, 2, 3, 4, 5
+- The sequence is: 1, 2, 3, 5, 4
+
+This matches the topological order in a graph where there are no cycles. Does this help? If you want the adjacency list instead of the order, let me know!

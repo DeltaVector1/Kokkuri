@@ -1,0 +1,37 @@
+{
+  "id": "271f8d6dca594f3b8c2b2501fd6857a1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Denormal (a.k.a. subnormal) numbers fill the gap between the smallest normal floating-point number and zero.  In IEEE-754, any value with a zero exponent and non-zero significand is denormal.  They allow gradual underflow instead of an immediate flush to zero, but that convenience carries measurable costs.\n\n1. Performance cliff  \n   Most modern CPUs switch to a micro-coded “slow path” when an operand is denormal.  A single multiply-add that normally retires in one cycle can balloon to 30–100 cycles.  Libraries that avoid denormals (by scaling inputs or setting the flush-to-zero flag) often see 2–10× speed-ups in tight numerical kernels.\n\n2. Precision loss  \n   Denormals have only 1–52 significant bits in double precision, falling off a cliff from the usual 53.  Error budgets that assume full precision can silently blow up when results slip into the subnormal range.\n\n3. Algorithmic fragility  \n   Iterative solvers, Kalman filters, or gradient-descent loops that converge near zero can stall: the effective step size shrinks below the rounding threshold, and progress turns into noise.\n\n4. Portability surprises  \n   Not all targets handle denormals identically.  GPUs (especially mobile) may flush them to zero by default, so the same computation can yield different answers across devices.\n\nI’ve summarized the mainstream understanding, but floating-point behavior evolves with new silicon and language standards.  If you’re chasing last-bit accuracy or peak throughput, always benchmark on the exact hardware and compiler flags you plan to ship with.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164956,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 331,
+    "prompt_tokens": 532,
+    "total_tokens": 863,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

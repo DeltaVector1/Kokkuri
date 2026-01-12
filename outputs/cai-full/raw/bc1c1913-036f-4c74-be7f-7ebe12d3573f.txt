@@ -1,0 +1,9 @@
+```python
+for n in range(1, 101):
+    out = ''
+    if n % 3 == 0:
+        out += 'Cloud'
+    if n % 5 == 0:
+        out += 'Computing'
+    print(out or n)
+```

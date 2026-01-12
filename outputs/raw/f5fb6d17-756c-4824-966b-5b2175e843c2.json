@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-9c915c6c3e81439c935819784e6e497f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "**1. Net Promoter Score (NPS)**  \nBrief description:  \nNPS asks customers, “How likely is it that you would recommend our product/service to a friend or colleague?” Responses are categorized into promoters (9-10), passives (7-8), and detractors (0-6). NPS = % promoters − % detractors.  \n\n**2. Customer Satisfaction (CS) Surveys**  \nBrief description:  \nConducts in-depth surveys (online, post-purchase, in-store) with multiple-choice or open-ended questions (e.g., “Rate your overall satisfaction,” “What’s one thing we could improve?”). Provides both quantitative metrics (e.g., average satisfaction score) and qualitative insights for root-cause analysis.  \n\n**3. Social Listening and Reviews**  \nBrief description:  \nMonitors social media, online forums, and review platforms (e.g., Yelp, Google Reviews) for mentions of the brand. Analyzes sentiment (positive, negative, neutral) and trends over time. Helps gauge real-time satisfaction and identify areas for improvement.  \n\n**4. Customer Effort Score (CES)**  \nBrief description:  \nAsks, “How much effort did you personally have to put forth to handle your request?” Responses range from “very low” to “very high.” A low CES indicates minimal friction and high satisfaction. Can be linked to long-term loyalty and retention.  \n\n**5. Customer Retention Metrics**  \nBrief description:  \nTracks churn rates, repeat purchase rates, and customer lifetime value (CLV) calculations. A high CLV suggests satisfied customers who continue to engage and spend. Cross-referenced with feedback data, this method quantifies the financial impact of satisfaction on the bottom line.  \n\nThese approaches collectively paint a holistic picture of customer satisfaction, from subjective sentiment to measurable outcomes.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107359,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 407,
+    "prompt_tokens": 54,
+    "total_tokens": 461,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

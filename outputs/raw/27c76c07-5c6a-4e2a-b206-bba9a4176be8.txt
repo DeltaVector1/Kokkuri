@@ -1,0 +1,37 @@
+Sure, let's write Python code to display a parabola for the equation \( y = x^2 - 4x \).
+
+### Approach
+1. **Generate X Values:** We'll use a range of x values and calculate the corresponding y values.
+2. **Plot Points:** Use Matplotlib's plot function to display these points as a line graph.
+
+Here's the code:
+
+```python
+import matplotlib.pyplot as plt
+
+# Define the x values
+x_values = range(-4, 5, 0.1)  # Generate x values from -4 to 4 with a step of 0.1
+
+# Calculate y values
+y_values = [x**2 - 4*x for x in x_values]
+
+# Plot the points
+plt.plot(x_values, y_values, marker='o')  # Marker style (circles)
+
+# Label the axes and add title
+plt.xlabel('x')
+plt.ylabel('y')
+plt.title('Parabola: y = x^2 - 4x')
+
+# Display the plot
+plt.show()
+```
+
+### Explanation
+- We use `range(-4, 5, 0.1)` to generate x values from -4 to 4, including -4, 0, 1, 2, 3, 4, and 5.
+- The list comprehension `[x**2 - 4*x for x in x_values]` calculates the y values.
+- `plt.plot(x_values, y_values, marker='o')` plots these points as circles (marker='o').
+- `plt.xlabel`, `plt.ylabel`, and `plt.title` label the axes and the graph.
+- `plt.show()` displays the plot.
+
+This code will produce a graph that looks like a parabola opening downwards (since the coefficient of \( x^2 \) is positive). You can adjust the `x_values` range to see different parts of the parabola. For example, changing to `range(-2, 3, 0.1)` will focus on the central part of the curve.

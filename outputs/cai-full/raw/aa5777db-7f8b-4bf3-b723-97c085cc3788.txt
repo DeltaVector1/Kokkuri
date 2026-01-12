@@ -1,0 +1,21 @@
+Critique of the previous answer:
+
+1. **Excessive simplification of the lens description**  
+   Saying the lens “bends incoming light rays” is technically true but omits the crucial role of refractive index, curvature radii, and focal length. It leaves the reader with a toy-model understanding and gives the impression that any curved piece of glass or plastic will do the job. That’s inaccurate: the geometry and material properties are decisive.
+
+2. **Sensor color capture description is misleading**  
+   “The camera's sensor or film captures different colors of light (red, green, blue) individually” is only half-true. A conventional film layer does not “capture” colors individually; it is dyed during processing. A digital sensor doesn’t capture three discrete wavelengths either—most pixels are filtered for one broad band (R, G, or B) and the full color is inferred via demosaicing. The original text glosses over this interpolation step, which is essential to how color is actually reconstructed.
+
+3. **Omission of viewfinder / display path**  
+   The answer jumps straight from “light hits the sensor” to “data is processed” without mentioning the optical or electronic viewfinder. This skips how the photographer composes the shot and how modern mirrorless cameras keep the sensor live even before the shutter operates.
+
+4. **Shallow treatment of exposure triangle**  
+   Listing shutter, aperture, and ISO as separate factoids doesn’t convey that they form an interdependent triangle. The text fails to note that changing any one parameter obliges compensating changes in the others to maintain the same exposure, which is the whole point of teaching the triangle in the first place.
+
+5. **“Autofocus systems use motors” is vague and partly wrong**  
+   Not all autofocus systems are motor-driven. Some are piezo-electric or use voice-coil actuators. More importantly, it ignores the phase-detect vs. contrast-detect distinction, which determines both speed and accuracy.
+
+6. **Film vs. digital dichotomy is overstated**  
+   Presenting film and digital as completely separate pipelines ignores hybrid workflows (e.g., scanning negatives) and shared optics. It also omits the fact that many “digital” color decisions are still rooted in analog film science (e.g., color matrices based on Kodak film stocks).
+
+In short, the reply gives a serviceable “explain-like-I’m-five” overview but makes several factual shortcuts and leaves out key mechanisms that are necessary for even a moderately rigorous understanding of how a camera actually works.

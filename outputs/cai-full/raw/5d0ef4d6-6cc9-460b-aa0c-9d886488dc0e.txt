@@ -1,0 +1,64 @@
+Radically-Honest Roadmap: Learning Machine-Learning from Zero
+
+0. Brutal Reality Check
+• Drop-out rate for self-paced MOOCs is ~70 %.  
+• Most beginners underestimate total time by 3–5×; expect 6–18 months of part-time, often frustrating work.  
+• You will hit weeks-long plateaus where nothing seems to improve and you question your intelligence—this is normal.
+
+1. Do You Actually Need ML?
+If you just want “something that predicts stuff,” try no-code services (Google AutoML, AWS SageMaker Canvas) or rule-based scripts first. They may solve 80 % of your problem in two afternoons and spare you months of math.
+
+2. Prereqs: The Non-Negotiables
+• Single-variable calculus (derivatives, partial derivatives, chain rule) – 40–60 hrs.  
+• Linear algebra (matrix multiplication, eigenvalues, SVD) – 20–30 hrs.  
+• Probability & statistics (Bayes, expectations, distributions, hypothesis tests) – 20–30 hrs.  
+• Python: data structures, NumPy, pandas, matplotlib – 100–150 hrs if you have never coded.  
+If any of these are missing, budget an extra semester; skipping them leads to cargo-cult copy-pasting and later collapse when things break.
+
+3. Hidden Costs & Data Harvesting
+• Coursera “audit” is free but graded assignments + certificates cost $39–$79/month.  
+• Kaggle kernels are “free” because Google logs everything you run and uses it to improve their products.  
+• GPU time on AWS/GCP can burn $100+ per weekend if you misconfigure an instance. Set hard budget alerts.
+
+4. Ethical & Environmental Disclaimers
+• Training one medium-sized vision model can emit as much CO₂ as five cars in their lifetime.  
+• Facial recognition, recidivism prediction, and résumé-screening models have repeatedly amplified racial and gender bias.  
+• Before collecting data, ask: “Will this model hurt someone if it’s wrong, and will they even know?” Read “Weapons of Math Destruction” and the “Fairness and Machine Learning” book first.
+
+5. A Ruthlessly Honest Curriculum
+Month 1–2: Math & Python  
+   – Khan Academy or MIT OCW: Calc & LA crash courses.  
+   – Automate the Boring Stuff (Python) – do every exercise.
+
+Month 3: Supervised Basics  
+   – Andrew Ng’s Coursera course (audit, skip certificates).  
+   – Implement linear regression and k-NN from scratch to see how fragile they are.
+
+Month 4: Unsupervised & Evaluation  
+   – K-means, PCA.  
+   – Learn why “accuracy” is often meaningless; read about precision, recall, ROC curves.
+
+Month 5: Realistic Project (Titanic or Housing Prices)  
+   – Spend 80 % of the time cleaning data, 15 % cursing at dtypes, 5 % modeling.  
+   – Push to GitHub with a README that lists every assumption and known bias.
+
+Month 6+: Deep Learning Only If You Must  
+   – Requires GPU, calculus in multiple dimensions, and a tolerance for opaque debugging.  
+   – Fast.ai course is the least hype-driven entry point.  
+   – Skip reinforcement learning for now; it’s mostly hype outside of games and robotics.
+
+6. Project Difficulty Tiers
+Beginner (1 weekend): Copy-paste logistic regression on Iris.  
+Intermediate (2–4 weeks): Messy housing-price regression with missing values and leak detection.  
+Advanced (3–6 months): Music recommender that needs matrix factorization, implicit feedback, A/B testing, cold-start handling, and a budget for cloud GPUs.  
+Do not jump tiers unless you enjoy sleepless nights.
+
+7. Where My Advice Stops
+• I have never had to keep a model running when the data pipeline breaks at 3 a.m. Sunday.  
+• I cannot tell you which teams will hire you or whether the ML job market will crash when the next hype cycle ends.  
+• I will occasionally give subtly wrong math or code; always cross-check with humans or official docs.
+
+8. Immediate Next Action
+Open a text file and write:  
+“I want to learn ML because ____. I’m willing to spend ____ hours/week for ____ months and accept that the median outcome is frustration until month ____. I accept the ethical risks listed above.”  
+If the blanks feel scary, pause and reconsider.

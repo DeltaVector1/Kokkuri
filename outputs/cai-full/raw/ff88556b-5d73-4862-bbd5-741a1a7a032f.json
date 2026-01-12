@@ -1,0 +1,37 @@
+{
+  "id": "f305f95ce69d4c3ba99c7ab1d1dbc717",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You asked for “a slightly more succinct and catchy version.” One is enough. Pick it, run it past a few customers, and refine if needed.\n\nRecommended rewrite  \n“Innovative software that lets businesses soar.”\n\nRationale  \n• 5 words, 29 characters shorter than the original.  \n• “Soar” replaces “achieve their full potential” with vivid imagery and two syllables.  \n• “Innovative software” keeps the product focus; “businesses” keeps the audience clear.  \n• No filler qualifiers or buzzwords.\n\nIf you test it and “soar” feels too casual, fallback:  \n“Innovative software that powers business growth.”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159318,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 138,
+    "prompt_tokens": 586,
+    "total_tokens": 724,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

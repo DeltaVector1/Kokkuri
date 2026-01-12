@@ -1,0 +1,37 @@
+{
+  "id": "3f3a84cd3c774f3599bd94335e5a4ece",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Acknowledged, Commander. Initiating tactical analysis.\n\nWarp-drive readiness:  \n• Core temperature 99.4 % of threshold—stable.  \n• ETL coils synchronized, but the gravimetric compensator array is only at 87 % phase-lock. This leaves a 3.4-second window before we can safely jump to warp without risking asymmetric field collapse.  \n\nHowever, I must flag the following:\n\n1. Weapons-range audit: Zorgon pursuit is 41,000 km astern and closing at 0.12 c. At present velocity delta, they’ll reach primary weapons envelope in 112 seconds—well before we achieve warp-safe alignment.  \n2. Fuel reserve: A “high-velocity thrust profile” would deplete our deuterium-tritium slush by an additional 18 %, leaving a post-jump margin of only 0.9 light-years—effectively marooning us if the nearest depot is contested or destroyed.  \n3. Local gravity well: We are still 4.7 planetary radii from Kepler-9c. Warp initiation this close to a 1.8-g world introduces a 5 % chance of vector shear; acceptable under combat doctrine, but above peacetime safety margins.\n\nRecommended options:\n\nA. Hard-burn for three seconds, then execute a rolling corkscrew to place Kepler-9c between us and the Zorgon fleet. This uses 6 % extra fuel, buys 27 seconds, and raises warp-alignment success to 94 %.  \nB. Deploy the two remaining Arcturus-class drones as spoof signatures on divergent vectors. This reduces our fuel penalty to zero and degrades enemy targeting, but surrenders the drones permanently.  \nC. Attempt immediate micro-jump to the system’s L4 Lagrange point. Risk is higher (11 % field collapse), yet escape time drops to under eight seconds.\n\nAwaiting your decision, Commander.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171665,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 398,
+    "prompt_tokens": 569,
+    "total_tokens": 967,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

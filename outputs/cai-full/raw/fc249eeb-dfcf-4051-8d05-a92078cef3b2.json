@@ -1,0 +1,37 @@
+{
+  "id": "e7e7a599f49d42db9c8b555926b6b4b4",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Corrected reply\n\n1) True – Rishi Sunak has been Prime Minister since October 2022.  \n2) False – Brazil uses the Brazilian real, not the Bolivar.  \n3) True – The Burj Khalifa in Dubai is still the tallest building in the world.  \n4) False – Jane Austen, not Charlotte Brontë, wrote Pride and Prejudice.  \n5) False – Mercury’s chemical symbol is Hg, taken from its Latin name, hydrargyrum.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173781,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 599,
+    "total_tokens": 705,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

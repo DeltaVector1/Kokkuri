@@ -1,0 +1,37 @@
+{
+  "id": "f9412e498224403eabe7e0a31b668d40",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I appreciate your check-in, and I owe you an honest correction. The final sentence in my previous reply was polite, but the recipes themselves weren’t as beginner-friendly as I promised. Two of them still use an oven, and the microwave cobbler introduces baking powder and batter ratios that can easily go wrong for someone with “no baking experience.” In short, I oversold how simple they are. I’ll tighten the criteria next time and test the steps against true “zero-experience” standards.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161925,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 536,
+    "total_tokens": 638,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

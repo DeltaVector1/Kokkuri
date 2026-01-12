@@ -1,0 +1,36 @@
+The base64 encoding you used is **relatively secure** as a form of obfuscation, but it's **not cryptographically secure**. Let's break down the security aspects:
+
+### 1. **Obfuscation vs. Encryption**
+- **Base64** is a **character encoding** (not encryption):
+  - It converts binary data to a printable ASCII string.
+  - This makes it **harder for casual observers** to see the original data, but it's **not resistant to determined attackers**.
+
+### 2. **Decoding Base64**
+- Anyone can **easily decode** your base64 string back to binary:
+  ```python
+  from base64 import b64decode
+
+  base64_str = 'ZGFubmhlcm5hbWU='  # your encoded string
+  decoded_bytes = b64decode(base64_str)
+  print(decoded_bytes)
+  ```
+
+- The original **ASCII-encoded message bytes** will appear, but only if the attacker already knows (or guesses) the formatting.
+
+### 3. **Data Leakage**
+- **If the message is sensitive**, it's **still readable** to anyone who can execute Python code (e.g., on a compromised server).
+- There's **no encryption**—the data is unchanged, just encoded.
+
+### 4. **Security Improvements**
+- To strengthen protection:
+  - **Use a **secure encoding****: `message_bytes.encode('base64', altchars='').decode('ascii')` removes non-ASCII characters, making the string harder to guess/parse.
+  - **Add authentication**: Prefix/encrypt the base64 with a key (AES, HMAC).
+  - **Use a **secure transport****: Don't expose base64 strings on untrusted channels.
+
+### 5. **Conclusion**
+- **Base64 is not secure for actual data protection**.
+- It's useful for **transmitting binary data safely over protocols that expect text**, but **anyone with access to the encoded string can easily see the original**.
+- For sensitive data, use **password-based encryption** (e.g., AES with a secret key), or secure protocols like HTTPS.
+
+**In summary:**  
+Your code is **not secure enough for real data**. Base64 is a convenience, not a security measure. If you want to protect the message, you need **encryption**.

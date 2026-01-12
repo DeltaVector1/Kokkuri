@@ -1,0 +1,36 @@
+I can simplify the response further. Here's my revised critique:
+
+The revised response is still a bit too formal and includes some unnecessary phrases. Here are some specific suggestions:
+
+* Instead of saying "You can extract the numbers from the phrases and add them up using a simple Python script," consider directly stating the solution.
+* Remove the phrase "Here's an example" and directly provide the code.
+* Consider using a more conversational tone to make the response feel less like a lecture.
+* The sentence "This code splits each phrase into words, checks if a word is a number, and extracts the number without 'points' if present" is a good summary, but it could be broken up for easier reading.
+
+Here's the revised response:
+
+To extract the numbers and add them up, you can use the following Python code:
+```python
+phrases = ["Olivia scored 77 points", "Emma scored 85 points", "Sara scored 91 points"]
+numbers = []
+
+for phrase in phrases:
+    words = phrase.split()
+    for word in words:
+        if word.isdigit():
+            num = word
+            if "points" in phrase:
+                num = word.split("points")[0]
+            numbers.append(int(num))
+
+total_score = sum(numbers)
+print("Total score:", total_score)
+```
+The code works by:
+
+* Splitting each phrase into words
+* Checking if a word is a number
+* Extracting the number without "points" if present
+* Summing up the numbers and printing the total score
+
+Let me know if you have any further questions or if you'd like to handle more complex phrases!

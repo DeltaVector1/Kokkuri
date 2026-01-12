@@ -1,0 +1,9 @@
+Here’s the query:
+
+```sql
+SELECT id, first_name, last_name
+FROM customers
+ORDER BY last_name;
+```
+
+This returns each customer’s ID, first name, and last name, sorted A-Z by last name.

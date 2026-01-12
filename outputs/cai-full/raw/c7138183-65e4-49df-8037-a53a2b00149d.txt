@@ -1,0 +1,120 @@
+Below is a careful, honest revision of the code.  
+Nothing here is meant as a personal slight—just concrete, fixable issues that will make the game actually work and grow safely.
+
+---
+
+Problems in the original snippet
+1. Variable confusion  
+   - `current_room` and `player_room` are used inconsistently; nothing ties them to the MAP.  
+   - Room indices (0, 1, 2, 3) are never defined, so the hard-coded checks (`if current_room == 1`) are fragile.
+
+2. MAP layout  
+   The current `MAP` is two unrelated lists of strings. A 2-D world needs a data structure that maps each room-id to its exits, e.g.  
+   `{1: {'north': 2, 'east': 3}, 2: {'south': 1}, 3: {'west': 1, 'exit': True}}`
+
+3. Globals mutated inside a function  
+   `move_player` reassigns `current_room = 1`, etc., but since the variables are global they should be declared with `global` (or, better, placed in a small `GameState` class).
+
+4. Infinite wall of if/elif  
+   Each direction is handled with a separate `elif`. That quickly becomes unmanageable once you add more rooms.
+
+5. No validation  
+   - `tokens[1]` is accessed without checking length.  
+   - Directions are accepted even if the room has no exit in that direction, leading to silent failures.
+
+6. Misleading “2-D” label  
+   The game is strictly 1-D (north/south or east/west in a straight line). If you want a grid, store coordinates instead of a room id.
+
+---
+
+Revised minimal skeleton (fully runnable)
+
+```python
+#!/usr/bin/env python3
+"""
+A small text adventure.
+Rooms are stored in a dict that maps an (x, y) tuple to a Room object.
+"""
+
+class Room:
+    def __init__(self, name, description, exits=None):
+        self.name = name
+        self.description = description
+        self.exits = exits or {}   # e.g. {'north': (0, 1)}
+
+# --- World definition ---
+world = {
+    (0, 0): Room("Forest Clearing",
+                 "Tall pines surround you.",
+                 {'north': (0, 1)}),
+    (0, 1): Room("Cave Mouth",
+                 "A dark cave yawns to the north.",
+                 {'south': (0, 0), 'north': (0, 2)}),
+    (0, 2): Room("Treasure Chamber",
+                 "Gold glitters on every surface.",
+                 {'south': (0, 1)})
+}
+
+# --- Game state ---
+class GameState:
+    def __init__(self):
+        self.x, self.y = 0, 0  # start in the clearing
+
+    @property
+    def room(self):
+        return world[(self.x, self.y)]
+
+state = GameState()
+
+# --- Engine ---
+def describe():
+    print(f"\n{state.room.name}")
+    print(state.room.description)
+    if state.room.exits:
+        print("Exits:", ", ".join(state.room.exits.keys()))
+
+def move(direction):
+    if direction not in state.room.exits:
+        print("You can't go that way.")
+        return
+    state.x, state.y = state.room.exits[direction]
+    describe()
+
+def parse(cmd):
+    cmd = cmd.strip().lower()
+    if cmd in {"q", "quit", "exit"}:
+        print("Goodbye.")
+        return False
+    elif cmd in {"look", "l"}:
+        describe()
+    elif cmd.startswith("go "):
+        move(cmd.split()[1])
+    else:
+        print("I don't understand that. Try 'go <direction>' or 'look'.")
+    return True
+
+# --- Main loop ---
+def main():
+    print("Welcome to the mini-adventure!")
+    describe()
+    while True:
+        if not parse(input("> ")):
+            break
+
+if __name__ == "__main__":
+    main()
+```
+
+What changed
+- Clear data model: `(x, y)` coordinates and a dictionary of exits.  
+- No global variables inside functions—`GameState` keeps everything tidy.  
+- Single `move` function uses the exit map, so adding new rooms is one line in `world`.  
+- Input is tokenized safely and checked for length.  
+- Room names and descriptions are shown to orient the player.
+
+You can grow this in minutes:
+- Add items: store a list of objects in each Room.  
+- NPCs: add an `npcs` dict keyed by `(x, y)` and a simple dialogue loop.  
+- Persist savegames: JSON dump the `GameState`.
+
+Feel free to ask for expansions or clarifications.

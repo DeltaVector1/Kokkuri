@@ -1,0 +1,37 @@
+{
+  "id": "356b520e5e9145dc8214283269e5e0b0",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Revised (uncertain, non-authoritative tone):\n\nHere’s one possible revision:\n\nAfter years of hard work, John Smith finally achieved his long-term goal of becoming a renowned acrobat.\n\nI replaced “famous” with “renowned” because it often sounds more respectful, but other adjectives could work just as well. Feel free to tweak or reject every choice.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161332,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 463,
+    "total_tokens": 539,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

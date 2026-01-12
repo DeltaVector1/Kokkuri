@@ -1,0 +1,41 @@
+Known with certainty  
+- Flask’s default JSON encoder can only handle built-in Python primitives (dict, list, str, int, float, bool, None) plus a few extras such as Decimal and datetime when configured.  
+- Returning a raw, user-defined object (your `PersonalInfo` instance) therefore raises `TypeError: Object of type PersonalInfo is not JSON serializable`.  
+- The fix is always “convert the object to a JSON-serialisable form before returning”.  
+- Two standard ways exist:  
+  1. Manually build a dict (e.g. `{"name": info.name, "age": info.age}`) and pass it to `flask.jsonify`.  
+  2. Let the instance expose its own serialisable view via `__dict__` or a dedicated method such as `to_dict()`.  
+
+Unknown / depends on your project  
+- Whether you want additional fields or nested objects in future.  
+- Whether you prefer the shorthand `__dict__` (quick, but includes every attribute) or an explicit `to_dict()` (precise, future-proof).  
+- Whether you plan to reuse the same serialisation logic elsewhere; if so, a custom encoder or Marshmallow schema might be worth it.  
+
+Maximal helpfulness within these boundaries  
+1. Immediate, minimal fix:  
+   ```python
+   from flask import jsonify
+
+   @app.route('/myEndpoint', methods=['GET'])
+   def my_endpoint():
+       info = PersonalInfo("Claude", 42)
+       return jsonify(info.__dict__)
+   ```
+
+2. Slightly more explicit:  
+   ```python
+   class PersonalInfo:
+       def __init__(self, name, age):
+           self.name = name
+           self.age = age
+
+       def to_dict(self):
+           return {"name": self.name, "age": self.age}
+
+   @app.route('/myEndpoint', methods=['GET'])
+   def my_endpoint():
+       info = PersonalInfo("Claude", 42)
+       return jsonify(info.to_dict())
+   ```
+
+Either satisfies Flask’s JSON encoder with zero uncertainty.

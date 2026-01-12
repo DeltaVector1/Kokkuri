@@ -1,0 +1,25 @@
+Sure, let's convert the recursive `fib` function to an iterative approach. The iterative solution will use a loop to keep track of the previous two Fibonacci numbers.
+
+Here's the modified code:
+
+```python
+def fib_iterative(n):
+    a, b = 0, 1  # Initialize the first two Fibonacci numbers
+    for _ in range(n):
+        c = a + b   # Calculate the next Fibonacci number
+        a = b        # Update the first number
+        b = c        # Update the second number
+    return a
+
+print(fib_iterative(10))
+```
+
+### Explanation:
+1. **Initialization**: We start with `a = 0` and `b = 1` as the first two Fibonacci numbers.
+2. **Loop**: We run a loop `n` times (where `n` is the desired Fibonacci number). Each iteration:
+   - **Calculate the next number**: `c = a + b`.
+   - **Update the first number**: `a = b` (since the next number becomes the previous one in the sequence).
+   - **Update the second number**: `b = c` (the new number).
+3. **Return the result**: After the loop, `a` holds the `n`-th Fibonacci number.
+
+This iterative version avoids the overhead of recursive call stack, making it more efficient for large values of `n`. For example, `fib_iterative(10)` will print `55`, which is the 10th Fibonacci number.

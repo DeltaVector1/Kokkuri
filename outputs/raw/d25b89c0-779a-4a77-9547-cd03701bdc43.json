@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-e98e3f0e598245e1af57289714c79fac",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Wordle is a fun, addictive game, and I love talking about strategies for it!\n\nStarting words are key. Many people use words like **AUDIO** or **RAISE**, which cover a wide range of letters. These words often reveal common vowels (A, E, O, I) and consonants like S, R, T, which are frequently found in English words.\n\nAnother popular starter is **CRANE**. This word has the letters **AN** (which are common in many words), plus **R**, **N**, and **E**, which can help you eliminate possibilities early on.\n\nA good tip is to look for words that contain common letter combinations like **ER**, **RE**, **ION**, or **ING**. These can often lead you to the correct answer quickly.\n\nOne strategy I like is to play a few words **in a row** to build up information. For example, if your first guess covers common letters (like **AUDIO**), your second guess might use the letters you've already learned to narrow down further.\n\nIt's also helpful to **avoid using rare or two-letter words** as your first guess. They can be misleading and waste time.\n\nFinally, **patience** is key. Don't get frustrated if you don't guess correctly right away—every wrong answer teaches you something new!\n\nLet me know if you have any specific challenges or if you want to brainstorm more strategies! I'm happy to help you level up your Wordle game.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107925,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 306,
+    "prompt_tokens": 76,
+    "total_tokens": 382,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,53 @@
+```python
+class EmailValidator:
+    def __init__(self):
+        self.valid_chars = set("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz")
+
+    def validate_email(self, email):
+        if not email:
+            return False, "Email cannot be empty"
+        
+        # Check local part
+        if not email.startswith(self.valid_chars):
+            return False, "Local part should start with a letter"
+        if '@' not in email:
+            return False, "Email should contain '@' character"
+        
+        local, domain = email.split('@')
+        
+        # Check domain
+        if len(domain.split('.')[0]) < 2 or len(domain.split('.')) > 4:
+            return False, "Domain length wrong (should be 2-4 parts)"
+        
+        # Check each domain part
+        for part in domain.split('.'):
+            if len(part) == 0:
+                return False, "Domain part cannot be empty"
+            if part not in self.valid_chars:
+                return False, "Domain part should contain letters"
+        
+        return True, "Email is valid"
+    
+    def test_valid(self, email):
+        val, msg = self.validate_email(email)
+        if val:
+            print(f"Valid: {email} - {msg}")
+        else:
+            print(f"Invalid: {email} - {msg}")
+    
+    def test_invalid(self):
+        self.test_valid("a@xy.z")          # Valid
+        self.test_valid("bobby@io")        # Valid
+        self.test_valid("b@mail.com")      # Invalid (does not start with letter)
+        self.test_valid("bobby@")          # Invalid ('@' missing)
+        self.test_valid("bobby@mail.com")  # Valid (2 dot-part domains allowed)
+        self.test_valid("@gmail.com")      # Invalid (empty local part)
+        self.test_valid("bobby@..com")     # Invalid (2 or more dots in domain)
+```
+
+### Explanation:
+- The `EmailValidator` class has a constructor that sets up the valid character set for the local part (`A-Z, a-z`).
+- `validate_email` checks if the email is empty, then validates the local part (starts with a letter), the `@` character, and the domain.
+    - The domain is split into parts and each part must be non-empty and contain only letters.
+    - It also allows up to 4 dot-separated parts, for example, `alice@domain.com` is valid, while `a@z` or `xyz` are not.
+- `test_valid` and `test_invalid` methods call `validate_email` with sample emails and print the validation result.

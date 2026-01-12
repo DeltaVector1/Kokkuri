@@ -1,0 +1,37 @@
+{
+  "id": "759b290bbee3420dbc9b84d5deab8134",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The assistant gave a solid, usable recipe, but it missed the obvious step of specifying which type of “chip” the user wanted (chocolate, butterscotch, peanut-butter, etc.). Because the term “chip cookies” is ambiguous, the response should have asked for clarification or presented the most common version while noting that other chips can be swapped in.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171018,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 538,
+    "total_tokens": 612,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

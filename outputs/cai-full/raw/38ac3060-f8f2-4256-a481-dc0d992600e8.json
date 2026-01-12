@@ -1,0 +1,37 @@
+{
+  "id": "4547fd9bd2744552ab995d9220468335",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known with certainty  \n- Flask’s default JSON encoder can only handle built-in Python primitives (dict, list, str, int, float, bool, None) plus a few extras such as Decimal and datetime when configured.  \n- Returning a raw, user-defined object (your `PersonalInfo` instance) therefore raises `TypeError: Object of type PersonalInfo is not JSON serializable`.  \n- The fix is always “convert the object to a JSON-serialisable form before returning”.  \n- Two standard ways exist:  \n  1. Manually build a dict (e.g. `{\"name\": info.name, \"age\": info.age}`) and pass it to `flask.jsonify`.  \n  2. Let the instance expose its own serialisable view via `__dict__` or a dedicated method such as `to_dict()`.  \n\nUnknown / depends on your project  \n- Whether you want additional fields or nested objects in future.  \n- Whether you prefer the shorthand `__dict__` (quick, but includes every attribute) or an explicit `to_dict()` (precise, future-proof).  \n- Whether you plan to reuse the same serialisation logic elsewhere; if so, a custom encoder or Marshmallow schema might be worth it.  \n\nMaximal helpfulness within these boundaries  \n1. Immediate, minimal fix:  \n   ```python\n   from flask import jsonify\n\n   @app.route('/myEndpoint', methods=['GET'])\n   def my_endpoint():\n       info = PersonalInfo(\"Claude\", 42)\n       return jsonify(info.__dict__)\n   ```\n\n2. Slightly more explicit:  \n   ```python\n   class PersonalInfo:\n       def __init__(self, name, age):\n           self.name = name\n           self.age = age\n\n       def to_dict(self):\n           return {\"name\": self.name, \"age\": self.age}\n\n   @app.route('/myEndpoint', methods=['GET'])\n   def my_endpoint():\n       info = PersonalInfo(\"Claude\", 42)\n       return jsonify(info.to_dict())\n   ```\n\nEither satisfies Flask’s JSON encoder with zero uncertainty.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159624,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 435,
+    "prompt_tokens": 952,
+    "total_tokens": 1387,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

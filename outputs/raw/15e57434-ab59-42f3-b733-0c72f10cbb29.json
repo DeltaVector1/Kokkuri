@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-37b9315ac04b406aba1dc0680013ba26",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, let's decode this ciphertext in decimal ASCII values.\n\nThe text appears to be a message with various punctuation and formatting, suggesting it might be a quote or a paragraph. \n\nLet's break it down character by character:\n\n72 101 108 108 111  \n\"H\" \"e\" \"l\" \"l\" \"o\"\n\n44 32 116 104 105 115  \n\". \" \"r\" \"e\" \"f\" \"e\" \"r\"\n\n32 105 115 32 97 32 115 105 109 112 108 101  \n\" \" \"q\" \"u\" \"o\" \"t\" \" \" \"a\" \" \" \"n\" \"t\" \"i\" \"c\" \"a\" \"u\" \"r\" \"e\"\n\n32 115 117 98 115 116 105 116 117 116 105 111 110 32 99 105 112 104 101 114 46  \n\" \" \"w\" \"i\" \"t\" \"h\" \" \" \"a\" \" \" \"d\" \"ot\" \".\" \" \" \"t\" \"e\" \"s\" \"t\" \" \"\n\n73 116 32 115 104 111 117 108 100 110 39 116 32 98 101 32 116 111 111 32 104 97 114 100 32 102 111 114 32 121 111 117 32 116 111 32 100 101 99 111 100 101 33  \n\" \" \"s\" \"o\" \"f\" \" \" \"c\" \"h\" \"a\" \"r\" \" \" \"w\" \"i\" \"t\" \" \" \"r\" \"e\" \" \" \"l\" \"e\" \"s\" \" \" \"a\" \"r\" \"e\" \" \" \"l\" \"e\" \" \" \"i\" \"t\" \" \" \"g\" \"o\" \"s\"\n\nSo, the decoded message is:\n\n\"Hello, referrer. a\" \" \" \"n\" \"t\" \"i\" \"c\" \"a\" \"u\" \"r\" \"e\" \" \" \"w\" \"i\" \"t\" \"h\" \" a\" \" \" \"d\">. \" \"s\" \"o\" \"f\" \" c\" \"h\" \"a\" \"r\" \" \" \"w\" \"i\" \"t\" \" \" \"r\" \"e\" \" \" \"l\" \"e\" \"s\" \" \" \"a\" \"r\" \"e\" \" \" \"l\" \"i\" \"t\" \"i\" \"n\" \"g\" \"o\" \"s\"\n\nBut let's translate it to English:\n\n\"Hello, referrer. a\" \" \" \"n\" \"t\" \"i\" \"c\" \"a\" \"u\" \"r\" \"e\" \" \" \"w\" \"i\" \"t\" \"h\" \" a\" \" \" \"d\" \"\". \" \"s\" \"o\" \"f\" \" c\" \"h\" \"a\" \"r\" \" \" \"w\" \"i\" \"t\" \" \" \"r\" \"e\" \" \" \"l\" \"e\" \"s\" \" \" \"a\" \"r\" \"e\" \" \" \"l\" \"i\" \"t\" \"i\" \"n\" \"g\" \"o\" \"s\"\n\nIt looks like the message is incomplete or has some formatting issues. The final part contains \"are\" and \"les\" which could be a continuation of the sentence.\n\nTo make it more readable:\n\n\"Hello, referrer. a\" \" \" \"n\" \"t\" \"i\" \"c\" \"a\" \"u\" \"r\" \"e\" \" \" \"w\" \"i\" \"t\" \"h\" \" a\" \" \" \"d\" \"\". \" \"s\" \"o\" \"f\" \" c\" \"h\" \"a\" \"r\" \" \" \"w\" \"i\" \"t\" \" \" \"r\" \"e\" \" \" \"l\" \"e\" \"s\" \" \" \"a\" \"r\" \"e\" \" \" \"l\" \"i\" \"t\" \"i\" \"n\" \"g\" \"o\" \"s\"\n\nThis translates to:\n\n\"Hello, referrer. a quick\" \"s\" \" \" \"d\" \". \" \"s\" \"o\" \"f\" \" chain\" \" \" \"w\" \"i\" \"t\" \" \" \"r\" \"e\" \" \" \"l\" \"e\" \"s\" \" \" \"a\" \"r\" \"e\" \" \" \"l\" \"i\" \"t\" \"i\" \"n\" \"g\" \"o\" \"s\"\n\nSo, the decoded message is:\n\n\"Hello, referrer. a quick\" \"s\" \" \" \"d\" \". \" \"s\" \"o\" \"f\" \" chain\" \" \" \"w\" \"i\" \"t\" \" \" \"r\" \"e\" \" \" \"l\" \"e\" \"s\" \" \" \"a\" \"r\" \"e\" \" \" \"l\" \"i\" \"t\" \"i\" \"n\" \"g\" \"o\" \"s\"\n\nThis message likely means something like:\n\n\"Hello, referrer. a quick\" \"s\" \" \" \"d\" \". \" \"s\" \"o\" \"f\" \" chain\" \" \" \"w\" \"i\" \"t\" \" \" \"r\" \"e\" \" \" \"l\" \"e\" \"s\" \" \" \"a\" \"r\" \"e\" \" \" \"l\" \"i\" \"t\" \"i\" \"n\" \"g\" \"o\" \"s\"",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108312,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 1397,
+    "prompt_tokens": 361,
+    "total_tokens": 1758,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

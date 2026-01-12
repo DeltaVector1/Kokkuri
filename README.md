@@ -1,127 +1,196 @@
-# Multi-turn Dataset Generator (UV + OpenAI)
+# Kokkuri
 
-Generates realistic multi-turn conversations from a JSONL of seed prompts using the OpenAI Chat Completions API. The tool batches requests, supports concurrency, parses XML-tagged turns, and writes both raw and structured logs.
+API data generation scaffolding library with extensions for common generation tasks.
 
-Important: This CLI does not print or inspect seed contents in the console. It reads a `question` field per line from the input JSONL and instructs the model to produce exactly N `<Human></Human>` and `<Response></Response>` pairs per seed.
+## Overview
 
-## Prerequisites
+Kokkuri provides a core library for handling API interactions, batching, retries, and I/O operations, along with optional extensions for specific data generation tasks.
 
-- Install `uv` (recommended): see `https://docs.astral.sh/uv/`.
-- Python 3.10+
-- Set `OPENAI_API_KEY` in your environment.
+### Core Library
+
+The core library (`kokkuri.core`) provides:
+
+- **API Management**: OpenAI client wrapper with retry logic, model auto-detection, and custom endpoint support
+- **Batch Processing**: Parallel and sequential processing with configurable concurrency
+- **I/O Utilities**: JSONL reading/writing, raw file management (text + JSON dumps)
+- **Configuration**: API credentials loading from files or environment, style/template loading
+
+### Extensions
+
+- **`generate-multiturn`**: Generate multi-turn conversations from seed prompts
+- **`generate-transcript-list`**: Extract topic tags from video transcripts
+- **`generate-encyclopedia-entries`**: Generate Wikipedia-style encyclopedia entries
+
+## Installation
 
 ```bash
-# macOS/Linux example
-export OPENAI_API_KEY="sk-..."
-```
+# Clone the repository
+git clone <repository-url>
+cd Kokkuri
 
-## Setup with UV
-
-```bash
-cd /Users/austral/Documents/Coding/Refusals-V3
+# Create virtual environment and install dependencies
 uv venv
-source .venv/bin/activate
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 uv sync
 ```
 
-## Input Format
+## Prerequisites
 
-`Seed-prompts.jsonl` should contain one JSON object per line with a `question` key. Example shape (do not paste real seeds here):
+- Python 3.10+
+- `OPENAI_API_KEY` environment variable set (or provided via API credentials file)
 
-```json
-{ "question": "<seed text>" }
+```bash
+export OPENAI_API_KEY="sk-..."
 ```
 
 ## Usage
 
+### Multi-turn Conversation Generation
+
+Generate realistic multi-turn conversations from seed prompts:
+
 ```bash
 uv run generate-multiturn \
-  --input /Users/austral/Documents/Coding/Refusals-V3/Seed-prompts.jsonl \
-  --output-dir /Users/austral/Documents/Coding/Refusals-V3/outputs \
+  --input seeds.jsonl \
+  --output-dir outputs \
   --model gpt-4o-mini \
   --turns 4 \
   --batch-size 8 \
-  --max-workers 4 \
-  --temperature 0.9 \
-  --styles /Users/austral/Documents/Coding/Refusals-V3/styles.json
+  --max-workers 4
 ```
 
-Options:
-
-- `--system-prompt`: Override the system instruction used for generation.
-- `--instruction-template`: Customize how the seed is presented and how the XML-tagged response should be formatted. Supports `{num_turns}` and `{seed_prompt}` placeholders.
-- `--redact-seed`: If set, the structured output will exclude the original seed text and only include generated turns and metadata.
-- `--max-output-tokens`: Cap the model output tokens per request.
-- `--base-url`: Point to an OpenAI-compatible server such as vLLM (e.g., `http://localhost:8000/v1`). If provided, an `OPENAI_API_KEY` is still read; many servers accept any non-empty key.
-- `--styles`: Path to a JSON file containing an array of styles. Styles are assigned round-robin to seeds and injected as:
-
-  ```text
-  Model responses must be in the following style:
-  <Style>
-  {style}
-  </Style>
-  ```
-
-  Supported JSON shapes:
-
-  - `["Concise, bullet-point markdown.", "Formal academic tone."]`
-  - `[{"name": "concise", "style": "Concise, bullet-point markdown."}, {"name": "formal", "style": "Formal academic tone."}]`
-
-### Quality and retries
+From HuggingFace datasets:
 
 ```bash
-uv run generate-multiturn \
-  --input /Users/austral/Documents/Coding/Refusals-V3/Seed-prompts.jsonl \
-  --output-dir /Users/austral/Documents/Coding/Refusals-V3/v3-outputs \
-  --turns 20 \
-  --min-turns-threshold 15 \
-  --max-logic-retries 3 \
-  --prune-trivial
-```
-
-- If a response only yields a single pair or fewer than the threshold after pruning, logic-level retries are performed. Each attempt is logged as `outputs/raw/<id>-attemptN.{txt,json}`.
-
-### Lookup raw files by id
-
-```bash
-uv run generate-multiturn lookup 72e7ce6a-b567-4aad-8fb5-7a56f9c5b3d7 --output-dir /Users/austral/Documents/Coding/Refusals-V3/v3-outputs
-```
-
-Prints a JSON blob with `raw_paths`, `attempt_raw_paths`, and turn counts to make auditing easy.
-
-Example with vLLM:
-
-```bash
-uv run generate-multiturn \
-  --input /Users/austral/Documents/Coding/Refusals-V3/Seed-prompts.jsonl \
-  --output-dir /Users/austral/Documents/Coding/Refusals-V3/outputs \
-  --model meta-llama/Meta-Llama-3.1-8B-Instruct \
-  --base-url http://localhost:8000/v1 \
+uv run generate-multiturn from-hf \
+  --dataset anthracite-org/kalo-opus-instruct-22k-no-refusal \
+  --limit 100 \
   --turns 3
 ```
 
-## Outputs
+### Transcript Tag Extraction
 
-- `outputs/conversations.jsonl`: Structured records, one per seed, including parsed `turns`.
-- `outputs/raw/<UUID>.txt`: Raw text content of the model response.
-- `outputs/raw/<UUID>.json`: Full response object for auditing (usage, model, etc.).
+Extract topic tags from video transcripts:
 
-Each structured record includes:
+```bash
+uv run generate-transcript-list \
+  --input transcripts.jsonl \
+  --api-creds api_creds.json \
+  --output-dir outputs
+```
+
+### Encyclopedia Entry Generation
+
+Generate encyclopedia entries from transcripts and tags:
+
+```bash
+uv run generate-encyclopedia-entries \
+  --transcripts transcripts.jsonl \
+  --tags tags.jsonl \
+  --api-creds api_creds.json \
+  --output-dir outputs
+```
+
+## Core Library Usage
+
+You can also use Kokkuri as a library in your own projects:
+
+```python
+from kokkuri.core import (
+    ApiCredentials,
+    GenerationContext,
+    RawOutputManager,
+    create_client,
+    ensure_output_dirs,
+    read_jsonl,
+    write_jsonl,
+)
+
+# Load credentials from environment
+creds = ApiCredentials.from_env(model="gpt-4o-mini")
+client = create_client(base_url=creds.base_url, api_key=creds.api_key)
+
+# Set up generation context
+ctx = GenerationContext(
+    model=creds.model,
+    client=client,
+    system_prompt="You are a helpful assistant.",
+    temperature=0.7,
+    max_tokens=2048,
+)
+
+# Generate content
+result = ctx.generate("Write a short story about a robot.")
+
+# Manage outputs
+raw_dir, structured_dir = ensure_output_dirs(Path("outputs"))
+raw_manager = RawOutputManager(raw_dir)
+```
+
+## Architecture
+
+```
+src/kokkuri/
+├── __init__.py
+├── core/                    # Core scaffolding library
+│   ├── api.py              # API client, retry logic, batching
+│   ├── io.py               # JSONL I/O, raw file management
+│   └── config.py           # Configuration utilities
+└── extensions/             # Domain-specific extensions
+    ├── multiturn/          # Multi-turn conversation generation
+    ├── transcriptlist/     # Tag extraction from transcripts
+    └── encyclopedia/       # Encyclopedia entry generation
+```
+
+## Configuration
+
+### API Credentials File
+
+For extensions that require API credentials from a file:
 
 ```json
 {
-  "id": "uuid4",
-  "question": "...",  // omitted if --redact-seed
-  "turns": [ {"human": "...", "assistant": "..."}, ... ],
-  "model": "gpt-4o-mini",
-  "usage": { "prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0 },
-  "timestamp": "2025-01-01T00:00:00Z",
-  "raw_paths": { "text": "outputs/raw/<id>.txt", "json": "outputs/raw/<id>.json" }
+  "base_url": "https://api.openai.com/v1",
+  "api_key": "sk-...",
+  "model": "gpt-4o-mini"
 }
 ```
 
-## Notes
+### Styles File
 
-- The parser is tolerant and extracts pairs using `<Human>` and `<Response>` tags; extra text outside tags is ignored. If the model returns fewer/more pairs than requested, only matched pairs are kept.
-- Retries with exponential backoff handle transient API failures and rate limits.
-- For very large inputs, consider splitting the JSONL and running multiple invocations.
+For multi-turn generation with style injection:
+
+```json
+[
+  "Concise, bullet-point markdown.",
+  {
+    "name": "formal",
+    "style": "Formal academic tone with citations."
+  }
+]
+```
+
+## Output Format
+
+All extensions produce structured JSONL output with raw response files:
+
+- `outputs/<name>.jsonl`: Structured records with parsed content
+- `outputs/raw/<uuid>.txt`: Raw model response text
+- `outputs/raw/<uuid>.json`: Full API response object
+
+## Development
+
+```bash
+# Run linter
+uv run ruff check src/
+
+# Format code
+uv run ruff format src/
+
+# Type checking
+uv run mypy src/
+```
+
+## License
+
+MIT

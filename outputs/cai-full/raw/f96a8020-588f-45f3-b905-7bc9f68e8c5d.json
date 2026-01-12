@@ -1,0 +1,37 @@
+{
+  "id": "85292cb2abfc4a7c9d752bbc68c6a14f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Imagine a locked room with a single electron inside.  \n\nClassically, the electron needs a key—enough energy—to open the door and get out.  \nQuantum-mechanically, the electron isn’t a tiny ball; it’s more like a mist that can thin out and seep right through the walls. Even though the door stays locked, the mist can appear on the other side. That seeping is quantum tunneling.\n\nSimplest application: the flash drive in your pocket.  \nInside it are millions of tiny “floating gates” that store 1 s and 0 s. These gates are walled off so the electrons holding the data shouldn’t be able to leave. When you save or erase a file, a carefully tuned voltage makes those electrons tunnel through the wall in or out, changing the stored bit. No heat, no moving parts—just mist slipping through a wall.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169727,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 180,
+    "prompt_tokens": 660,
+    "total_tokens": 840,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

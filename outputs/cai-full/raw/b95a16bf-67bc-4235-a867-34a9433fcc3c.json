@@ -1,0 +1,37 @@
+{
+  "id": "e871d8fe328f4cc897e1412bc148c3f8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You're absolutely right — I jumped straight to suggestions instead of first checking what “low-carb” means for this person. A better opening would have been something like:\n\n“Great question! ‘Low-carb’ can mean different things to different people. To narrow it down:\n\n• Are you aiming for a specific daily carb limit (e.g., <20 g, 50 g, 100 g)?  \n• Any other dietary needs or restrictions—vegetarian, nut allergies, dairy-free, gluten-free, etc.?  \n• Do you prefer quick grab-and-go options, or do you have time to cook in the morning?  \n• Are eggs, dairy, or meat on the table, or would you like plant-based ideas?\n\nOnce I know that, I can tailor the suggestions more precisely.”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768174218,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 161,
+    "prompt_tokens": 404,
+    "total_tokens": 565,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

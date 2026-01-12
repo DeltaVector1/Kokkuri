@@ -1,0 +1,81 @@
+Great, let's break down how to handle data across views in a SwiftUI app. You're likely using a **Struct** or a **ViewModifier** to store and pass data, and you want to make it accessible to different views.
+
+### 1. **Use a Global Constant or Property**
+The most straightforward way is to use a **Global Property** or a **Global Structure** (e.g., a `struct` named after your data, like `ViewModel` or `Data`).
+
+```swift
+// In your ViewModifier or in a global file
+let sharedData = ViewModel(initialData: "Hello, World")
+```
+
+Then, in views that need the data:
+
+```swift
+struct MyView: View {
+    @StateObject var sharedData = sharedData // @StateObject makes it reactive
+    var body: some View {
+        Text("\(sharedData.data)")
+            .onTap { // update sharedData here, not in ViewModifier!
+                sharedData = ViewModel(initialData: "Updated!")
+            }
+    }
+}
+```
+
+### 2. **Passing Data Between Views**
+- **Global Property:**  
+  Use `@StateObject`, which makes the property reactive:
+  ```swift
+  // In ViewA
+  @StateObject var data = MyData()
+  
+  // In ViewB
+  @StateObject var data = data // same instance!
+  ```
+
+- **ViewModifier:**  
+  You can use a **ViewModifier** to update data:
+  ```swift
+  struct ViewModifier: ViewModifier {
+    let data: MyData
+    var body: some View {
+        Text("\(data.value)")
+            .onTap { data.updateValue("Updated!") }
+    }
+  }
+  ```
+
+  **To use it:**  
+  ```swift
+  ViewModifier(data: myDataInstance)
+  ```
+
+### 3. **Avoid Binding Issues**
+- Don't use `@State` inside a ViewModifier unless you need it for UI logic.
+- Use `@StateObject` or pass the data explicitly from one view to another.
+
+### 4. **Example: Global Struct**
+```swift
+struct GlobalData: Hashable {
+    let data: String
+    init(initialData: String) { data = initialData }
+    var isUpdated: Bool { data == "Updated!" }
+}
+
+struct MyView: View {
+    @StateObject var sharedData = GlobalData(data: "Default")
+    var body: some View {
+        Text("\(sharedData.data)")
+            .onTap { sharedData = GlobalData(data: "Updated!") }
+    }
+}
+```
+
+---
+
+**TL;DR:**  
+- Use a global variable (like `@StateObject`) or a struct.
+- Pass data explicitly from one view to another, or use view modifiers for logic.
+- Don't update state inside view modifiers unless you want a side effect.
+
+Let me know if you want an example with more views or a specific use case!

@@ -1,0 +1,50 @@
+Here’s a straightforward, no-frills walk-through you can follow on a fresh Ubuntu machine.
+
+1. Install Nginx  
+   ```
+   sudo apt update
+   sudo apt install nginx
+   ```
+
+2. Stop Apache (if it’s still running) so the two servers don’t fight over port 80.  
+   ```
+   sudo systemctl stop apache2
+   ```
+
+3. Drop a minimal site config for your domain.  
+   ```
+   sudo nano /etc/nginx/sites-available/yourwebsite.com
+   ```
+   Example:
+   ```
+   server {
+       listen 80;
+       server_name yourwebsite.com www.yourwebsite.com;
+
+       root /var/www/yourwebsite.com;
+       index index.html index.php;
+
+       location / {
+           try_files $uri $uri/ =404;
+       }
+   }
+   ```
+   Save, then enable:
+   ```
+   sudo ln -s /etc/nginx/sites-available/yourwebsite.com /etc/nginx/sites-enabled/
+   sudo nginx -t   # quick syntax check
+   sudo systemctl reload nginx
+   ```
+
+4. Move your files  
+   Copy the contents of your old Apache document root (often `/var/www/html` or `/var/www/yourwebsite.com/public_html`) into the new `root` path above.
+
+5. Handle common extras  
+   - SSL: use Certbot (`sudo apt install certbot python3-certbot-nginx`) to obtain and auto-install Let’s Encrypt certificates.  
+   - PHP: install `php-fpm` (e.g., `php8.1-fpm`) and update the Nginx location block to pass requests to `fastcgi_pass unix:/run/php/php8.1-fpm.sock;`.  
+   - Rewrite rules: translate any `.htaccess` rules into the Nginx `location` blocks. The online “htaccess-to-Nginx” converters are handy but double-check the results.
+
+6. Test  
+   Point a browser to your site. If something’s off, `sudo journalctl -u nginx` and `/var/log/nginx/error.log` usually hold the clues.
+
+That’s the core loop: install, stop Apache, configure Nginx, copy content, and adjust for SSL/PHP/rewrites as needed.

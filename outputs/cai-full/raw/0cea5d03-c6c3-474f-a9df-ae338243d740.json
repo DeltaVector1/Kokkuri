@@ -1,0 +1,37 @@
+{
+  "id": "ded61758d4544950a641a55b73e9ab87",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m an AI, not a human manager or a teammate who can see your desk, so I don’t know the exact politics, workload, or hidden constraints you’re facing. That said, here’s the approach most people in your situation have found useful—adapt what fits and ignore the rest:\n\n1. Stop and list everything in one place (a single spreadsheet, Trello board, or even a legal pad). The goal is to stop relying on memory before it fails you again.  \n2. Mark every item with two tags: deadline impact (today, this week, this month) and business value (critical, important, nice-to-have). Anything that’s both “today” and “critical” wins your next block of focus time.  \n3. For any item older than a week, send a two-line email to the stakeholder: “I’m catching up—new ETA is X. Let me know if that’s a problem.” Silence often means your assumed deadline was never real.  \n4. Block 90-minute “heads-down” slots on your calendar, treating them as immovable meetings. One slot = one deliverable.  \n5. At the end of each day, spend five minutes moving items across the three columns (Backlog / In Progress / Done). The visual payoff is a daily reminder you’re not standing still.  \n\nIf those steps feel impossible—say, because you lack authority to reset deadlines—loop in your manager with a short list: “Here are the items I can complete by Friday; which ones should I defer or delegate?” Even senior leaders respect a clear, finite ask.\n\nYou know your own environment better than I do, so trust your judgment on what to trim vs. double-down on. The above is just a scaffold to get you breathing room.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164756,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 363,
+    "prompt_tokens": 609,
+    "total_tokens": 972,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

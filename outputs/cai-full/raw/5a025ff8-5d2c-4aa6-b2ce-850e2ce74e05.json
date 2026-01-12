@@ -1,0 +1,37 @@
+{
+  "id": "50c633960e684774ad55f8d28478457e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts:  \n- On both Decentraland and The Sandbox, legitimate virtual land is represented by NFTs (ERC-721 on Ethereum or LAND/ESTATE tokens on Polygon). The public ledger shows the exact token ID, current owner’s address, and historical transfers; if the seller cannot produce that token ID or it still sits in a different wallet, the sale is fraudulent.  \n- Once the buyer signs a blockchain transaction and it is confirmed, the transfer is immutable—no central party can reverse it.  \n- Decentraland and The Sandbox each operate official Discord servers and support desks where users can report impersonators; both platforms can ban accounts and delist marketplace entries, but they cannot confiscate tokens already moved to another wallet.  \n- Law-enforcement success rates for purely on-chain fraud are low; the cited difficulties are (a) wallet addresses are pseudonymous, (b) scammers often reside outside the victim’s jurisdiction, and (c) NFTs are not classified uniformly as “property” in every legal system.\n\nSpeculative or uncertain:  \n- I do not have data on the proportion of reports that actually lead to frozen exchange accounts or asset recovery; that outcome depends on how quickly the scammer off-ramps to fiat and on each exchange’s cooperation policy.  \n- I cannot predict how courts in any specific country will treat NFT-based fraud in the future, nor can I state the likelihood that a given scammer will be identified through on-chain analytics.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168801,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 301,
+    "prompt_tokens": 632,
+    "total_tokens": 933,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

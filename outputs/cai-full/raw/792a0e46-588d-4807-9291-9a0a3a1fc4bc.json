@@ -1,0 +1,37 @@
+{
+  "id": "89ddddcc0309425293d7c0909aed185d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Radically honest list of open-source video-editing projects  \n(no fluff, no marketing adjectives, clear license info as of 2024-05-05)\n\n–––––––––––––––––––––––––––––––––––––––––––––  \n1. Actually open-source projects (OSI-approved license)  \n   • Kdenlive – https://invent.kde.org/multimedia/kdenlive  \n     GPLv2+ (GPLv3 for new code). Cross-platform binaries exist, but the development team uses Linux; Windows builds occasionally lag behind.\n\n   • OpenShot – https://github.com/OpenShot/openshot-qt  \n     GPLv3. Written in Python/C++, ships on all major desktop OSs. Stability complaints on long (>10 min) timelines are common on the issue tracker.\n\n   • Shotcut – https://github.com/mltframework/shotcut  \n     GPLv3. Based on the MLT engine. Faster than OpenShot on the same hardware, manual key-frame system only (no auto-keyframes).\n\n   • Blender – https://github.com/sobotka/blender  \n     GPLv3. Includes a non-destructive Video Sequence Editor (VSE). UI is optimized for 3D; pure 2-D editing feels clunky unless you remap shortcuts.\n\n   • Pitivi – https://gitlab.gnome.org/GNOME/pitivi  \n     LGPLv2.1+. Designed for GNOME; still lacks H.265 and ProRes decoding without extra GStreamer plug-ins.\n\n   • Flowblade – https://github.com/jliljebl/flowblade  \n     GPLv3. Linux-only upstream version; macOS port is unofficial and often broken.\n\n   • Olive (0.2 rewrite) – https://github.com/olive-editor/olive  \n     GPLv3. Very early alpha; expect crashes. 0.1 legacy branch was GPL too but is no longer maintained.\n\n   • Cinelerra-GG Infinity – https://github.com/cinelerra-cv-team/cinelerra-cv  \n     GPLv3 fork of the original Cinelerra community version. Steep learning curve; documentation is mostly forum posts.\n\n   • Jahshaka (now “Jahshaka VR”) – https://github.com/Jahshaka/JahshakaVR  \n     GPLv3. Project renamed twice; current repo has <50 commits/year and no stable release since 2018.\n\n   • LiVES – https://github.com/salsaman/LiVES  \n     GPLv3. Real-time VJ-centric editor; UI looks dated, but codec support is extensive thanks to FFmpeg plumbing.\n\n––––––––––––––––––––––––––––––––––––––––––––––  \n2. Non-open-source tools often mislabeled as “open-source”  \n   (included only because they’re frequently confused)\n\n   • DaVinci Resolve – https://www.blackmagicdesign.com/products/davinciresolve  \n     Proprietary. Free tier is freeware. Code is closed; license forbids reverse-engineering.\n\n   • HitFilm Express – https://fxhome.com/product/hitfilm-express  \n     Proprietary. Requires user account and activation. Several export codecs are locked behind paid add-ons.\n\n   • VirtualDub – https://sourceforge.net/projects/virtualdub/  \n     Source is visible under GPLv2, but last official release is from 2013; community forks exist but none are under active coordinated development.\n\n––––––––––––––––––––––––––––––––––––––––––––––  \n3. Libraries & back-ends you may want if you’re building, not just editing\n   • FFmpeg – https://github.com/FFmpeg/FFmpeg (LGPL/GPL)  \n   • GStreamer Editing Services – https://gitlab.freedesktop.org/gstreamer/gst-editing-services (LGPL)  \n   • MLT Framework – https://github.com/mltframework/mlt (LGPL/GPL)\n\n––––––––––––––––––––––––––––––––––––––––––––––  \nBottom line  \nOnly the items in section 1 satisfy the open-source requirement. The rest are either proprietary or effectively unmaintained.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768162907,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 873,
+    "prompt_tokens": 1386,
+    "total_tokens": 2259,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,21 @@
+Technical overview (still honest, but trimmed of jargon overload)
+
+1. Audio → Text  
+   A neural network listens to the sound wave, slices it into 25-millisecond frames, and maps each frame to the most probable phoneme (individual speech sound). The output is a raw transcript.
+
+2. Text → Meaning  
+   Another network tags every word with roles such as “subject,” “object,” or “date.” From these tags it infers the user’s intent—e.g., “ask for explanation,” “request help,” “express frustration.”
+
+3. Context memory  
+   A lightweight vector database keeps the last few turns of conversation (and any explicit facts you’ve supplied) so the model can stay on topic without rereading an entire chat log.
+
+4. Draft generation  
+   A transformer model—essentially 175 billion numeric knobs adjusted on trillions of prior sentences—produces word-by-word probabilities. The system samples from these probabilities until it forms a complete draft response.
+
+5. Quality filter  
+   A second smaller model scores the draft for factual consistency, politeness, and policy compliance. Low-scoring drafts are discarded or rewritten.
+
+6. Text → Speech  
+   The final text is fed into a vocoder that recreates human-like pitch, rhythm, and breathing, producing the audio you hear within ~300 ms of finishing your sentence.
+
+That’s the whole loop—listen, understand, remember, draft, judge, speak—running continuously and fast enough to feel like a real-time conversation.

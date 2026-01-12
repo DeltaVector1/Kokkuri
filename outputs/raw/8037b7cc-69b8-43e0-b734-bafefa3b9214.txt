@@ -1,0 +1,37 @@
+To decode binary string to ASCII text in Python, you can follow these steps:
+
+1. **Convert each byte to ASCII**:
+   - Split the string into bytes.
+   - For each byte, shift the binary characters right by 4 places to get the ASCII value.
+   - Use `ord()` to convert the binary string to an integer (ASCII code).
+
+Here's the code:
+
+```python
+binary_string = "01001000 01100101 01101100 01101100 01101111"
+
+# Split into bytes
+parts = binary_string.split()
+
+# Initialize an empty result list
+result = []
+
+for part in parts:
+    # Convert binary string to ASCII code
+    ascii_code = int(part, 2)
+    result.append(chr(ascii_code))
+
+print(''.join(result))
+```
+
+**Explanation:**
+- `split()` divides the string into bytes: `["01001000", "01100101", "01101100", "01101100", "01101111"]`.
+- For each byte, `int(part, 2)` interprets the binary string as base-2, giving the ASCII value.
+- `chr()` converts the integer back to a character.
+
+**Example output:**
+```
+Hello
+```
+
+This code is efficient and straightforward for single-byte sequences. For longer strings, you might want to process bytes in chunks to avoid memory issues. Let me know if you need further modifications!

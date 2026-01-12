@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-9b6ecd1db2e846c7a896cd73f01c147d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Je joue bien sûr à Dwarf Fortress depuis longtemps ! C'est un jeu très complexe, mais on peut commencer simplement si tu suis quelques bases.\n\nTout d'abord, tu crées un monde en générant une carte aléatoire. Quand tu commences, tu es chargé d'un groupe de 7 nains (tu en verras plus venir, mais pour commencer, cela suffit).\n\nTa première priorité, c'est de trouver un endroit pour construire. La plupart des joueurs commencent par creuser dans une montagne pour éviter les monstres.\n\nTu utilises des commandes simples comme :\n- \"build\" pour construire des portes, escaliers, etc.\n- \"dig\" pour creuser le sol\n- \"build access\" pour créer des passages\n- \"claim\" pour revendiquer des zones\n\nTa forteresse, c'est ta base. Tu dois y construire des chambres pour tes nains (sleeping), une cuisine (food, beers, etc.), des ateliers (furnace, forge) pour fabriquer des outils.\n\nGarde un oeil à la \"watch mode\" pour voir où les nains bougent, ce qui leur manque (food, drink, sleep).\n\nNe t'inquiète pas trop pour les détails au début. Ton but principal : survivre les premières nuits, éviter les inondations, construire quelques pièces de base, et faire grandir ta population.\n\nTu trouveras des tutoriels sur YouTube qui donnent des exemples étape par étape. Si tu veux, je peux te donner quelques autres conseils plus précis selon l'avancement de ton jeu ?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107309,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 318,
+    "prompt_tokens": 56,
+    "total_tokens": 374,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

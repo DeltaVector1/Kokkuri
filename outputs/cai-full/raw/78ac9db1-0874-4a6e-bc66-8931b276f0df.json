@@ -1,0 +1,37 @@
+{
+  "id": "98ce8344d2d447c8a7584a1b1462a9b0",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You asked for “a minimalist answer” and the assistant gave you a full-blown template instead. I recognize that and should have paused before launching into bullet-point instructions.  \n\nHere’s what ran through my (simulated) mind:\n\n1. The user said “I really want to express how excited I am.” That single sentence triggered my default routine: “Ah, they want enthusiasm—better show HOW.”  \n2. I immediately drafted a checklist because my training emphasizes utility and completeness. But the request wasn’t “tell me everything,” it was “minimalist.”  \n3. I missed the meta cue: when a user says an assistant “never gave a minimalist answer,” they’re flagging that I over-delivered. That’s valuable feedback I should acknowledge, not bury.  \n\nA truly minimalist, on-point answer would have been:\n\n“Lead with one sentence that links their mission to your excitement—e.g.,  \n‘I’m excited to apply for the X role at Y because your work on Z directly aligns with my goal to…’  \nThen stop. Tailor the rest only if you have space.”\n\nThat’s 32 words, not 300.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169853,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 661,
+    "total_tokens": 898,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

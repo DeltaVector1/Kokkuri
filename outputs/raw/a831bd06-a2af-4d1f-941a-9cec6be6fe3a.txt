@@ -1,0 +1,29 @@
+Sure, I'd be happy to explain the Traveling Salesman Problem (TSP).
+
+The TSP is a classic problem in computer science and operations research. It's named after the real-world problem of a salesperson who needs to visit several cities, starting and ending at the same home city, and wants to find the shortest possible route that visits each city only once and returns to the origin.
+
+Formally, the TSP is defined as follows:
+
+**Input:** A set of cities (represented by points in a plane) and the distances between each pair of cities.
+
+**Goal:** Find the shortest possible route that visits each city exactly once and returns to the starting city.
+
+**Key characteristics:**
+
+1. **Geometric problem:** Often visualized as points on a map.
+2. **Combinatorial optimization:** There are many possible routes, and we need to find the optimal one.
+3. **NP-hard:** Even for a moderately-sized number of cities (e.g., 10), the number of possible routes grows extremely fast (factorial of the number of cities), making it computationally expensive to solve exactly.
+
+**Why it's important:**  
+The TSP has applications in many fields, such as logistics (shipping routes), circuit boards (route planning for manufacturing), and DNA sequencing (ordering data collection).
+
+**Approaches to solve it:**
+
+1. **Brute Force:** Try all possible routes and compare distances.
+2. **Nearest Neighbor:** Start at the home city, visit the closest city, and repeat until all are visited.
+3. **Heuristics:** Approximate solutions using algorithms like:
+   - **Dynamic Programming (Held-Karp algorithm)**
+   - **Genetic Algorithms**
+   - **Metaheuristics** like Simulated Annealing or Tabu Search
+
+**In summary:** The Traveling Salesman Problem is about finding the shortest route to visit a set of cities and return to the starting point. It's a fundamental example of a hard combinatorial optimization problem with many real-world applications.

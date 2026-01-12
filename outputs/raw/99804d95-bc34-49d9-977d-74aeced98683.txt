@@ -1,0 +1,36 @@
+Sure, I'd be happy to help you teach students a simple Python program to print Fibonacci series. The Fibonacci sequence is a series of numbers where each number is the sum of the two preceding ones, usually starting with 0 and 1.
+
+Here's a basic Python program to print the first n Fibonacci numbers:
+
+```python
+def fibonacci(n):
+    # Initialize the first two Fibonacci numbers
+    if n <= 0:
+        return []
+    elif n == 1:
+        return [0]
+    elif n == 2:
+        return [0, 1]
+    
+    # Generate the Fibonacci sequence
+    fib_sequence = [0, 1]
+    while len(fib_sequence) < n:
+        next_num = fib_sequence[-1] + fib_sequence[-2]
+        fib_sequence.append(next_num)
+    
+    return fib_sequence
+
+# Example usage to print the first 10 Fibonacci numbers
+n = 10
+fib_numbers = fibonacci(n)
+for num in fib_numbers:
+    print(num)
+```
+
+This program defines a function `fibonacci(n)` that takes an integer `n` as input and returns a list of the first `n` Fibonacci numbers. The function checks if `n` is less than or equal to 0, in which case it returns an empty list. If `n` is 1 or 2, it returns the first two Fibonacci numbers directly. For `n` greater than 2, it initializes the list `fib_sequence` with the first two Fibonacci numbers and then generates the rest of the sequence using a while loop.
+
+Inside the loop, it calculates the next number in the sequence by adding the last two numbers in the list and appends it to `fib_sequence`. This continues until the list contains `n` numbers.
+
+Finally, it prints the first `n` Fibonacci numbers. You can change the value of `n` to print different lengths of the series.
+
+This program is relatively simple and introduces students to functions, list initialization, and basic iteration in Python. Let me know if you have any other questions!

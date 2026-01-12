@@ -1,0 +1,37 @@
+{
+  "id": "976b0a66114c42fd85a9888d42cb7752",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "**Concise redo**\n\nDrop the unused `type` properties and the explicit type checks.  \nJS will pick the right `speak` automatically:\n\n```javascript\nconst animals = [new Dog('Max'), new Cat('Whiskers')];\n\nanimals.forEach(a => a.speak?.());   // Max barks. Whiskers meows.\n```\n\n`?.` skips any instance that lacks `speak`, like a plain `Animal`.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168764,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 928,
+    "total_tokens": 1020,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

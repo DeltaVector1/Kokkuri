@@ -1,0 +1,37 @@
+{
+  "id": "0f6fc20192db4f39afe2cd0da5f2d919",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I see what you actually need—one minimal change in the line where you build the file path.  \nIf your current script ends with something like:\n\n```powershell\nExport-Csv -Path \"security_group_members.csv\" -NoTypeInformation\n```\n\nreplace only that line with:\n\n```powershell\nExport-Csv -Path (\"security_group_members_{0}.csv\" -f $GroupName) -NoTypeInformation\n```\n\n(or, in Python:\n\n```python\nwith open(f\"security_group_members_{group_name}.csv\", \"w\", newline=\"\") as f:\n```\n\n)\n\nNothing else in your script has to change.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170953,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 127,
+    "prompt_tokens": 711,
+    "total_tokens": 838,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

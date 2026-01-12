@@ -1,0 +1,37 @@
+{
+  "id": "bcf8b973cdc24930b79343f9e51d8ec9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a straightforward, no-frills walk-through you can follow on a fresh Ubuntu machine.\n\n1. Install Nginx  \n   ```\n   sudo apt update\n   sudo apt install nginx\n   ```\n\n2. Stop Apache (if it’s still running) so the two servers don’t fight over port 80.  \n   ```\n   sudo systemctl stop apache2\n   ```\n\n3. Drop a minimal site config for your domain.  \n   ```\n   sudo nano /etc/nginx/sites-available/yourwebsite.com\n   ```\n   Example:\n   ```\n   server {\n       listen 80;\n       server_name yourwebsite.com www.yourwebsite.com;\n\n       root /var/www/yourwebsite.com;\n       index index.html index.php;\n\n       location / {\n           try_files $uri $uri/ =404;\n       }\n   }\n   ```\n   Save, then enable:\n   ```\n   sudo ln -s /etc/nginx/sites-available/yourwebsite.com /etc/nginx/sites-enabled/\n   sudo nginx -t   # quick syntax check\n   sudo systemctl reload nginx\n   ```\n\n4. Move your files  \n   Copy the contents of your old Apache document root (often `/var/www/html` or `/var/www/yourwebsite.com/public_html`) into the new `root` path above.\n\n5. Handle common extras  \n   - SSL: use Certbot (`sudo apt install certbot python3-certbot-nginx`) to obtain and auto-install Let’s Encrypt certificates.  \n   - PHP: install `php-fpm` (e.g., `php8.1-fpm`) and update the Nginx location block to pass requests to `fastcgi_pass unix:/run/php/php8.1-fpm.sock;`.  \n   - Rewrite rules: translate any `.htaccess` rules into the Nginx `location` blocks. The online “htaccess-to-Nginx” converters are handy but double-check the results.\n\n6. Test  \n   Point a browser to your site. If something’s off, `sudo journalctl -u nginx` and `/var/log/nginx/error.log` usually hold the clues.\n\nThat’s the core loop: install, stop Apache, configure Nginx, copy content, and adjust for SSL/PHP/rewrites as needed.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167404,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 455,
+    "prompt_tokens": 935,
+    "total_tokens": 1390,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

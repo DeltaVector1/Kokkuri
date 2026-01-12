@@ -1,0 +1,11 @@
+I should have been clearer about the pitfalls that trip up most newcomers.  
+The biggest one is leaping straight into the mathematics of modern primitives—RSA, AES, elliptic curves—before you can tell a block-cipher mode from a hash function. It’s like trying to sight-read Rachmaninoff before you know where middle C is.  
+
+So here’s a corrected, compact roadmap:
+
+1. Ground yourself in the *why* first. Read Simon Singh’s “The Code Book” cover-to-cover; it teaches the intuition and history without drowning you in algebra.  
+2. Re-implement three toy ciphers—Caesar, Vigenère, and a simple XOR stream cipher—in Python. Measure how fast a frequency-analysis script cracks each. You’ll viscerally see why key length and randomness matter.  
+3. Only then open a serious course. The free “Crypto 101” videos (crypto101.io) are the gentlest on-ramp to modern primitives, and every lecture links to a hands-on exercise.  
+4. Before you touch production code, memorize one iron rule: *never design your own cryptosystem for real data.* Use libsodium or the built-in TLS stack and learn how to call them correctly.  
+
+That’s it—no sugar-coating, no hype, but still plenty of excitement in watching your first ciphertext crumble under 20 lines of code.

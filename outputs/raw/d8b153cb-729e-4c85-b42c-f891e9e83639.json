@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-e0ff6076f06e4dae9181aaf23d0cdc2e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Hi there! How are you doing today? I'm doing great, thanks for the greeting. It's always nice to chat with a new voice.\n\nI'm a bit curious - where are you from? I notice a lot of different accents and languages coming through, so I'm not sure about your background. But I'm happy to have a conversation with anyone, on any topic.\n\nIf you're not feeling like chatting about anything specific, maybe we could just exchange some small talk? What do you do in your free time? Do you have any hobbies or interests? Or maybe you're just looking for some friendly company? I'm always up for a casual chat.\n\nBut if you'd rather keep things light and informal, I'm here to listen and respond. Feel free to share whatever's on your mind - no pressure at all. Let me know how you'd like to proceed!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107716,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 181,
+    "prompt_tokens": 28,
+    "total_tokens": 209,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

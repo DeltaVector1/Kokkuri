@@ -1,0 +1,37 @@
+{
+  "id": "c5d9291aa9b143728d50bb2aeb998f71",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m not sure which classification scheme will actually improve your matching accuracy—what works for one user segment can flop for another, and we haven’t validated any of these labels against real data yet. That said, here are three low-risk starting points you can test in parallel, then refine with user feedback:\n\n1. MVP tags (binary and quick to annotate):  \n   - Water access? (yes/no)  \n   - Wheelchair accessible? (yes/no)  \n   - Dogs allowed? (yes/no)  \n\n2. Lightweight ordinal scale (easy for users to filter):  \n   - “Crowdedness” slider: Quiet – Moderate – Busy  \n   - “Terrain difficulty” slider: Flat – Moderate – Steep  \n\n3. Optional rich attributes (collect only if users explicitly search for them):  \n   - Activity list (hiking, birdwatching, kayaking, etc.)  \n   - Amenities list (restrooms, picnic tables, rentals)\n\nRun an A/B test: half your users see only the MVP tags; the other half see all three layers. Track click-through and satisfaction for each group. After two weeks, drop whichever layer adds no predictive power.\n\nIf you’d like, I can draft a 10-question onboarding flow that captures these variables in under 30 seconds—just say the word.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165206,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 271,
+    "prompt_tokens": 703,
+    "total_tokens": 974,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

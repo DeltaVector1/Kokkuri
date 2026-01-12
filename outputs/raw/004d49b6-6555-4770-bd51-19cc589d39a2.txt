@@ -1,0 +1,13 @@
+When evaluating a machine learning model for customer churn prediction, several key metrics are crucial to assess its performance. First, **accuracy** is important but might be misleading if the dataset is imbalanced (more non-churn than churn cases). In such cases, **recall** (also known as **sensitivity**) measures the proportion of actual churn events the model correctly predicts. This is especially relevant if false negatives are costly.
+
+For imbalanced datasets, **precision** is also valuable. It answers: out of all churn predictions, how many are actually churns? This helps avoid overconfident predictions, especially in high-risk scenarios.
+
+Another critical metric is **F1-score**, which combines precision and recall by taking their harmonic mean. It's suitable when you want a single number that balances both false positives and negatives.
+
+**Area under the ROC Curve (AUC-ROC)** is a powerful metric for classification problems, but it requires a well-calibrated model. It measures the model's ability to distinguish between churn and non-churn customers, giving a continuous metric rather than just binary thresholds.
+
+**Precision-recall curve** or **confusion matrix** can further illuminate the model's performance by showing how accuracy changes with different thresholds. This is particularly useful for understanding trade-offs between true positives and false positives.
+
+Lastly, **root mean squared error (RMSE)** or **mean absolute error (MAE)** can be used if the model outputs numerical predictions (e.g., likelihood of churn). These metrics quantify the average magnitude of prediction errors, helping you understand the model's overall accuracy.
+
+In practice, you might use a combination of these metrics. For example, start with accuracy/recall/precision on the imbalanced training data, then validate with AUC-ROC and precision-recall curves. If the model outputs churn probabilities, also consider RMSE for quantitative assessment.ուցիչ

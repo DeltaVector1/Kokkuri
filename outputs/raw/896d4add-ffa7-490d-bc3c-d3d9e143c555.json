@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-1ac8bb398ca74786bd27d188db5e1f7b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The Panama Papers are a massive collection of leaked documents that expose the financial dealings of many wealthy individuals, public officials, and companies using offshore tax havens—most notably, the Panamanian law firm Mossack Fonseca. The leak was one of the largest in history, with over 11.5 million documents revealing how the firm helped clients hide money, evade taxes, and engage in other forms of financial secrecy.\n\nThe saga began in 2014 when an anonymous source, often referred to as \"John Doe,\" provided the documents to German newspaper **Süddeutsche Zeitung**. The newspaper collaborated with the **International Consortium of Investigative Journalists (ICIJ)** to analyze the data.\n\nThe leaked files exposed how Mossack Fonseca created shell companies in tax havens like Panama, Seychelles, and the British Virgin Islands, helping clients keep their wealth hidden. Many prominent figures, including politicians, celebrities, and even heads of state, were implicated.\n\nA key revelation was the involvement of **Russian President Vladimir Putin's inner circle**. The revelations helped fuel the 2017 inquiry into \"Panama Papers\" in the European Parliament, leading to investigations in multiple countries. In Iceland, they led to the resignation of Prime Minister Sigmundur Davíð Gunnlaugsson, who had hidden offshore assets.\n\nThe documents were shared with other media outlets worldwide, and the investigation continued for years, with ongoing consequences for those exposed. Despite the scale of the leak, many of the financial practices remain legal, but they highlight how offshore structures can be used for tax evasion and money laundering.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107839,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 326,
+    "prompt_tokens": 28,
+    "total_tokens": 354,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

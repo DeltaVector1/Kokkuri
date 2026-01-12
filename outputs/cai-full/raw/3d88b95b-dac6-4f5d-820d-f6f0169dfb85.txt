@@ -1,0 +1,19 @@
+Knowledge boundary  
+- **Real numbers (ℝ):** 1 ÷ 0 has no meaning.  
+- **Extended real line (ℝ ∪ {±∞}):** Still no meaning; ∞ is a direction, not a reciprocal of 0.  
+- **Projectively extended real line (ℝ ∪ {∞}):** Same conclusion—division by 0 is left undefined.  
+- **Floating-point arithmetic (IEEE-754):** Returns +∞ as a sentinel value, but this is a **convention**, not a mathematical equality.  
+- **Algebraic structures:** 0 has no multiplicative inverse, so 1/0 does not exist.
+
+Maximum value within those constraints  
+
+1. **Definition**  
+   Division is defined only when the divisor has a multiplicative inverse. 0 has none, so 1 ÷ 0 is **undefined** in every standard number system.
+
+2. **Consequences**  
+   - Every theorem that starts with “Let a = 1/0” immediately collapses into contradiction (e.g., 0·a = 1 is impossible).  
+   - Limits approaching 0/0 or 1/0 may diverge, oscillate, or assume finite values; the expression itself remains meaningless.
+
+3. **Practical takeaway**  
+   - In exact arithmetic (symbolic math, integer types), treat 1 ÷ 0 as an error.  
+   - In floating-point environments, be aware that IEEE-754 sets 1.0/0.0 → +∞, but any downstream arithmetic on ∞ can propagate NaN or overflow flags.

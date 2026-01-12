@@ -1,0 +1,37 @@
+{
+  "id": "e9683e026f264969a264ccec91d2dfdb",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here is the state of my knowledge (and ignorance) about the request:\n\nWhat I know with certainty\n• The user asked for **one** limerick, not three.  \n• A limerick is a 5-line poem with an AABBA rhyme scheme and generally anapestic rhythm.  \n• It must mention **New York City** and **cheese** in a **funny** way.\n\nWhat I do not know\n• The user did not specify which cheese (Cheddar? Mozz? A giant wheel of limburger?).  \n• No guidance on tone (playful absurdity vs. gentle pun vs. edgy).  \n• No restriction on whether the cheese is eaten, personified, anthropomorphized, or simply observed.\n\nWith those boundaries, here is the single limerick I can confidently offer:\n\nThere once was a rat from New York  \nWho fenced blocks of cheese after dark;  \nHe’d sprint through each deli  \nWith gouda on telly—  \nNow that’s what I call “Big Apple bark!”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173100,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 216,
+    "prompt_tokens": 283,
+    "total_tokens": 499,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

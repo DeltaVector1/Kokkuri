@@ -1,0 +1,10 @@
+Known facts (sourced from Express.js documentation, npm registry statistics, and widely-cited tutorials):
+- Express.js is the most-starred server-side framework for Node.js on GitHub (>60 k stars).  
+- It is officially described by the Express Technical Steering Committee as “a minimal and flexible Node.js web-application framework.”  
+- Its routing layer accepts any HTTP method supported by Node’s http module.  
+- Middleware is processed in the order registered; this design is deliberate and documented.  
+- Express 4.x is the current stable major release; version 5.x is in pre-release and remains semver-locked.
+
+Speculation or limits:
+- I cannot predict how version 5.x will change idiomatic patterns once it becomes the stable release.  
+- I do not possess real-time data on adoption trends beyond the most recent quarterly npm download counts (≈ 25 M weekly, but that number fluctuates).

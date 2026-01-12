@@ -1,0 +1,37 @@
+{
+  "id": "6b6ec1b38c5a49f9969ca0ba940e85bf",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Critique of the advice (focusing on the ideas, not the person)\n\n1. Degree centrality  \n   The list implies a bachelor’s in journalism is almost mandatory. That’s increasingly outdated. In 2024 many newsrooms hire candidates with unrelated majors or even no degree if the clips are strong. The advice should include paths such as coding boot-camps + bylines, self-taught data journalists, or career-switchers who learned through fellowships (e.g., Poynter, Google News Initiative).\n\n2. Internships vs. independent work  \n   Internships are presented as “critical.” In reality, many outlets have cut internship budgets. The guidance should balance that risk with building a body of work through Medium newsletters, TikTok explainers, or solutions-journalism collaborations—methods that don’t depend on gatekeepers.\n\n3. Portfolio format  \n   “Compile published articles” is too print-centric. Recruiters now look for interactive data pieces, short-form video, or live-tweeted threads that demonstrate source transparency. A modern portfolio needs GitHub repos, Observable notebooks, or at minimum a personal site with analytics dashboards.\n\n4. Digital-skills hierarchy  \n   Listing “social media” before data literacy skews priorities. Knowing how to scrape a .csv from a city council PDF or run a simple SQL query has become a bigger differentiator than Twitter engagement. The skills section should rank data + coding (Python, R) above platform fluency.\n\n5. Networking framing  \n   “Attend journalism events” can sound like unpaid labor. Better: targeted networking—replying to reporters’ public Slack channels, contributing to open-source FOIA projects, or offering a two-hour data-clean-up session for a local newsroom. These create value for both sides and are more accessible to introverts or people outside major media hubs.\n\n6. Job types omission  \n   The list misses rapidly growing beats: product-manager-journalists, audience editors, investigative-data engineers, and AI-assisted fact-checkers. Including them would widen the reader’s mental map of viable roles.\n\nRespectful addition, not personal judgment  \nThese points aim to update the guidance so it fits the 2024 news ecosystem, not to fault the earlier responder.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160934,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 454,
+    "prompt_tokens": 681,
+    "total_tokens": 1135,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

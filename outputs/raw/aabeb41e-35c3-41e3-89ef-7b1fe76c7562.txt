@@ -1,0 +1,63 @@
+To write a simple Wikipedia crawler in Python that crawls from a seed page, follows links, and scrapes basic info like page title and word count, we can use the `requests` library to fetch HTML, `BeautifulSoup` for parsing, and a basic queue to control the crawling.
+
+Here's a step-by-step implementation:
+
+1. **Import libraries**:
+   ```python
+   import requests
+   from bs4 import BeautifulSoup
+   import queue
+   ```
+
+2. **Define the queue**:
+   ```python
+   def crawl_queue():
+       queue = queue.Queue()
+       queue.put('<URL_OF_YOUR_SEED_PAGE>')
+       return queue
+   ```
+
+3. **Fetch and parse the seed page**:
+   ```python
+   def get_page_info(queue):
+       while not queue.empty():
+           url = queue.get()
+           try:
+               response = requests.get(url)
+               if response.status_code == 200:
+                   soup = BeautifulSoup(response.text, 'html.parser')
+                   # Get title and word count
+                   title = soup.title.string
+                   word_count = len(soup.find_all('p', {'class': 'mw-content-text'}))
+                   print(f"Title: {title}")
+                   print(f"Word count: {word_count}")
+                   # Add links to the queue
+                   for a_tag in soup.find_all('a', href=True):
+                       href = a_tag['href']
+                       if href.startswith('/wiki/'):
+                           queue.put(href)
+           except:
+               print(f"Error fetching: {url}")
+   ```
+
+4. **Main crawler function**:
+   ```python
+   def main():
+       queue = crawl_queue()
+       get_page_info(queue)
+
+   if __name__ == "__main__":
+       main()
+   ```
+
+### How it works:
+- The `crawl_queue` initializes a queue with the seed page URL.
+- Each loop, it fetches that URL, parses the HTML with BeautifulSoup, extracts the title and word count, and prints them.
+- It then adds all `a` tags with "href" attribute starting with `/wiki/` to the queue, allowing the crawler to recursively visit linked pages.
+
+### Notes:
+- **Word count**: The word count is estimated by looking for paragraphs (`p` tags with class `mw-content-text`). This is a basic approach and may not capture all words accurately.
+- **Error handling**: Catches and prints any URL fetching failures.
+- **Paging**: For deeper crawling, you could add logic to handle pagination links (like `&page=...` or next/previous buttons).
+
+This crawler is a good starting point for extracting basic metadata from Wikipedia pages. You can expand it further by storing results in a database, customizing the word count logic, or adding more scraping rules.

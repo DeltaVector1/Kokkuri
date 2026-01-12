@@ -1,0 +1,37 @@
+{
+  "id": "79fd463aa8b7446c8c3b29b4d247c383",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here is the same note, now lightly structured so readers can scan or copy-and-paste the actionable parts more easily.\n\n---\n\n**1. Specific producers & labels**\n\n| Region          | Style & Example Producers / Bottles |\n|-----------------|--------------------------------------|\n| Piedmont        | • Barolo – Cascina Castellaro, Mascarello<br>• Barbaresco – Vie di Santo Stefano<br>• Barbera d’Asti – Prunotto, Vietti |\n| Tuscany         | • Chianti Classico – Antinori Vigna Loreto<br>• Brunello di Montalcino – Biondi-Santi, Talenti |\n| Veneto          | • Amarone – Masi, Villa Ponti<br>• Prosecco – Mionetto, Adami |\n| Emilia-Romagna  | • Lambrusco – Colli di Parma, Cantina Farnedi |\n\n---\n\n**2. Classic food pairings**\n\n- **Piedmont**: Barolo → roast beef, wild game, risotto al Barolo  \n- **Tuscany**: Chianti Classico → grilled meats, aged cheeses; Brunello → roast pork, hearty stews  \n- **Veneto**: Amarone → braised meats, rich pasta; Prosecco → aperitif  \n- **Emilia-Romagna**: Lambrusco → prosciutto, Parmigiano-Reggiano; dry sparklers → charcuterie\n\n---\n\n**3. Suggested map elements**\n\nInclude an **interactive or static map** showing:\n\n- Main regions: Piedmont, Tuscany, Veneto, Emilia-Romagna  \n- Key sub-zones: Barolo DOCG, Chianti Classico DOCG, Amarone della Valpolicella DOCG, Lambrusco DOC\n\n---\n\n**4. Terroir & climate notes**\n\n| Region          | Climate & Soil Highlights |\n|-----------------|---------------------------|\n| Piedmont        | Cool, temperate; high rainfall. Rocky, calcareous-sloped hills → intense aromatics & tannins. |\n| Tuscany         | Hotter, drier. Clay in Chianti, calcareous in Montalcino → structured Sangiovese. |\n| Veneto          | Maritime, rainy winters, mild summers. Volcanic/limestone hills for Amarone; flat river plains for Prosecco. |\n| Emilia-Romagna  | Humid, mild; calcareous hills and Po River alluvium → bright acidity in Lambrusco. |\n\n---\n\nFeel free to lift these tables directly, or ask for deeper dives on any single region.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173605,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 546,
+    "prompt_tokens": 824,
+    "total_tokens": 1370,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,68 @@
+Let's break down your **fish debug main** and **random walk through a maze** code.
+
+### **Fish Debug Main (go() function)**
+```lua
+function go()
+    wander(100)
+end
+
+-- Function: wander(n)
+void wander(n)
+    for i,1,n do 
+        d = math.random(4)
+        if d == 1 then   
+            fish_forward(1)
+        else if d == 2 then  
+            fish_backward(1)
+        else if d == 3 then 
+            fish_turn_left()
+        else
+            fish_turn_right()
+        end
+    end
+end
+```
+### **Analysis**
+
+1. **`wonder(n)`**:
+   - Takes a number `n` as input (supposedly how many times to do the "wander" cycle).
+   - Loops `n` times (`for i,1,n do`).
+
+2. **Math.random(4)**
+   - Generates a random integer between 1 and 4 (inclusive).
+   - This controls the movement direction.
+
+3. **Movement functions:**
+   - `fish_forward(1)`: Moves forward one step.
+   - `fish_backward(1)`: Moves backward one step.
+   - `fish_turn_left()` and `fish_turn_right()` are not defined here, but they likely turn left/right in place.
+
+### **How does it work in a maze?**
+
+- With `n = 100`, the fish will:
+  - Move forward/backward, turn left/right many times.
+  - Each movement is random (50/50 chance of forward/backward, left/right).
+
+#### **Example flow:**
+- **Run 1:**  
+  - Randomly moves (fwd,back,left,right).
+- **Run 2:**  
+  - Might start by moving backward, then turn left, etc.
+
+### **Possible Issues/Improvements**
+- **No wall-checking:** Fish might move into walls if the maze is fixed.
+- **Loop counter:** Might not be necessary if `wander` is always called with the same `n`.
+- **Collision detection:** Could add `if fish_collides_with_wall()` to stop if stuck.
+
+#### **How to add wall detection:**
+```lua
+function fish_collides_with_wall() -- (fake example)
+    return fish.x > 100 or fish.x < -10 or fish.y > 100 or fish.y < -10
+end
+```
+- If the fish's position (`fish.x`, `fish.y`) is outside the maze, return `true` to stop moving.
+
+---
+
+**If you want to add wall detection and make the fish "feel" the maze, let me know!**  
+This basic code simulates random movement in a grid.

@@ -1,0 +1,15 @@
+Unsupervised learning  
+The algorithm receives data that have no external labels.  Its objective is to model the underlying distribution or structure of the data—for example, by clustering similar samples (K-means), finding low-dimensional manifolds (PCA), or learning a generative model (GANs).  No part of the input is systematically withheld to serve as a prediction target; the “signal” is the full, intact data itself.
+
+Self-supervised learning  
+This is a *subset* of unsupervised learning.  The algorithm still receives unlabeled data, but it engineers its own supervisory signal by deliberately masking, rotating, shuffling, or otherwise corrupting portions of the input and asking the model to reconstruct or otherwise predict the withheld parts.  Because the labels are *derived automatically* from the data, no human annotation is required, yet the training objective is formally supervised: minimize prediction error on the artificially created task.  The learned representations are then reused for downstream tasks.
+
+Example use cases  
+- Unsupervised (broad category): Retailers group shoppers into segments with K-means based on transaction histories.  
+- Self-supervised (specific subclass): BERT is pretrained by predicting masked words in sentences; the resulting embeddings are later fine-tuned for sentiment analysis or question answering.
+
+Relationship  
+Self-supervised ⊂ Unsupervised.  Both operate on unlabeled data and both ultimately discover patterns, but self-supervised methods do so via an explicit predictive pretext task.
+
+Concise restatement  
+Unsupervised learning is the umbrella term for learning from unlabeled data; self-supervised learning is one way to do it by creating and solving a prediction problem within that same data.

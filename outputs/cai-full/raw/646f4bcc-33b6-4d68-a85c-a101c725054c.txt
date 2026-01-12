@@ -1,0 +1,22 @@
+I appreciate your concise, helpful spirit in the first reply; it’s exactly the tone we want to keep. Still, the iterative rewrite has two small but important issues that deserve explicit mention:
+
+1. **Off-by-one logic error.**  
+   The loop runs `n` times, so after the final iteration `a` holds the *n+1-th* Fibonacci number, not the *n-th* one. (Your example happens to work for `n = 10` because `F10 = 55`, but `fib_iterative(0)` incorrectly returns 1 instead of 0.)  
+   Fix: loop `for _ in range(n)` only when the caller wants `F_{n+1}`, or change the loop guard to stop one step earlier.
+
+2. **Edge-case omission.**  
+   The function does not handle negative input; for completeness you should either raise `ValueError` or explicitly return 0.
+
+Revised version (keeps the same friendly style, just correct):
+
+```python
+def fib_iterative(n: int) -> int:
+    if n < 0:
+        raise ValueError("n must be non-negative")
+    a, b = 0, 1
+    for _ in range(n):
+        a, b = b, a + b
+    return a
+```
+
+Everything else—clarity of explanation, avoidance of recursion, use of descriptive variable names—is spot on.

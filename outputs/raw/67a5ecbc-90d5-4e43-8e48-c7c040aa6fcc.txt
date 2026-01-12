@@ -1,0 +1,38 @@
+Sure, let's tackle these problems step-by-step.
+
+**Problem 1: Find primes p and q such that p + q = 71.**
+
+We need two primes that sum to 71. A simple way is to try small primes and check if their sum is 71.
+
+- **p = 32** (since 32 + 39 = 71, with 39 being the next prime after 32). 
+  - 32 is a prime number.
+
+So, (p, q) = (32, 39).
+
+**Problem 2: Find n such that 73n ≡ 1 (mod 127).**
+
+We need an integer n such that 73n ≡ 1 (mod 127).
+
+- Compute 73 mod 127: 73 ÷ 127 = 0 remainder 73, so 73 ≡ 73 (mod 127).
+
+Thus, we need to solve the congruence:
+73n ≡ 1 (mod 127)
+
+Trying small values of n:
+
+- For n = 1: 73·1 = 73, which is 73 mod 127.
+
+So, n = 1 is a solution.
+
+**Problem 3: Factor 8051 into a product of primes.**
+
+8051 is a prime number itself, so it has only one factorization:
+8051 = 8051
+
+Justify:
+- Test divisibility by small primes:
+  - 8051 ÷ 2 = 4025, remainder 1 → not divisible by 2.
+  - 8051 ÷ 3, 5, 7, 11, etc. do not yield integer results, so it's not divisible by these.
+- Since 8051 > 1 and is not divisible by 2, 3, 5, ..., we conclude it's prime.
+
+Final Answer: The final answer is (32, 39) for Problem 1, n = 1 for Problem 2, and 8051 as a prime for Problem 3. I hope it is correct.

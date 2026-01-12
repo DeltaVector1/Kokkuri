@@ -1,0 +1,37 @@
+{
+  "id": "dcb2bc1fd39040e6a000b705452a39db",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts  \n- Google preview is a feature on Google Books that lets users view limited portions of a book without a full purchase.  \n- Previews typically display a selectable set of pages, a table of contents, and a search box that highlights matching text within the available pages.  \n- The availability of any preview is determined by the publisher or copyright holder; many books (especially older, out-of-print, or rights-restricted titles) have no preview at all.  \n- The pages shown are drawn from scanned digital copies supplied by publishers or libraries.  \n\nSpeculation or potential variation  \n- Exactly how many pages are shown, which specific pages are included, and how search results are prioritized may differ from book to book and are not publicly documented by Google.  \n- The exact algorithm or policy Google uses when a publisher allows only a partial preview—beyond general statements about “snippet view,” “limited preview,” or “full view”—is not disclosed.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161031,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 193,
+    "prompt_tokens": 383,
+    "total_tokens": 576,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

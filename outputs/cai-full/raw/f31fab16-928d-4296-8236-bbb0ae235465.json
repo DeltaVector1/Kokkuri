@@ -1,0 +1,37 @@
+{
+  "id": "8da73e2649b54295b557ddd374c02f7c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Your biography is engaging and captures the big picture well, but it contains several factual missteps that deserve a clear, friendly fix:\n\n1. **Salary**: Washington did **accept** the $25,000 annual presidential salary set by Congress. What he did differently was to have his official expenses paid directly from that sum rather than pocket the remainder, so he ended the two terms with little or no cash left—yet he was technically salaried.\n\n2. **Education**: It’s too neat to say he “was educated at home by private tutors.” Washington spent key teenage years at a small school run by an Anglican clergyman and received only a modest, practical education. The image of tutors in the parlor applies more to his Virginia planter peers than to him.\n\n3. **French and Indian War rank**: He began as a major (1754), became a colonel only in 1758—so saying he “served as a colonel in the Virginia militia” during the war compresses a five-year climb.\n\n4. **Inauguration date**: You wrote 1788; the correct year is 1789. That single digit change is a substantive correction, not a minor quibble.\n\nOnce those points are adjusted, the rest of your account—his military leadership, resignation after 1783, presidency of the Constitutional Convention, and the “Father of His Country” legacy—stands solid.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164708,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 288,
+    "prompt_tokens": 1439,
+    "total_tokens": 1727,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-609055559b8c428bb57afe9b8abf5fa7",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Summarizing text can be a great way to quickly understand the main points of a longer document. There are several tools and resources available to help with this task.\n\nOne popular option is **SummarizeBot** (summarize.bot), a free online service that summarizes text by identifying key sentences and combining them into a shorter version. It works well for articles, reports, and even long emails.\n\nAnother useful tool is **TextSum** (https://textsum.com/), which uses natural language processing to extract the most important sentences and paragraphs from your text. You can set the level of summary (brief, standard, or detailed) to control how condensed the output is.\n\nFor more advanced needs, there's **Microsoft Azure Text Analytics** (https://azure.microsoft.com/en-us/services/cognitive-services/text-analytics/). This API can generate summaries, but it's more technical to use and requires some coding knowledge.\n\nIf you prefer a desktop solution, **SummarizeBot** and **TextSum** both have browser extensions (such as Google Chrome plugins) that make summarizing web content quick and easy.\n\nAs for resources, you might also explore **SummarizeIt** (summarizeit.co), a paid tool with a free trial that offers both web and desktop versions. It's known for its ability to handle a wide variety of text types.\n\nLastly, if you're working with academic or technical papers, tools like **AbstractExtractor** (https://www.abstractextractor.org/) can help focus on the key findings of a research article.\n\nMost of these tools work best with English text, but some, like TextSum, support other languages with varying degrees of accuracy. Let me know if you need help deciding which one suits your specific needs!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109307,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 359,
+    "prompt_tokens": 42,
+    "total_tokens": 401,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

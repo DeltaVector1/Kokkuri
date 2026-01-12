@@ -1,0 +1,90 @@
+Sure, here is a basic implementation of what you described:
+
+1. HTML form:
+```html
+<form id="form">
+  <label for="firstName">First Name:</label>
+  <input type="text" id="firstName" name="firstName" required>
+  <br>
+  <label for="listName">List Name:</label>
+  <input type="text" id="listName" name="listName" required>
+  <br>
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" required>
+  <br>
+  <button type="submit">Submit</button>
+</form>
+```
+
+2. PHP script for handling the form submission:
+```php
+<?php
+$host = 'localhost';
+$db_username = 'username';
+$db_password = 'password';
+$db_name = 'your_database_name';
+
+$conn = new mysqli($host, $db_username, $db_password, $db_name);
+
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+
+$first_name = $_POST['firstName'];
+$list_name = $_POST['listName'];
+$email = $_POST['email'];
+
+$stmt = $conn->prepare("INSERT INTO submissions (first_name, list_name, email) VALUES (?, ?, ?)");
+$stmt->bind_param('sss', $first_name, $list_name, $email);
+
+if (!$stmt->execute()) {
+    die("Error: " . $stmt->error);
+}
+
+$stmt->close();
+
+header("Location: thank_you.php");
+
+$conn->close();
+?>
+```
+
+3. "Thank you" page:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Thank You</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+      margin: 50px;
+      text-align: center;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    .message {
+      font-size: 18px;
+      line-height: 1.5;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <h1>Thank you for your submission!</h1>
+  <div class="message">Your data has been saved.</div>
+  <a href="index.php">Back to the form</a>
+</body>
+</html>
+```
+
+### Explanation:
+- **HTML**: Simple form with three fields and a submit button.
+- **PHP**: Connects to the MySQL database, prepares an INSERT statement, binds the form data, and executes it. If successful, redirects to the thank you page.
+- **Redirect**: Uses a simple header to send the user to `thank_you.php`.
+- **Thank you page**: Basic layout with centered text and a back-link to the form.
+
+Let me know if you need additional features or want this to be more interactive!

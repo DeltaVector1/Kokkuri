@@ -1,0 +1,37 @@
+{
+  "id": "7ecdc505ae944e5285a17a3d2011150d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Your reply is fine, but it’s a little repetitive. You say “most recent Super Bowl” three times and “Kansas City Chiefs” more often than needed. Trim those repeats. Also, the Chiefs’ first championship was in 1970 (Super Bowl IV), not 2020—you meant their first win with Mahomes. Fix that date. Otherwise the facts are correct.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160374,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 352,
+    "total_tokens": 431,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

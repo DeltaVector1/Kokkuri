@@ -1,0 +1,37 @@
+{
+  "id": "d6dab0d952604a608d5423531a343444",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Below is a concise roadmap you can follow from absolute beginner to job-ready Full-Stack developer, followed by a deeper dive into each step.\n\n---\n\n## 🎯 30-Second Roadmap (Copy-paste this!)\n1. **Weeks 1-2**: HTML ➕ CSS ➕ Git basics  \n2. **Weeks 3-6**: Vanilla JavaScript, Node.js basics, SQL  \n3. **Month 2**: Pick **React** (front-end) + **Express** (back-end)  \n4. **Month 3**: Build & deploy **1 CRUD project** (e.g., task manager)  \n5. **Month 4**: Add **auth**, **testing**, and **cloud deploy** (Render, Vercel, or Heroku)  \n6. **Ongoing**: Portfolio site, open-source PRs, mock interviews\n\n---\n\n## 📚 Detailed Learning Path\n\n### 1. Foundations (Weeks 1-2)\n| Skill       | What to Learn First                               | Free Resource           |\n|-------------|---------------------------------------------------|-------------------------|\n| HTML        | Semantic tags, forms, accessibility                 | MDN “HTML Basics”       |\n| CSS         | Flexbox, Grid, media-queries                      | Flexbox Froggy          |\n| Git         | `init`, `add`, `commit`, `push`, branching        | GitHub Hello-World      |\n\n### 2. Core JavaScript (Weeks 3-6)\n- **Syntax**: ES6+ (`let/const`, arrow functions, destructuring, modules)  \n- **Browser APIs**: DOM, `fetch`, localStorage  \n- **Node.js**: `npm`, `package.json`, `fs`, `http` module  \n- **SQL**: `SELECT`, `INSERT`, `UPDATE`, `DELETE` with PostgreSQL\n\n> 💡 Goal: Create a tiny CLI to-do app that writes to a local PostgreSQL database.\n\n### 3. Front-End Framework (Month 2)\nPick **ONE** and stick with it for at least three projects.\n\n| Framework | Why it’s great for beginners                | Quick-start |\n|-----------|---------------------------------------------|-------------|\n| React     | Huge job market, tons of tutorials          | Vite + React template |\n| Vue       | Gentle learning curve, excellent docs       | Vue CLI     |\n| Angular   | Enterprise-grade, more boilerplate          | Angular CLI |\n\n### 4. Back-End & APIs (Month 2 continued)\n- **Express** (Node) or **FastAPI** (Python) for REST endpoints  \n- CRUD routes (`GET /items`, `POST /items`, etc.)  \n- Environment variables (.env), error handling, validation\n\n> 🧪 Practice: Expose the to-do data as JSON endpoints and connect your React front-end.\n\n### 5. Databases Deep-Dive\n| Type   | When to Use                     | Example Tech     |\n|--------|----------------------------------|------------------|\n| SQL    | Relational data, ACID needs      | PostgreSQL       |\n| NoSQL  | Flexible schema, scale-first     | MongoDB (Mongoose ODM) |\n| Cache  | Speed up reads, sessions         | Redis            |\n\n### 6. Deployment & DevOps Lite\n- **Static front-end**: Vercel, Netlify, or GitHub Pages  \n- **API + DB**: Render (free PostgreSQL), Railway, or Fly.io  \n- **CI/CD**: GitHub Actions auto-deploy on push\n\n### 7. Extras that Make You Stand Out\n| Topic        | One-line “why”                         | Starter Tutorial |\n|--------------|----------------------------------------|------------------|\n| Testing      | Confidence when you refactor           | Jest + React Testing Library |\n| Auth         | Every app needs login                  | NextAuth.js (React) |\n| TypeScript   | Fewer runtime bugs                     | “TypeScript for JS devs” on YouTube |\n| Docker       | “It works on my machine” no more       | Node + Postgres docker-compose example |\n\n---\n\n## 🔁 Learning Habits\n- **1-hour rule**: Code at least 1 h/day, even if you’re stuck.  \n- **Rubber-duck debugging**: Explain your bug out loud to a toy duck.  \n- **Show your work**: Tweet or blog each tiny milestone—great for accountability.\n\n---\n\n## 🚀 Starter Project Ideas (Pick one)\n1. **URL shortener** (Node + React + PostgreSQL)  \n2. **Recipe sharing app** (FastAPI + Vue + MongoDB)  \n3. **Clone a popular site**: Hacker News, Trello, or Spotify (just UI)\n\n---\n\n### Next Step\nPick your first project from above and open a GitHub repo today. Commit something—even a README—before you go to bed.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170199,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 997,
+    "prompt_tokens": 803,
+    "total_tokens": 1800,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

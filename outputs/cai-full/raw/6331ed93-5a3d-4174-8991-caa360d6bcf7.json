@@ -1,0 +1,37 @@
+{
+  "id": "5a90b61a00e94828a9ad240b77c1e04a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Warmly, but plainly: the last paragraph is simply wrong. John Masefield never received the Nobel Prize in Literature. Sinclair Lewis won it in 1930, and the first English-speaking laureate after Kipling (1907) was actually W. B. Yeats in 1923. Stating otherwise as a bald fact misleads the reader, no matter how courteous the tone.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170739,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 650,
+    "total_tokens": 733,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

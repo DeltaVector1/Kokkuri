@@ -1,0 +1,37 @@
+{
+  "id": "b0cacfcbf0094e259d8ef5b78f5ad0b9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I appreciate the enthusiasm, but your reply adds almost no value.  \nIt repeats the six steps I already wrote, swaps “print statements” for “debugging with a microscope,” and then tacks on “write docs” and “don’t forget patience”—both obvious and already implicit.  \nIf the goal is to help, the bulk of your text should stop paraphrasing me and start offering *new* insight: e.g., concrete debugging tactics beyond prints (logging levels, watchpoints, bisecting commits), or examples of lightweight unit-test frameworks.  \nOtherwise, the feedback amounts to polite filler rather than useful guidance.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157777,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 128,
+    "prompt_tokens": 751,
+    "total_tokens": 879,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

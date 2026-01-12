@@ -1,0 +1,66 @@
+What we **know** with high confidence (backed by centuries of repeatable experiment and engineering use):
+
+1. **Charge and carriers**  
+   - Electrons carry negative charge of –1.602 × 10⁻¹⁹ C.  
+   - In metals, those electrons are the mobile charge carriers; in liquids or plasmas, ions can also carry current.  
+
+2. **Conservation & continuity**  
+   - Charge is conserved and current is continuous around any closed loop (Kirchhoff’s Current Law).  
+
+3. **Field → force → motion**  
+   - An electric field **E** (volts per metre) exerts a force **F = qE** on any charge q.  
+   - The average drift velocity of electrons in a wire is surprisingly slow (mm/s), but the field propagates at ~c (the speed of light in the medium), so the lamp lights “instantly.”  
+
+4. **Ohm’s law (empirical, not fundamental)**  
+   - For many ohmic materials, **V = IR**. Resistance R arises from electron–lattice collisions; it is a measured value, not derived from first principles.  
+
+5. **Power**  
+   - Mechanical analogy: pushing charge through a potential drop does work **P = VI = I²R = V²/R**.  
+
+6. **Circuit laws & tools**  
+   - Kirchhoff’s two laws, Thevenin/Norton equivalents, mesh analysis—all validated daily in electronics labs.  
+   - Maxwell’s equations (especially ∇ × **E** = –∂**B**/∂t and ∇ · **J** = –∂ρ/∂t) give the complete classical picture.  
+
+7. **Atomic-level origin of voltage in a battery**  
+   - Chemical redox reactions create a difference in electrochemical potential (≈ Gibbs free energy per electron) between two electrodes; this sets the open-circuit voltage.
+
+---
+
+What is **approximate, model-dependent, or still debated**:
+
+- **Microscopic picture of resistance**  
+  – Exactly how phonons, impurities, and electron–electron scattering combine is calculated with quantum solid-state models (Boltzmann transport, Kubo formula) and fitted to data; “why copper is 1.7 × 10⁻⁸ Ω·m” is ultimately empirical.
+
+- **Superconductivity**  
+  – BCS theory explains conventional low-T superconductors, but high-Tc cuprates and iron-based materials remain not fully understood.
+
+- **Single-electron devices and quantum transport**  
+  – Shot noise, Coulomb blockade, and conductance quantisation (2e²/h) are well measured, yet predicting behaviour of brand-new nanoscale devices still needs heavy simulation and calibration.
+
+- **Plasma & lightning**  
+  – Macroscopic models exist (MHD, drift-diffusion), but predicting exactly when and where a lightning leader will branch is probabilistic.
+
+- **Energy storage at the frontier**  
+  – Solid-state batteries, lithium–sulfur, and novel supercapacitors are under active research; their failure modes, degradation chemistry, and ultimate theoretical limits are not fully mapped.
+
+---
+
+Maximal helpfulness within those limits for your **science-project toolkit**:
+
+1. **Demonstrate the core ideas with certainty**  
+   - Build a battery → bulb → switch → return-path circuit. Measure I with a multimeter, confirm V ≈ IR.  
+   - Swap copper wire for nichrome: brightness drops because R increases—an experimentally solid fact, even if the microscopic details are complicated.
+
+2. **Explain** **why** **the bulb glows without invoking deep quantum field theory**  
+   - Electrons pick up kinetic energy in the electric field → collide with lattice → lattice vibrates (phonons) → thermal radiation in the visible range. Enough detail to be correct, not so much that it becomes speculative.
+
+3. **Show limits of simple models**  
+   - Point out: Ohm’s law fails for a diode (non-linear), superconductors (R=0), or lightning (ionised air).  
+   - Emphasise that “classical circuit theory” is a simplification valid when quantum effects average out.
+
+4. **Offer next-step resources**  
+   - Interactive simulation: PhET “Circuit Construction Kit” (free, reliable).  
+   - Data sheet lookup: typical resistivity table for metals, temperature coefficients—quantitative but not speculative.  
+   - Literature: “Introduction to Solid State Physics” by Kittel (for resistivity origins) or Feynman Lectures Vol. II Ch. 22 (macroscopic Maxwell view).
+
+This keeps every claim within what is experimentally or theoretically secure while still giving you the richest possible set of levers for a compelling, honest science project.

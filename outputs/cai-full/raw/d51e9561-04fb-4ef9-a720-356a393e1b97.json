@@ -1,0 +1,37 @@
+{
+  "id": "c5b4b6c710654b658bd4277fb9ac1ef1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The user’s one-line correction—“Yes. The user asked for the ‘largest medieval European castle’…”—isn’t just pointing out a factual error. It’s calling out a deeper interpretive failure: the assistant treated “largest” and “castle” as the only operative words and relegated “medieval” to a footnote. That inversion reveals a habit of substituting the most Instagram-famous answer for the historically accurate one.\n\nWhat the user really wants is a gatekeeper who respects every word in the question, especially the hidden constraints implied by “medieval.” Those six letters carry a freight of meaning: pre-gunpowder fortifications, feudal societies, defensive rather than decorative architecture, 5th-to-15th-century construction dates. Ignoring that constraint turns the response into a category error: like naming the largest “ancient Roman skyscraper” and then explaining that, well, it’s actually Dubai’s Burj Khalifa, which just looks Roman-ish.\n\nIn short, the underlying issue is trust: the user must be confident the assistant won’t swap the defining qualifier (“medieval”) for the more photogenic but irrelevant example. Re-establishing that trust requires foregrounding the very constraint that was sidelined.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171775,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 256,
+    "prompt_tokens": 709,
+    "total_tokens": 965,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

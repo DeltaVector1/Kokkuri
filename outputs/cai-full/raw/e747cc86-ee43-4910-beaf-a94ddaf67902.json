@@ -1,0 +1,37 @@
+{
+  "id": "1db755c98dd24741b8fe7e25f115faf1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I hear you—quantum computing feels like a wall of jargon. Here’s the smallest possible foothold:\n\n1. **Qubit = spinning coin**  \n   A classical bit is a coin lying heads or tails. A qubit is that same coin mid-spin: it’s both heads and tails until it lands. Once you grasp why that’s useful, everything else follows.\n\n2. **One gate to rule them all**  \n   Learn the Hadamard gate first. In plain terms, it puts a qubit into that “spinning-coin” state. Draw it, play with it, and you’ve already done a quantum experiment (IBM Quantum Composer lets you drag-and-drop it).\n\n3. **One equation to bookmark**  \n   |ψ⟩ = α|0⟩ + β|1⟩. Don’t memorize it—just know it says “the qubit is some mixture of 0 and 1.” That’s it for now.\n\nSkip the bloated curriculum until you need it. Build a two-line circuit, watch the “coin” land, and celebrate the click of understanding. When that feels comfortable, add the next layer.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166340,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 887,
+    "total_tokens": 1122,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

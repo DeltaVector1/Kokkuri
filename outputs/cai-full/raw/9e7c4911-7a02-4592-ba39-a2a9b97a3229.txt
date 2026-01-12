@@ -1,0 +1,39 @@
+I appreciate you pointing that out. Let’s walk through the code again, this time with a critical eye.
+
+1. The helper function itself is fine for non-negative lists:
+   ```python
+   def find_maximum(lst):
+       max_val = 0
+       for i in lst:
+           if i > max_val:
+               max_val = i
+       return max_val
+   ```
+
+2. The bug is *after* the function returns:
+   ```python
+   nums = [5, 2, 9, 1, 7]
+   biggest = find_maximum(nums)
+   print(f'The maximum value is: {max_val}')     # <- ERROR
+   ```
+   `max_val` is a **local** variable that exists only inside `find_maximum`.  
+   Trying to access it in the global scope raises a `NameError: name 'max_val' is not defined`.
+
+   The correct variable to print is the one you *captured the return value in*:
+   ```python
+   print(f'The maximum value is: {biggest}')
+   ```
+
+3. Additionally, initialising `max_val` to 0 works only if the list is guaranteed to contain non-negative numbers (or at least one non-negative). For a list like `[-3, -8, -1]`, the function would incorrectly return `0`. A safer starting value is the first element of the list:
+   ```python
+   def find_maximum(lst):
+       if not lst:
+           raise ValueError("Empty list has no maximum")
+       max_val = lst[0]
+       for i in lst[1:]:
+           if i > max_val:
+               max_val = i
+       return max_val
+   ```
+
+With these two fixes—using the correct variable name and guarding against negative-only or empty lists—the program truly “works as expected.”

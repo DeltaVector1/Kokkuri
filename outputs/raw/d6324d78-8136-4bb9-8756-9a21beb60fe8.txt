@@ -1,0 +1,91 @@
+Sure, let's break down how these config files are used in the training and evaluation of the Flan T5 model.
+
+### 1. DWC_T5_COMMON_CONFIG
+This is a common configuration file used by various tasks and models in the Flan repository. It specifies **global settings** that are shared across different configurations. 
+
+- **Batch Size and Number of Workers**
+  - Defines how many samples are processed together (e.g., `batch_size=16`) and how many such batches are processed in parallel (`num_workers`). This directly impacts computational speed and memory usage.
+  - Example:
+    ```python
+    batch_size: 16
+    num_workers: 8
+    ```
+
+- **Logging and Metrics**
+  - Specifies where to log training progress (e.g., `workdir`) and which metrics to track (loss, accuracy, etc.).
+  - Example:
+    ```yaml
+    workdir: /path/to/logs
+    metrics: ['loss', 'accuracy']
+    ```
+
+- **Optimizer and Learning Rate Schedules**
+  - Defines the optimizer (e.g., Adam, `optimizer: Adam`) and learning rate (e.g., cosine decay, `learning_rate: 0.001`).
+
+### 2. DWC_BASE_PARAMS
+This config file **overrides or fine-tunes common settings** from `DWC_T5_COMMON_CONFIG` for a specific task or model. It's used for **base configurations**.
+
+- **Task-Specific Settings**
+  - For Flan T5, this might include:
+    - **Input and Output Field Sizes**: Adjusts the dimensions of the token embedding layers to match the dataset's vocabulary (e.g., `embedding_size: 768`).
+    - **Model Architecture**: Changes the number of layers, heads, or attention mechanisms (e.g., `transformer_layers: 12`).
+
+- **Learning Rate Warmup**
+  - Defines how much of the learning rate schedule is used for the warmup phase (e.g., `warmup_steps: 1000`).
+  - Example:
+    ```yaml
+    learning_rate: 0.0001
+    warmup_steps: 1000
+    ```
+
+- **Loss Function and Metrics**
+  - Can specify a custom loss function (e.g., CrossEntropyLoss) or additional metrics to track (e.g., `metrics: ['f1', 'precision']`).
+
+### 3. DWC_FINETUNED_EVAL_CONFIG
+This config is **used during evaluation**, especially when fine-tuning a pre-trained model (e.g., BERT, RoBERTa) on a specific task.
+- **Input Preprocessing**
+  - Defines how the input data is tokenized (e.g., `tokenizer: 'sentence-transformer'`) and where to load the tokenizer's models (e.g., `tokenizer_path: /path/to/model`).
+  - Example:
+    ```yaml
+    tokenizer: sentence-transformer
+    tokenizer_path: /checkpoints/sentence-transformer
+    ```
+
+- **Evaluation Metrics**
+  - Specifies which metrics to report during evaluation (e.g., `metrics: ['accuracy', 'f1_score']`) and how to format output (as text, JSON, etc.).
+  - Example:
+    ```yaml
+    metrics: ['accuracy', 'f1_score']
+    result_format: text
+    ```
+
+### How They Interact During Training and Evaluation
+1. **Training:**
+   - You start with `DWC_T5_COMMON_CONFIG` for basic setup (batch size, logging, etc.).
+   - Override or extend with `DWC_BASE_PARAMS` for task-specific changes (embedding size, layers, learning rate).
+   - During training, Flan loads these configs and applies them step-by-step.
+
+2. **Evaluation:**
+   - Use `DWC_FINETUNED_EVAL_CONFIG` for fine-tuning a pre-trained model (e.g., w/ RoBERTa).
+   - This config controls how input data is tokenized, metrics are computed, and results are formatted.
+
+**Example Flow:**
+```yaml
+# DWC_T5_COMMON_CONFIG
+batch_size: 16
+num_workers: 8
+workdir: /logs
+metrics: ['loss', 'accuracy']
+
+# DWC_BASE_PARAMS
+embedding_size: 768   # Adjusts Flan's input representation
+learning_rate: 0.0001
+warmup_steps: 1000
+
+# DWC_FINETUNED_EVAL_CONFIG
+tokenizer: sentence-transformer
+tokenizer_path: /checkpoints/sentence-transformer
+results: json
+```
+
+In summary, each config file extends the previous, providing more granular control over **how** the model is trained or evaluated, while the common config sets the **basic infrastructure**.

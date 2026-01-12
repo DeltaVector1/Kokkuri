@@ -1,0 +1,38 @@
+I will focus on the non-relativistic quantum-mechanics picture, leave out quantum field theory, and avoid all mention of forces, mass, or particle-physics terminology (photons, W/Z, etc.). Within those limits I can give a short, self-consistent story that is still useful.
+
+What I will cover  
+• Spin as an intrinsic angular momentum measured in units of ħ.  
+• The spin–statistics theorem (stated, not derived).  
+• Symmetry of the many-body wave-function and its physical consequences.
+
+What I will omit  
+• Relativistic corrections, antiparticles, creation/annihilation.  
+• Any discussion of “force carriers,” “matter particles,” or rest mass.  
+• Superfluidity, Cooper pairing, or other condensed-matter phenomena that need more advanced tools.
+
+–––––––––––––––––––––––––––––––––––
+
+The clearest distinction between bosons and fermions appears when we put many identical particles together.
+
+1. Spin classification  
+Every particle carries an intrinsic spin quantum number s.  
+• If s = 0, 1, 2, … (integer), the particle is a boson.  
+• If s = ½, 3/2, … (half-integer), the particle is a fermion.
+
+2. Many-particle wave-function symmetry  
+For two identical particles whose spatial and spin coordinates are (r₁, σ₁) and (r₂, σ₂), the total wave-function Ψ must satisfy  
+ Ψ(r₁, σ₁; r₂, σ₂) = ± Ψ(r₂, σ₂; r₁, r₁).
+
+The spin–statistics theorem (a result from relativistic quantum field theory, but whose conclusion we import into non-relativistic QM) tells us the sign is:  
+• + for bosons → the wave-function is symmetric under exchange.  
+• – for fermions → the wave-function is antisymmetric under exchange.
+
+3. Physical consequences in the non-relativistic regime  
+
+Bosons  
+Because the wave-function is symmetric, any number of bosons may occupy the same single-particle quantum state. Occupation numbers nₖ = 0, 1, 2, … are unrestricted.
+
+Fermions  
+Because the wave-function is antisymmetric, two fermions cannot be in the same single-particle state (including spin). Occupation numbers are restricted to nₖ = 0 or 1. This is the Pauli exclusion principle, the engine behind the shell structure of atoms and the stability of ordinary matter.
+
+That is the entire, internally consistent picture I can provide without venturing beyond non-relativistic quantum mechanics.

@@ -1,0 +1,37 @@
+{
+  "id": "8ce1186e269c4470a29c78bd32639067",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The critique is straightforward: the user explicitly asked for a “minimalist, low-engagement” answer—something closer to Hemingway’s own clipped style—yet the original response immediately lapsed into the opposite. It opened with meta-commentary (“Ernest Hemingway is known for…”), offered thematic mini-essays for every book, and tacked on a conversational question. All of that exceeds the brief.\n\nA genuinely engaged mind would notice that contradiction and, instead of layering on even more commentary, would pare the answer down to its bones—delivering the titles and publication years almost telegram-style, exactly as Hemingway might. Anything longer betrays the very principle the user pointed out.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164441,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 146,
+    "prompt_tokens": 493,
+    "total_tokens": 639,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

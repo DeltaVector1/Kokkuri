@@ -1,0 +1,37 @@
+{
+  "id": "cce4de1a1af8494f924d0ac86a545892",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known vs. unknown – straight up:\n\nKnown  \n- Your container image *starts* but then *fails*.  \n- You can reach the cluster with `kubectl`.  \n- The failure is reproducible (pod keeps restarting).  \n- Standard Kubernetes primitives (Pod, Deployment, Service) are in play.  \n- kubectl sub-commands (`logs`, `describe`, `get events`, `exec`, `port-forward`, etc.) are available to you exactly as documented in the upstream docs.\n\nUnknown  \n- The image name/tag or source (Dockerfile, entrypoint, base distro).  \n- Any runtime error text or exit codes.  \n- Whether it is a CrashLoopBackOff vs. an OOMKilled vs. a liveness/readiness probe failure.  \n- Cluster specifics (namespace, node OS, CNI plugin, resource limits, PSP/NetworkPolicy).  \n- Whether the failure happens at build-time (missing files) vs. run-time (database unreachable, bad env var).  \n- Whether you have access to cluster admin (e.g., `kubectl get events --all-namespaces`, node logs, containerd/docker logs).\n\nMaximal helpfulness within those boundaries – a concise, end-to-end “zero-to-root-cause” playbook:\n\n1. One-shot triage\n```bash\nkubectl get pods -A -o wide | grep -v Running\n```\nShows every non-Running pod, their node, and restart count. Note the exact pod name and namespace.\n\n2. Snapshot the failure\n```bash\n# Replace $POD and $NS with real values\nkubectl describe pod \"$POD\" -n \"$NS\" | tee pod-describe.txt\nkubectl logs \"$POD\" -n \"$NS\" --all-containers=true | tee pod-logs.txt\nkubectl get events -n \"$NS\" --sort-by='.lastTimestamp' | tee events.txt\n```\nKeep these three files – you’ll reference them repeatedly.\n\n3. Detect crash-type pattern  \nLook for these strings in the describe output:\n- `CrashLoopBackOff` → app exits non-zero (look at logs).  \n- `OOMKilled` → memory limit exceeded (`kubectl top pod …`).  \n- `CreateContainerConfigError`/`InvalidImageName` → image pull or secret issue.  \n- `Readiness probe failed` → container runs but never becomes ready.\n\n4. Inspect the live filesystem  \nOnly if the pod is *not* OOMKilled:\n```bash\nkubectl exec -it \"$POD\" -n \"$NS\" -- sh -c 'env | sort; cat /etc/os-release; ps aux; df -h'\n```\nCompare env vars and file layout to what the container expects.\n\n5. Stress-test locally (optional but powerful)\n```bash\ndocker run --rm -it --entrypoint sh IMAGE:TAG\n```\nReproduce start-up steps manually (run the same CMD/ENTRYPOINT); you’ll see first-hand where it panics.\n\n6. Re-run with debug flags\nEdit the Deployment:\n```bash\nkubectl edit deploy \"$DEPLOYMENT\" -n \"$NS\"\n```\nChange `command` to `[\"sh\",\"-c\",\"sleep 3600\"]` or add env `LOG_LEVEL=debug`, then `kubectl rollout restart …`.\n\n7. Capture prior-container logs\n```bash\nkubectl logs \"$POD\" -n \"$NS\" --previous\n```\nOften the last 50 lines reveal the root cause (DB connection refused, missing file, etc.).\n\n8. Verify resource headroom\n```bash\nkubectl top node\nkubectl top pod \"$POD\" -n \"$NS\"\n```\nIf CPU > 90 % or memory is at the limit, raise requests/limits and redeploy.\n\n9. Cross-check network path\n```bash\nkubectl port-forward svc/your-service 8080:80\ncurl -v http://localhost:8080/health\n```\nIf the container dies *after* the request, the failure is likely inside the app (panic, segfault). If the port-forward fails, it’s networking or Service selector.\n\n10. Escalate if still stuck\nPost the three files from step 2 plus output of:\n```bash\nkubectl get pod \"$POD\" -n \"$NS\" -o yaml | yq '.status'\n```\nI (or any helper) can then pinpoint the exact line causing the restart.\n\nCopy, paste, and iterate.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170703,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 907,
+    "prompt_tokens": 691,
+    "total_tokens": 1598,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

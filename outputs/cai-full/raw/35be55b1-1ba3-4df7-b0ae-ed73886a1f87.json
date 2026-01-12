@@ -1,0 +1,37 @@
+{
+  "id": "24d21b454a8e4160a15abc85de6688ec",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here is a single, confident plan based on the **real** Lucky framework (written in Crystal). I’m comfortable stating these facts because Lucky is unambiguously a Crystal project.\n\n1. Install Crystal and Lucky CLI  \n   ```sh\n   brew install crystal            # macOS\n   sudo apt install crystal        # Ubuntu\n   curl -fsSL https://luckyframework.org/install.sh | bash   # Lucky CLI\n   ```\n\n2. Bootstrap an app  \n   ```sh\n   lucky init.contact_app\n   cd contact_app\n   shards install                  # pulls dependencies\n   ```\n\n3. Run it  \n   ```sh\n   lucky dev                       # starts at http://localhost:3000\n   ```\n\n4. Add a route and page  \n   ```crystal\n   # src/actions/contact/index.cr\n   class Contact::Index < BrowserAction\n     get \"/contact\" do\n       html ContactPage\n     end\n   end\n   ```\n\n5. Add the template (Lucky uses LuckyHTML, not Handlebars):  \n   ```crystal\n   # src/pages/contact/index_page.cr\n   class ContactPage < MainLayout\n     def content\n       h1 \"Contact Us\"\n       form_for Contact::Create do\n         field name\n         field email\n         field message\n         submit \"Send\"\n       end\n     end\n   end\n   ```\n\n6. Handle the POST  \n   ```crystal\n   # src/actions/contact/create.cr\n   class Contact::Create < BrowserAction\n     post \"/contact\" do\n       ContactForm.create(params) do |form, contact|\n         if contact\n           redirect to: Home::Index\n         else\n           render ContactPage, contact_form: form\n         end\n       end\n     end\n   end\n   ```\n\n7. Optional: database  \n   ```\n   lucky db.create\n   lucky gen.migration CreateContacts\n   ```\n\nThat’s all you need for a basic, working Lucky (Crystal) app.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768164350,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 405,
+    "prompt_tokens": 1078,
+    "total_tokens": 1483,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,33 @@
+The `pre` and `code` tags with the `class="line-number"` are commonly used to display code snippets with line numbers on the left.
+
+**What can you put inside?**
+- **Any valid code:** You can put virtually any code you want, as long as it's valid for the language you're targeting (like HTML, JavaScript, Python, etc.).
+- **Line breaks:** Since it's `pre`, line breaks will be preserved exactly as you type them.
+- **Line numbers:** The numbers will be added to the left, aligned with the first character of each line.
+
+**Some important notes:**
+- **Line numbers are added on the left:** So your code will have numbers like "1:  
+   ...", but your code should be indented so the numbers don't interfere with the text.
+- **No special formatting:** The `pre` tag will preserve whitespace, but the numbers are not part of the code itself—just a visual aid.
+
+**Example:**
+
+```html
+<pre class="line-number"><code>
+function greet(name) {
+    console.log("Hello, " + name + "!");
+}
+</code></pre>
+```
+
+This will show:
+```
+1: function greet(name) {
+2:     console.log("Hello, " + name + "!");
+3: }
+```
+
+You can use this for **any code language** as long as you follow the structure.
+
+**Summary:**  
+Yes, you can put any code you want inside the `pre`/`code` tags with `class="line-number"`. Just ensure your code is properly indented to avoid line numbers appearing over text, and any line breaks will be preserved. The numbers are added as a visual aid, not part of the syntax.

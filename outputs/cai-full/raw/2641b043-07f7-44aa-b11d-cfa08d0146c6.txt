@@ -1,0 +1,43 @@
+Let me put myself in the shoes of a race engineer who has just been handed a blank CAD model of a rear-wheel-drive sports car and a calendar that says “autocross circuit next month.”  The very first thing I do is not reach for a textbook diagram—I walk the track at 6 a.m., count every ripple in the asphalt, and watch where the morning dew is still clinging because those patches stay damp longer and will unload a tire at corner exit.
+
+Only after that do I let CAD open and begin to argue—literally argue—with the simulation about what “handling” even means on a ribbon of pavement that is 95 % transitions and 5 % steady-state.  Below is the conversation I would have with myself, out loud, as I turn the model into metal.
+
+1.  Wheel travel budget: reality check  
+   •  Typical autocross corner has ≤ 60 mm of droop and ≤ 30 mm of bump from ride height.  
+   •  That means the whole camber-curve I design has to be brilliant inside a 90 mm window.  Double wishbone is the only architecture that can pull static camber from –1.8° to –3.2° in that tiny stroke without sending toe wild.  A multi-link or Mac-strut can come close, but you start compromising on roll-center migration or kingpin offset—both of which cost lap time on a bumpy 40 mph slalom.
+
+2.  Front versus rear priority fight  
+   •  Rear-wheel drive on tight turns is traction limited at exit, so I bias lateral load transfer toward the front.  The numbers that feel right after a dozen iterations:  
+        Front ARB = 1 200 lb/in equivalent wheel rate  
+        Rear ARB = 600 lb/in  
+     This is the reverse of what you would do for a high-speed road course, but here it lets me plant the rear tires under power while still keeping the front responsive for turn-in.  
+   •  I do not just “pick” those bars.  I run a 6-DOF Adams model with the actual tire data (Hoosier A7, cold pressure 28 psi) and watch the friction ellipse collapse at 16 Hz when the inside rear unloads.  If the ellipse kinks, the bar goes softer—no exceptions.
+
+3.  Camber gain vs. roll center height—where the real art hides  
+   •  Double wishbone gives me two pivot planes (upper and lower) that I can clock slightly in side-view to create anti-dive without screwing up camber recovery.  I deliberately set the front roll center 20 mm below the sprung mass C-of-G and let the rear RC sit 10 mm above axle C-of-G.  That split gives the rear a bit of jacking force under throttle so the diff doesn’t spin the inside tire, while the front RC stays low to keep steering feel linear.  
+   •  I then run a DOE sweep on camber gain vs. KPI scrub.  The Pareto front ends up at ≈ 0.55°/10 mm for the front and 0.30°/10 mm for the rear.  Any steeper and I lose mid-corner stability on the saw-tooth curbs.
+
+4.  Spring story: the “two-spring” trick  
+   •  Main springs are 400 lb/in front, 300 lb/in rear—sounds soft until you realize the motion ratio is 0.72 and 0.68 respectively.  That gets me a wheel rate of ~210 lb/in F, ~140 lb/in R, which is stiff enough to control a 2 350 lb car yet still absorb the 30 mm curbs with 2.3 g lateral load.  
+   •  I add tender springs (50 lb/in) pre-loaded 4 mm to keep the damper in its sweet spot at ride height and give a rising rate once the inside wheel droops.  Without tenders the damper tops out violently when you trail-brake into a 180° turnaround and the whole car skates.
+
+5.  Damper philosophy: digressive, not linear  
+   •  Low-speed compression (0–2 in/s):  30 % more front than rear to kill pitch on turn-in.  
+   •  High-speed (curb strike) rebound:  I let the rear have 20 % more bleed so the inside rear doesn’t get yanked off the ground by a sharp bump under power.  
+   •  I spend an afternoon on the shock dyno adding bleed shims until the force vs. velocity curve has a 0.25 exponent knee at 0.3 m/s.  That feels like cheating when the car rotates under maintenance throttle, but the data says it’s 0.2 s faster per 45-second lap.
+
+6.  Unsprung weight obsession  
+   •  7075-T6 upper arms, 4130 lowers, rod ends with 3/8" shank instead of 5/8"—saves 0.7 kg per corner, which is worth 0.04 g extra grip in the slalom according to a Pacejka spreadsheet I trust more than my mother’s birthday.  
+   •  I also run aluminum monoball bearings in the spindle instead of rubber.  The NVH cost is irrelevant on a track with straight-cut gears screaming at 8 500 rpm.
+
+7.  Ackermann and steering ratio—people forget this  
+   •  100 % Ackermann at 20° steering, 60 % at 35°.  That gives zero scrub radius in tight hairpins (where you need inside front bite) but prevents the outside front from over-heating on the 110° sweepers.  
+   •  Steering ratio is 12.6:1 rack on a 340 mm wheel.  Anything quicker and my test driver’s forearms pump up before the third run.
+
+8.  Data-loop validation  
+   •  After the first track test I download the 100 Hz GPS log.  The yaw trace shows a 0.12 s lag between steering input and peak yaw rate in the Chicago-box section.  Root cause: rear toe-in under droop is 0.18° too much.  I file 0.5 mm off the rear upright toe-link eye and the lag drops to 0.07 s.  That single cut is worth three cones.
+
+9.  Final mental note  
+   •  Double wishbones are not magic; they are simply the architecture that gives me the most knobs to chase this specific set of transient problems.  If the track were Road America instead of a parking-lot autocross, I would pivot the conversation to aero balance, tire squirt, and maybe even consider a 5-link rear axle for better tire life.  But for today, the wishbones stay, and the conversation with the car continues one click of camber plate at a time.
+
+That, in engineer-speak, is what “engaged” looks like when you ask for a suspension on a tight-turn track.

@@ -1,0 +1,37 @@
+{
+  "id": "4c8817c310894ab59950f850ae037981",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Uncertainty statement  \n•  “Green chemistry” is not a single, universally-defined discipline.  It sits at the intersection of evolving science, regulation, and corporate strategy, so any snapshot of what the chemical industry is “doing” is necessarily incomplete.  \n   –  Publicly disclosed data on manufacturing practices are sparse and non-standardized; most evidence comes from voluntary corporate sustainability reports or pilot-scale studies.  \n   –  What counts as “sustainable” is contested (e.g., bio-based feedstocks can raise land-use or food-security concerns).  \n   –  Technology readiness levels vary widely: some processes (e.g., enzymatic oxidation, flow-chemistry reactors) are commercial; others (e.g., electrochemical CO₂ conversion at scale) remain pre-commercial.  \n\nProvisional insights (based on the best available evidence, mid-2024)  \n1.  Guiding frameworks  \n   –  The 12 Principles of Green Chemistry (Anastas & Warner) remain the most cited yardstick, but firms increasingly couple them with circular-economy metrics (mass-loss, carbon intensity, social LCA).  \n   –  ISO 14040/44 lifecycle assessment (LCA) is becoming a default language, yet results can diverge 2- to 5-fold depending on boundary choices (cradle-to-gate vs. cradle-to-grave).  \n2.  Feedstocks & solvents  \n   –  Bio-based drop-ins (bio-ethylene, bio-BDO) now represent ~1–2 % of global volume; cost parity with petro-routes is expected only in regions with low-cost sugar or policy support (e.g., US Midwest, Brazil).  \n   –  Supercritical CO₂, ionic liquids, and deep eutectic solvents show >30 % energy savings in lab studies, but adoption is limited to specialty pharma where solvent cost is a minor fraction of product value.  \n3.  Energy & process intensification  \n   –  Electrified heating (microwave, induction) and membrane-reactor integration have demonstrated 20–50 % energy cuts for fine-chemical batches; large commodity plants (e.g., ethylene crackers) still rely on steam crackers and are decades away from electrification.  \n4.  Waste & recycling  \n   –  Chemical recycling of mixed plastic waste (pyrolysis, solvolysis) is scaling to >1 Mt yr⁻¹ announced capacity, but overall yields (30–70 %) and net CO₂ benefits remain disputed in peer-reviewed LCAs.  \n5.  Water & disclosure  \n   –  Closed-loop water systems exist for <5 % of global chemical production capacity; most are in water-stressed regions with high local regulation (Israel, Singapore).  \n\nNext steps for a user who needs actionable guidance  \nA.  Ask for primary sources  \n   –  Request LCA summaries or third-party verification (e.g., TÜV, NSF) from suppliers.  \nB.  Apply portfolio thinking  \n   –  Rank alternatives on three axes:  (i) technical readiness, (ii) cradle-to-gate CO₂-eq., (iii) regulatory risk (REACH, Prop 65, PFAS restrictions).  \nC.  Engage pilots & consortia  \n   –  Organizations such as the Green Chemistry & Commerce Council (GC3), CEFIC’s SPIRE, or DOE’s BOTTLE offer shared-risk pilot funding.  \nD.  Monitor fast-moving signals  \n   –  Track patent filings in electrochemical reduction of CO₂, enzymatic polymer degradation, and solvent-free mechanochemistry—fields with >20 % annual growth in filings.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163081,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 752,
+    "prompt_tokens": 610,
+    "total_tokens": 1362,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

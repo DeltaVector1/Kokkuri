@@ -1,0 +1,37 @@
+{
+  "id": "202e2003c9f9441caca4491b872be66b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts (evidence-based):\n- Social media platforms (e.g., Facebook, Twitter/X) are now primary channels for political advertising and fundraising (U.S. FEC filings, 2012-2023).\n- Peer-reviewed studies (e.g., Bail et al., PNAS 2018; Tucker et al., Science 2018) show that exposure to like-minded content increases affective polarization, though effect sizes vary by country.\n- Cambridge Analytica harvested 87 million Facebook profiles in 2014 for micro-targeting (UK ICO report, 2018).\n\nSpeculation/limitations (what remains unsettled):\n- Whether social media causes long-term declines in trust in democratic institutions (longitudinal data are mixed; no causal consensus).\n- Whether misinformation on these platforms changes aggregate vote margins more than other factors such as economic conditions (methodological disagreements in recent meta-analyses).\n- The net effect of algorithmic content curation on overall political knowledge versus ignorance (ongoing RCTs and platform transparency disputes).\n\nThus, any thesis relying on causal claims should be phrased conditionally until stronger evidence emerges.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161415,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 507,
+    "total_tokens": 736,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

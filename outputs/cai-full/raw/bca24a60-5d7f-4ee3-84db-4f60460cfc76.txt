@@ -1,0 +1,31 @@
+Here’s a concise, reliable primality test in Python:
+
+```python
+def is_prime(n: int) -> bool:
+    if n < 2:                        # 0, 1, and negatives are not prime
+        return False
+    if n in (2, 3):                  # 2 and 3 are prime
+        return True
+    if n % 2 == 0:                   # eliminate evens
+        return False
+
+    step = 3
+    while step * step <= n:          # only check odd divisors ≤ √n
+        if n % step == 0:
+            return False
+        step += 2
+    return True
+```
+
+Usage examples:
+
+```python
+>>> is_prime(2)
+True
+>>> is_prime(15)
+False
+>>> is_prime(97)
+True
+```
+
+This runs in O(√n) time, which is efficient for ordinary sizes.

@@ -1,0 +1,28 @@
+Here’s a leaner version that fixes the two main issues:
+
+```cpp
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    int n;
+    cout << "Enter a positive integer: ";
+    cin >> n;
+
+    // Check up to √n
+    for (int i = 2; i <= sqrt(n); ++i) {
+        if (n % i == 0) {
+            cout << n << " is not a prime number\n";
+            return 0;
+        }
+    }
+
+    cout << n << " is a prime number\n";
+    return 0;
+}
+```
+
+Key points:  
+- Stop at √n instead of n/2.  
+- Remove the extra `isPrime` flag—just return early when a factor is found.

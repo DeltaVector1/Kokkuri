@@ -1,0 +1,37 @@
+{
+  "id": "a7919e94f5bb45139a69f29db3514cde",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The function projects how much you’ll save by age 65 if you set aside `pct %` of your salary each year, assuming 2 % annual raises.\n\n```python\nyears = 65 - age\nratio = pct / 100\ntotal = 0\n\nfor _ in range(years):\n    salary *= 1.02\n    total += salary * ratio\n\nreturn int(total)\n```\n\nExample: `retirement(40, 50000, 5)` → 40150",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159393,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 1097,
+    "total_tokens": 1199,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

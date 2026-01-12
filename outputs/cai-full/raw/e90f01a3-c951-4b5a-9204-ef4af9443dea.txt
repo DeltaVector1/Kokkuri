@@ -1,0 +1,73 @@
+Here is a focused, critical review in the spirit of a real code examiner.
+
+1. **Immediate crash on non-numeric input**  
+   The line  
+   ```python
+   player = int(input("Enter your choice (1-4): "))
+   ```  
+   will raise `ValueError` if the user types anything that is not an integer literal (e.g., `abc`, `5.3`, or just hits Enter). The surrounding code has no `try/except`, so the entire program dies and the user is dropped back to the shell. This is the single most serious flaw.
+
+2. **User is never shown their own choice in words**  
+   The print statement  
+   ```python
+   print(f"\nYou chose {player}, computer chose {computer_choice}.\n")
+   ```  
+   displays `1`, `2`, or `3` for the human, but the computer’s choice is spelled out (`Rock`, `Paper`, `Scissors`). It is inconsistent and unhelpful. Map the player’s number to a word as well.
+
+3. **Logic duplication / magic numbers**  
+   You manually translate `1 → Rock`, `2 → Paper`, `3 → Scissors` twice—once for the computer and once implicitly for the player. A single dictionary or list removes repetition and eliminates the risk of the two translations drifting out of sync.
+
+4. **Quit branch could be clearer**  
+   After printing `"Thanks for playing!"` you immediately `break`. That is fine, but if you ever extend the loop (e.g., add stats) you may forget that the message is the last thing the user sees. Consider separating the farewell message from the loop-exit logic.
+
+5. **Minor style / maintainability**  
+   - No shebang or module guard (`if __name__ == "__main__":`)—acceptable for a throw-away script but not idiomatic.  
+   - No docstrings or comments explaining the win conditions; a reader must reverse-engineer them from the `elif` chain.  
+   - The loop body is ~40 lines long; extracting a `get_player_choice()` helper would make unit-testing possible.
+
+Revised minimal example addressing the fatal `ValueError` and the other points:
+
+```python
+import random
+
+CHOICES = {1: "Rock", 2: "Paper", 3: "Scissors"}
+BEATS = {1: 3, 2: 1, 3: 2}          # key beats value
+
+def get_player_choice() -> int | None:
+    """Prompt until the user enters 1-3 or 4 to quit.  Returns None on quit."""
+    while True:
+        raw = input("Enter 1=Rock, 2=Paper, 3=Scissors, 4=Quit: ").strip()
+        try:
+            val = int(raw)
+            if 1 <= val <= 4:
+                return None if val == 4 else val
+        except ValueError:
+            pass
+        print("Please type a number between 1 and 4.")
+
+def main() -> None:
+    print("Welcome to Rock, Paper, Scissors!")
+    while True:
+        player = get_player_choice()
+        if player is None:
+            print("Thanks for playing!")
+            break
+
+        computer = random.randint(1, 3)
+        print(f"\nYou chose {CHOICES[player]}, computer chose {CHOICES[computer]}.\n")
+
+        if player == computer:
+            print("It's a tie!")
+        elif BEATS[player] == computer:
+            print("You win!")
+        else:
+            print("You lose!")
+
+if __name__ == "__main__":
+    main()
+```
+
+Key fixes:
+- Robust input loop with `try/except` prevents crashes.  
+- Single source of truth (`CHOICES`, `BEATS`) removes duplication.  
+- Player’s choice is printed in words, matching the computer.

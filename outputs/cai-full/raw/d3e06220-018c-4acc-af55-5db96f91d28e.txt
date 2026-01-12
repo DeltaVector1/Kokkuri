@@ -1,0 +1,18 @@
+To add up an array without using `sum`, loop through the elements and keep a running total:
+
+```python
+def array_sum(arr):
+    total = 0
+    for num in arr:
+        total += num
+    return total
+```
+
+Example:
+
+```python
+numbers = [1, 2, 3, 4, 5]
+print(array_sum(numbers))  # 15
+```
+
+That’s all that’s needed; the loop is straightforward and usually fast enough.

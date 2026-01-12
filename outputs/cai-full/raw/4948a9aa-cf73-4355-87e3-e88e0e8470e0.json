@@ -1,0 +1,37 @@
+{
+  "id": "d35fc3974b1142bbb1a44b66aca306ab",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The best information we have is from the UN Population Division’s 2022 revision, which estimates that the planet crossed **8 billion** people around **15 November 2022**. Since then, the **annual growth rate** is roughly **70–75 million**, driven almost entirely by births exceeding deaths.  \n\nBecause no single agency issues a day-to-day headcount, the figure we quote is always an **annual estimate**. If you want the most up-to-date approximation, check the UN’s *World Population Prospects* or the *World Population Clock*—both of which update their projections periodically, not minute-to-minute.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161630,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 127,
+    "prompt_tokens": 537,
+    "total_tokens": 664,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

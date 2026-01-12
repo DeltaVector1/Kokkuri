@@ -1,0 +1,79 @@
+Running a local Python script like `hello.py` is easy, especially on Python 3.9. Let's break it down:
+
+### Step 1: Open your terminal or command prompt
+
+Go to the directory where your `hello.py` file is located.
+
+---
+
+### Step 2: Type the command
+
+```
+python3 hello.py
+```
+
+If you just type `python hello.py`, it might work if your default Python is 3.9, but it's safer to specify the version.
+
+---
+
+### Example: Printing "Hello World" multiple times
+
+Let's say `hello.py` looks like this:
+```python
+import random
+
+for _ in range(5):
+    print("Hello World")
+    print("Random number:", random.randint(1, 100))
+```
+
+**Running it:**
+```
+python3 hello.py
+```
+
+**Output:**
+```
+Hello World
+Random number: 69
+Hello World
+Random number: 38
+Hello World
+Random number: 23
+Hello World
+Random number: 72
+```
+
+---
+
+### Alternative: Running interactively
+
+If you want to modify it on the fly:
+```
+python3
+```
+```python
+import hello
+for _ in range(3):
+    print(hello.hello_world())
+    print("Random:", random.randint(1, 100))
+```
+Press Ctrl+D to exit.
+
+---
+
+### Troubleshooting
+
+- **Error:** `command not found`  
+  Make sure Python 3.9 is installed and in your PATH.
+
+- **Error:** `SyntaxError`  
+  Double-check your script syntax.
+
+- **Output in the terminal:**  
+  If you only want the message printed, use `print(hello.hello_world())` (without the trailing newline).
+
+---
+
+**Summary:**  
+Just open the terminal, navigate to your script's directory, and type `python3 hello.py` or `python3` followed by your code. Let me know if you want to tweak the script further!

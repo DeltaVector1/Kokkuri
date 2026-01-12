@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-fc37acf6377b47daa5b48581f40176fe",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, I'd be happy to tell a joke. How about this one?\n\nWhy don't scientists trust atoms? Because they make up everything!\n\nOkay, that one's a bit nerdy, but I can do a silly knock-knock joke too:\n\nKnock-knock!\nWho's there?\nLettuce.\nLettuce who?\nLettuce in! It's cold out here!\n\nOr how about a classic:\n\nWhat do you call a bear with no teeth? A gummy bear!\n\nThose are a few of my favorites. Let me know if you'd like me to try another one—maybe a political joke or something a little more lighthearted?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107286,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 22,
+    "total_tokens": 161,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

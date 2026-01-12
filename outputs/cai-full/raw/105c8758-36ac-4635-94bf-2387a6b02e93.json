@@ -1,0 +1,37 @@
+{
+  "id": "12eef67c40ff4742adb40527f9038653",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Ten largest cities in Germany (population, 2021):\n\n1. Berlin – 3,748,156  \n2. Hamburg – 1,855,408  \n3. Munich – 1,540,740  \n4. Cologne – 1,075,075  \n5. Frankfurt – 751,423  \n6. Stuttgart – 656,113  \n7. Düsseldorf – 626,719  \n8. Dortmund – 592,501  \n9. Essen – 589,812  \n10. Leipzig – 575,677",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768159053,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 756,
+    "total_tokens": 870,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

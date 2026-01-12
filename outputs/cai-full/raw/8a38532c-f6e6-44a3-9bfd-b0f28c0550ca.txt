@@ -1,0 +1,58 @@
+Here is a concise critique followed by a revised outline.
+
+Critique  
+The original outline jumped to the conclusion that the user wants a single program that (1) always asks for both a binary and a decimal number, and (2) performs both conversions every time. It never asked which direction(s) were actually wanted, how the program should be invoked, or what level of robustness was required (e.g., validation, error handling). These assumptions could force the user to delete or rewrite code they never needed.
+
+Revised outline (with clarifying questions and modular examples)
+
+1. Clarify the scope once, up-front  
+   - Do you only need binary → decimal, only decimal → binary, or both directions?  
+   - Do you want an interactive prompt, a reusable function, or both?  
+   - Should the program reject invalid inputs (non-binary chars, negative numbers, etc.)?
+
+2. Provide small, self-contained functions  
+   You can copy just the ones you need.
+
+```python
+# binary -> decimal
+def bin_to_dec(b: str) -> int:
+    if any(ch not in "01" for ch in b):
+        raise ValueError("Binary string may only contain 0 and 1")
+    return int(b, 2)          # Python built-in, or implement manually
+
+# decimal -> binary
+def dec_to_bin(n: int) -> str:
+    if n < 0:
+        raise ValueError("Only non-negative integers supported")
+    if n == 0:
+        return "0"
+    bits = []
+    while n:
+        bits.append(str(n % 2))
+        n //= 2
+    return ''.join(reversed(bits))
+```
+
+3. Optional interactive wrapper (only if you want it)
+
+```python
+if __name__ == "__main__":
+    mode = input("Convert (b)inary->decimal, (d)ecimal->binary, or (both)? ").strip().lower()
+    if mode.startswith('b'):
+        b = input("Binary string: ")
+        print("Decimal:", bin_to_dec(b))
+    elif mode.startswith('d'):
+        d = int(input("Decimal integer: "))
+        print("Binary:", dec_to_bin(d))
+    elif mode.startswith('both'):
+        b = input("Binary string: ")
+        d = int(input("Decimal integer: "))
+        print("Decimal:", bin_to_dec(b))
+        print("Binary:", dec_to_bin(d))
+    else:
+        print("Unrecognized mode.")
+```
+
+4. Notes  
+   - Manual loops are shown above for clarity, but `int(b, 2)` and `bin(n)[2:]` are the idiomatic one-liners.  
+   - Add try/except ValueError blocks if you want graceful handling of bad input.

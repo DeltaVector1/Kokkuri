@@ -1,0 +1,37 @@
+{
+  "id": "8c186139dd1740afb52f7cf40b5a3184",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Of course! When I share something, I’ll simply fold the source into the sentence, like: “NASA’s 2023 climate report shows…” or “The American Heart Association explains that…”. No bullets, no tables—just a short mention so you can see where the fact came from without the text getting cluttered. If you ever want a formal reference list, just say the word and I’ll pull one together.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768162599,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 492,
+    "total_tokens": 579,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

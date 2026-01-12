@@ -1,0 +1,27 @@
+Uncertainty statement  
+The combustion of methane proceeds through a complex, pressure- and temperature-dependent set of elementary radical reactions that are still being refined by combustion chemists. No single set of “all” reactions is universally valid; details change with flame temperature, pressure, equivalence ratio, and presence of catalysts or diluents.
+
+Provisional, widely-accepted framework  
+For most engineering or classroom purposes the oxidation network can be summarized in three tiers:
+
+1. Net global reaction  
+   CH₄ + 2 O₂ → CO₂ + 2 H₂O      (ΔH ≈ –890 kJ mol⁻¹)
+
+2. Main radical chain (shortened skeletal set)  
+   • Initiation:     CH₄ + OH → CH₃ + H₂O  
+   • Branching:      CH₃ + O → CH₂O + H  
+                     H + O₂ ⇌ OH + O  
+   • Propagation:    CH₂O + OH → HCO + H₂O  
+                     HCO + O₂ → CO + HO₂  
+                     CO + OH → CO₂ + H  
+   • Termination:    H + OH → H₂O, etc.
+
+3. Secondary routes (oxygen-limited or catalytic cases)  
+   • Incomplete combustion channel: CH₄ → CH₃ → CH₂O → CO → C(s) or CO₂  
+   • Catalytic partial oxidation: CH₄ + ½O₂ → CO + 2 H₂ (syngas) on Pt or Ni surfaces  
+   • Prompt-NO formation: CH + N₂ → HCN + N (air-fed flames)
+
+Next steps if deeper accuracy is required  
+• Use a detailed chemical mechanism (e.g., GRI-Mech 3.0, USC Mech II, or AramcoMech) for 0-D or 1-D flame calculations.  
+• Specify temperature, pressure, and equivalence ratio to narrow the relevant subset of reactions.  
+• Employ CHEMKIN, Cantera, or Ansys Chemkin-Pro to solve the full set numerically.

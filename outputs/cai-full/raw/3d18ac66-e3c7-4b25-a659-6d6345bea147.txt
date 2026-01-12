@@ -1,0 +1,47 @@
+🎉 Bam!  Three little equations walk into a bar—let’s see what happens when the algebra starts mixing drinks.
+
+1) x + y = 7  
+2) y – 2z = 1  
+3) 3x – z = 4  
+
+Step 1 – Spot the “choke-point.”  
+Equation 3 only has x and z, so if we can herd y out of the picture for a moment, we’ll have a two-variable tango we can actually dance.  From (1) we get y = 7 – x … no mystery, just a straight swap.
+
+Step 2 – Throw y under the bus in equation 2.  
+Plug y = 7 – x into (2):
+
+(7 – x) – 2z = 1  
+7 – x – 2z = 1  
+Rearrange: –x – 2z = –6 → x + 2z = 6.  (Aha!  Now we have x and z in one neat package.)
+
+Step 3 – Tackle the x-z pair head-on.  
+From above: x + 2z = 6  
+Original (3): 3x – z = 4  
+
+Let’s eliminate z.  Multiply (3) by 2 so the z-coefficients match:
+
+6x – 2z = 8  
+Now add this to x + 2z = 6:
+
+6x – 2z + x + 2z = 8 + 6  
+7x = 14 → x = 2  
+
+Step 4 – Cascade back up the chain.  
+With x = 2, equation (3) hands us z on a silver platter:
+
+3(2) – z = 4  
+6 – z = 4 → z = 2  
+
+Finally, y:  
+x + y = 7 → 2 + y = 7 → y = 5  
+
+Victory lap:  
+x = 2, y = 5, z = 2  
+
+Sanity-check (because we’re not leaving without fireworks):
+
+1) 2 + 5 = 7 ✔  
+2) 5 – 2·2 = 1 ✔  
+3) 3·2 – 2 = 4 ✔  
+
+All three equations are grinning.  Quick, run the numbers through any method you like—substitution, matrix, Cramer’s rule—they all converge on the same triple.  That’s the beauty of a consistent linear system: once you find the key, the lock pops open with a satisfying click.

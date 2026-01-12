@@ -1,0 +1,37 @@
+{
+  "id": "6b284957dc174a4dad338c6e12f186d5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Let’s do a quick, upbeat run-through—no fluff, just the facts that keep your AC (and your wallet) happy:\n\n1. Pop the hood and eyeball the capacitor.  \n   • If it’s bulging like a balloon or has sticky ooze trickling down, it’s toast.  \n   • Brown scorch marks? Same story.\n\n2. Grab a digital multimeter on capacitance mode.  \n   • Disconnect the cap (kill the battery so you don’t zap yourself).  \n   • Touch the leads—good ones read within 10 % of the stamped µF.  \n   • 25 % low or no number at all? Chuck it.\n\n3. Switch to ohms for a “charge test.”  \n   • Good: needle dives near zero, then drifts to infinity.  \n   • Bad: sticks at zero (short) or never budges (open).\n\n4. Nose and ears chip in, too.  \n   • Crackling, popping, or a sharp electrical smell? Cap’s crying for help.\n\n5. Symptom double-check.  \n   • Compressor clicks but doesn’t spin? Fan runs lazy? Those are classic signs—though a worn clutch or low refrigerant can fake the same clues.\n\nBottom line: Caps are cheap, swap time is ten minutes, and guessing wrong won’t break the bank. If the new one doesn’t fix the chill, move down the troubleshooting list—the cap isn’t always the villain.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160703,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 304,
+    "prompt_tokens": 647,
+    "total_tokens": 951,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

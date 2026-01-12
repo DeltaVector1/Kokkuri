@@ -1,0 +1,80 @@
+Sure, let's break down the questions about IRC bots step by step.
+
+---
+
+### **What is an IRC bot?**
+
+An **IRC bot** (Internet Relay Chat bot) is a computer program that connects to an IRC network and can automatically respond to commands or messages from users. Bots are designed to automate tasks, provide services, or simply act as a virtual presence in chat channels.
+
+**Examples:**
+- **Moderation:** They can kick or ban users, control channel access.
+- **Information delivery:** They might post server news, weather, or stock updates.
+- **Games:** Some bots play text-based games like "guess the word" or trivia.
+- **Help:** They assist with channel rules or provide FAQs.
+
+---
+
+### **Common Commands IRC bots respond to**
+
+Most bots understand a subset of basic commands, often starting with a leading symbol (like a slash `/` or `!`) to avoid confusion with regular chat. The exact commands vary by bot, but here are common ones:
+
+| Command       | Example                                 | Function                            |
+|---------------|-----------------------------------------|-------------------------------------|
+| `/bot` or `!bot` | `/bot help` or `!bot help`             | Requests bot help                   |
+| `/join` or `!join` | `/join #general` or `!join #general`   | Tells the bot to join a channel      |
+| `/me` or `!me`  | `/me is typing` or `!me is typing`       | Sends an action message (`* is typing`) |
+
+Other popular commands include:
+- `/invite` to invite a user to a channel
+- `/quit` to make the bot leave a channel
+- `/nick` to change the bot's nickname
+- `/me` followed by text to send an action message
+- Special commands like `/report`, `/help`, or `/settings` for custom features
+
+---
+
+### **How IRC bots work under the hood (technically)**
+
+#### **Connection and Networking:**
+1. **Client-Server Model:**  
+   The bot runs locally or on a server and connects to an IRC network (like Freenode or EFnet) using an IRC client library (e.g., Python's `irc` module, or libraries in C or Java).
+
+2. **Network Protocol:**  
+   IRC uses text-based commands like `JOIN`, `PRIVMSG`, `NICK`, etc. The client library translates these into raw TCP/IP packets.
+
+#### **Command Parsing:**
+- **Regular Expressions (regex):**  
+  Many bots use regex to match commands like `/bot help`. The bot looks for patterns like `^\/bot\w+$` and responds accordingly.
+
+- **Keyword Lists:**  
+  Some use simple lists of `command: response` pairs. For example:  
+  ```
+  "/help": "Available commands: /bot help, /invite, /quit"
+  ```
+
+#### **State Management:**
+- **Channel List:**  
+  The bot keeps track of which channels it's in and which users are present.
+- **User Permissions:**  
+  Some bots have roles (e.g., ops, users) and check permissions before executing commands.
+
+#### **Scripting:**
+- **Bot Scripts:**  
+  Most bots are written in high-level languages like Python, Perl, or C++. They use event-driven models (e.g., "on message" handlers).
+- **Custom Plugins:**  
+  Larger bots often have modular plugins for extra features (e.g., weather plugins, moderation tools).
+
+#### **Examples:**
+Python example:
+```python
+def on_message(self, user, channel, message, server):
+    # Regex for basic commands
+    if message.startswith('/'):
+        if '/bot' in message:
+            if message == '/bot help':
+                self.send_message(channel, "Available commands: /bot help, /invite, /quit")
+```
+---
+
+**In summary:**  
+IRC bots are essentially programs that listen for specific commands in IRC chat, respond using simple logic or regex, and maintain connections to channels and users. Under the hood, they use network libraries to send and receive IRC protocol messages, and often have modular scripts for core functionality. Pretty neat for automating chat tasks!

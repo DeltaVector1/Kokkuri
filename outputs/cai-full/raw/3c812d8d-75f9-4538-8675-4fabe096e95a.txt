@@ -1,0 +1,34 @@
+Revised answer with explicit uncertainty
+
+I *cannot* give a single, authoritative “how-it-really-works” description for Bitcoin mining because, depending on what you care most about—economic incentives, protocol specification, hardware realities, game-theoretic robustness, or policy outlook—the picture changes. Below I try to state exactly where the uncertainty lies, then give you three complementary (and mutually incompatible) frameworks you can pick from or combine.
+
+1. Where the uncertainty is
+   • The protocol itself is open-source and deterministically specified, yet miners and node operators are free to *interpret* or *soft-fork* it.  
+   • Global hashrate, energy prices, and fee markets fluctuate daily, so any concrete number (e.g., 6.25 BTC reward, 10-minute block time) is a snapshot, not a fixed law of nature.  
+   • “What prevents gaming?” is a live empirical question: we have *observed* 51 % attacks on smaller PoW coins, so we know the mechanism *can* break—Bitcoin’s size makes it uneconomical *today*, but that could change.  
+   • Economic models of miner behavior rely on assumptions about risk-neutrality, access to capital, and hardware depreciation that are hard to validate.
+
+2. Three provisional frameworks you can adopt
+   (a) Cryptographic-puzzle lens (close to the original white-paper narrative)  
+       - A miner repeatedly hashes (SHA-256²) a block header while varying a 32-bit nonce and an arbitrary extra-nonce in the coinbase script.  
+       - The protocol defines a *target* T such that the output hash must be ≤ T; T adjusts every 2,016 blocks so that, *on average*, one hash succeeds every 600 s across the entire network.  
+       - The first valid block header propagated wins a coinbase output whose *nominal* subsidy halves every 210,000 blocks (currently 6.25 BTC).  
+       - Caveat: “first” is network-latency dependent; chain re-orgs of 1–2 blocks happen a few times a week.
+
+   (b) Economic-security lens  
+       - Miners incur *sunk* electricity and hardware costs.  
+       - The expected value of the reward equals: (hashrate fraction) × (block reward + expected fees) − operational cost.  
+       - A rational attacker would need > 50 % of hashrate for long enough to outpace honest miners; the *cost* is ~$X billion/day at current prices, but that bound is itself a moving target.  
+       - Caveat: mining pools, derivatives markets, and state subsidies can distort this cost calculus.
+
+   (c) Governance/soft-fork lens  
+       - Validity rules are enforced by the *economic majority* (holders, exchanges, large merchants).  
+       - If miners produced blocks violating widely accepted rules (e.g., spending without signatures), those blocks would likely be ignored, turning their hardware investment into scrap.  
+       - Caveat: coordination among the economic majority is imperfect; history shows both successful (SegWit) and failed (SegWit2x) coordination episodes.
+
+3. Next steps if you need sharper answers
+   • Want raw protocol details? Read BIP-34, BIP-141, and the stratum-v2 mining protocol specs.  
+   • Need quantitative risk models? Look at recent papers estimating 51 % attack cost under varying electricity-price scenarios (e.g., Makridis & Yermack 2023).  
+   • Curious about real-time incentives? Inspect the mempool.space dashboard: it shows current fee rates, block intervals, and re-org depth statistics.
+
+I’ve flagged the key assumptions that could make each framework misleading; treat them as scaffolding, not facts carved in stone.

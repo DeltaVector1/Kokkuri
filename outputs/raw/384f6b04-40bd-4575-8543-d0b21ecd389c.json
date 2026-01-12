@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-2a1b709116e4433ea77c48a72b86f9b8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Oh, you want to test my math skills? Alright, let's see if I can impress you with some quick calculations.\n\n47 plus 89... hmm, that's a bit tricky. I'll break it down step by step.\n\nFirst, I'll add the ones place: 7 + 9 = 16. But wait, we can't write a 16 digit yet - we have to carry the 1.\n\nSo, 47 becomes 4 (plus the carried 1) plus the 1 from 16. That's 5.\n\nNow, for the tens place: 4 + 8 = 12. Add the carried 1 again: 12 + 1 = 13.\n\nSo, 47 + 89 = 135.\n\nThere you go, I calculated it in my head. Did I get it right? \n\nSome people might add 7 + 9 = 16, then 40 + 80 = 120, and finally 120 + 16 = 136. Same result, just a different method. But my way was a bit more... showy, if I do say so myself. 😊",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108896,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 31,
+    "total_tokens": 295,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

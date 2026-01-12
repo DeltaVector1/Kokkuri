@@ -1,0 +1,35 @@
+You can get the IP address or CIDR block of the subnet associated with the `aws_route_table_association` block using Terraform's interpolation feature.
+
+Since the `aws_route_table_association` has a `subnet_id` which points to the specific subnet, you can access the associated subnet's attributes using Terraform's `element` function.
+
+Here's how you can do it:
+
+```hcl
+resource "aws_route_table_association" "public" {
+  for_each = var.pub_subnet_azs
+
+  subnet_id      = aws_subnet.public[each.key].id
+  route_table_id = aws_route_table.public.id
+
+  # Get the IP address of the associated subnet
+  subnet_ipv4_cidr_block = aws_subnet.public[each.key].cidr_block
+
+  # Get the private IP address of the associated subnet
+  subnet_private_ip = aws_subnet.public[each.key].private_ips[0]
+}
+
+# Example outputs
+output "public_subnet_ipv4_cidr_block" {
+  value = "${aws_route_table_association.public[each.key].subnet_ipv4_cidr_block}"
+}
+
+output "public_subnet_private_ip" {
+  value = "${aws_route_table_association.public[each.key].subnet_private_ip}"
+}
+```
+
+In this example, `subnet_ipv4_cidr_block` will output the CIDR block of the associated subnet (`aws_subnet.public[each.key].cidr_block`), and `subnet_private_ip` will output the private IP address of the subnet (`aws_subnet.public[each.key].private_ips[0]`). 
+
+If you need the public IP address (assigned to the subnet's primary network interface), you would need to use the `aws_instance` resource to get the public IP of the associated instance.
+
+Let me know if you need a more specific output (e.g., just the IP address without CIDR block).

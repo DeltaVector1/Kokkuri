@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-5e72fe28de6d4d4eac4a2c927afc0965",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Certainly! **Round 2 of the NHL playoffs** is the Conference Semifinals, which brings together the winners of the first round (Conference Quarterfinals) from each Conference (Eastern and Western).\n\n**Location:**\nThe Conference Semifinals are **played on a \"two-game, two-home\" format**. That means each team hosts two of the four games in their home arena, and the other two are in the opponent's home.\n\n**Each Conference's pairings look like this:**\n\n- **Eastern Conference:**\n  - The winner of the #1 seed (likely in Buffalo) vs. the winner of #4 seed (likely in St. Louis)\n  - The winner of the #2 seed (likely in Washington) vs. the winner of #3 seed (likely in Carolina)\n  \n  For example, home ice could be Buffalo for Game 1 and 4, and St. Louis for Game 2 and 3.\n\n- **Western Conference:**\n  - The winner of the #1 seed (likely in Tampa Bay) vs. the winner of #4 seed (likely in Winnipeg)\n  - The winner of the #2 seed (likely in Vegas) vs. the winner of #3 seed (likely in Colorado)\n  \n  Example: Tampa Bay for Game 1 and 4, Winnipeg for Game 2 and 3.\n\n**Important notes:**\n- Each Conference's matchups are determined by seedings (1 vs. 4, 2 vs. 3), so the exact series might vary slightly (e.g., if a #4 seed wins a sweep, the #5 seed advances).\n- Some series might be all in one city—especially if lower seeds have home-ice advantages.\n\n**In summary:**  \nThe Conference Semifinals are **played in the home arenas of the higher-seeded teams** for two games each, while the other two are hosted by the opponents' arenas. The final four are the Stanley Cup Semifinals, held in a similar format. Let me know if you need info on specific teams or matchups!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108238,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 421,
+    "prompt_tokens": 34,
+    "total_tokens": 455,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-9ead7ada98b4464a8eb3049b0134142a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "**A rainy day in the city—**\n\nBeneath a gray umbrella,\nPedestrians hurry down streets\nWet and silent, still.  \n\nRaindrops patter on asphalt,\nTaxis honking, windshield wipers\nClearing fog and chill.\n\nAbove, neon glimmers dim\nAs lights blink softer in the gloom,\nPeople seek shelter, sighing.\n\nStreets empty, yet full of sound\nOf pattering feet, the day slowed\nBy the gentle downpour.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108707,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 27,
+    "total_tokens": 134,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

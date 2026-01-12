@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-ead074a13fc04ea29324fc0e49ca2190",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "DNA replication is a fundamental process in biology that allows cells to make copies of their genetic material before cell division. It's a complex process, but I'll break it down for you in simple terms.\n\nFirst, DNA is a double helix made up of two strands. Each strand is like a string of pearls (bases: A, T, C, G), and these strands are connected by hydrogen bonds.\n\nReplication starts when an enzyme called helicase unzips the DNA double helix. This creates a \"Y\" shape called a replication fork.\n\nNext, another enzyme called DNA polymerase comes in. It reads one strand to create a new complementary strand. Here's how it works:\n\n- The enzyme uses the original strand (template) as a guide.\n- It adds new nucleotides (bases) that match the template. For example, if the template has a G, it adds a C on the new strand.\n- The enzyme makes sure the new strand is built in the correct direction (5' to 3').\n\nThe final product is two identical DNA molecules, each with one old strand and one new one. This ensures genetic information is accurately copied.\n\nThere are some key points to remember:\n- The process is semiconservative, meaning each new DNA molecule has one old strand and one new one.\n- DNA polymerase can only add nucleotides to the 3' end of the growing strand.\n- There are special enzymes like ligase that \"glue\" fragments together in the final step.\n\nReplication happens before a cell divides, so each daughter cell gets a complete set of DNA. It's a critical process for inheritance and growth.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109412,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 333,
+    "prompt_tokens": 28,
+    "total_tokens": 361,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

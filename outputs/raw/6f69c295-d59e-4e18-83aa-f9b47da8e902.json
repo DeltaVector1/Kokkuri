@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-d55384e3fa8c45838a180487c6e427d3",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "**Sample Expense Report**\n\n**Employee Name:**  \nJohn Doe  \n**Vendor:**  \nXYZ Software Solutions  \n**Item Description:**  \nIn-Office Training Workshop  \n**Amount:**  \n$500.00  \n**GL Expense Code:**  \n500-TRAINING\n\n**Date:**  \n01/01/2023  \n**Purpose:**  \nUpdate for new software release  \n**Location:**  \nCompany HQ  \n**Comments:**  \nWorkshop included lunch and materials; covered employee onboarding for new tool.\n\n---\n\n**Second Example:**\n\n**Employee Name:**  \nJane Smith  \n**Vendor:**  \nABC Travel Agency  \n**Item Description:**  \nFlight to Client Meeting  \n**Amount:**  \n$800.00  \n**GL Expense Code:**  \n400-TRIPS\n\n**Date:**  \n02/01/2023  \n**Purpose:**  \nAttend client presentation in New York  \n**Location:**  \nJFK Airport  \n**Comments:**  \nRound-trip ticket; included baggage fees.\n\n---\n\n**Fields to Include:**\n\n1. **Employee Name:** (employee submitting the report)\n2. **Vendor:** (who the payment was made to)\n3. **Item Description:** (provide details)\n4. **Amount:** (currency and numeric)\n5. **GL Expense Code:** (internal accounting code)\n6. **Date:** (date of purchase)\n7. **Purpose:** (short reason, e.g., \"client meeting\")\n8. **Location:** (city/place)\n9. **Comments:** (explain any special circumstances)\n\nYou can format this in Excel, Google Sheets, or use a dedicated expense reporting software (e.g., Expensify, QuickBooks).  \nLet me know if you need a template or further customization!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107518,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 408,
+    "prompt_tokens": 64,
+    "total_tokens": 472,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,23 @@
+Here is the function, nothing extra:
+
+```python
+def count_words(s: str) -> int:
+    """Return the number of whitespace-separated words in *s*.
+
+    Caveats
+    -------
+    - Uses Python’s built-in definition of “word”: every run of non-whitespace
+      characters produced by str.split().
+    - Empty or all-whitespace strings yield 0.
+    - `input()` can raise EOFError if the user sends Ctrl-D.
+    - No attempt is made to handle punctuation, Unicode zero-width spaces, or
+      any other edge case.
+    """
+    return len(s.split())
+
+# Example usage
+try:
+    print(count_words(input("Enter a string: ")))
+except EOFError:
+    print("No input received.")
+```

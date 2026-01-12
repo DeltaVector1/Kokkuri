@@ -1,0 +1,53 @@
+**Cybersecurity Assessment Question:**
+
+**Scenario:**  
+You’re the IT manager for a small company with 30 employees. The company uses a combination of Windows 10 workstations, a Linux server for file storage, and a cloud-based CRM system. Employees access company data remotely via VPN.
+
+**Question:**  
+You’ve received a report from your security team detailing recent security incidents involving unauthorized access to sensitive data. The report suggests multiple weak points:
+
+1. **VPN credentials are weak (employees use simple passwords like "password123")**
+2. **Windows workstations are not patched regularly**
+3. **Linux server has outdated software**
+4. **CRM system lacks multi-factor authentication (MFA)**
+
+**Task:**  
+Assess the company's cybersecurity posture and recommend **prioritized improvements**.
+
+---
+
+**Answer:**
+
+### **Prioritized Improvements:**
+
+#### **1. VPN Credentials Security**
+- **Recommendation:** Implement **strong password policies** (minimum 12 characters, mix of letters, numbers, symbols).  
+  - Require employees to use **password managers** for complex passwords.
+  - Consider **single sign-on** (SSO) to reduce password reuse.
+  - **Enforce automatic lockouts** after a few failed login attempts to deter brute-force attacks.
+
+#### **2. Patch Windows Workstations**
+- **Priority:** Automate patching with **Windows Update for Business** or third-party tools.  
+  - Set up **automatic updates** with a weekly/biweekly schedule to reduce lag.
+  - Conduct **monthly vulnerability scans** to identify unpatched systems.
+- **User training:** Educate employees on the importance of **prompting updates** to protect against malware.
+
+#### **3. Patch Linux Server**
+- **Action:** Schedule regular updates for the Linux server, including **kernel updates** and **critical security patches**.
+  - Use **apt-get update && apt-get upgrade** or equivalent commands.
+  - Monitor logs for failed login attempts to detect unauthorized access.
+
+#### **4. MFA for CRM System**
+- **Recommendation:** Enable **MFA** for the CRM system access.  
+  - Require users to use **authenticator apps** (e.g., Google Authenticator) or **SMS verification** for login.
+  - Train users on **how to set up MFA** in their accounts.
+
+#### **Additional Security Measures:**
+- **Employee awareness:** Conduct phishing simulation tests to reinforce security best practices.
+- **Endpoint protection:** Implement **antivirus software** on all devices.
+- **Monitoring:** Set up **SIEM (Security Information and Event Management)** tools to detect suspicious activity in real-time.
+
+---
+
+**Summary:**  
+Prioritize **VPN password strength** and MFA for CRM; automate patching for Windows/Linux; and train users on security basics. These steps address the vulnerabilities identified in the report while being practical for a small company.

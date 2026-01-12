@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-a594cc514c5b4a349eead8bad3a3c1d7",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure! A car's internal combustion engine is like a powerhouse that turns fuel into motion. Here's how it works in simple terms:\n\n1. **Fuel and Air Mix**: The engine pulls in air through the air filter. Gasoline (or in some cases, diesel or natural gas) is then injected or sprayed into the cylinder.\n\n2. **Compression**: The piston moves up, squeezing the fuel-air mixture into a small space. This makes it more powerful.\n\n3. **Ignition**: A spark plug ignites the mixture, causing a small explosion. This is called the combustion.\n\n4. **Power Stroke**: The explosion pushes the piston down, creating power. This motion is connected to the crankshaft, like a giant arm in a merry-go-round.\n\n5. **Exhaust**: As the piston moves back up, it pushes out the exhaust gases created by the burning fuel. They go through the exhaust pipe and tailpipe.\n\nThe engine repeats this cycle many times per second, using the energy from the explosions to turn the crankshaft, which powers the car's wheels. Different types of engines (like gasoline, diesel, or hybrid) work slightly differently, but the basic process is the same.\n\nIn simple terms, it's like a bunch of controlled mini-explosions turning a crank, which makes your car go!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108468,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 271,
+    "prompt_tokens": 28,
+    "total_tokens": 299,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

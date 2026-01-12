@@ -1,0 +1,37 @@
+{
+  "id": "13fa0fc16c364d1a8bae397356209d35",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Recursion happens when a function calls itself. A simple example is finding the factorial of a number.\n\nFactorial means multiply all positive whole numbers down to 1. For 3 that is 3 × 2 × 1 = 6.\n\nHere is a short Python function:\n\ndef factorial(n):\n    if n == 0:\n        return 1\n    else:\n        return n * factorial(n - 1)\n\nTwo parts matter.\n\nBase case: factorial of 0 is 1. This stops the calls.\n\nRecursive case: compute n times factorial of n minus 1. Each call shrinks the problem until it reaches 0.\n\nWhen you call factorial(3) the steps are:\n\nfactorial(3) → 3 * factorial(2)\n\nfactorial(2) → 2 * factorial(1)\n\nfactorial(1) → 1 * factorial(0)\n\nfactorial(0) → 1\n\nMultiplying back up gives 3 * 2 * 1 * 1 = 6.\n\nSo recursion breaks a big task into smaller identical tasks until the simplest one is solved.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171263,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 559,
+    "total_tokens": 788,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

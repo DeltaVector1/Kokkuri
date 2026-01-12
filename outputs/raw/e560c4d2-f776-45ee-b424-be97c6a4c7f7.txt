@@ -1,0 +1,115 @@
+To effectively structure a **bed frames product category landing page** for SEO and structured data (Schema.org), here's a recommended schema with key properties to target keywords like "best bed frames," "queen bed frames," etc.
+
+### 1. **Schema.org Type: CategoryPage**
+The **primary container** for the structured data. This signals the page is a category listing.
+
+```html
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "CategoryPage",
+  "name": "Bed Frames",
+  "description": "Shop for the best mattress companion: queen bed frames, twin bed frames, adjustable bed frames.",
+  "url": "https://example.com/bed-frames"
+}
+</script>
+```
+
+### 2. **Main Product List**
+- **MainEntity** collection: A list of individual bed frames.
+- Each product should have:
+  - `name` (ex: "Queen Adjustable Bed Frame")
+  - `description` (brief but keyword-rich: "Twin bed frame with adjustable height."
+  - `itemReviewed` (linked to the product): `"https://example.com/products/queen-bed-frame"`
+  - `aggregateRating` (star rating):
+    ```html
+    <script type="application/ld+json">
+    {
+      "@context": "http://schema.org",
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "150",
+      "averageRating": "4.8",
+      "bestRating": "5",
+      "worstRating": "1"
+    }
+    </script>
+    ```
+
+### 3. **Filter Options**
+Users often filter by size (queen, twin, etc.).  
+- List available filters in `breadcrumb` format:
+  ```html
+  <nav>
+    <ul>
+      <li><a href="https://example.com/bed-frames">All Bed Frames</a></li>
+      <li><a href="https://example.com/bed-frames/queen-bed-frames">Queen Bed Frames</a></li>
+      <li><a href="https://example.com/bed-frames/twin-bed-frames">Twin Bed Frames</a></li>
+    </ul>
+  </nav>
+  ```
+  This signals Google about popular filters.
+
+### 4. **Featured/Recommended Products**
+- **RecommendedAction** property:
+  ```html
+  <script type="application/ld+json">
+  {
+    "@context": "http://schema.org",
+    "@type": "RecommendedAction",
+    "actionStatus": "Finished",
+    "itemOffered": {
+      "@type": "Product",
+      "name": "Top Selling Bed Frame",
+      "description": "Best choice for comfort.",
+      "url": "https://example.com/best-bed-frame",
+      "aggregateRating": {
+        "ratingValue": "4.9",
+        "reviewCount": "200",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    }
+  }
+  </script>
+  ```
+
+### 5. **Additional Properties**
+- **Brand** and **manufacturer**:
+  ```html
+  <script type="application/ld+json">
+  {
+    "brand": {
+      "@type": "Brand",
+      "name": "Company Name",
+      "description": "Established 2005."
+    },
+    "manufacturer": {
+      "@type": "Organization",
+      "name": "Company Name",
+      "url": "https://example.com/about-us"
+    }
+  }
+  </script>
+  ```
+
+### 6. **Conversion Intent**
+Include **call-to-action** (CTA) elements with structured data, like:
+```html
+<a href="https://example.com/shop/bed-frames" data-schemaorg-type="Offer">
+  Shop All Bed Frames
+</a>
+```
+This helps Google understand the page's purpose.
+
+### 7. **Mobile Friendly**
+Ensure the layout is responsive, as Google prioritizes mobile-friendly schema markup.
+
+### Bonus: **Images**
+- For every product, include `image` property with alt text:
+
+```html
+<img src="queen-bed-frame.jpg" alt="Queen Adjustable Bed Frame" />
+```
+
+By integrating these elements, your page will be better understood by search engines, potentially ranking for "best bed frames," "queen bed frames," etc. Let me know if you need a more specific example!

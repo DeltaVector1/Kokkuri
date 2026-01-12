@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-739e39345e2a4c76aada0f9e726b8e2a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Certainly! Card counting in blackjack is a strategy that helps players estimate the odds of the upcoming cards. Here's a basic introduction:\n\n---\n\n### **Point Values**\n- **High-Card Counting:** High cards (10s, J, Q, K, A) are good for the player because they increase the chance of getting blackjack or a strong hand. So, they're given a **negative value** (e.g., -1, -2).\n- **Low Cards:** Small cards (2-6) are good for the dealer, so they're given a **positive value** (e.g., +1, +2).\n- **Face Cards & Aces:** Usually -1 or +1 each (some systems use +2 for Aces, but -1 is common).\n\n---\n\n### **Running Count**\nWhen a card is dealt, you keep a **running count** by adding/subtracting the point value.\n\n**Example:**  \n- You start at 0.  \n- Dealer shows a 7 → +1 (good for dealer → lower for player).  \n- Player gets a 10 → -1 (bad → higher for player).  \n- Now you're at +0.\n\n#### **Key Points:**\n- **More high cards in the deck favor the player.**\n- **Lower running count → better for you.**\n\n---\n\n### **True Count & Bet Sizing**\n- *True count* = running count ÷ number of decks remaining.  \n- You only bet big when the true count is high, because the odds are better.\n\n---\n\n### **Basic Strategy Combination**\n- **Counting** tells you when the odds favor you.\n- **Basic strategy** (correct playing decisions) tells you what to do when the count is high.\n\n---\n\n#### **Practice Makes Perfect**\n- Start with simple point values (Ace = -1, face/10 = -1, 2-6 = +1).\n- Track *only* high cards at first (negative for you, positive for dealer).\n- Use a small number (like 1 deck) so you can focus.\n\n---\n\n### **Final Tip**\nDon't try to memorize complicated systems right away. Begin with a simple \"High Card Count\" and practice at a virtual blackjack table to get the hang of it.\n\nLet me know if you want examples or more detailed explanations!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108363,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 492,
+    "prompt_tokens": 54,
+    "total_tokens": 546,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

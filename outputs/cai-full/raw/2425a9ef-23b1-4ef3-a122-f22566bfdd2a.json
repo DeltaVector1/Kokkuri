@@ -1,0 +1,37 @@
+{
+  "id": "714543b915394e45abfcbc7abe02a3bc",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’ll restate the matter plainly and consistently.\n\nClaim (confident, not hedged):  \nIn every right-angled triangle, the square on the hypotenuse equals the sum of the squares on the other two sides. No exceptions.\n\nProof (simple, picture-based):  \n1. Draw any right-angled triangle.  \n2. Build a square on each of its three sides.  \n3. Take the two smaller squares (on the legs) and cut them into jigsaw pieces.  \n4. Those pieces can be slid and rotated without stretching; when you rearrange them, they fit perfectly inside the largest square (on the hypotenuse).  \n5. Because the areas are preserved during this rearrangement, the total area of the two little squares must equal the area of the big square.\n\nSince you can perform the same cut-and-slide for any right triangle you draw, the rule always holds.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170096,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 185,
+    "prompt_tokens": 542,
+    "total_tokens": 727,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

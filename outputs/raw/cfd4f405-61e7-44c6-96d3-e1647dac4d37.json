@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-9a5f00335b2e456d9cf5f91d28e2cca5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Oh no! Dropping an iPhone in water is a common but stressful situation. Let me walk you through the steps to see if we can salvage it.\n\nFirst things first - **take it out of the water immediately**. Even if it's on, turn it off! Water can short circuit the electronics.\n\nNext, **dry it as much as possible**. Use a soft cloth or paper towel to pat it dry, especially around the charging port, headphone jack, and any openings. Avoid pressing buttons if possible.\n\n**Don't use a hair dryer** or charge it - this can push water deeper into the device and cause more damage.\n\n**Rice or silica gel**: Leave it in a container of uncooked rice (it absorbs moisture) or silica gel packets for at least 24-48 hours. This can help draw out any remaining water.\n\nAfter a day, **try turning it on**. If it powers up, great! If not, plug it into a charger (preferably an original cable).\n\nIf it still won't turn on, you might need to take it to an Apple authorized repair center. They can open it up and check for water damage, which could void your warranty (unless it's within 60 days of purchase).\n\n**Tips:**\n- Avoid shaking it or trying to dry it too aggressively, as this can move water around.\n- Don't use heat or force - let it air dry naturally.\n- If you see condensation inside the screen (white mist), that's a bad sign.\n\nLet me know if you've already taken any steps, and I can advise further!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109269,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 332,
+    "prompt_tokens": 41,
+    "total_tokens": 373,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

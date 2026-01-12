@@ -1,0 +1,37 @@
+{
+  "id": "1506676e9226457ba09951a3d1ba8f3b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Forget “what to learn next” for a moment.  \nYou’re already fluent in Python; the gap you feel is the gap between *writing code that works* and *engineering software that lasts*.\n\nHere’s how to cross that gap—habits and mind-sets first, libraries and domains second.\n\n1. **Write code for the next reader**  \n   - Adopt PEP 8 and `flake8`/`black` so formatting stops being a decision.  \n   - Read “Clean Code” or “Effective Python” and refactor one old project accordingly.  \n   - Make functions small, names precise, side-effects explicit.\n\n2. **Test like it’s production**  \n   - Cover new code with unit tests (`pytest`) before you commit.  \n   - Add property-based tests (`hypothesis`) and a single high-level integration test that runs in CI.  \n   - Watch your design improve once testing becomes frictionless.\n\n3. **Design, then code**  \n   - Pick a small feature you’ve already built and draw a component diagram first: what talks to what, why, and via which interface.  \n   - Refactor toward that diagram using SOLID and common patterns (repository, adapter, factory).  \n   - Keep a one-page ADR (Architecture Decision Record) for every non-trivial choice.\n\n4. **Make your repo behave like a product**  \n   - Add a Makefile or `nox`/`tox` that can lint, test, type-check, build docs, and publish with one command.  \n   - Set up GitHub Actions so every PR runs that pipeline.  \n   - Use `pre-commit` to block commits that break the rules.\n\n5. **Observe and measure**  \n   - Profile a slow endpoint with `py-spy` or `cProfile`; turn the top 5 % hotspot into a benchmark in `pytest-bench` so regressions scream early.  \n   - Log with structured output (`structlog`) and visualize with Grafana or Honeycomb—ops visibility is part of the feature.\n\n6. **Get your code under other people’s eyes**  \n   - Open a PR on an established OSS project you actually use. The review feedback will teach you more than any tutorial.  \n   - At work, volunteer to review every PR for a week; articulating *why* something is risky is the fastest way to sharpen your own style.\n\n7. **Ship something end-to-end**  \n   - Pick a small pain point in your daily life, build a CLI tool or micro-service, publish it to PyPI, write a README with usage examples and a roadmap.  \n   - Tag a 1.0 release, then resist adding features until you’ve fixed three user-reported bugs—maintenance is the real level-up.\n\n8. **Teach and document**  \n   - Write a 500-word internal blog post or README section explaining how your new caching layer works. If you can’t explain it clearly, the design isn’t finished.\n\nPick one bullet today and make it habitual; the “next level” is a chain of these habits, not a new framework.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157784,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 639,
+    "prompt_tokens": 820,
+    "total_tokens": 1459,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

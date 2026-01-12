@@ -1,0 +1,73 @@
+Let's go through your code and issues step-by-step. Looks like you're using Java with some custom libraries (like SwingUI), but the main problem seems to be **undeclared identifiers**—variables or methods used before they're defined.
+
+### Key Issues in `main.java`:
+#### 1. `transaction` Class Not Defined
+```
+transaction tx = new transaction();
+```
+You're trying to create a `transaction` object before defining the class. This will result in a compile error like `transaction` is not declared.
+
+### Solution:
+- Move your `transaction` class definition *before* the main method, or at least make sure it's included in the project's compilation path (like a package).
+
+#### 2. `jui` Variable is Not Defined
+```java
+JFrame frame = new JFrame("Transaction Manager");
+```
+`jui` in `JFrame frame = new jui("Transaction Manager");` is **not declared**. This might be a typo for `jui` being an instance of a SwingUI class, but you didn't define it.
+
+### Potential Fix:
+```java
+import javax.swing.JFrame;
+
+JFrame frame = new JFrame("Transaction Manager");
+```
+But you're using `jui`—maybe you meant `SwingUI` or another class?
+If you're using a custom library, ensure it's declared and imported correctly.
+
+#### 3. `static` Modifier on `main()` Method
+```java
+public static void main(String[] args) {
+```
+`main()` should be `public static void main(String[] args)`—otherwise, it won't work. This could cause a compile error if your IDE expects proper syntax.
+
+### Key Issues in `transaction.java`:
+#### 1. `OptionsDialog` Class Not Declared
+```java
+new OptionsDialog();
+```
+You're creating an `OptionsDialog` object but don't define the class. Same logic: move its definition *before* using, or ensure it's imported.
+
+#### 2. `prop` Variable
+```java
+prop = JOptionPane.showInputDialog(this.panel, "Enter transaction amount:", "Transaction Information");
+```
+`prop` is used before defined. Define it as:
+```java
+private String prop;
+```
+Or move its assignment before use.
+
+### Recommendations:
+#### 1. **Move Classes Early or Use Imports**
+Make sure all classes you use are defined **before** you try to create objects from them.  
+For example, before `transaction tx = new transaction()` in `main.java`, define the `transaction` class.
+
+#### 2. **Check for Typoed Class Names**
+`jui` might be a typo—double-check any classes from third-party libraries (like SwingUI).
+
+#### 3. **Fix `main()` Signature**
+Ensure it's:
+```java
+public static void main(String[] args) {
+```
+Otherwise, your program won't start.
+
+#### 4. **Debug Compilation**
+Try a simple test: declare a transaction object with an empty constructor, then compile and run. If errors persist, check dependencies.
+
+---
+
+**Summary:**  
+The `undeclared identifier` error is almost always due to classes or variables not being defined *before* you try to use them. Move or import declarations early, fix method signatures, and double-check typoed class names.  
+Let me know if you need more specific help on your custom SwingUI code!

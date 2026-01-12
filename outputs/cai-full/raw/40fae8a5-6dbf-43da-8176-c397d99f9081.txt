@@ -1,0 +1,16 @@
+Here’s a concise, respectful rewrite that corrects the factual error and trims the noise:
+
+```python
+array = [5, 3, 8, 1, 9]
+
+# plain Python
+max_index = max(range(len(array)), key=array.__getitem__)
+
+# NumPy (if you’re already using it)
+import numpy as np
+max_index = np.argmax(array)
+```
+
+What changed:
+- The original snippet `max(enumerate(...), ...)[1]` actually returns the **value** instead of the index.  
+- The fix is to index into the array with `array.__getitem__` (or `array[i]`) so `max` returns the *index* (`range(len(array))`) rather than the value.

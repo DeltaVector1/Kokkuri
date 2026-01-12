@@ -1,0 +1,11 @@
+Before I give you recipes, could you tell me what *you* mean when you say “clean” and what you want to *end up with*?  
+Different destinations call for very different tools:
+
+• Plain text for reading or diffing → strip every tag except line breaks, collapse whitespace, maybe keep alt-text.  
+• Markdown for docs or GitHub → keep headings, lists, links, images; convert `<strong>` to `**`, `<em>` to `*`, etc.  
+• Semantic HTML5 for accessibility → throw away layout divs, inline styles, scripts, but keep the meaningful tags (`<article>`, `<nav>`…).  
+• AMP email → only allow AMP-approved tags, inline critical CSS, remove all external scripts.  
+• JSON feed of article data → map DOM to schema.org keys and export as JSON.  
+• PDF-ready HTML → ensure every element fits print CSS, flatten media queries, embed fonts.
+
+Once you pick the destination, I can give you the exact pipeline (BeautifulSoup + bleach for “Markdown”, readability-lxml for “plain text”, Pandoc for “semantic HTML5 → PDF”, etc.). Which output format are you targeting?

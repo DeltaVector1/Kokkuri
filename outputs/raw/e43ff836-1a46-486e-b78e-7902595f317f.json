@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-7b2d758c16de4bb7bcd5aae1d0b99a95",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Subject: Quick Request About Trash Cans—Please Help!\n\nHi [Neighbor's Name],\n\nI hope this message finds you well. I wanted to let you know that your trash cans have been sitting in front of my house for a couple days now—it’s been a bit of a nuisance.\n\nCould you possibly move them back to your driveway or side of your house? It would be much easier for both of us if they were out of the way when I park my car.\n\nThanks for your understanding—it’s no big deal, I just want to be able to use my space comfortably.\n\nBest,  \n[Your Name]",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108495,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 132,
+    "prompt_tokens": 68,
+    "total_tokens": 200,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

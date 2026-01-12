@@ -1,0 +1,37 @@
+{
+  "id": "6452112fbfe145c78d677e526e417252",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The response is serviceable but slightly generic. Instead of truly revealing anything concrete, it offers a menu of possible directions and puts the burden of choice back on the user. A more useful version would pick one illustrative detail—e.g., a single design decision, a capability boundary, or an interesting training anecdote—so the user learns something specific without having to steer the conversation first.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169339,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 485,
+    "total_tokens": 563,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

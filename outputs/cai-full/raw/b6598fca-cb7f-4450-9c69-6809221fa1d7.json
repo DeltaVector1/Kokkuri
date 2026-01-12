@@ -1,0 +1,37 @@
+{
+  "id": "6caffb4fa8af4069a0439f68df159edd",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "When the browser sees plain text inside `<head>`, it moves that text into the `<body>` automatically.  \nSo the line “This is some example text in the head element that should not be displayed.” ends up rendered at the top of the page, right before the `<h1>`.\n\nIf you’d like to keep everything tidy, you can place the sentence inside a `<meta name=\"description\" …>` tag instead:\n\n```html\n<head>\n  <title>Example Page</title>\n  <meta name=\"description\" content=\"This is some example text in the head element that should not be displayed.\">\n</head>\n```\n\nThat’s all—just a small note on what the browser does with stray text.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768168510,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 148,
+    "prompt_tokens": 914,
+    "total_tokens": 1062,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

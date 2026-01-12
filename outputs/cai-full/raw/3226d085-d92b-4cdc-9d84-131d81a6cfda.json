@@ -1,0 +1,37 @@
+{
+  "id": "11b677741a294208a856fe025560650e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here is a concise re-statement of the rules, stripped of any inaccurate arithmetic.\n\n1.  **What the numbers mean**  \n    Each line tells you how far the shorter leg must be *moved* relative to the longer leg so that the quoted spread attains the stated value.  \n    - 2s5s basis +20 bp → the 2-year leg must be 20 bp *higher* than the 5-year leg (or the 5-year 20 bp *lower* than the 2-year leg).  \n    - 5s10s basis –25 bp → the 5-year leg must be 25 bp *lower* than the 10-year leg.  \n    - 5s30s basis –35 bp → the 5-year leg must be 35 bp *lower* than the 30-year leg.  \n    There is **no need** to add these numbers to a fictional “2 %” or “3.5 %”; they are *spread adjustments only*.\n\n2.  **The cap rule**  \n    A request to flatten the 2s5s basis by **more than 10 bp** is truncated:  \n    - Any 2s5s flattening ≤ 10 bp is honoured.  \n    - Any flattening > 10 bp is cut back to exactly 10 bp.  \n    Consequently, the 5s30s basis cannot be pushed **steeper** by more than 10 bp from whatever level it started at.\n\n    Example  \n    - Starting point: 5s30s basis = –25 bp (already 25 bp steeper than par).  \n    - Investor wants 2s5s –20 bp flattener (i.e., 20 bp flattening).  \n    - Because the cap is 10 bp, only **10 bp of 2s5s flattening** is applied.  \n    - The 5s30s basis therefore moves from –25 bp to –35 bp (10 bp steeper), not to –45 bp.\n\nThat is all the human’s note was saying; no yield-level arithmetic or additional interpretation is required.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163956,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 445,
+    "prompt_tokens": 1627,
+    "total_tokens": 2072,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

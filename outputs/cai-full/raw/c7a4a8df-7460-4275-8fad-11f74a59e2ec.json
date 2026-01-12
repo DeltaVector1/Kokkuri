@@ -1,0 +1,37 @@
+{
+  "id": "e0b109c56443474394d8784b64f46c6e",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m not a barista or an accountant, so I can’t taste-test beans or run your payroll. The numbers I quote—$80 k–$250 k in startup costs, 600–1 000 sq ft footprints, the zoning codes of any particular city—are drawn from industry averages and public licensing checklists, not from live experience. Treat them as a first-pass map, then verify every line item with a local commercial-real-estate agent, a food-service attorney, and an accountant who knows your market.\n\nWith that limitation stated, here’s a concise, practical framework you can still rely on:\n\n1. Location triangulation  \n   • Spend a full week outside every shortlisted site, counting passers-by at 7 am, 11 am, 3 pm, 6 pm.  \n   • Use free city GIS data to check foot-traffic heat maps and 5-year construction plans.  \n   • Cross-research competition inside a 400 m radius; aim for at least 20 % cheaper rent or a 30 % traffic delta before you out-bid them.\n\n2. Build-out economics  \n   • Assume $200 per sq ft for a “warm shell” in a dense downtown; $100 in older mixed-use buildings.  \n   • Budget 15 % contingency for grease-trap surprises and ADA compliance retrofits.  \n   • Lease negotiation lever: ask for 3–6 months rent-free in exchange for a longer 7- or 10-year term.\n\n3. Menu and margin math  \n   • Target 65 %–70 % gross margin on beverages, 40 % on food. Keep the menu under 20 SKUs at launch; complexity kills speed.  \n   • Lock in a wholesale coffee price of ≤$8.50/lb (roasted) to hit 70 % margin even after milk and cup costs.\n\n4. Staffing model  \n   • Two-barista peak shift, one-barista shoulder, minimum wage + pooled tips.  \n   • Cross-train on pastry prep to cut labor by 0.5 FTE.\n\n5. Launch marketing  \n   • Gift 50 “first-month” drink cards to the building managers and concierges within a two-block radius—cheaper than Instagram ads.  \n   • Run a 7-day countdown on Stories; geo-fence the 0.5-mile radius around the shop.\n\nTake these steps as a baseline, then pressure-test every assumption with professionals who’ve opened (and survived) coffee shops in your exact city.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161593,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 516,
+    "prompt_tokens": 760,
+    "total_tokens": 1276,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

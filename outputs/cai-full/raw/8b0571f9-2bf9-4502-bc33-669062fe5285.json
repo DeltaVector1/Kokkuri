@@ -1,0 +1,37 @@
+{
+  "id": "16550e1ff9344e2fbffe94b6eade3ee9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right to flag this. The original answer used bold text, numbered lists, and dashes even though the question only asked for “who” and “why” in plain conversation. None of that formatting was needed; it just cluttered the response. Here is the same content without any markdown, XML, or other technical devices:\n\nJesus of Nazareth started a movement that became Christianity. Over two millennia his teachings on love, forgiveness, and the worth of every person have shaped Western morals, laws, art, and social reform more than any single voice.\n\nMuhammad founded Islam. His message united the Arab tribes and then spread across continents, carrying with it new systems of law, science, and art that influenced the Mediterranean world, sub-Saharan Africa, and parts of Asia.\n\nConfucius gave China—and ultimately much of East Asia—a philosophy built on respect for family, social harmony, and ethical government. His ideas still guide education, governance, and daily life across the region.\n\nNapoleon Bonaparte redrew the map of Europe through war and diplomacy, but his lasting legacy is institutional: the Napoleonic Code standardized law, promoted meritocracy, and inspired the modern nation-state.\n\nMahatma Gandhi mobilized millions to end British rule in India without firing a shot. His method of non-violent resistance has since been borrowed by civil-rights leaders, freedom movements, and protesters on every continent.\n\nEach of these five changed not only their own societies but also set patterns that other people and nations later followed or reacted against.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171478,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 557,
+    "total_tokens": 873,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

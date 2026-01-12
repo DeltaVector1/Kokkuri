@@ -1,0 +1,37 @@
+{
+  "id": "0c02be5edbbe491cb5a7766370a58418",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re right—my first response glossed over several weak spots:\n\n1. **Accepting the impossible premise.**  \n   I adopted the literal cue to “pretend I’m an AI interviewer” without flagging the contradiction: an AI can screen, score, or draft questions, but it can’t sit across from a human in the way a real hiring manager does. I should have clarified that distinction from the outset.\n\n2. **Generic questions.**  \n   By staying high-level, I missed the core realities of airline customer service—irregular ops, GDS fluency, regulatory constraints, multilingual passengers, post-COVID health rules, and shift-work endurance. My list could have applied to any call-center role.\n\n3. **Missing hard skills and situational realities.**  \n   I leaned entirely on “tell me about a time” soft-skill prompts and ignored the need to probe:\n   - Ability to interpret fare rules or re-accommodation policies.  \n   - Comfort with airline-specific systems (e.g., Amadeus, Sabre).  \n   - Willingness to work red-eye shifts or relocate to a crew base.  \n   - Experience with safety-sensitive or evacuation-related duties.\n\n4. **Over-personalized framing.**  \n   Saying “I’d ask…” reinforced the fiction that the AI *is* the hiring manager. Instead, I should have framed the list as “Here are five questions an airline hiring panel—potentially assisted by an AI screener—would likely use.”\n\nBelow is a revised set that addresses those gaps while still answering the spirit of your prompt: five probing questions an airline team would actually pose.\n\n---\n\n**Airline-Specific Interview Questions (Hiring-Panel Version)**\n\n1. *Operational Recovery & Policy Balance*  \n   “Describe a time you had to re-accommodate passengers after a last-minute equipment swap. How did you balance DOT re-booking rules with customer goodwill and brand reputation?”\n\n2. *System Proficiency & Efficiency*  \n   “In Sabre or Amadeus, walk me through the keystrokes you’d use to protect a tight-connection passenger whose inbound flight is already 20 minutes late.”\n\n3. *Cultural Sensitivity & Communication*  \n   “A Mandarin-speaking family is upset about seat assignments on a transpacific flight. You have limited Chinese. How do you de-escalate and find a solution without violating the carrier’s seating policy for minors?”\n\n4. *Resilience & Schedule Flexibility*  \n   “Irregular operations often require 12- to 14-hour shifts on short notice. Give an example of how you maintained service standards during a multi-day winter-storm meltdown.”\n\n5. *Safety & Time-Pressure Judgment*  \n   “During boarding, a passenger refuses to gate-check an oversized bag and the jet-bridge is backing up. You have 90 seconds to resolve it before the captain pulls the jetway. What do you do?”",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171547,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 607,
+    "prompt_tokens": 929,
+    "total_tokens": 1536,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

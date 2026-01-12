@@ -1,0 +1,67 @@
+```python
+import csv
+import json
+
+def csv_to_json(input_file, output_file):
+    with open(input_file, 'r') as csvfile, open(output_file, 'w') as jsonfile:
+        reader = csv.DictReader(csvfile)
+        data = []
+        for row in reader:
+            if 'id' not in row:
+                continue
+            id = row['id']
+            animal = row['animal']
+            times = row['times'].split(',')
+            data.append({
+                'id': id,
+                'animal': animal,
+                'times': times
+            })
+        json.dump(data, jsonfile)
+
+# Example usage
+csv_file = "input.csv"
+json_file = "output.json"
+csv_to_json(csv_file, json_file)
+```
+
+### Explanation:
+
+1. **CSV Reading**:
+   - We use `csv.DictReader` to read the CSV file. This treats each line as a dictionary, where keys are the column headers.
+   - If the CSV file is missing a header row, we ignore the line.
+
+2. **Grouping by ID**:
+   - For each row, we extract the `id` and `animal` fields.
+   - `row['times'].split(',')` splits the times column into a list of strings.
+
+3. **Creating the JSON Output**:
+   - We append each row to a list of dictionaries.
+   - Finally, `json.dump(data, jsonfile)` writes the list (now containing all grouped data) to the specified JSON file.
+
+### Example CSV File Contents:
+```
+id,animal,times
+1,dog,12:00,06:00,18:00
+2,cat,03:00,09:00,15:00
+1,dog,12:00,06:00,18:00
+2,cat,03:00,09:00,15:00
+```
+
+### Output JSON:
+```
+[
+    {
+        "id": "1",
+        "animal": "dog",
+        "times": ["12:00", "06:00", "18:00"]
+    },
+    {
+        "id": "2",
+        "animal": "cat",
+        "times": ["03:00", "09:00", "15:00"]
+    }
+]
+```
+
+This script should work for your CSV file! Just replace `input.csv` with your actual CSV file path.

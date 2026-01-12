@@ -1,0 +1,67 @@
+**Symmetric Difference Interactive Set Input**
+
+```python
+def input_set(items, set_type, prompt="Enter items for the {} set ('.' to continue)>"):
+    """
+    Prompt the user to input items for a set one by one.
+    Uses a special character ('.') to signal end of input.
+    """
+    set_name = set_type.replace("_", " ").title()
+
+    new_items = []
+    while True:
+        line = input(prompt.format(set_name))
+        if line == '.':
+            break
+        new_items.append(line)
+
+    return set(new_items)
+
+def main():
+    print("==================================================")
+    print("Welcome to the Symmetric Difference Calculator!")
+    print("==================================================")
+
+    # First set
+    set_a = input_set(items_a=[], set_type="A", prompt="Enter items for set A ('.' to continue):")
+    print("Set A:", set_a)
+
+    # Second set
+    set_b = input_set(items_b=[], set_type="B", prompt="Enter items for set B ('.' to continue):")
+    print("Set B:", set_b)
+
+    # Convert to sets
+    sa = set(set_a)
+    sb = set(set_b)
+
+    # Symmetric difference
+    sym_difference = sa.symmetric_difference(sb)
+    print(f"\nSymmetric difference of {set_a} and {set_b}:")
+    print(sym_difference)
+
+    print("==================================================")
+    print("Would you like to try again? (Y/n)")
+    choice = input().strip().lower()
+    if choice == 'y':
+        main()
+    else:
+        print("Thanks for using the calculator!")
+
+if __name__ == "__main__":
+    main()
+```
+
+**How it works:**
+1. **User Input:**
+   - Prompts for items in set A
+   - Uses `'' for continue''
+2. **Convert to Set:**
+   - Convert input list to `set` for fast membership checks (e.g., "apple" vs "apple")
+3. **Symmetric Difference:**
+   - Uses `set.symmetric_difference(other)` to get the unique items in one set that aren't in the other.
+4. **Display:**
+   - Prints the symmetric difference set.
+5. **Prompt Again:**
+   - User can cycle through sets and operations as needed.
+
+You can run this script multiple times to play with different sets and see how the symmetric difference changes. The special character "." is used to signal the end of input for each set.

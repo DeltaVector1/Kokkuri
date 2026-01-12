@@ -1,0 +1,37 @@
+{
+  "id": "6d5ee17df7224835b783ca4129ddb552",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The table wasn’t needed. The same three points could have been written as:\n\n- Anthropicity – a 0 to 1 scale for the likelihood of life  \n- Anthropic g – gravity adjusted by a life-factor  \n- F_T – a fine-tuning ratio",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161671,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 873,
+    "total_tokens": 929,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

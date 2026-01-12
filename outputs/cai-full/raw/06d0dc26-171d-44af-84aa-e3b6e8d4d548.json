@@ -1,0 +1,37 @@
+{
+  "id": "d8f5585a520948968f00c356185731d3",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Subject: Procedural maze generation in pure Python (no external libraries).\n\nWhat is known and reliable\n- The canonical, simplest, and most widely-used algorithm for a perfect maze (exactly one path between any two cells) is **Recursive Backtracking / Depth-First Search (DFS)**.  \n- It works on an odd-sized grid (each cell is 2×2+1 = 2n+1 cells wide/high) so that walls can be 1-pixel thick and corridors 1-pixel wide.  \n- The algorithm can be written in ≤30 lines of Python and needs only the `random` standard library.  \n- A complete runnable example is verifiable by running it and seeing a correct ASCII or image maze.\n\nWhat is still unknown / user-dependent\n- Desired maze dimensions (odd integer rows/columns).  \n- Preferred output format: ASCII characters, Pygame window, Pillow image, or JSON.  \n- Whether you want entrance/exit automatically marked, or extra constraints (e.g., braid mazes, symmetry, seed).\n\nMaximal helpfulness within these boundaries\nI’ll deliver a concise, self-contained, pure-Python DFS implementation that:\n1. Accepts any odd `width` and `height`.\n2. Prints an ASCII maze to the console.\n3. Lets you set a random seed for repeatability.\n4. Uses only the standard library.\n\nCode\n```python\nimport random\n\ndef make_maze(w, h, seed=None):\n    \"\"\"Return an ASCII maze (list of strings) w chars wide, h chars high.\"\"\"\n    if w % 2 == 0 or h % 2 == 0:\n        raise ValueError(\"Width and height must be odd integers.\")\n    if seed is not None:\n        random.seed(seed)\n\n    # Initialize a grid full of walls.\n    maze = [['#'] * w for _ in range(h)]\n\n    def carve(x, y):\n        maze[y][x] = ' '\n        dirs = [(2,0), (-2,0), (0,2), (0,-2)]\n        random.shuffle(dirs)\n        for dx, dy in dirs:\n            nx, ny = x + dx, y + dy\n            if 1 <= nx < w-1 and 1 <= ny < h-1 and maze[ny][nx] == '#':\n                maze[y + dy//2][x + dx//2] = ' '  # knock down wall\n                carve(nx, ny)\n\n    carve(1, 1)\n    # optional: ensure entrance/exit\n    maze[1][0] = ' '      # entrance\n    maze[h-2][w-1] = ' '  # exit\n    return [''.join(row) for row in maze]\n\n# demo\nif __name__ == \"__main__\":\n    for row in make_maze(21, 11, seed=42):\n        print(row)\n```\n\nRun this file directly and you’ll get a fixed 21×11 ASCII maze. Tweak `w`, `h`, or `seed` as you like.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170835,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 635,
+    "prompt_tokens": 899,
+    "total_tokens": 1534,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

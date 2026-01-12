@@ -1,0 +1,37 @@
+{
+  "id": "18373539ea0a468397a52c0ad22ce9ca",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I can help. At a high level you’ll (1) create developer accounts for both Instagram and Twitter to get API tokens, (2) write one small script that hits the endpoints for follower count and engagement, (3) write each day’s numbers to a file or database, and (4) schedule that script with cron or a scheduler. Once you confirm which cloud or local environment you prefer, I’ll share a minimal working snippet—no long copy-paste blocks until we know the context.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768170083,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 1120,
+    "total_tokens": 1222,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

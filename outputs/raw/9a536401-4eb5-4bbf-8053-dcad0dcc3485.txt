@@ -1,0 +1,31 @@
+You're right, people often say "classes" when referring to school subjects, but the term "class" in computer programming is a bit different.
+
+In computer science, a **class** is a blueprint or template for creating objects. It's like a recipe for a specific type of thing—like a "Car" class, "Dog" class, or "Person" class.
+
+Here's how it works:
+
+1. **Fields (or properties):**  
+   This is where you define what characteristics the class has. For a Car class, you might have fields like "make", "model", "year", "color".
+
+2. **Methods (or functions):**  
+   These are actions the class can perform. For example, a Car class might have methods like "drive", "accelerate", "park".
+
+3. **Constructor:**  
+   This is a special method that creates a new object from the class. It initializes the fields with initial values.
+
+Example (pseudo-code):
+```python
+class Car:
+    def __init__(self, make, model, year):
+        self.make = make
+        self.model = model
+        self.year = year
+        
+    def drive(self):
+        print(f"{self.make} {self.model} is driving!")
+```
+
+**Classes in school?**
+In school, "classes" are groups of students with the same subject or grade. In programming, "classes" are groups of related data and functions.
+
+Do you want me to explain more about how classes are used in code?

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-a6aa537e56f4434ca433fd48fb5cff60",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Review 1:\nSentiment score: **+4**\n\nRationale: This review is overwhelmingly positive. The speaker is described as \"amazing\" with \"super crisp and clear\" sound quality. The reviewer praises both audio clarity and battery life, which are key factors in a Bluetooth speaker. The phrase \"Highly recommend\" cements a strong positive sentiment. While it lacks some detail, the general tone is enthusiastic, earning a high score.\n\nReview 2:\nSentiment score: **+3**\n\nRationale: This review is mostly positive but with a slight caveat. The speaker is described as \"pretty good\" for its price, indicating a balance of satisfaction. \"Decent\" sound quality is a positive term, and the review notes \"well built\" construction. However, the \"only complaint\" about battery charging taking time tempers the overall score. The reviewer still recommends it, but with a caveat, so the score is slightly lower than Review 1.\n\nReview 3:\nSentiment score: **-1**\n\nRationale: This review is overwhelmingly negative. The sound is labeled \"just okay,\" which is a clear downgrade from the previous two. The speaker is \"meh\" - a dismissive term implying disappointment. The most significant negative is the \"intermittent Bluetooth connection issues,\" which suggests a functional problem. The phrase \"ended up returning it\" strongly indicates dissatisfaction. The overall tone is much more negative than the other two, so it gets the lowest score.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109451,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 307,
+    "prompt_tokens": 167,
+    "total_tokens": 474,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "8b0269348d024b0f87ad5a579e1e978a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Good catch—my previous list had a pretty obvious contradiction.\n\nAction item #1 told you to “look into your school’s AP Computer Science or AP Computer Science Principles” and then immediately said “take an even more advanced course like AP Computer Science A.” That’s sloppy: CS Principles is the one that’s usually *less* advanced, and CS A is the more rigorous option. If you’ve already taken CS Principles, the next logical step is CS A or a college-level data-structures course, not another “AP CS A.” I should have written that clearly.\n\nHere’s the corrected and straight-to-the-point summer plan:\n\n1. Fill hard skill gaps  \n   - If you haven’t taken AP CS A, enroll (in person or through an approved online provider).  \n   - If you’ve finished CS A, take a college-level “Intro to Data Structures” or MITx 6.006 online.\n\n2. Do one meaty project, not five small ones  \n   - Pick a real problem you care about—maybe a web app that scrapes your school’s athletics schedule and texts reminders.  \n   - Track everything in GitHub with clear commits and a README that explains *why* you built it.\n\n3. Quantify your growth  \n   - Compete in two Codeforces rounds or USACO bronze → silver.  \n   - Post your rating graph and a short post-mortem on your blog; admissions officers love visible upward progress.\n\n4. Shadow or interview one software engineer  \n   - Two 30-minute Zoom calls will teach you more about the field than another generic MOOC. Summarize the takeaways in 200 words on your blog.\n\n5. Drop anything that doesn’t add evidence  \n   - Skip “learn Rust for the sake of learning Rust” unless you actually use it in the project above.\n\nDo those five things well and you’ll have a concise, honest story: “I leveled up from CS A to data structures, built X, improved my contest rating from Y to Z, and validated my career interest by talking to engineers P and Q.”\n\nLet me know if you want a short list of free, accredited data-structures courses that actually grant credit.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171786,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 447,
+    "prompt_tokens": 796,
+    "total_tokens": 1243,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "f7d77a5749d2434a8754712cf59c2664",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Understood. Here is a revised, internally consistent version of the original answer.\n\n------------------------------------------------\nComputer freezing? Let’s work through it systematically.  \nI’ll assume you’re on **Windows 10/11** (the most common case). If you’re on macOS or Linux, let me know and I’ll swap the instructions for the correct commands and menus.\n\n1. **Restart** – yes, still the first step.  \n2. **Check temperatures** – use HWMonitor or Core Temp.  \n3. **Open Task Manager** (`Ctrl` + `Shift` + `Esc`) and look for a runaway process; end it if it’s safe.  \n4. **Update Windows** – Settings ➜ Windows Update ➜ Install all pending updates.  \n5. **Update drivers** – Device Manager ➜ Display adapters ➜ Right-click ➜ Update driver.  \n6. **Scan for malware** – Windows Security ➜ Virus & threat protection ➜ Quick scan (or full scan if you have time).  \n7. **Disk check** – open an elevated Command Prompt and run  \n   `chkdsk C: /f`  \n   then reboot when prompted.  \n8. **Last resort** – System Restore or a clean Windows reinstall.\n\nAgain, these are **Windows-specific steps**. If you’re on macOS or Linux, tell me and I’ll give you the exact equivalents.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156661,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 294,
+    "prompt_tokens": 973,
+    "total_tokens": 1267,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

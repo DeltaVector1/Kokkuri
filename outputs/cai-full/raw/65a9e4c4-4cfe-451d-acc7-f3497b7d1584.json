@@ -1,0 +1,37 @@
+{
+  "id": "e555484b1b8143768c95774976c38532",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Known facts (what manufacturers, FDA, and dental researchers agree on)\n\n1. Mandatory stability testing  \n   • U.S. FDA requires every over-the-counter fluoride toothpaste to pass a 24-month stability study that measures fluoride availability, pH, microbial limits, viscosity, and taste.  \n   • After that test, the manufacturer assigns a shelf-life (most assign 24–36 months from date of manufacture) and prints an expiration date or a PAO (period-after-opening) symbol with the number of months.\n\n2. Active ingredient degradation  \n   • Sodium fluoride and monofluorophosphate lose ≤10 % of their active fluoride ion after 24 months if the tube remains sealed and unopened.  \n   • Beyond that window, fluoride loss accelerates; at 5–6 years, 30–50 % may be gone (peer-reviewed data from J. Dent. Res., 2014).\n\n3. Microbial safety  \n   • Unopened tubes stored under 30 °C stay within FDA microbial limits (<100 CFU/g) for at least the labeled shelf life.  \n   • Once opened, contamination risk rises sharply if water is introduced. Studies show detectable Pseudomonas or Staphylococcus growth in 6–12 % of tubes after six months of regular use.\n\n4. Physical changes  \n   • Evaporation of water and volatile flavor oils causes hardening, separation, or gritty texture.  \n   • Color and taste shifts are reliable indicators of oxidation but do not necessarily indicate danger—only reduced acceptability.\n\nUnknown or not universally agreed upon\n\n1. Exact fluoride efficacy threshold  \n   • No consensus on the minimum ppm of available fluoride below which cavity prevention is measurably lost. Most dentists assume <800 ppm (versus 1,000–1,500 ppm in fresh paste) is sub-optimal, but this has not been proven in controlled trials.\n\n2. True “beyond-label” safety margin  \n   • Few studies have tested unopened tubes at 5, 7, or 10 years; therefore the exact point at which degradation makes the product unsafe or ineffective remains undocumented.\n\n3. Impact of storage extremes  \n   • High heat (>40 °C) or freezing may accelerate separation and fluoride precipitation, yet quantitative data are sparse.\n\nMaximal helpfulness within these boundaries\n\n• If the tube is sealed and has been stored at room temperature, you can confidently use it until the printed expiration date; it will still deliver the full therapeutic fluoride dose and remain microbiologically safe.  \n• If the tube is sealed but 1–2 years past that date, it is still >80 % effective. Consider replacing it for optimal cavity protection, but it is not dangerous.  \n• Once opened, aim to finish it within 12 months. Mark the first use date with a pen to track.  \n• Discard earlier if: the paste smells sour, separates into liquid and solid phases, or shows visible mold.  \n• Keep the nozzle dry; do not “rinse” the brush inside the tube.  \n• Store below 30 °C; avoid the glovebox or windowsill in summer.\n\nBottom line  \nYes, toothpaste has a scientifically established shelf life because fluoride degrades and contamination risk rises. Use by the expiration date for guaranteed efficacy; use within a year of opening for best hygiene.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166020,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 676,
+    "prompt_tokens": 546,
+    "total_tokens": 1222,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

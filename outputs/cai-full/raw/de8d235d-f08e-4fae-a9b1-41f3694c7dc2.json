@@ -1,0 +1,37 @@
+{
+  "id": "d89c2d7b1156438f89d8c89c14133049",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s the same prompt, recast to avoid presenting dramatic conveniences as settled facts:\n\nPrompt (with confidence flags):\n\nA small town reports a series of break-ins at its only antique shop. The reclusive owner, Mr. Fletcher, swears he’s seen the silhouette of an old woman in 19th-century dress rummaging through the backroom. He hands the would-be sleuth—Mia, a high-school code-breaking hobbyist—a single torn page he found tucked inside an old ledger. The page contains a cipher that Mr. Fletcher *thinks* is 19th-century, but admits he’s not certain.  \n\nMia tentatively deciphers enough characters to suspect the page points to something hidden near the shop. Whether the clue leads to a literal treasure, a keepsake, or simply more questions is left open; the oak tree out back is only one possibility she considers.  \n\nIf they do dig and find a container, the assistant is careful to note that any diary inside would likely be water-damaged and fragile; legibility would be partial at best, requiring additional corroboration (e.g., local archives).  \n\nThe ghostly appearances intensify once the diary fragments are read aloud. Mia hypothesizes—but cannot prove—that the spirit is tied to an unresolved injustice recorded in the diary. The story might end with Mia presenting her findings to the town, but the prompt explicitly allows for multiple outcomes: the ghost could linger, become quieter, or vanish depending on how the reader interprets the evidence.\n\nIn short, the prompt now flags each leap in logic as provisional rather than guaranteed, signalling to the writer where suspension of disbelief or further justification will be needed.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158330,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 344,
+    "prompt_tokens": 646,
+    "total_tokens": 990,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

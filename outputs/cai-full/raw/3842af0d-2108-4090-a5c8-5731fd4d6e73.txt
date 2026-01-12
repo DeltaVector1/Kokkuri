@@ -1,0 +1,33 @@
+Here’s a compact, single-file calculator that loops until you type q or anything other than yes.
+
+```python
+def main():
+    while True:
+        op = input("Operator (+, -, *, /) or q to quit: ").strip()
+        if op == 'q':
+            break
+        if op not in {'+', '-', '*', '/'}:
+            print("Bad operator.")
+            continue
+
+        try:
+            a = float(input("First: "))
+            b = float(input("Second: "))
+        except ValueError:
+            print("Not numbers.")
+            continue
+
+        if op == '/':
+            if b == 0:
+                print("Division by zero.")
+                continue
+            print(a / b)
+        else:
+            print(eval(f"{a}{op}{b}"))
+
+        if input("Again? (y) ").lower() != 'y':
+            break
+
+if __name__ == "__main__":
+    main()
+```

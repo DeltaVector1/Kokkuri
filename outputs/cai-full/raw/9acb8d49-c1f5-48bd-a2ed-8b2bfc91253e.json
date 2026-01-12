@@ -1,0 +1,37 @@
+{
+  "id": "ef6e4d5fa19b48c991234de18fbd20c9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I want to give you a recipe you’ll truly enjoy, so let me ask a few quick questions before I start tossing things together:\n\n- Sweet, tangy, or savory? Do you like the contrast of blue-cheese crumble, or would a milder cheese (or none at all) suit you better?  \n- Crunch: walnuts, pecans, candied nuts, or no nuts?  \n- Fruit accents: dried cranberries, raisins, fresh berries—or just the apples?  \n- Any dietary limits (e.g., vegan, dairy-free, low-sugar) or textures you dislike?  \n- Are you serving this as a light main (with protein) or strictly as a side?\n\nOnce I know your preferences, I’ll tailor the vinaigrette, toppings, and proportions so the salad feels custom-built for you rather than a generic template.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768156650,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 174,
+    "prompt_tokens": 583,
+    "total_tokens": 757,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

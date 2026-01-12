@@ -1,0 +1,37 @@
+{
+  "id": "a2e5b17b358f4f8fa8b46994887d6341",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s the same answer rewritten with zero hedge and one single, idiomatic pattern:\n\nSQL pattern  \n```sql\nSELECT username, age, joined_at\nFROM users\nWHERE age >= 18\n  AND is_admin = 0;\n```\n\nThat’s it.  \nIf you need any other column or additional filter—date range, JOIN to another table, etc.—drop the exact field names and I’ll patch the query in one line.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173696,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 756,
+    "total_tokens": 846,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "e1afb39c0de242788110be1ca4d924b2",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "When you write, aim for short, clear sentences. Put your ideas in order: say what you’ll discuss, cover each point, then sum up. Prefer active verbs—“she mailed the letter,” not “the letter was mailed.” Read your draft aloud to catch rough spots, and fix any errors. Write a little every day; the more you practice, the smoother it gets.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171561,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 500,
+    "total_tokens": 578,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

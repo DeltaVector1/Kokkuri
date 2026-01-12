@@ -1,0 +1,39 @@
+Certainly! Here's a simple Python script that removes **any double spaces** between words in a string:
+
+```python
+import re
+
+def remove_double_spaces(input_str):
+    # Use a regular expression to find and replace double spaces
+    return re.sub(r'\s+', ' ', input_str)
+
+# Example usage:
+input_text = "hello  there"
+cleaned_text = remove_double_spaces(input_text)
+print(cleaned_text)  # Output: "hello there"
+```
+
+### How it works:
+- `re.sub(r'\s+', ' ', input_str)`:
+  - `r'\s+'` matches **one or more** whitespace characters (spaces, tabs, newlines).
+  - `' '` is the replacement string. It replaces all runs of whitespace with a single space.
+  - The `input_str` is the text you want to clean.
+
+### Alternative (case-sensitive):
+If you want to **remove **spaces only** (not tabs or newlines), use:
+```python
+cleaned_text = re.sub(r'\s\s+', ' ', input_str)
+```
+This way, it only replaces two or more consecutive spaces with a single space.
+
+### Edge cases:
+- The script keeps **leading/trailing spaces**, but you can add `strip()` if you want to remove those too:
+  ```python
+  cleaned_text = remove_double_spaces(input_text.strip())
+  ```
+- For **whitespace normalization** across all formats (spaces, tabs, newlines), use:
+  ```python
+  cleaned_text = input_text.replace('\t', ' ').replace('\n', ' ').replace('\r', ' ')
+  ```
+
+Let me know if you need it to be more robust or handle specific formatting!

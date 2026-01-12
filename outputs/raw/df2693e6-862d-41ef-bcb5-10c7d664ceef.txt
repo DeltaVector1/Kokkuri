@@ -1,0 +1,40 @@
+Sure, here's a simple Python script that uses the `psutil` library to monitor CPU and RAM usage. It will print the current usage to the console and send an alert (via printing) if either CPU or RAM usage exceeds 90%. You can easily modify the alert part to suit your needs (e.g., email, Slack, etc).
+
+```python
+import psutil
+import time
+
+def check_cpu_usage():
+    cpu_usage = psutil.cpu_percent(interval=1)
+    if cpu_usage > 90:
+        print(f"CPU usage is over 90% ({cpu_usage}%)\n")
+    
+def check_ram_usage():
+    memory_usage = psutil.virtual_memory().percent
+    if memory_usage > 90:
+        print(f"RAM usage is over 90% ({memory_usage}%)\n")
+
+def monitor_usage():
+    while True:
+        print("\n--- CPU Usage ---")
+        check_cpu_usage()
+        print("\n--- RAM Usage ---")
+        check_ram_usage()
+        time.sleep(1)
+
+if __name__ == "__main__":
+    monitor_usage()
+```
+
+### How it works:
+1. **Library Imports**: `psutil` provides system information and statistics.
+2. **Functions**:
+   - `check_cpu_usage()`: Gets the current CPU usage and prints an alert if it's over 90%.
+   - `check_ram_usage()`: Gets the current RAM usage and prints an alert if it's over 90%.
+   - `monitor_usage()`: Loops continuously, printing both CPU and RAM usage every second.
+
+### Customizing Alerts:
+- To send an email, you can use `smtplib`. For Slack notification, use `slack_sdk`.
+- Modify `print(f"...")` to your preferred alert method.
+
+Let me know if you want a more robust version with persistent logging or more advanced alerts!

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-2e7ab043f61d451ea85f0b77673b8ef8",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, let's create a sentence about polymers:\n\n\"Polymers are long, chain-like molecules made up of many repeating subunits called monomers. These chains can be flexible or rigid, depending on the type of polymer. For example, plastics like polyethylene are formed when monomers of ethylene link together, creating a strong, durable material used in packaging and construction. Other polymers, such as proteins in living organisms, are essential for structures like muscles and skin. In essence, polymers are versatile substances that contribute to both man-made products and natural life processes.\"",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108986,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 109,
+    "prompt_tokens": 22,
+    "total_tokens": 131,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

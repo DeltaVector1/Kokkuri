@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-57d4d4009b9243c7b58a370a80112695",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, let's break this down step-by-step.\n\nFirst, you want to list directories only, not files. You're using `ls -d */` which is correct. This will give you:\n```\nDocuments/\nDownloads/\nDesktop/\n```\n\nNext, you need user input to select which directories to delete.\n\nYou can use a `while` loop to read user input and store selections in an array. For example:\n```bash\nwhile true; do\n  echo \"Select directories to delete (enter filenames separated by space):\"\n  read -r dirs\n  if [[ -z $dirs ]]; then\n    echo \"No directories selected. Press enter to continue.\"\n    read -n 1\n    continue\n  fi\n  for dir in $dirs; do\n    if [ -d \"$dir\" ]; then\n      echo \"Deleting $dir...\"\n      rm -rf \"$dir\"\n    else\n      echo \"$dir is not a directory.\"\n    fi\n  done\n  echo \"Done.\"\ndone\n```\nHere's how it works:\n- The loop keeps prompting until the user enters something.\n- `read -r dirs` reads the input line, which could be multiple directories separated by spaces (`Documents Desktop`).\n- You loop through each directory in the input string.\n- Use `-d` to check if the directory exists, and `-rf` to delete it.\n\nNote: This is a simple example, in real use you might want more error checking (e.g., not deleting non-empty directories without confirmation).\n\nLet me know if you need to modify this for macOS specific behavior or want more advanced features!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108425,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 336,
+    "prompt_tokens": 122,
+    "total_tokens": 458,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

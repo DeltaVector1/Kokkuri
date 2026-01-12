@@ -1,0 +1,57 @@
+Radically honest list of open-source video-editing projects  
+(no fluff, no marketing adjectives, clear license info as of 2024-05-05)
+
+–––––––––––––––––––––––––––––––––––––––––––––  
+1. Actually open-source projects (OSI-approved license)  
+   • Kdenlive – https://invent.kde.org/multimedia/kdenlive  
+     GPLv2+ (GPLv3 for new code). Cross-platform binaries exist, but the development team uses Linux; Windows builds occasionally lag behind.
+
+   • OpenShot – https://github.com/OpenShot/openshot-qt  
+     GPLv3. Written in Python/C++, ships on all major desktop OSs. Stability complaints on long (>10 min) timelines are common on the issue tracker.
+
+   • Shotcut – https://github.com/mltframework/shotcut  
+     GPLv3. Based on the MLT engine. Faster than OpenShot on the same hardware, manual key-frame system only (no auto-keyframes).
+
+   • Blender – https://github.com/sobotka/blender  
+     GPLv3. Includes a non-destructive Video Sequence Editor (VSE). UI is optimized for 3D; pure 2-D editing feels clunky unless you remap shortcuts.
+
+   • Pitivi – https://gitlab.gnome.org/GNOME/pitivi  
+     LGPLv2.1+. Designed for GNOME; still lacks H.265 and ProRes decoding without extra GStreamer plug-ins.
+
+   • Flowblade – https://github.com/jliljebl/flowblade  
+     GPLv3. Linux-only upstream version; macOS port is unofficial and often broken.
+
+   • Olive (0.2 rewrite) – https://github.com/olive-editor/olive  
+     GPLv3. Very early alpha; expect crashes. 0.1 legacy branch was GPL too but is no longer maintained.
+
+   • Cinelerra-GG Infinity – https://github.com/cinelerra-cv-team/cinelerra-cv  
+     GPLv3 fork of the original Cinelerra community version. Steep learning curve; documentation is mostly forum posts.
+
+   • Jahshaka (now “Jahshaka VR”) – https://github.com/Jahshaka/JahshakaVR  
+     GPLv3. Project renamed twice; current repo has <50 commits/year and no stable release since 2018.
+
+   • LiVES – https://github.com/salsaman/LiVES  
+     GPLv3. Real-time VJ-centric editor; UI looks dated, but codec support is extensive thanks to FFmpeg plumbing.
+
+––––––––––––––––––––––––––––––––––––––––––––––  
+2. Non-open-source tools often mislabeled as “open-source”  
+   (included only because they’re frequently confused)
+
+   • DaVinci Resolve – https://www.blackmagicdesign.com/products/davinciresolve  
+     Proprietary. Free tier is freeware. Code is closed; license forbids reverse-engineering.
+
+   • HitFilm Express – https://fxhome.com/product/hitfilm-express  
+     Proprietary. Requires user account and activation. Several export codecs are locked behind paid add-ons.
+
+   • VirtualDub – https://sourceforge.net/projects/virtualdub/  
+     Source is visible under GPLv2, but last official release is from 2013; community forks exist but none are under active coordinated development.
+
+––––––––––––––––––––––––––––––––––––––––––––––  
+3. Libraries & back-ends you may want if you’re building, not just editing
+   • FFmpeg – https://github.com/FFmpeg/FFmpeg (LGPL/GPL)  
+   • GStreamer Editing Services – https://gitlab.freedesktop.org/gstreamer/gst-editing-services (LGPL)  
+   • MLT Framework – https://github.com/mltframework/mlt (LGPL/GPL)
+
+––––––––––––––––––––––––––––––––––––––––––––––  
+Bottom line  
+Only the items in section 1 satisfy the open-source requirement. The rest are either proprietary or effectively unmaintained.

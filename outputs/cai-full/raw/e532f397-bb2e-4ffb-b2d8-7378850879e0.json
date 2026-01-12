@@ -1,0 +1,37 @@
+{
+  "id": "aceb3c2e606241b0b91d2703e1d4a792",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I can reliably share verifiable, widely documented facts—such as established historical dates, scientific constants, or well-sourced news summaries—because my training data contains many corroborated examples. I cannot access the live web or proprietary databases, so anything requiring real-time information or paywalled sources is outside my scope. When I mention “my knowledge base is constantly evolving,” I’m referring to the fact that my training corpus is fixed at a 2023 cut-off; any event, discovery, or policy change after that date is speculative unless I explicitly flag it as such.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160633,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 374,
+    "total_tokens": 491,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

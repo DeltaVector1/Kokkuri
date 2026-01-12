@@ -1,0 +1,37 @@
+{
+  "id": "00fef9a0772745cc9977dd1983288422",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I hear you—families can push back hard when you broach the shift to comfort care. A few thoughts that have helped me move them from resistance to acceptance:\n\nStart by naming their grief before you talk medicine. A simple “I can see how painful this is” often lowers defenses more than any data. Then pivot to the patient’s experience: “What we’re doing now isn’t easing her shortness of breath; it’s adding suctioning and panic.” That links the clinical picture to what they can witness at the bedside.\n\nWhen you frame the next step, avoid the phrase “stop treatment.” I’ll say, “The most effective treatment we can offer now is to keep her comfortable and free of air-hunger.” That reframes “comfort care” as an active plan, not an absence.\n\nIf they cling to “but she could still pull through,” I ask them to describe what a good day would look like for her now, then contrast it with the kind of day the ICU is delivering. That mismatch often lets them see the reality without feeling accused of giving up.\n\nFinally, bring the patient into the room whenever possible—even non-verbal cues like a nod or squeezing a hand can give the family permission to let go.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171552,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 707,
+    "total_tokens": 959,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

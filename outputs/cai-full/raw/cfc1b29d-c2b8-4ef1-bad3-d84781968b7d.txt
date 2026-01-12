@@ -1,0 +1,36 @@
+Let me take a closer look at your example before we “extend” it.
+
+1. You filter to `department = 'Sales'`.  
+   After that filter, the intermediate set already contains only one department (Sales).  
+   Adding `GROUP BY department` therefore does not create any new groups—it either does nothing or, in some engines, triggers an error because the SELECT list contains non-aggregated columns not listed in the GROUP BY.
+
+2. `HAVING COUNT(*) > 0` is redundant: if the WHERE clause lets any row through, the COUNT will obviously be > 0.
+
+3. `ORDER BY avg_age ASC` and `LIMIT 10` both operate on at most one row, so they have no practical effect.
+
+4. The only thing that genuinely adds value to your original query is the inclusion of `COUNT(*)`.
+
+So the minimal, optimal version is simply:
+
+```sql
+SELECT AVG(age) AS avg_age,
+       MAX(age)  AS max_age,
+       COUNT(*)  AS num_employees
+FROM   employees
+WHERE  department = 'Sales';
+```
+
+If you actually want to compare **all** departments at once, then we would need GROUP BY, HAVING, and ORDER BY:
+
+```sql
+SELECT department,
+       AVG(age) AS avg_age,
+       MAX(age) AS max_age,
+       COUNT(*) AS num_employees
+FROM   employees
+GROUP  BY department
+HAVING COUNT(*) > 0          -- still redundant but harmless
+ORDER  BY avg_age ASC;
+```
+
+Key takeaway: always check whether the filtering step already collapses the result set to a single row (or a single group) before layering on GROUP BY, HAVING, ORDER BY, or LIMIT.

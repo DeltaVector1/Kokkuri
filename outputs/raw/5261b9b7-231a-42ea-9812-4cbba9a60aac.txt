@@ -1,0 +1,20 @@
+```c
+#include <stdio.h>
+
+int main() {
+    printf("Hello, World!\n");
+    return 0;
+}
+```
+This C program uses the `printf` function from the `stdio.h` header to print the string "Hello, World!" to the standard output, which is typically the console.
+
+The `printf` function takes a format string as its first argument, which specifies how the following arguments should be formatted. In this case, `"Hello, World!"` is the format string, printing the text directly as written.
+
+The `\n` at the end of the string adds a newline character, moving the cursor to the next line on the console after the text is printed. The main function returns `0` to indicate successful execution.
+
+Running this program will output:
+```
+Hello, World!
+```
+
+Each line of code in this program corresponds to a single line of your instruction. The inclusion of `#include <stdio.h>` is required to use the `printf` function, as it defines the interface for standard I/O.

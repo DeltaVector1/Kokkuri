@@ -1,0 +1,58 @@
+To access the event logs on a Windows machine and troubleshoot issues, follow these steps:
+
+### 1. Open the Event Viewer
+The Event Viewer is the central tool for viewing system logs.
+
+#### **Windows 10/8.1/8/7 (Non-Server)**
+- **Press Win + R** and type **eventvwr**.
+- **Press Enter**, or click **OK**.
+
+#### **Alternative Methods:**
+- **Start Menu:** Search for "Event Viewer."
+- **Control Panel:** Go to "Administrative Tools" → "Event Viewer."
+
+### 2. Navigate Logs
+- **Event Viewer** window will show several categories:
+  - **Windows Logs**: System, Application, Security (default logs).
+  - **Applications and Services Logs** (if installed): Additional logs from programs.
+
+### 3. View Specific Logs
+- **System**: Shows system errors, hardware issues, and general events.
+- **Application**: Program-specific errors and warnings.
+- **Security**: Authentication attempts, failed logins, and privileged actions.
+
+#### **To View:**
+- Double-click a log type.
+- Expand **Microsoft** → **Windows** → **Operating System**.
+- Look for **Error** or **Warning** events.
+
+### 4. Filter and Search
+- **Filter current events:** Right-click the log, choose "Filter Current Log..."
+- Enter keywords (e.g., "WMI," "DHCP," "Error 1000") to find relevant entries.
+- Use **Start Time** or **Event ID** to narrow search.
+
+### 5. Examine Details
+- **Event Details:** Double-click an event for full info (date, source, description, solution).
+- **Properties:** Right-click an entry, select "Properties" for more technical data.
+
+### 6. Troubleshooting Tips
+- **Event ID 1000 or 1068:** Common system startup issues.
+- **Event ID 1071:** WMI service failure.
+- **Application logs:** Show issues with specific programs (e.g., "mscorwin" for .NET errors).
+
+### 7. Export Logs (Optional)
+- **File > Export Selected Logs...** to save logs for analysis elsewhere.
+
+### 8. Reference Resources
+- **Microsoft Docs:** [Event Viewer Overview](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-viewer)
+- **TechNet:** [Troubleshooting with Event Viewer](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc772539(v=ws.10))
+
+---
+
+**Summary:**
+- **Open Event Viewer.**  
+- **Navigate to System, Application, or Security logs.**  
+- **Filter or search for keywords related to the issue.**  
+- **Examine Event Details for context and solutions.**
+
+Let me know if you need more specific log IDs or troubleshooting for a particular problem!

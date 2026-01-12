@@ -1,0 +1,37 @@
+{
+  "id": "c5364fcad0ce4200a7645ea9030935ec",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "What we can honestly say today\n\n1.  What “quantum teleportation” actually is  \n    – A protocol that transmits the complete quantum state (spin, polarization, energy levels, etc.) of one microscopic system to another.  \n    – No matter or energy travels; only classical bits plus a pre-shared entangled pair are used.  \n    – After the protocol, the original system is left in a completely mixed state (it no longer “is” what it was), so the object at the sender’s end has **not been relocated**—it has simply lost its identity.\n\n2.  The largest systems demonstrated so far  \n    – Photonic qubits (polarization or time-bin states) over 1 000 km of fiber and via satellite.  \n    – Trapped atomic ions (Be⁺, Ca⁺) and small atomic ensembles (up to ~10⁸ atoms in collective spin states).  \n    – **No intact molecules**—complex internal vibrational and rotational states are far beyond current control.\n\n3.  What would be needed to “teleport” a macroscopic object  \n    – Measure and re-create the joint quantum state of ~10²⁵ atoms, including all electronic, nuclear, and chemical-bond degrees of freedom.  \n    – Sustain entanglement among all those degrees of freedom while performing ~10²⁵ simultaneous Bell-basis measurements.  \n    – Error rates per qubit must drop below 1 part in ~10²⁵—an engineering gap of at least **10¹²** compared with today’s best ion-trap fidelities.  \n    – Even in principle, quantum mechanics offers no known loophole around these numbers.\n\n4.  Time-frame statement  \n    – No credible road map in physics or engineering bridges the 10¹²-fidelity gap. Saying “centuries” implies a linear extrapolation that is neither observed nor theoretically justified; the honest stance is that human-scale teleportation is **outside any foreseeable technology**.\n\n5.  Where the concept **is** useful  \n    – Quantum repeaters for secure communication.  \n    – Distributed quantum computing nodes linked by teleportation rather than physical shuttling of qubits.  \n    – Tests of fundamental physics—e.g., verifying that entanglement correlations hold over intercontinental distances.\n\nTake-away\n\nQuantum teleportation is a real, laboratory-tested tool for moving *information about microscopic states*. It has **zero relevance** to moving macroscopic objects or people. Any claim beyond that crosses from demonstrated science into speculation not supported by either experiment or theory.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173730,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 527,
+    "prompt_tokens": 823,
+    "total_tokens": 1350,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

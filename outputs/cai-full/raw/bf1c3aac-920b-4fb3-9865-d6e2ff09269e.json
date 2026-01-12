@@ -1,0 +1,37 @@
+{
+  "id": "7287f0d5c51f4123be7f0e47a5e5cfd2",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here is a **correct and concise** way to get the desired output:\n\n```python\nresult = df.apply(lambda row: row[row].index.tolist(), axis=1)\n```\n\nThe resulting Series looks like:\n\n```\n0    [col1, col2]\n1        [col3]\n2        [col2]\n3        [col1]\ndtype: object\n```\n\nAlternative (fastest for very wide frames):\n\n```python\nresult = [df.columns[r].tolist() for _, r in df.iterrows()]\n```\n\n---\n\n### 🔍 Critique of the original reply\n\n1. **Produces the wrong output**  \n   The earlier code yields a single-column DataFrame with only one “Result” row and omits the second `True` in row 0, so the user never sees `['col1', 'col2']`.\n\n2. **Misleading code**  \n   - `col[df[col].astype(bool)]` filters **values**, not the boolean condition.  \n   - Accessing `.name` of a Series always returns the column name itself, so the final result is a single column name instead of a list of column names **per row**.\n\n3. **Over-engineering**  \n   Creating separate masks, extra DataFrames, `.sort_values('Row')`, etc., is unnecessary for this simple task.\n\nIn short, a single line—shown first above—is clearer, faster, and matches the requested format.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768171585,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 293,
+    "prompt_tokens": 997,
+    "total_tokens": 1290,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

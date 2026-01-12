@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-1de213d84eba470cb6f4bb6aab2cd95b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, I'd be happy to explain quantum entanglement in a simple way.\n\nImagine you have two coins that are connected in a special way. When you flip one, the other coin will always land on the opposite side, no matter how far apart they are. That's sort of like quantum entanglement.\n\nIn quantum physics, particles can become \"entangled\" so that their states are linked. For example, if two electrons are entangled, measuring the spin of one will instantly determine the spin of the other, no matter how far apart they are - faster than the speed of light, which is weird because nothing is supposed to travel that fast.\n\nIt's like they're connected by an invisible thread. You can't predict which state each particle will be in until you measure one, but once you do, the other particle's state is fixed too.\n\nThe most famous example is in Schrödinger's cat. If a cat is entangled with a quantum particle, the cat's fate is determined by the particle's state. But until you open the box and look, the cat is both alive and dead - a \"superposition\" of states. Measuring the particle collapses this superposition, deciding the cat's fate instantly, no matter where it is.\n\nSo, entanglement is this weird link between particles where measuring one instantly affects the other, even if they're light-years apart. It's one of the strangest and most counterintuitive things in quantum physics, but it's been observed in experiments.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107646,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 311,
+    "prompt_tokens": 29,
+    "total_tokens": 340,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

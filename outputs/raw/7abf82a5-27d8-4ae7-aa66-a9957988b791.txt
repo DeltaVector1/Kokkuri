@@ -1,0 +1,11 @@
+```python
+import random
+
+lst = random.sample(range(1, 101), 50)
+lst.sort()
+print(lst)
+mid = lst[len(lst) // 2]
+print("{:.0f}".format(mid))
+lst2 = set(lst)
+print(lst2)
+```

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-df53955b627940d99c52e9490be0c097",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Fine-tuning an Amazon Transcribe ASR model requires high-quality, domain-specific data to improve accuracy. Here are some tips:\n\n### 1. **Data Collection**\n   - **Domain Relevance:** Collect audio from the specific domain your model will be used in (e.g., customer service calls, medical dictations, tech support). Different domains have unique vocabularies and speech patterns.\n   - **Record Variety:** Include examples of different speakers, accents, background noise, and speaking styles (casual, formal, accented). This helps the model generalize.\n   - **Length:** Aim for at least 100 hours of high-quality audio, but more is better. Use shorter clips for initial training, then gradually increase the dataset.\n\n### 2. **Data Cleaning and Pre-processing**\n   - **Audio Quality:** Ensure recordings are clear and free from background noise, overlapping speakers, or distortions.\n   - **Vocal Diversity:** If possible, collect data from multiple regions or demographic groups to capture diverse accents.\n   - **Transcription Alignment:** When using pre-existing transcripts, align them with the audio data. This helps the model learn the correlation between speech and text.\n   - **Labeling:** If available, use labeled data (transcripts with timestamps) to train a supervised model. Otherwise, use unsupervised methods for initial fine-tuning.\n\n### 3. **Data Augmentation**\n   - **Noise Injection:** Add controlled background noises to mimic real-world conditions (e.g., office chatter, traffic).\n   - **Speaker Switching:** Combine audio from multiple speakers to improve handling of overlapping conversations.\n   - **Pitch and Speed Variations:** Vary speaking rates to cover different modes of speech.\n\n### 4. **Data Split**\n   - **Training Set:** Use 80-90% for training.\n   - **Validation Set:** 10-20% for evaluation during fine-tuning.\n   - **Test Set:** 1-2% for final model assessment.\n\n### 5. **Model Fine-tuning Parameters**\n   - Adjust hyperparameters like learning rate, batch size, and number of epochs based on dataset size and model complexity.\n   - Use techniques like gradient clipping to prevent exploding gradients in deep networks.\n\n### Example Workflow:\n1. **Gather Audio:** Record domain-specific conversations.\n2. **Clean Data:** Remove noise, normalize volume, and transcribe with high accuracy.\n3. **Split Data:** Training > Validation > Test.\n4. **Fine-tune Model:** Use Amazon Transcribe's custom training with the cleaned data.\n5. **Evaluate:** Monitor both accuracy and performance on your specific use case.\n\n**Tips for Success:**\n- Start with a small dataset to quickly see improvements, then scale up.\n- Use domain-specific tools or services (e.g., medical dictation software for healthcare).\n- Be patient—the ASR model's performance will improve gradually with more data.\n\nLet me know if you want more specific guidance for a particular domain!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768109350,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 620,
+    "prompt_tokens": 61,
+    "total_tokens": 681,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-51fbc496688c42e09905a12132322dba",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Swapping the drive side of your dual-extruder setup to get the filament offset on the other side is a common adjustment in 3D printing, especially if you have a **single-axis (bowden) dual-extruder** with one nozzle offset.\n\n### Step-by-Step Guide:\n\n#### **1. Physical Movement**\n- **Remove the print head:** Unplug the heat blocks/springs and gently slide the print head assembly off the X-axis rods.\n- **Unscrew the nozzle:** Remove the nozzle from the print head (if it's not already free).\n- **Flip the print head:** Carefully flip the print head so the nozzle holes are now on the opposite side of the X-axis. For example, if your \"A\" nozzle was left, now it's right; and vice versa.\n\n#### **2. Cable Reordering**\n- **Hotends:** Reconnect the hotend cables so the extruder stepper motor is now driving the nozzle on the opposite side of the X-axis.\n  - For example, if \"A\" was left, move the cable from the left end of the X-axis to the right (or vice versa for the B nozzle).\n\n#### **3. Stepper Motor Replacement**\n- **Flip the stepper motors:** Swap their positions on the X-axis motor mount. Typically, one motor is on the right side and the other on the left. Swap them so the motor driving the nozzle is now on the opposite side.\n  - If your motor wires are marked (e.g., **Red/Blue/Green/Black**), swap their positions.\n\n#### **4. Cable Routing**\n- **Update cable paths:** If using flexible tubing, reroute the Bowden tubes to follow the new nozzle positions.\n  - Ensure there's enough slack for the tubes to reach the extruder.\n\n#### **5. Adjust Filament Offset**\n- **In MatterControl or other slicer:**  \n  - Go to **Printer > Printer Settings > Extruder > Position Z (offset)**.\n  - For the swapped side, set the Z-offset to the **opposite** of the original value.  \n  - For example, if the \"A\" side was -1.5mm, set \"B\" to 1.5mm.  \n  - Slicer will adjust the layer heights accordingly.\n\n#### **6. Test and Fine-Tune**\n- **Print a small test:** Run a small object (like a tower) to verify the filament position.\n- **Adjust as needed:** If the filament doesn't line up, tweak the Z-offset slightly until it tracks well on both extruders.\n\n---\n\n**Important:**  \n- Make sure both hotends are at the same temperature when switching to avoid cold extrusions.\n- Check for any wiring crossovers—some systems use removable cables.  \n- If you're using a **dual-nozzle dual-extruder** (two motors, two nozzles), the swap is similar but more complex, often requiring reassembling the X-motor mounts.\n\nLet me know if you need pictures or have a specific printer setup!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108600,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 645,
+    "prompt_tokens": 37,
+    "total_tokens": 682,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

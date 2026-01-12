@@ -1,0 +1,37 @@
+{
+  "id": "5aa94a48f31b4f7bb2bc0e1a5ef34941",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "An SKU is a short, unique code a store assigns to each product so it can track inventory, price, and supplier details. The codes are usually printed as bar-codes for quick scanning.\n\nWhen creating SKUs, aim for:\n\n1. 6–12 characters total.  \n2. A logical sequence like manufacturer-product-line-size-color.  \n3. Easy-to-read characters; skip 0/O, 1/I, 2/Z, etc.  \n4. Room to insert new products later.\n\nFor example, a large red t-shirt from supplier 4209 could be: 4209-TSHT-LG-RED.\n\nLet me know if you’d like more detail.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169025,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 140,
+    "prompt_tokens": 833,
+    "total_tokens": 973,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

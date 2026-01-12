@@ -1,0 +1,37 @@
+{
+  "id": "fdb1e93f0e44402693b9f690ab390124",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Let’s actually *walk through* the sentence together and see what sliding a 3-, 4-, and 5-character “window” really yields.\n\nFull sentence (I’ll keep the final period so every character counts):\n\n\"John Doe went to the store to buy some milk.\"\n\n3-grams (step 1 char at a time, 3-char slices):\n\nJoh, ohn, hn·, n·D, ·Do, Doe, oe·, e·w, ·we, wen, ent, nt·, t·t, ·to, to·, o·b, ·bu, buy, uy·, y·s, ·so, som, ome, me·, e·m, ·mi, mil, ilk, lk.\n\n4-grams:\n\nJohn, ohn·, hn·D, n·Do, ·Doe, Doe·, oe·w, e·we, ·wen, went, ent·, nt·t, t·to, ·to·, to·b, o·bu, ·buy, buy·, uy·s, y·so, ·som, some, ome·, me·m, e·mi, ·mil, milk, ilk.\n\n5-grams:\n\nJohn·, ohn·D, hn·Do, n·Doe, ·Doe·, Doe·w, oe·we, e·wen, ·went, went·, ent·t, nt·to, t·to·, ·to·b, to·bu, o·buy, ·buy·, buy·s, uy·so, y·som, ·some, some·, ome·m, me·mi, e·mil, ·milk.\n\nNotice:\n- Every space (·) is just another character, so tokens like “hn·D” or “·buy” are valid and often carry useful positional cues.  \n- The last token ends when the window can’t slide any farther (i.e., when fewer than 3, 4, or 5 chars remain).\n\nDoes this match what you expected, or are you after a different boundary strategy (e.g., skipping spaces, padding at start/end, or overlapping vs. non-overlapping)?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172958,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 464,
+    "prompt_tokens": 599,
+    "total_tokens": 1063,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

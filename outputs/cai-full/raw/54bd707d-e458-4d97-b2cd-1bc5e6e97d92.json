@@ -1,0 +1,37 @@
+{
+  "id": "710de0f288d24db48fd35d16c723fd06",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Hey — you’re staring at a blank page and want to know “What do I actually do next?”  \nHere’s a zero-to-first-review roadmap you can follow today, in order.\n\n1. Pick the quickest path to “something online”\n   • Easiest: WordPress.com or Ghost(Pro).  \n     – Pick a domain (~$12/yr).  \n     – Install the “WP Review” or “Site Reviews” plugin.  \n     – You’ll have user accounts, star ratings, comments and a mobile theme in under an hour.  \n   • Want more control but still fast: use a no-code builder like Webflow or Bubble and clone their “community rating” templates.  \n   • Custom stack (only if you want to learn or need special features):  \n     – Front-end: Next.js + Tailwind.  \n     – Back-end: Supabase or Firebase (gives you auth + database without a server).  \n     – Host on Vercel (free tier handles thousands of visitors).\n\n2. MVP checklist (first weekend)\n   • One page listing movies → click → one review page with star rating and text.  \n   • Simple user registration (Google/Apple login keeps friction low).  \n   • No comments or fancy filters yet—just post, read, done.\n\n3. Get data in fast\n   • Seed with 5–10 movies you love so the site isn’t empty.  \n   • Use TMDB’s free API for posters, cast, synopsis (no manual entry).\n\n4. Launch & iterate\n   • Post the link on Reddit or Discord film groups.  \n   • Add one new feature every week (search bar, genre filter, then comments, etc.).  \n   • Use Figma (free) to sketch each new screen before you code.\n\n5. Cost cheat-sheet\n   • Domain: $12/yr.  \n   • WordPress.com “Personal” plan: $4/mo (removes ads).  \n   • Vercel + Supabase free tiers cover you to ~10 K users.\n\nLearning links\n   • 20-min WordPress review-site tutorial: wpmudev.com/blog/movie-review-site  \n   • Next.js + Supabase starter (auth + DB) github.com/supabase/supabase/tree/master/examples/user-management/nextjs-ts  \n   • Wire-framing in Figma: figma.com/community/file/1105815546450392064\n\nStart with Option 1 (WordPress), get your first review live tonight, then decide if you want to rebuild later. Ship first, perfect second.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165470,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 529,
+    "prompt_tokens": 880,
+    "total_tokens": 1409,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,7 @@
+To get the hourly average voltage, make the timestamp your index and resample:
+
+```python
+df = df.set_index('timestamp').resample('H')['volts'].mean()
+```
+
+That single line returns a Series whose index is the start of each hour and whose values are the mean voltage for that hour.

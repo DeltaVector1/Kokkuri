@@ -1,0 +1,37 @@
+{
+  "id": "b79d46acd82e407d80dd79a7701f06b7",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The Dunning-Kruger effect is when someone who’s just starting out in a subject thinks they’re already pretty good at it, while someone who’s genuinely skilled tends to feel they still have a long way to go.\n\nPicture a brand-new driver who just got their license. After a few smooth trips to the grocery store, they’re convinced they could handle a race car. Meanwhile, a professional rally driver with years of experience might say, “I’m still learning how to shave off tenths of a second—there’s so much I don’t know.” The beginner doesn’t yet see all the nuances, so confidence runs high; the expert has seen the complexity, so confidence stays in check.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167284,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 142,
+    "prompt_tokens": 419,
+    "total_tokens": 561,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

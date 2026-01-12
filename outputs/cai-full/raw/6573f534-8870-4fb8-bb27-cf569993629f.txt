@@ -1,0 +1,30 @@
+Let me try again:
+
+Quantum computing is an emerging field in which researchers are exploring whether devices that manipulate quantum bits (qubits) can outperform classical computers for certain tasks.  
+
+Current achievements:  
+- IBM, Google, Rigetti, IonQ, and a handful of start-ups have built processors with 50–1,000 physical qubits.  
+- In 2019, Google reported a narrowly defined “quantum supremacy” experiment; IBM and others noted that the classical comparison could still be improved, so the community treats the claim as provisional rather than settled.  
+- Small-scale demonstrations exist for quantum chemistry, combinatorial optimization, and machine-learning subroutines, but none yet outperform the best classical approaches on problems of real economic value.
+
+Main obstacles:  
+- Error rates for physical qubits remain around 0.1–1 % per gate, so large-scale algorithms will almost certainly require error-corrected logical qubits.  
+- No one knows which qubit technology (superconducting, trapped ion, neutral atom, photonic, spin, topological) will scale first, or whether more than one will succeed.  
+- Resource estimates suggest that breaking RSA-2048 will require millions of physical qubits and years of calendar time—well beyond today’s roadmaps.
+
+Plausible near-term developments (next 3–7 years):  
+- Demonstrations of “quantum advantage” on narrowly useful problems that classical heuristics find hard, e.g., certain chemistry simulations or portfolio-optimization instances.  
+- Hybrid algorithms (VQE, QAOA) running on 1,000–10,000 physical qubits, paired with classical supercomputers to mitigate noise.  
+- Industry pilots in pharmaceuticals and finance, but still in research or small-scale production settings.
+
+Long-term possibilities (10+ years):  
+- If error-corrected logical qubits reach ~10^4, cryptographically relevant factoring could become feasible.  
+- Quantum simulation of materials and catalysis could unlock new drugs, batteries, or high-temperature superconductors—though timelines and impact remain speculative.  
+- Topological or other inherently low-error qubits might dramatically reduce overhead, but these approaches are still at proof-of-concept stages.
+
+Open questions:  
+- How quickly will error-correction thresholds improve?  
+- Which algorithms will provide sustained value once noise is reduced?  
+- How will NISQ-era devices integrate with classical workflows?
+
+In short, the technology is real, progress is steady, and the upside is large—but no one can yet promise when, or even whether, it will deliver transformative applications.

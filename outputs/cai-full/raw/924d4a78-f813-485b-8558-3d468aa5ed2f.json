@@ -1,0 +1,37 @@
+{
+  "id": "1595845c80f1402d97f91568c4e53a4b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a concise, internally consistent comparison of the two cameras.\n\nCamera  \niPhone 14 Pro  \n- 48 MP sensor, ƒ/1.78, second-generation sensor-shift OIS.  \n- Proven fast and accurate dual-pixel PDAF in nearly all lighting.  \n- In very dark scenes (≈ <3 lux), detail can soften and noise increases.\n\nPixel 7 Pro  \n- 50 MP Samsung GN1 sensor, ƒ/1.85, OIS + EIS.  \n- Google’s multi-frame Night Sight yields brighter exposures and lower noise in low light than iPhone, but autofocus can occasionally hunt or miss in extremely dim conditions.  \n- Both phones shoot 4K 60 fps; neither records 8K.\n\nBottom line: Pixel 7 Pro tends to deliver cleaner night stills, while iPhone 14 Pro offers more reliable autofocus across the board.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167960,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 188,
+    "prompt_tokens": 1037,
+    "total_tokens": 1225,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "7ec315d40d51442ca1c471dbb93d58a2",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m not certain which exact architecture the current “textcat” component in spaCy (v3.0+) uses; the details have changed more than once, and the documentation is scattered across releases and config files. What I can say with confidence is:\n\n1. The modern pipeline (spaCy ≥ 3.0) does **not** rely on classical TF-IDF or Naive Bayes.  \n2. By default it trains a **neural network head**—either a simple bag-of-n-grams CNN or a transformer encoder—on top of spaCy’s token vectors (from Tok2Vec).  \n3. The head is a **softmax layer** that outputs per-class probabilities, so nothing exotic: inputs → vectors → logits → softmax → argmax.\n\nProvisional, high-level walk-through (assuming the default CNN head):\n\n- Tokenization → Tok2Vec (static CNN or transformer) → mean pooling across tokens → dense layer → softmax → class probabilities.  \n- Training is done with mini-batch AdamW, cross-entropy loss, and uses spaCy’s built-in data-augmentation (e.g., dropout).  \n- You can swap in a Hugging-Face transformer in the config and the architecture changes accordingly, but the interface stays the same.\n\nNext steps if you need specifics:\n\n1. Check the model’s `config.cfg` (look for `[components.textcat]` → `model` section).  \n2. Inspect `spacy.TextCatBOW.v1`, `spacy.TextCatEnsemble.v2`, or `spacy.TextCatCNN.v2`—these are the canonical architectures shipped with v3.  \n3. Read the spacy-projects repo example “textcat_goemotions” for an end-to-end config.\n\nIf you share the spaCy version or paste the relevant chunk of your `config.cfg`, I can give deterministic details.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768174011,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 386,
+    "prompt_tokens": 623,
+    "total_tokens": 1009,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

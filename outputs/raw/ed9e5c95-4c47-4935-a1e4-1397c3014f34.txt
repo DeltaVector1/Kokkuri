@@ -1,0 +1,90 @@
+Sure, let's write the Python code to analyze a set of sentences and find the most common words, excluding stop words (common function words).
+
+### Step 1: Define Stop Words
+First, we need to define the stop words we want to exclude.
+
+```python
+stop_words = {
+    "a": None,
+    "an": None,
+    "the": None,
+    "and": None,
+    "but": None,
+    "or": None,
+    "for": None,
+    "nor": None,
+    "so": None,
+    "yet": None,
+    "at": None,
+    "by": None,
+    "from": None,
+    "in": None,
+    "into": None,
+    "of": None,
+    "on": None,
+    "to": None,
+    "with": None,
+    "as": None,
+    "for": None,
+    "is": None,
+}
+```
+
+### Step 2: Tokenize Sentences
+We'll use the `nltk` library for tokenization. We'll split the sentences into words.
+
+```python
+import nltk
+from nltk.tokenize import word_tokenize
+
+# Download required data (NLTK has a default stop word list included)
+nltk.download('punkt')
+nltk.download('stopwords')
+
+# Example sentences
+sentences = [
+    "The quick brown fox jumps over the lazy dog.",
+    "But the cat is sleeping.",
+    "For or against, this is the question."
+]
+
+# Tokenize each sentence
+words = []
+for sentence in sentences:
+    words.extend(word_tokenize(sentence))
+```
+
+### Step 3: Count Words
+We'll count the frequency of each word.
+
+```python
+word_count = {}
+for word in words:
+    if word in stop_words:
+        continue  # Skip stop words
+    if word in word_count:
+        word_count[word] += 1
+    else:
+        word_count[word] = 1
+
+# Sort words by frequency (descending)
+sorted_words = sorted(word_count.items(), key=lambda x: x[1], reverse=True)
+```
+
+### Step 4: Output Results
+Finally, print the most common words.
+
+```python
+print("Most Common Words:")
+for word, count in sorted_words[:10]:
+    print(f"{word}: {count} occurrences")
+```
+
+### Explanation of the Code:
+1. **Stop Words**: We define a dictionary where keys are stop words, and values are `None` to ignore them.
+2. **Tokenization**: `nltk.word_tokenize` splits sentences into words.
+3. **Counting**: We iterate through each word, skipping stop words and counting occurrences.
+4. **Sorting**: We sort the word-frequency dictionary in descending order to find the most common words.
+5. **Output**: Prints the top 10 most common words.
+
+You can run this code with any list of sentences to analyze their most frequent content, excluding common function words.

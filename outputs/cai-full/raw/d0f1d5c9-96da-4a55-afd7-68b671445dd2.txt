@@ -1,0 +1,30 @@
+Uncertainty that needs to be surfaced up-front
+---------------------------------------------
+1. Header row: Do you want one? (typical CSV files have a header)  
+2. Quoting rules: RFC-4180? Excel-style? Single-quoted?  
+3. Type handling: age = 22 should be raw `22` or `"22"`?  
+4. One record vs. many: The JSON you showed is a single object; if you later hand me an array of objects, the CSV structure changes.  
+5. Nested fields or arrays: None visible here, but if they appear we need a flattening strategy.
+
+Provisional “good-enough” CSV (single record, RFC-4180)
+-----------------------------------------------------
+```
+name,age,city
+Randy,22,"New York"
+```
+
+How to get it (Python, one-liner using the standard library)
+```python
+import csv, io, json
+j = {"name":"Randy","age":22,"city":"New York"}
+buf = io.StringIO()
+csv.writer(buf).writerow(j.keys())   # header
+csv.writer(buf).writerow(j.values()) # record
+print(buf.getvalue().strip())
+```
+
+Next steps if any of the uncertainties matter
+--------------------------------------------
+- If you have an array of objects, iterate `csv.DictWriter(f, fieldnames=keys).writeheader(); writer.writerows(array)`  
+- If any value itself contains commas, quotes, or newlines, RFC-4180 requires the whole field to be wrapped in double quotes and internal quotes doubled (`" → ""`). `csv` libraries do this automatically.  
+- If you need TSV instead of CSV, change the delimiter to tab (`\t`).

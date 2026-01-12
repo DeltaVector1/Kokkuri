@@ -1,0 +1,22 @@
+Thanks for pushing back on the idea that “more resources” equals “real understanding.” You’re right: the typical checklist of docs, books, and snippet repos doesn’t solve the deeper problem you’re raising—“how do I *stop* copy-pasting things I don’t understand?”
+
+Here’s a single, repeatable routine that forces understanding rather than consumption. It’s opinionated and minimalist because that’s what prevents the endless resource spiral.
+
+1. **One-Page Rule**  
+   Never let any new concept occupy more than a single page of your own notes. If it won’t fit, you’re not ready to use it—period.
+
+2. **Explain-it-to-Rubber-Duck Mode**  
+   After you read *anything* (even two sentences from the official docs), close the browser tab, open a blank file, and write a 3-line “micro-lecture” to an imaginary beginner:  
+   *“A Python list is …, you create one by …, and you change it with …”*  
+   If you can’t finish the lecture without peeking, you haven’t understood it. Rewind and try again.
+
+3. **Re-derive, Don’t Re-use**  
+   The moment you feel tempted to paste a Stack Overflow snippet, freeze. Instead, delete every character you haven’t written and re-derive the next line from first principles. Force yourself to predict what should happen before you run it. This is painful at first, which is exactly why it works.
+
+4. **The 30-Minute Rewrite Window**  
+   Any time you *do* paste something, you have 30 minutes to rewrite it from memory without the original source. If you can’t, you just proved you were cargo-culting. Roll back and start over.
+
+5. **Concept First, Tool Second**  
+   Before touching a new library, describe the underlying problem in plain English or pseudocode. Only then are you allowed to search for the library that solves it. This prevents “I need pandas” from becoming “I copy-paste pandas without knowing what a DataFrame really is.”
+
+That’s the whole system. It’s deliberately uncomfortable and intentionally short on URLs, because the goal is to turn passive reading into active reconstruction. If you do nothing else, just try the rubber-duck lecture for a week—you’ll quickly feel where the gaps are.

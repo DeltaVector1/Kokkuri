@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-69290e24ea91445bbd46cb9c28cf8390",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Let's break down the translations and generate the appropriate Valyrian phrases for the given sentences.\n\n1) \"The queen is wise.\"\n   - We need to use \"dāria\" (queen) and \"tubis\" (wise).\n   - In Valyrian, adjectives come after the noun they modify. So: \"Dāria tubis.\"\n   - Could also add \"īlon\" (and) if you want to emphasize: \"Dāria tubis īlon.\"\n   - But since it's a statement of fact, \"Dāria tubis\" is fine.\n\n2) \"When the king and queen are young.\"\n   - We need \"king\" (dārys) and \"queen\" (dāria), both in the plural.\n   - \"When\" is \"ābra\".\n   - \"Are\" in Valyrian is \"issa\" (which also means \"is\").\n   - \"Young\" is \"olvie\".\n   - So: \"ābra dārysa issa olvie.\"\n   - If you want to be more specific, add \"īlon\" and repeat the sentence:\n     \"ābra dārysa issa olvie īlon. ābra dāria issa olvie.\"\n\n3) \"The prince and princess are young.\"\n   - We need \"prince\" (dāriyon) and \"princess\" (dāria); both in the plural.\n   - \"Are\" is \"issa\".\n   - \"Young\" is \"olvie\".\n   - So: \"Dāriyun issa olvie.\" (for both)\n   - Or, to be more explicit: \"Dāriun tubis\" if you want to stress they are wise.\n\nIf you need full sentences, these structures work well. Let me know if you want them expanded!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108656,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 387,
+    "prompt_tokens": 141,
+    "total_tokens": 528,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

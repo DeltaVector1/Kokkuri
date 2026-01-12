@@ -1,0 +1,37 @@
+{
+  "id": "a65d48be8d9b4a91ba161050f3009f3b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Blockchain is a digital ledger that keeps track of transactions in a way that is:\n\n1. **Distributed** – Copies of the ledger are stored on many computers around the world, so no single party owns or controls it.\n2. **Chained** – Each batch of transactions (a “block”) contains a unique fingerprint (a hash) and a link to the previous batch, forming a chronological chain.\n3. **Tamper-evident** – Altering any block would change its fingerprint and break the chain, alerting everyone that something is wrong.\n4. **Consensus-based** – The network agrees on which new blocks are valid before they’re added, so no central authority is needed.\n\nBeyond recording cryptocurrency transfers, blockchains can also run small programs called smart contracts that automatically execute actions—such as releasing payment—when predefined conditions are met.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173024,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 414,
+    "total_tokens": 584,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

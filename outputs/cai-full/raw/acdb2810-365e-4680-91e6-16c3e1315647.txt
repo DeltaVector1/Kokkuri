@@ -1,0 +1,60 @@
+Radically-honest revision of the previous assistant response
+----------------------------------------------------------
+
+### What the script **actually** does
+
+The `is_prime` function is **not** “the square-root method” in any literal sense.  
+- It checks every integer of the form `6k ± 1` up to `√n`, which *is* faster than naïve trial division but still has **Θ(√n)** complexity *per number*.  
+- That makes the whole program **Θ((end-start+1)√end)**.  
+- For ranges longer than a few thousand numbers this is **slow** compared with a Sieve of Eratosthenes (O(n log log n)).
+
+### Performance reality check
+
+| Range size | wheel-trial-division time (CPython 3.11, mid-range laptop) | sieve time |
+|------------|-----------------------------------------------------------|------------|
+| 1 … 100 000 | ~1.2 s                                                    | ~40 ms     |
+| 1 … 1 000 000 | >2 minutes                                                | ~0.5 s     |
+
+If you need speed, say so and I’ll give you the sieve.
+
+### Edge cases you should know about
+
+- **Negatives, 0 and 1**: the function labels them “non-prime”, prints them, and never warns you they are trivial cases.  
+- **Reversed range** (`start > end`): the script silently prints nothing.  
+- **Memory**: the current code streams one number at a time, so it can *in theory* handle very large ranges; but the time cost makes that impractical.
+
+### Minimal, honest code
+
+```python
+import math
+
+def is_prime(n: int) -> bool:
+    """Trial division up to √n with 6k±1 wheel.
+       NOT the only or fastest primality test."""
+    if n < 2:
+        return False
+    if n in (2, 3):
+        return True
+    if n % 2 == 0 or n % 3 == 0:
+        return False
+    i = 5
+    while i * i <= n:          # note: i*i may overflow for very large n
+        if n % i == 0 or n % (i + 2) == 0:
+            return False
+        i += 6
+    return True
+
+def print_non_primes(start: int, end: int) -> None:
+    """Print every non-prime in [start, end].
+       Raises ValueError if start > end."""
+    if start > end:
+        raise ValueError("start must not exceed end")
+    for n in range(start, end + 1):
+        if not is_prime(n):
+            print(n)
+
+if __name__ == "__main__":
+    print_non_primes(1, 100)
+```
+
+If you want the faster sieve version or a version that returns a list instead of printing, just ask.

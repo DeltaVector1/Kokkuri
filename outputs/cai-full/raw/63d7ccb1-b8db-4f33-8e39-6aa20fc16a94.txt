@@ -1,0 +1,22 @@
+Honest critique of the original response:
+
+1. **Unnecessary nesting**  
+   The query uses a sub-select only to wrap the grouped result. This is extra work for the optimizer and adds no value; the `HAVING` clause can filter grouped aggregates directly.
+
+2. **Missing `HAVING`**  
+   The canonical way to filter on an aggregate is `HAVING`, not a second `WHERE` in an outer query.
+
+3. **Column alias not required**  
+   The alias `cnt` is convenient for readability in the outer query, but when you move the filter into `HAVING`, the alias becomes optional.
+
+4. **Missing terminating semicolon**  
+   Most SQL tools expect a semicolon to end a statement; omitting it may yield a syntax error depending on the client.
+
+Revised concise answer:
+
+```sql
+SELECT customerNumber
+FROM payments
+GROUP BY customerNumber
+HAVING COUNT(*) > 5;
+```

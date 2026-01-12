@@ -1,0 +1,86 @@
+Let's go through your code step by step and discuss it.
+
+```python
+import random
+
+def generate_random_data(num_samples, num_features):
+  features = []
+  for i in range(num_features):
+    features.append(random.random())
+
+  samples = []
+  for i in range(num_samples):
+    sample = []
+    for j in range(num_features):
+      if random.random() < features[j]:
+        sample.append(1)
+      else:
+        sample.append(0)
+    samples.append(sample)
+  
+  return samples
+  
+samples = generate_random_data(100, 5)
+print(samples[0])
+print(len(samples))
+```
+
+### Explanation:
+
+#### `generate_random_data` function:
+- **Features:**  
+  Creates `num_features` values between 0 and 1 using `random.random()`. These are essentially "true" probabilities (e.g., 0.4, 0.8, etc.).
+
+- **Samples:**
+  - **Inner loop (`for j in range(num_features)`):**  
+    For each feature, it flips a coin (`random.random() < features[j]`). If true, it appends `1`; otherwise, `0`.
+  - **Outer loop (`for i in range(num_samples)`):**  
+    Builds a list of length `num_features` for each sample. This gives each sample 5 features, with 1's and 0's randomly distributed.
+
+#### Example output (`samples[0]`):
+```python
+[0, 0, 1, 1, 0]  # First sample
+```
+Each number is either 0 or 1, corresponding to whether the respective feature from `features` was "true" or "false" in this sample.
+
+#### `len(samples)`:
+- Returns 100 because `num_samples` is 100.
+
+---
+
+### Issues with the code
+
+#### 1. **Features order is fixed**
+- The order of features in `features` remains the same for all samples. This may not be a problem if features are independent, but it could affect data structure if features are correlated.
+- You can **shuffle features** if you want random order:  
+  ```python
+  shuffle(features)
+  ```
+  But this still keeps the internal order; for truly random order, you'd need to sample features anew for each sample.
+
+#### 2. **Randomness of features vs. samples**
+- The features are generated once but used for each sample. This is fine if features are independent.
+- To fully decouple features from samples, you'd need:
+  ```python
+  for _ in range(num_samples):
+    sample = []
+    for _ in range(num_features):
+      sample.append(random.random() < features[i])
+    samples.append(sample)
+  ```
+  This creates a new sample vector each time.
+
+---
+
+### Example Run
+
+```python
+samples = generate_random_data(100, 5)
+print(len(samples))  # Output: 100
+print(samples[0])     # Output: [0, 0, 1, 1, 0] (one sample)
+```
+
+---
+
+**In summary:**  
+Your code correctly generates binary 5-feature vectors for 100 samples, but features are fixed for all samples. To get *truly* random order, you’d shuffle features (or create them anew for each), but the current code works fine if features are independent. Let me know if you want a version with shuffled features!

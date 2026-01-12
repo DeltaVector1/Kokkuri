@@ -1,0 +1,48 @@
+Sure, let's say we have a geolocated data set with `id`, `lon`, `lat` columns. And we want to add a `lat_long` column with the latitude and longitude for each row.
+
+Here's the Python code to do it:
+
+```python
+import pandas as pd
+
+# Load the geolocated data
+data = {
+    'id': [1, 2, 3],
+    'lon': [-118.41, -118.40, -118.39],
+    'lat': [34.09, 34.08, 34.07]
+}
+
+df = pd.DataFrame(data)
+
+# Add the latitude and longitude columns
+df['lat_long'] = df.apply(lambda row: f"{row['lon']}, {row['lat']}", axis=1)
+
+# Print the result
+print(df)
+```
+
+**Explanation:**
+- We create a Pandas DataFrame `df` from the dictionary data.
+- `apply` is used to generate the string `"lon, lat"` for each row.
+- The result looks like this:
+```
+   id  lon  lat  lat_long
+0   1 -118.41 34.09  -118.41, 34.09
+1   2 -118.40 34.08  -118.40, 34.08
+2   3 -118.39 34.07   -118.39, 34.07
+```
+If you need to work with arrays instead of DataFrames, you can use list comprehensions or the `map` function:
+
+```python
+# Using list comprehension
+lat_lon = [
+    f"{row[0]}, {row[1]}" for row in data.items()
+]
+
+# Using map
+lat_lon = list(map(lambda row: f"{row[0]}, {row[1]}", data.items()))
+```
+
+**Note:**  
+- If you want to be more precise, you might want to use more decimal places for `lon` and `lat`.
+- For larger datasets, DataFrames are more efficient and easier to handle with `apply`. For small arrays, list comprehensions or `map` are fine.

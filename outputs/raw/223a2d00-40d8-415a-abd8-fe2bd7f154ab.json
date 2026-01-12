@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-01a5c6c05d824cda9fb9262ddaf58d5f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Let’s break down 642,385 * 86,918 step by step.\n\nFirst, notice that 86,918 is close to 87,000 (86,918 ≈ 87,000).\n\n1. Multiply 642,385 by 80,000:\n   642,385 * 80,000 = (600,000 + 42,385) * 80,000\n   = 600,000 * 80,000 + 42,385 * 80,000\n   = 48,000,000,000 + 3,390,800,000\n   = 51,390,800,000\n\n2. Multiply 642,385 by 1,000:\n   642,385 * 1,000 = 642,385 * 10^3\n   = (600,000 + 42,385) * 1,000\n   = 600,000 * 1,000 + 42,385 * 1,000\n   = 600,000,000 + 42,385,000\n   = 642,385,000\n\n3. Now add the two results:\n   51,390,800,000 + 642,385,000 = 51,849,574,800\n\nSo, 642,385 * 86,918 = **51,849,574,800**.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107559,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 456,
+    "prompt_tokens": 36,
+    "total_tokens": 492,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

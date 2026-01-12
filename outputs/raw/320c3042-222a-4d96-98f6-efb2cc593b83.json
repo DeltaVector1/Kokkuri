@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-f529a69b27e44ef0ab603e352d3101dc",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Sure, I'd be happy to tell a joke! How about this one:\n\n**Why don't scientists trust atoms?**\nBecause they make up everything!\n\n**Explanation:**  \nThe joke plays on the word \"atoms,\" which are the smallest units of matter, and how \"making up\" something (in this case, everything) is the literal truth about atoms. It's a bit of a nerdy pun, but it makes scientists the butt of the joke since they're probably the ones who'd get it. Let me know if you'd like another type of joke!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768107829,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 22,
+    "total_tokens": 141,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

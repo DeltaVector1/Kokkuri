@@ -1,0 +1,37 @@
+{
+  "id": "3e93dd3a48214a1082c6047f0c78a9a1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Absolutely — the original prompt was ambiguous: “return 100” could mean either the string `\"100\"` or the number `100`. Rather than silently assuming one or the other, the assistant should have asked for clarification.\n\nA better response would look like:\n\n> Did you mean to return the literal string `\"100\"` when the input is `false`, or did you actually want the number `100`?  \n> In Java, a method must have one declared return type. If you want it to be `String`, we would return `\"100\"`; if you want it to be `int`, we’d return `100`. Which do you prefer?\n\nOnly after the user confirms the intent should the assistant proceed with the code.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167387,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 147,
+    "prompt_tokens": 396,
+    "total_tokens": 543,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

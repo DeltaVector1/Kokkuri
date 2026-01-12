@@ -1,0 +1,37 @@
+{
+  "id": "c0c2a51d90154981be855b58fd433f87",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "If the weather’s playing nice, snag a Citi Bike and pedal the Central Park loop—pull over at the reservoir for that postcard skyline, then grab an iced coffee by Bethesda Fountain. When the sun starts dropping, walk the Brooklyn Bridge (the pedestrian side is on the right), snap your photos, and end with a slice at Front Street Pizza in DUMBO. Easy, gorgeous, and you’ll still be home by 10 if you want.\n\nWant something louder or weirder? Just holler.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158702,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 105,
+    "prompt_tokens": 1033,
+    "total_tokens": 1138,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

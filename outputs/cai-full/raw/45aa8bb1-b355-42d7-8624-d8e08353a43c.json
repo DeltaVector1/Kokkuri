@@ -1,0 +1,37 @@
+{
+  "id": "c22844dc27314969ac7127f514440661",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "```markdown\n### Correct & Structured Explanation\n\n1. **Count the shirts**  \n   Let  \n   `cntRed` = number of `0`s in `selections`  \n   `cntBlue` = number of `1`s in `selections`.\n\n2. **Check feasibility**  \n   For an alternating line of length `n` we need *either*  \n   - `cntRed == (n + 1) / 2` and `cntBlue == n / 2`  (starting with **red**) **or**  \n   - `cntRed == n / 2` and `cntBlue == (n + 1) / 2`  (starting with **blue**).  \n   If neither condition holds, return `-1`.\n\n3. **Compute the two required patterns**\n   - `patternA` : `[0, 1, 0, 1, …]` (even indices red)  \n   - `patternB` : `[1, 0, 1, 0, …]` (even indices blue)\n\n4. **Count mismatches**\n   - `mismatchA` = positions `i` where `selections[i] != patternA[i]`  \n   - `mismatchB` = positions `i` where `selections[i] != patternB[i]`\n\n5. **Minimum swaps**\n   - If `patternA` is legal (red-first), the cost is `mismatchA / 2`.  \n   - If `patternB` is legal (blue-first), the cost is `mismatchB / 2`.  \n   Take the smaller of the two legal costs.\n\n### Code\n\n```cpp\nint minSwaps(vector<int>& selections) {\n    int n = selections.size();\n    int red = 0, blue = 0;\n    for (int v : selections) {\n        if (v == 0) ++red;\n        else        ++blue;\n    }\n\n    int ans = INT_MAX;\n\n    // pattern starting with red at 0\n    if (red == (n + 1) / 2 && blue == n / 2) {\n        int mis = 0;\n        for (int i = 0; i < n; ++i)\n            if ((i % 2 == 0 && selections[i] != 0) ||\n                (i % 2 == 1 && selections[i] != 1))\n                ++mis;\n        ans = min(ans, mis / 2);\n    }\n\n    // pattern starting with blue at 0\n    if (blue == (n + 1) / 2 && red == n / 2) {\n        int mis = 0;\n        for (int i = 0; i < n; ++i)\n            if ((i % 2 == 0 && selections[i] != 1) ||\n                (i % 2 == 1 && selections[i] != 0))\n                ++mis;\n        ans = min(ans, mis / 2);\n    }\n\n    return ans == INT_MAX ? -1 : ans;\n}\n```\n\n**Time complexity:** O(n)  \n**Space complexity:** O(1)\n```",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768165169,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 661,
+    "prompt_tokens": 1163,
+    "total_tokens": 1824,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

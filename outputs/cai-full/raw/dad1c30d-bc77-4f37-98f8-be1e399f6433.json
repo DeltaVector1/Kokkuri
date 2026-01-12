@@ -1,0 +1,37 @@
+{
+  "id": "205a802c3ef44c19bf563d04bbb4026c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "The earlier advice is wrong. `exec`, `system`, and `shell_exec` all start `/bin/sh`, so simply changing from one to another does not remove the shell-injection risk.\n\nThe safe ways are:\n\n1. Use proc_open (or libraries like Symfony Process) with an **array** instead of a string.  \n   Example:  \n   proc_open(['/usr/bin/python3', '/abs/path/script.py', $arg1, $arg2], ...);\n\n2. Run the Python code as a small HTTP or Unix-socket service (Flask, FastAPI, etc.) and call it from PHP as a normal web request. No shell is involved at all.\n\nAny method that joins variables into a single command string will still invoke the shell and remains unsafe.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768167434,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 159,
+    "prompt_tokens": 1273,
+    "total_tokens": 1432,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,33 @@
+Honest, no-nonsense review
+
+1. Correctness  
+   The code does exactly what you describe: it draws one “success probability” per feature, then for every sample it flips an independent coin for that feature with that probability.  
+   The resulting matrix has Bernoulli entries with fixed column probabilities; that is a valid and sometimes useful design.
+
+2. Efficiency  
+   - Building `features` with a loop instead of a list-comprehension is slower and longer.  
+   - The inner double loop can be replaced by a comprehension or NumPy without loss of clarity.
+
+3. Reproducibility  
+   No random-seed handling. Add `random.seed(some_value)` or expose a seed argument if you want deterministic results.
+
+4. API surface  
+   The function returns only the data matrix. If you ever need the underlying probabilities (`features`) or want to attach labels, you would have to recompute or change the interface.
+
+5. Vectorisation (optional)  
+   A pure-Python double loop is fine for 100 × 5. For larger sizes you’ll get ~50× speed-up with NumPy:  
+   ```python
+   import numpy as np
+   def generate_random_data(n_samples, n_features, *, seed=None):
+       rng = np.random.default_rng(seed)
+       probs = rng.random(n_features)
+       return (rng.random((n_samples, n_features)) < probs).astype(int)
+   ```
+
+6. Naming  
+   `features` is really `feature_probs`; `samples` is already clear.
+
+7. Docstring & typing  
+   Add a one-liner docstring and type hints so future users know what to expect.
+
+No judgment—just facts.

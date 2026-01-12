@@ -1,0 +1,21 @@
+Sure, I'd be happy to help you debug your Python script. Could you please provide the error message you're getting and possibly some code context around where it's occurring?
+
+In many cases, Python errors are caused by issues like:
+- Syntax errors (missing colons, mismatched brackets, etc.)
+- NameError or AttributeError if a variable isn't defined
+- TypeError due to incompatible data types
+- ImportError if a module isn't found
+- Indentation errors
+
+For example:
+```
+File "script.py", line 42
+    print(a + b)
+    ^
+SyntaxError: invalid syntax
+```
+means you might have a typo or forgotten a colon.
+
+If you paste the problematic code here, I can likely spot the issue quickly. Otherwise, feel free to describe what the script does and where the error appears in the code.
+
+If you haven't already, running `python -m pyflakes [your_script.py]` can also help find basic syntax errors. Let me know what you've tried so far!

@@ -1,0 +1,37 @@
+{
+  "id": "18f7a419b2ad4b9eb00d88e0b35a8ce4",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Warmly, here’s the honest truth:\n\n1. Portability is only as good as your base image. Pick the wrong parent image—or let it drift—and you’ll chase cryptic glitches across “identical” environments.  \n2. “Lightweight” can become a myth once you layer in sidecars, debugging tools, and duplicated runtimes. A careless Dockerfile can balloon past a small VM footprint.  \n3. Automation tools are fantastic—until the YAML sprawl becomes its own source of bugs. One mis-indented line can quietly drop an entire service from a cluster.  \n4. Version control is excellent for rollbacks, but it also encourages “ship now, debug later.” The resulting artifact sprawl can bury production issues in layers of opaque images.  \n5. Security: containers *start* with a restricted root, yet the default seccomp and capability profiles still leave gaping holes if you add sudo or bind-mount the Docker socket.  \n\nNone of these are deal-breakers, but they’re not footnotes either. Use containers with your eyes open—and budget real time for image hygiene, orchestration hygiene, and operational hygiene.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768173766,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 531,
+    "total_tokens": 764,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

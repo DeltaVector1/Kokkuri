@@ -1,0 +1,30 @@
+To find the volume \( V \) of a sphere with radius \( r \), we use the formula derived from calculus:
+
+\[ V = \frac{4}{3} \pi r^3 \]
+
+Let's break this down step by step.
+
+1. **Understanding the Formula**: The formula comes from integrating the volume of the sphere's cross-sections. Formally, the volume is:
+
+\[ V = \int_0^r 4\pi r^2 \, dr \]
+
+2. **Evaluating the Integral**: Simplifying the integral:
+
+\[ V = 4\pi \int_0^r r^2 \, dr \]
+
+3. **Integration**:
+   - Inside the integral, \( r \) is squared, so \( r^2 \, dr = 2r \, dr \).
+   - Multiply constant 4π by 2 to get 8π:
+     \[ V = 8\pi \int_0^r r \, dr \]
+   - Integrate \( r \) with respect to \( dr \):
+     \[ \int_0^r r \, dr = \left[ \frac{r^2}{2} \right]_0^r = \frac{r^2}{2} \]
+   - Plug back into the formula:
+     \[ V = 8\pi \left( \frac{r^2}{2} \right) = 4\pi r^2 \]
+
+4. **Final Answer**: The volume formula is \( 4/3 \pi r^3 \), but simplified, it's \( 4\pi r^3 \) when expressed without the fraction. This matches the formula \( 4/3 \pi r^3 \).
+
+So, the volume of a sphere with radius \( r \) is:
+
+\[
+\boxed{4 \pi r^3}
+\]

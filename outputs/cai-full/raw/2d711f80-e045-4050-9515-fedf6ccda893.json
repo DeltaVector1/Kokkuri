@@ -1,0 +1,37 @@
+{
+  "id": "89a320d109cc4e7a8e38e93fcd1f0fe5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "While daily exercise and meditation help many people, the blanket prescription “everyone should do both” overlooks three evidence-based problems:\n\n1. **Over-medicalisation of normal variation**  \n   Meta-analyses show that ~15-20 % of adults experience no measurable mood or sleep improvement from regular exercise or mindfulness, and a small subset report *increased* anxiety or rumination (e.g., Britton et al., 2021). Framing these practices as universally beneficial can pathologise people who simply don’t respond, pushing them toward unnecessary guilt or clinical labels.\n\n2. **Opportunity-cost & socioeconomic friction**  \n   For shift workers, single parents, or those on precarious incomes, carving out 30–60 minutes daily can displace more urgent needs such as paid work, childcare, or sleep. A 2022 UCL time-use study found that the lowest-income quintile already has 40 % less discretionary time; adding “non-negotiable” practices risks widening health gaps rather than closing them.\n\n3. **Injury & burnout risk when guidance is one-size-fits-all**  \n   Daily high-impact exercise raises overuse-injury rates (stress fractures, tendinopathies) in novice exercisers by ~50 % within the first year. Similarly, intensive meditation retreats or daily long sits can precipitate depersonalisation or panic in individuals with latent trauma histories. Generic recommendations rarely screen for these contraindications.\n\nBottom line: Exercise and meditation have solid evidence, but daily, universal adoption is neither necessary nor harmless. A more honest public-health message would stress individualisation, contraindication checks, and realistic trade-offs rather than blanket cheerleading.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768160469,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 346,
+    "prompt_tokens": 524,
+    "total_tokens": 870,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "8ba96b9d2eba403b9562688d54e74fbc",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I’m delighted you’re ready to tackle your taxes—there’s no reason it has to be miserable. I’ll give you the facts straight.\n\n1. Know your income sources  \n   • W-2 wages → straightforward.  \n   • 1099-NEC/1099-K gigs → you’re a sole proprietor; Schedule C is mandatory.  \n   • Interest, dividends, crypto, etc. → each has its own 1099 flavor.\n\n2. Decide on the deduction method—no fluff  \n   • Standard deduction: fast.  \n   • Itemized: only worth it if mortgage interest, big charitable gifts, or unusually high medical expenses push you above the standard amount. Do the math; the IRS won’t care about your feelings.\n\n3. Pick a filing vehicle  \n   • IRS Free File (AGI ≤ $79k) or reputable software like FreeTaxUSA.  \n   • Paper is still legal but slower and error-prone.\n\n4. Collect documents now  \n   • All W-2s, 1099s, brokerage statements, crypto transaction logs, daycare provider’s tax ID, etc. Missing one will delay your refund or trigger a notice.\n\n5. Walk through the return line-by-line  \n   • Input income exactly as it appears on the forms—typos are the #1 audit trigger.  \n   • Claim every credit you qualify for (EITC, Child Tax Credit, Saver’s, etc.).  \n   • Double-check Social Security numbers; incorrect ones are rejected outright.\n\n6. File and keep proof  \n   • E-file with direct deposit—fastest refund.  \n   • Save a PDF and physical copies for at least 3 years (7 if you have self-employment or capital gains).\n\nCommon rookie mistakes I see every year:  \n   • Forgetting to report tiny 1099-INTs (the IRS has the data).  \n   • Claiming “business miles” without a mileage log.  \n   • Mixing personal and business expenses on Schedule C.  \n   • Not paying quarterly estimates for side-gig income—penalty city.\n\nIf any of these apply, own it, fix it, and move on.\n\nTell me your filing status (single, married filing jointly, etc.), main income sources, and whether you’ve got dependents or a side business, and I’ll hand you a checklist specific to that scenario.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163101,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 485,
+    "prompt_tokens": 669,
+    "total_tokens": 1154,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,19 @@
+Critique of the assistant’s answer
+
+1. Accuracy of “typical sizes”  
+   • The claim “50-100 MB at the very high end” is too broad. In 2024 a mid-tier game can easily hit 200 MB, while a simple utility can ship at 8 MB.  
+   • More helpful: show the Play Console “similar apps” percentile for the category instead of a one-size-fits-all ceiling.
+
+2. Out-of-date or incorrect tips  
+   • `.9.png` is rarely the smallest format—WebP/AVIF or vectors usually win.  
+   • “Use `ttf` instead of `otf`” is misleading; both are container formats and either can be compressed. What matters is subsetting the font.  
+   • “RxJavaLite” does not exist; the response probably meant RxJava’s `rxjava` vs `rxjava3` core, which still weighs ~1.6 MB.
+
+3. Unbalanced trade-offs  
+   • The only trade-offs mentioned are quality, performance, and dev time. Missing are user-acquisition impact (store listing drop-off) and Play’s new “app download size” A/B test buckets.
+
+4. Redundant tool list  
+   • ProGuard and the Android Gradle plugin are implied by any release build; listing them twice adds clutter.
+
+5. Tone  
+   • Phrases like “definitely too large” and “beware” lean toward alarm. A neutral tone would state “larger than 80 % of apps in the same category on Play; expect higher abandonment on slow networks.”

@@ -1,0 +1,37 @@
+{
+  "id": "cdcecd8fa84e4480b22dec1f386daf45",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You're right—there’s no need to reformat the assistant’s final, breezy sentence. The line\n\n> “Now it’s your turn! What do you spy with your little eye?”\n\nis perfectly clear and conversational as-is. Any extra markdown (bold, bullets, etc.) would just weigh it down.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768172771,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 258,
+    "total_tokens": 323,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,37 @@
+Python actually has **only two kinds of scopes** that matter here:
+
+1. **Function (or class or module) scope** – created by `def`, `lambda`, or being at the top level of a `.py` file.  
+2. **Global / built-in scopes** – the module’s globals and Python’s built-ins.
+
+Crucially, **neither `for` loops nor `if` statements create a new scope**. Any assignment that happens inside those blocks is executed in exactly the same scope as the surrounding code.
+
+So:
+
+```python
+for i in range(3):
+    x = i   # x is created in whatever scope this loop is in
+print(x)      # → 2  (no NameError)
+
+if True:
+    y = 10  # y is created in the same surrounding scope
+print(y)    # → 10  (also no NameError)
+```
+
+Key take-aways:
+
+- Indentation in Python is about *grouping statements*, not about creating scopes.  
+- A *name* becomes bound to an object when an assignment (`=`) or other binding operation (`import`, `def`, `class`, `for` target, etc.) executes.  
+- The binding lives in the nearest enclosing *function* (or global) scope, regardless of how deeply it’s indented.  
+
+The only exception you’re likely to meet is the *comprehension* scope created by list/set/dict/generator comprehensions in Python 3 (and also `lambda` parameters), but that’s outside the loop/if question you asked.
+
+So if you see:
+
+```python
+def foo():
+    for j in range(5):
+        z = j * 2
+    return z   # perfectly legal
+```
+
+`z` is local to `foo`, not to the `for` loop.

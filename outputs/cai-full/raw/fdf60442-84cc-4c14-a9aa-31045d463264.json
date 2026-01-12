@@ -1,0 +1,37 @@
+{
+  "id": "3b10c71b6bd74bd0946b06858a509ca9",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Here’s a sharper rewrite that keeps the same subject—why we miss the right question—without the mush:\n\n1. **Pin the failure to a single, concrete mechanism**  \n   “Most questions fail because we anchor on the first answerable fragment we see instead of the outcome we actually want.”  \n   Example: In a product meeting you ask, *“When will the new feature ship?”* That’s answerable, but it skips the outcome you want—*“What single metric will move if we ship on time, and what’s the cheapest way to hit it?”*\n\n2. **Replace the hedged list with a 3-step litmus test**  \n   - **Clarify the desired change of state**: What must be different when the question is answered?  \n   - **Force a constraint**: Add “with at most X hours / $Y / Z people” to prevent vague brainstorming.  \n   - **Invert the obvious**: Take the accepted question and ask its opposite. If everyone asks, *“How do we increase sign-ups?”*, ask *“What would make 50 % of our current users quit this week?”*—the answers reveal hidden bottlenecks.\n\n3. **Give one worked, high-stakes example**  \n   Situation: A hospital wants to reduce post-op infections.  \n   - Common question: *“What disinfection protocol should we use?”*  \n   - Sharper question: *“Which two steps in the patient journey cause 80 % of infections and can be fixed by nurses without extra budget?”*  \n   The sharper question immediately steers data collection to a Pareto analysis and frontline workflow, not to a literature review of every disinfectant ever tested.\n\nEnd with a single next action:  \nNext time you’re about to ask something, write the desired outcome first, then phrase the question so it can only be answered with a number, a date, or a specific experiment.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768161365,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 398,
+    "prompt_tokens": 749,
+    "total_tokens": 1147,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

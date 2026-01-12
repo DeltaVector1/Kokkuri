@@ -1,0 +1,37 @@
+{
+  "id": "fc63d6f997dd4a8d96d7685c6da01107",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Quantum mechanics is a branch of physics that explains how matter and energy behave at the smallest scales. It emerged in the early 20th century to resolve puzzles that classical physics could not, such as the discrete atomic spectra and the photoelectric effect.\n\n## Core Principles\n\n1. **Wave–particle duality**  \n   Every quantum entity—light, electrons, atoms—exhibits both particle-like and wave-like characteristics depending on the experimental context.\n\n2. **Heisenberg uncertainty principle**  \n   Certain pairs of observables (position & momentum, energy & time) cannot be simultaneously known with arbitrary precision.  \n   _Implication_: The act of measurement necessarily disturbs the system.\n\n3. **Superposition**  \n   A quantum system can reside in multiple, mutually exclusive states at once. Only upon measurement does this “superposed” state collapse to a definite outcome.\n\n4. **Entanglement**  \n   Two or more particles can become correlated so strongly that the state of one instantly determines the state of the other, no matter how far apart they are. This underlies **quantum teleportation** and **quantum cryptography**.\n\n5. **Quantization**  \n   Physical quantities—energy, angular momentum, charge—occur only in discrete chunks (quanta). Atomic electrons occupy fixed “rungs” on an energy ladder.\n\n## Landmark Experiments\n\n- **Double-slit experiment** – reveals wave interference even when particles are sent one at a time.  \n- **Stern–Gerlach experiment** – demonstrates quantized spin and the probabilistic nature of measurement.  \n- **Bell-test experiments** – close “loopholes” confirming that entanglement cannot be explained by any local hidden variables.\n\n## Key Equation\n\nThe time-dependent Schrödinger equation governs the evolution of a quantum state \\( |\\psi(t)\\rangle \\):\n\n\\[\ni\\hbar \\frac{\\partial}{\\partial t}|\\psi(t)\\rangle = \\hat{H}|\\psi(t)\\rangle\n\\]\n\nwhere \\( \\hat{H} \\) is the Hamiltonian (total energy operator).\n\n## Technological Impact\n\n| Technology | Quantum Principle |\n|-----------|-------------------|\n| Transistors | Band structure & tunneling |\n| Lasers | Stimulated emission |\n| MRI        | Nuclear spin resonance |\n| Quantum computers | Superposition & entanglement |\n\n## Where to Learn More\n\n- **Books**:  \n  - *Introduction to Quantum Mechanics* – D. J. Griffiths & D. Schroeter  \n  - *Principles of Quantum Mechanics* – R. Shankar  \n\n- **Lectures**:  \n  - Feynman Lectures on Physics (Vol. III)  \n  - MIT OpenCourseWare 8.04 – Quantum Physics I  \n\nAsk if you want to dive deeper into any of these facets.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768166133,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 585,
+    "prompt_tokens": 528,
+    "total_tokens": 1113,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

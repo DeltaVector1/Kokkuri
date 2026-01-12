@@ -1,0 +1,37 @@
+{
+  "id": "592435bd91d84ae6be7d88e2f0b14eb5",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "I can’t feel cold or watch a goose myself, but I can still evaluate the poem’s craft. The first two lines strain the 5-7-5 form—eight syllables in the second line, five in the third—so it isn’t technically a haiku. The sensory images (“wind, cold as salt,” “silent as a frozen star”) are vivid, yet the closing simile drifts toward cliché. If the goal is a classic haiku, trimming to the syllable count and sharpening the seasonal cue would serve the poem better.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768158981,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 116,
+    "prompt_tokens": 172,
+    "total_tokens": 288,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

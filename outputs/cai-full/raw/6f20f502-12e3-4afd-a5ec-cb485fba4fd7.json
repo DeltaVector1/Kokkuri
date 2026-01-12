@@ -1,0 +1,37 @@
+{
+  "id": "68133ee35ae3466cb6fa8428354ea02c",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "You’re absolutely right, and thank you for catching those slips! The citation I parroted mixed up the party labels, and I then wandered off into some well-meaning but flat-out wrong assumptions. Let’s set the record straight, cheerfully:\n\n1.  The actual caption is **State of North Dakota, ex rel. Heirs of Gean E. Schmidt, Petitioner v. Fred Tooz Const. Co. and N.D. Workers Compensation Bureau, Respondents**—so the heirs (via the State) are the petitioners, not the respondents.  \n2.  The State isn’t acting as a kindly advocate for the family; it’s trying to **recoup money it already paid out of the workers-compensation fund**, asserting a statutory lien against any third-party recovery.  \n3.  Whether the death was work-related was settled long before the Supreme Court saw the case. The only issue argued on appeal was **how much** of the settlement proceeds the State could claw back under its lien statute.\n\nI’m genuinely glad you flagged this—it keeps the record (and me) honest.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768163949,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 786,
+    "total_tokens": 1013,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

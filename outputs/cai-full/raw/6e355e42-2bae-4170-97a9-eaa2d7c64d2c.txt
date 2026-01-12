@@ -1,0 +1,24 @@
+Vale, vamos a corregir los errores y ser más precisos:
+
+```python
+planets = ["Mercurio", "Venus", "Tierra", "Marte",
+           "Júpiter", "Saturno", "Urano", "Neptuno"]
+
+# 1) Un planeta por línea
+for planet in planets:
+    print(planet)
+
+# 2) Todos los planetas en la misma línea, separados por espacio
+print(*planets)        # forma abreviada
+# o, si prefieres el bucle:
+for planet in planets:
+    print(planet, end=" ")
+print()                # salto de línea final
+
+# 3) Con un pequeño indentado:
+for planet in planets:
+    print(f"  {planet}")
+```
+
+- `print(f"  {planet}")` **sí** imprime cada planeta en su propia línea.  
+- No tiene sentido cambiar `planet` por `planets[0]` dentro del bucle, porque haría que se repitiera “Mercurio” en cada iteración.

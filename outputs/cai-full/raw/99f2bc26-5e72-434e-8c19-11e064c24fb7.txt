@@ -1,0 +1,58 @@
+Studying the debugging process is best approached as a set of repeatable phases. I’ll lay them out, flagging anything I’m **uncertain** about or where my phrasing was previously inaccurate.
+
+### 1. Get the fundamentals straight
+- **Definition**: Debugging is the systematic process of locating, understanding, and correcting defects in software.
+- **Bug categories (with high confidence)**: syntax, runtime, logical, and semantic errors.
+
+### 2. Phase 1 — Reproduce the issue
+- **Confidence: high**  
+  1. Execute the program under the exact same conditions that triggered the bug.  
+  2. Record the *minimum* set of steps needed to make it fail; this becomes your regression test.
+
+### 3. Phase 2 — Collect evidence
+- **Confidence: high, with one correction**  
+  - **Log files**: application stdout/stderr or dedicated logging frameworks.  
+  - **Stack trace / traceback** (correction): If the program crashes, Python prints a traceback automatically. To *capture* it programmatically, use:
+
+  ```python
+  import traceback
+  try:
+      ...
+  except Exception:
+      print(traceback.format_exc())
+  ```
+
+  Merely printing variables with `print()` is useful for inspection, but it **does not give you the stack trace**—my earlier wording was wrong.
+
+  - **Debugger inspection**: Use IDE breakpoints or `pdb` to examine variables at runtime.
+
+### 4. Phase 3 — Isolate the failure
+- **Confidence: high**  
+  - Binary-search the code: comment or disable half the logic until the failure disappears, then re-enable smaller blocks.  
+  - Insert assertions or temporary `print()` calls to verify invariants.
+
+### 5. Phase 4 — Fix and verify
+- **Confidence: high**  
+  - Make the *smallest* possible change that resolves the bug.  
+  - Re-run the reproduction steps plus any existing test suite.  
+  - Commit the fix with a message that references the original issue and explains the root cause.
+
+### 6. Phase 5 — Prevent recurrence
+- **Confidence: moderate**  (varies by codebase)  
+  - Add unit or integration tests for the exact scenario that failed.  
+  - Consider linting, static analysis, or stricter type checking if the language supports it.
+
+### 7. Practice loop
+- **Confidence: high**  
+  - Solve curated debugging challenges (e.g., “BugsByte” on GitHub, Advent of Code regressions).  
+  - Read post-mortems of famous production bugs to see how experienced engineers reason.
+
+### Quick example workflow
+1. **Error**: `IndexError: list index out of range` on line 42.  
+2. **Reproduce**: `./my_script.py bad_input.txt` always fails.  
+3. **Evidence**: Python prints a traceback showing the call stack. I paste it into the ticket.  
+4. **Isolate**: In `pdb`, I see `data[3]` accessed when `len(data) == 3`.  
+5. **Fix**: Guard with `if len(data) > 3:` or adjust logic.  
+6. **Prevent**: Write a unit test that feeds `bad_input.txt` and asserts no exception.
+
+Feel free to ask if you’d like deeper tooling walk-throughs or language-specific debugger tips.

@@ -1,0 +1,37 @@
+{
+  "id": "166fbf3a26b44d8c872a9075256c96a0",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Coronaviruses are a large family of viruses that can infect humans and animals. Some strains produce only mild respiratory illnesses such as the common cold; others, like the Severe Acute Respiratory Syndrome coronavirus (SARS-CoV), the Middle East Respiratory Syndrome coronavirus (MERS-CoV), and the recently identified SARS-CoV-2, can cause severe, sometimes fatal, disease.\n\nSARS-CoV-2 is the virus responsible for the disease COVID-19, which emerged in late 2019 and spread worldwide. Typical symptoms include fever, dry cough, fatigue, shortness of breath, and loss of taste or smell. A proportion of patients—especially older adults and those with underlying health conditions—develop pneumonia, acute respiratory distress syndrome, or multi-organ failure.\n\nTransmission occurs mainly via respiratory droplets released when an infected person coughs, sneezes, speaks, or breathes. The virus may also spread through aerosols and contaminated surfaces. Effective preventive measures include vaccination, well-fitting masks in crowded indoor settings, adequate ventilation, physical distancing, and frequent hand hygiene.\n\nIf you would like more information, please feel free to ask.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768169459,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 482,
+    "total_tokens": 729,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

@@ -1,0 +1,49 @@
+Notepad++ is a powerful text editor with a robust search and replace feature that can be invaluable for editing code. Let's break down how it works and how you can use it effectively.
+
+**How search and replace works in Notepad++:**
+
+1. **Basic Search and Replace:**
+   - Press `Ctrl + F` to open the **Find / Replace** dialog.
+   - Enter the text you want to search for in the "Find What" field.
+   - Click "Replace" or "Replace All" to search and replace occurrences.
+
+2. **Regular Expressions (Regex):**
+   - To use regex, check the "Use Regular Expressions" box.
+   - You can use special characters like `.` (match any character), `*` (match 0 or more of the preceding character), `[abc]` (match any of a, b, or c), etc.
+   - Example: Searching for `\s*` will find any whitespace.
+
+3. **Case Sensitivity:**
+   - "Match case" will only find exact matches in case.
+   - "Match Whole Word" will only replace whole words.
+
+4. **Replacing Text:**
+   - Enter the replacement text in the "Replace With" field.
+   - You can use placeholders like `$&` (entire matched text), `$1` (1st submatch, etc.) for more complex replacements.
+
+**Tips for effective use with code:**
+
+1. **Use Placeholders:**
+   - When replacing multiple words or patterns, use `$1`, `$2`, etc. to insert the matched text from the find pattern.
+   - Example: Searching for `(.*), ([^)]*)` and replacing with `$2($1)` will swap the arguments.
+
+2. **Regex for Code Patterns:**
+   - Match function declarations: `[a-zA-Z_][a-zA-Z0-9_]*\s*\(.*\)`
+   - Replace function names: `search:\(.*\)replace:(\1(\2))` to keep the function name and signature unchanged.
+
+3. **Multiple Searches:**
+   - Press `Ctrl + F` multiple times to search and replace in different parts of the file.
+   - You can also select a range of text and apply Find/Replace to it.
+
+4. **Global Replacements:**
+   - "Replace All" replaces all occurrences in the current file/selection.
+   - Be careful with this in code, as it might break something if it's not intended.
+
+5. **Marks and Navigation:**
+   - Use the "Find in Files" feature (`Ctrl + Shift + F`) to search across multiple files.
+   - "Find Next" (`F3`) and "Find Previous" (`Shift + F3`) are handy shortcuts.
+
+**Example Use Case:**
+- You have a function like `function foo(a, b)` and want to change it to `function bar(a, b)`.
+  - Search for `function foo\s*` and replace with `function bar\s*`
+
+By understanding regex basics and how to use placeholders, you can perform complex and efficient searches and replacements in your code. Always test on a backup first, especially with global replacements!

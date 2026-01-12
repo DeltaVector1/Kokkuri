@@ -1,0 +1,37 @@
+{
+  "id": "48c47d26c0ab4a8997e1ed1bea509981",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Knowledge boundaries  \n• I do not know your exact topic, audience level, or assignment rubric.  \n• Within those limits I can give concrete, template-level guidance that will still be useful in almost any 10-minute class presentation.\n\nMaximum-value guidance (fill-in-the-blank template + micro-tips)\n\n1. One-slide storyboard  \n   Slide 0 (title): Topic + one “hook” stat or question  \n   Slide 1: Problem (1 image + 6-word caption)  \n   Slide 2: Solution (simple diagram)  \n   Slide 3: Key evidence (mini-infographic)  \n   Slide 4: Implications (3 icons)  \n   Slide 5: Call to action (memorable one-liner + QR code to handout)  \n   Slide 6 (backup): References or deeper data in case of Q&A\n\n   Rule: 60–90 seconds per slide → 6 slides max for 10 min.\n\n2. Font & color cheat-sheet  \n   • Font pair: Segoe UI Bold 40 pt headings + Segoe UI Light 28 pt body (both Windows default).  \n   • Palette: Dark blue (#003366) background, white text, accent yellow (#FFD100) for numbers or keywords. High-contrast projector-safe.\n\n3. Slide-build micro-animation  \n   • Simple “Appear” animation for each bullet, 0.3 s delay, no sound. Keeps pace with your voice and prevents audience reading ahead.\n\n4. Rehearsal timer hack  \n   • In PowerPoint → Slide Show → Rehearse with Coach. Aim for 8 min 30 s leaving 90 s buffer for questions or tech hiccups.\n\n5. Class-specific example (plug-and-play)  \n   Topic: “Plastic Waste on Campus”  \n   - Slide 1 hook: “We throw away 2,000 coffee cups every day.”  \n   - Slide 2 image: overflowing trash can.  \n   - Slide 3 diagram: reusable-cup flowchart (saves $0.50 per use).  \n   - Slide 4 bar chart: waste reduction at 3 peer universities.  \n   - Slide 5 rallying cry: “Bring your mug tomorrow—free refill coupon inside.”  \n   Replace images/text for your topic.\n\n6. Delivery cue cards  \n   Paste the same 10-word speaker notes into the “Notes” pane under each slide; print as handout (3 slides per page) for backup if projector fails.\n\nUse this template as scaffolding, swap in your images/data, and you’ll hit the time-limit with minimal slide clutter.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": null
+      },
+      "matched_stop": 163586
+    }
+  ],
+  "created": 1768157792,
+  "model": "moonshotai/kimi-k2-instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 539,
+    "prompt_tokens": 586,
+    "total_tokens": 1125,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "metadata": {
+    "weight_version": "default"
+  }
+}

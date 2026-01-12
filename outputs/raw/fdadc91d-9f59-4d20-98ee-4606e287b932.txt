@@ -1,0 +1,13 @@
+An artificial neural network (ANN) is a computer system modeled after the human brain, made up of interconnected "neurons" (simplified computational units). At its core, an ANN processes information through layers of nodes, with each layer performing a different type of transformation.
+
+**Basic Structure:**
+1. **Input Layer:** Receives input data (e.g., images, text).
+2. **Hidden Layers:** Multiple layers of nodes called "neurons." Each neuron combines inputs from previous layers using weights (numbers that determine the neuron's sensitivity) and an activation function (e.g., sigmoid, ReLU) to produce an output.
+3. **Output Layer:** Produces the final result (e.g., a classification).
+
+**How it Works:**
+- **Forward Propagation:** Inputs enter the first layer, pass through each neuron, and get modified by weights and the activation function. This continues through hidden layers.
+- **Backpropagation:** After making a prediction (e.g., "cat" in a cat image), the network compares it to the actual output. Errors are calculated, and the weights are adjusted backward (backpropagation) to minimize those errors using gradient descent.
+- **Learning:** Over many iterations, the ANN "learns" to make better predictions by adjusting weights. It's especially good at complex, non-linear relationships.
+
+In essence, an ANN is a complex system for pattern recognition—it can "learn" to distinguish between different categories (e.g., cat vs. dog) or classify text, images, or even make predictions in finance or biology, all by adapting its connections based on feedback.

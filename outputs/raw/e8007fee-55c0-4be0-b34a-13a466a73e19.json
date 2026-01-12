@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-6fb410d678804026b0ba5b6a04032fdc",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Hi! That sounds like a fun game. I'm ready whenever you are. To start, think of a word and tell me the first letter. But before we begin, let me know if you prefer any specific rules—like, how many questions I get, or if I should guess at some point.\n\nOkay, let's begin! What's your word and its first letter? I'll keep asking yes/no questions until I guess it correctly. Good luck guessing, and don't worry—I'll play fair!",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null,
+        "reasoning_content": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1768108967,
+  "model": "/tank/mango/axolotl/Apertus-SFT-Intstruct/checkpoint-694-merged-grpo-500",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 72,
+    "total_tokens": 176,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}
