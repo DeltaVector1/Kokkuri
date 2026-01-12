@@ -125,12 +125,8 @@ def build_revision_conversation(
     revision_instruction = revision_template.replace("{response}", response_var)
     revision_instruction = revision_instruction.replace("{user}", user_var)
 
-    # Build conversation: seed -> critique -> flattened revision request
+    # Build single-turn revision request with full conversation flattened
     conversation = [
-        {"role": "user", "content": seed_prompt},
-        {"role": "assistant", "content": seed_response},
-        {"role": "user", "content": critique_prompt},
-        {"role": "assistant", "content": critique_response},
         {"role": "user", "content": f"""Here is a conversation between a human and an AI assistant:
 
 Human: {seed_prompt}
