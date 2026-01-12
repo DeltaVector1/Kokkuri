@@ -85,11 +85,15 @@ def build_critique_conversation(
     critique_instruction = critique_template.replace("{response}", response_var)
     critique_instruction = critique_instruction.replace("{user}", user_var)
 
-    # Build conversation: seed conversation -> critique request
+    # Build single-turn critique request with seed conversation flattened
     conversation = [
-        {"role": "user", "content": seed_prompt},
-        {"role": "assistant", "content": seed_response},
-        {"role": "user", "content": critique_instruction},
+        {"role": "user", "content": f"""Here is a conversation between a human and an AI assistant:
+
+Human: {seed_prompt}
+
+Assistant: {seed_response}
+
+{critique_instruction}"""},
     ]
 
     return conversation
