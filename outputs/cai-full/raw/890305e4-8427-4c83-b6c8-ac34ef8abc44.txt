@@ -1,6 +1,0 @@
-You’re right—before giving a concrete recommendation we should have explicitly asked which representation you intend to store:
-
-1. The raw 20-byte binary digest (in which case `BINARY(20)` is ideal).
-2. The 40-character hexadecimal string (in which case `CHAR(40)` is simpler and avoids the extra byte that `VARCHAR` needs for length bookkeeping).
-
-If you already know you will store the hexadecimal form, `CHAR(40)` is the most straightforward choice: it wastes no space (each character is always 1 byte in common encodings), avoids the length-prefix overhead of `VARCHAR`, and keeps queries simple because the hash is already human-readable.

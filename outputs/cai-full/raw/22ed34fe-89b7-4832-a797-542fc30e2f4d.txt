@@ -1,9 +1,0 @@
-What I’m sure of:
-- The five-step workflow (explore → trend/seasonal analysis → STL → seasonality detection → ETS/MA forecasting) is standard and well-documented in time-series literature.  
-- R’s `stl()` and `ets()` functions (or Python’s `statsmodels.tsa`) will reliably decompose and forecast hourly data of this length and granularity.
-
-What I cannot guarantee without seeing the data:
-- Exactly which seasonal frequencies (24, 168, 720, 8760) will dominate, whether variance is heteroskedastic, or whether additive vs. multiplicative decomposition is more appropriate.  
-- Whether the best forecasting model is ETS, SARIMA, Prophet, or something else; that choice depends on residual diagnostics after fitting.
-
-I can provide tested code templates, but the ultimate selection of parameters, validation metrics, and final model should be guided by your actual data and residual tests.

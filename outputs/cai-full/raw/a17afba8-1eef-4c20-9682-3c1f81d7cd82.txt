@@ -1,4 +1,0 @@
-You’re right, and thank you for catching that! My last sentence overstated things.  
-In CPython the recursion limit is around 1 000 frames—far above the point where 64-bit integers overflow (at 21!).  
-So for every `n` that actually fits in a Python `int`, both versions use O(n) time, and the recursive one’s extra O(n) stack space is moot in practice.  
-The iterative form is still neat and avoids the theoretical risk of a `RecursionError`, but I should have said so without exaggerating its real-world advantage.

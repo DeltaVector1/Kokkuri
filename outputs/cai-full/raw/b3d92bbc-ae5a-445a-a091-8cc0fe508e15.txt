@@ -1,7 +1,0 @@
-You asked what kinds of problems help you grow as a competitive programmer. In practice, the real gains come from repeatedly solving “tiny stories” that force you to combine fast algorithms, careful data-structure choices, and constant optimization within tight time limits.  
-
-A classic example is the “range-sum with updates” tale: imagine an array that changes thousands of times and, after every change, you must instantly report the sum of a sub-range. The straightforward loop is too slow, so you learn to layer a Fenwick tree (or segment tree) on top of the array.  
-
-Another typical story is the shortest-path maze: given a weighted grid and a start and goal cell, output the cheapest route. Here you practice turning the grid into a graph and choosing between Dijkstra or BFS, depending on edge weights, while shaving off milliseconds with a custom priority queue.  
-
-Grab these stories—and hundreds more—on Codeforces or AtCoder, set a 30-minute timer, and treat every WA or TLE as the next lesson.

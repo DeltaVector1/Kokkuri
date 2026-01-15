@@ -1,4 +1,0 @@
-Parallel computing is simply this: instead of waiting for one brain (or CPU) to finish every step in a single long line, you hand out pieces of the job to many brains at once so they all work together and finish sooner.  
-That’s the happy news.
-
-The honest, slightly-less-cheerful part is that this “hand-out” process is *hard* to get right. If you slice the work badly, the helpers spend more time talking to each other than actually working, and the program can end up *slower* than a single-core version. Debugging race conditions and deadlocks is also frustrating—ask anyone who’s spent a night chasing a heisenbug that only appears on 1 % of runs. The energy and hardware costs go up, not down, and some problems are inherently sequential (Amdahl’s Law is unforgiving). So parallel computing isn’t a magic turbo button; it’s a powerful but risky tool that demands careful design, measurement, and often a tolerance for complexity.

@@ -1,7 +1,0 @@
-Known facts
-• `bar` is called but never defined in the snippet; at runtime this will raise `NameError`.  
-• `print "hello"` uses Python-2 syntax; running it under Python-3 raises `SyntaxError`.  
-• The function signature is `foo(x)`, so `x` is whatever the caller supplies—its scope or mutability are irrelevant here.
-
-Speculation
-• Without seeing the rest of the codebase, I cannot know what `bar` is supposed to do or return; any assumptions about its semantics, return type, or side effects are guesswork.

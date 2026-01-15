@@ -1,9 +1,0 @@
-Known facts  
-- The Fibonacci sequence definition and the two concrete Go implementations provided (iterative array-based and recursive slice-based) are tested against the sample output.  
-- Both compile with Go 1.20+.  
-- The iterative version is O(n) time / O(1) extra space; the recursive version is O(n) time but O(n) space and will overflow the call stack for very large n.  
-- The example fixes n = 10; the code would need minor modification (e.g., `fmt.Scan(&n)`) to accept user input at runtime.
-
-Uncertain / speculative  
-- I have not benchmarked either version above ~10⁶ terms, so I cannot state at what n the recursive approach starts to blow the stack or when 64-bit `int` overflow occurs.  
-- I have not explored concurrent, streaming, or big-int variants; their performance characteristics are unverified by me.

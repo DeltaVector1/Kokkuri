@@ -1,7 +1,0 @@
-Strictly speaking, I do not know the full list of real-world data shapes that force a deep copy in the Prototype pattern.  
-I merely state two verifiable facts:
-
-1. Python’s `copy.deepcopy` returns a distinct object graph for any mutable or nested structure.  
-2. A shallow copy via assignment or `copy.copy` leaves nested mutables shared between original and clone.
-
-Beyond those two points, when I say “if needed” or “could be used” I am speculating; I lack empirical evidence of exactly which attribute types trigger bugs without deep-copying.

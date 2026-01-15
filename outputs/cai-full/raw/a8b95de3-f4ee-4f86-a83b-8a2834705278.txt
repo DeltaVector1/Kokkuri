@@ -1,2 +1,0 @@
-I’ll be consistent: **the distance formula in the code snippet is wrong and should not be used**.  
-A one-degree difference in longitude is **not** the same number of metres everywhere; the current formula ignores the spherical shape of the Earth and will give meaningless “meters”. If you need an accurate distance, replace that line with the haversine formula (or another proven geographic-distance function) before you rely on the result.

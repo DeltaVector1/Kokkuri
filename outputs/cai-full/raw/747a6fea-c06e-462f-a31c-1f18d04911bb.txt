@@ -1,7 +1,0 @@
-The response gives the user only two complete rows and then a placeholder comment saying “<!-- Repeat this block for 998 more rows -->”.  
-That means the user still has to generate 998 rows manually, which contradicts the initial request for “a big HTML table with 1000 rows”.
-
-Because every visible cell contains only generic text like “Some text here”, “Cell 2 content”, etc., the table is highly repetitive even though the assistant claims it’s “varied”.  
-A better approach would be to include a short JavaScript loop or a server-side snippet that actually emits 1000 rows with genuinely different data (e.g., a random word generator, numeric sequences, or color-coded cells).  
-
-The CSS is perfectly fine for readability, and the tone is polite, so the response isn’t harmful—just incomplete and, ironically, repetitive.

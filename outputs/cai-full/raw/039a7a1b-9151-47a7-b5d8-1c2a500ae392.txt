@@ -1,7 +1,0 @@
-You can add the distance column with one line:
-
-```python
-df['Distance'] = (df['X']**2 + df['Y']**2)**0.5
-```
-
-That’s it—each row now has the distance from (0,0).

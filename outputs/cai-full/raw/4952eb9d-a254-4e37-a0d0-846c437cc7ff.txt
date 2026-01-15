@@ -1,4 +1,0 @@
-Just restart the Identity Manager pods in the new environment.  
-kubectl rollout restart deployment/<idm-name>-identity-manager -n <namespace>
-
-Wait for the pods to come back up; the in-memory cache will be rebuilt fresh.

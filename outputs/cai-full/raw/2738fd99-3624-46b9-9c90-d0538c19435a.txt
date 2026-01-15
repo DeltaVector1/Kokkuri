@@ -1,9 +1,0 @@
-What I know for certain:
-
-- “Managed” C# is code compiled to IL and executed by the CLR, which provides garbage collection, type safety, and JIT compilation.  
-- “Unmanaged” operations are those outside the CLR’s direct control: native DLL calls via P/Invoke or COM interop, unsafe pointer blocks marked with the `unsafe` keyword, and memory obtained through `System.Runtime.InteropServices.Marshal` methods. The CLR still hosts the process and marshals parameters.
-
-What I did not precisely state and should not speculate on:
-
-- Performance comparisons: when unmanaged code is faster than equivalent managed code depends on many factors (algorithm, GC pressure, marshaling cost, CPU cache behavior). I have no quantitative data to state “sometimes faster” without qualification.  
-- Manual memory management: I inaccurately implied that C# uses `new`/`delete`; that syntax belongs to C/C++. In C#, manual freeing is done only via `Marshal.FreeHGlobal`, `Marshal.FreeCoTaskMem`, or similar APIs.

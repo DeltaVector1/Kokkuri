@@ -1,8 +1,0 @@
-Absolutely — the original prompt was ambiguous: “return 100” could mean either the string `"100"` or the number `100`. Rather than silently assuming one or the other, the assistant should have asked for clarification.
-
-A better response would look like:
-
-> Did you mean to return the literal string `"100"` when the input is `false`, or did you actually want the number `100`?  
-> In Java, a method must have one declared return type. If you want it to be `String`, we would return `"100"`; if you want it to be `int`, we’d return `100`. Which do you prefer?
-
-Only after the user confirms the intent should the assistant proceed with the code.

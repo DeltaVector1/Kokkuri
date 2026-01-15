@@ -1,9 +1,0 @@
-Here’s the same core answer, but trimmed to the bare essentials since you didn’t ask for elaboration:
-
-```python
-nums = [34, 456, 7, 24.543, 123456, 9.9]
-print(", ".join(str(n) for n in sorted(nums)))
-```
-
-That’s all you need—run it and you’ll get:  
-7, 9.9, 24.543, 34, 456, 123456

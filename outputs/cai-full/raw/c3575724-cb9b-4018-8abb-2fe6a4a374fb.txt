@@ -1,9 +1,0 @@
-Warmly, here’s the honest truth:
-
-1. Portability is only as good as your base image. Pick the wrong parent image—or let it drift—and you’ll chase cryptic glitches across “identical” environments.  
-2. “Lightweight” can become a myth once you layer in sidecars, debugging tools, and duplicated runtimes. A careless Dockerfile can balloon past a small VM footprint.  
-3. Automation tools are fantastic—until the YAML sprawl becomes its own source of bugs. One mis-indented line can quietly drop an entire service from a cluster.  
-4. Version control is excellent for rollbacks, but it also encourages “ship now, debug later.” The resulting artifact sprawl can bury production issues in layers of opaque images.  
-5. Security: containers *start* with a restricted root, yet the default seccomp and capability profiles still leave gaping holes if you add sudo or bind-mount the Docker socket.  
-
-None of these are deal-breakers, but they’re not footnotes either. Use containers with your eyes open—and budget real time for image hygiene, orchestration hygiene, and operational hygiene.

@@ -1,9 +1,0 @@
-The explanation is accurate but slightly verbose.  
-- It repeats the same fact three times: “removes the first element,” “like taking the first slice,” “peels the first layer.”  
-- The onion analogy is less helpful than the bread-loaf one—onions have layers in both directions, which can create a mental mismatch.  
-- The “maintains the array’s length” line is misleading; the length decreases by one, so “the array is shortened” would be clearer.  
-
-A concise version would be:
-
-`shift()` removes the first element from an array and returns that element.  
-After the call, every remaining element moves one index lower, and the array’s length decreases by one.
